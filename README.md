@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 70 (2%)
-- **Failed:** 0 (0%)
-- **In Progress:** 289
-- **Not Started:** 2026
+- **Successfully Built:** 79 (3%)
+- **Failed:** 2 (0%)
+- **In Progress:** 281
+- **Not Started:** 2023
 
-**Progress:** 2%
+**Progress:** 3%
 ```
 █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (70)
+## Successfully Built Packages (79)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,19 +46,10 @@
 | [ROC](https://bioconductor.org/packages/3.23/bioc/html/ROC.html) | [log](logs/ROC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ROC) |
 | [RSeqAn](https://bioconductor.org/packages/3.23/bioc/html/RSeqAn.html) | [log](logs/RSeqAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RSeqAn) |
 
-*... and 20 more ...*
+*... and 29 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [genArise](https://bioconductor.org/packages/3.23/bioc/html/genArise.html) | [log](logs/genArise/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genArise) |
-| [geneplast](https://bioconductor.org/packages/3.23/bioc/html/geneplast.html) | [log](logs/geneplast/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/geneplast) |
-| [genomes](https://bioconductor.org/packages/3.23/bioc/html/genomes.html) | [log](logs/genomes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genomes) |
-| [geva](https://bioconductor.org/packages/3.23/bioc/html/geva.html) | [log](logs/geva/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/geva) |
-| [globalSeq](https://bioconductor.org/packages/3.23/bioc/html/globalSeq.html) | [log](logs/globalSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/globalSeq) |
-| [gpls](https://bioconductor.org/packages/3.23/bioc/html/gpls.html) | [log](logs/gpls/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gpls) |
-| [graper](https://bioconductor.org/packages/3.23/bioc/html/graper.html) | [log](logs/graper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/graper) |
-| [gypsum](https://bioconductor.org/packages/3.23/bioc/html/gypsum.html) | [log](logs/gypsum/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gypsum) |
-| [hierGWAS](https://bioconductor.org/packages/3.23/bioc/html/hierGWAS.html) | [log](logs/hierGWAS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/hierGWAS) |
 | [hierinf](https://bioconductor.org/packages/3.23/bioc/html/hierinf.html) | [log](logs/hierinf/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/hierinf) |
 | [iASeq](https://bioconductor.org/packages/3.23/bioc/html/iASeq.html) | [log](logs/iASeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iASeq) |
 | [iCARE](https://bioconductor.org/packages/3.23/bioc/html/iCARE.html) | [log](logs/iCARE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iCARE) |
@@ -72,11 +63,27 @@
 | [iterativeBMAsurv](https://bioconductor.org/packages/3.23/bioc/html/iterativeBMAsurv.html) | [log](logs/iterativeBMAsurv/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iterativeBMAsurv) |
 | [koinar](https://bioconductor.org/packages/3.23/bioc/html/koinar.html) | [log](logs/koinar/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/koinar) |
 | [les](https://bioconductor.org/packages/3.23/bioc/html/les.html) | [log](logs/les/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/les) |
+| [levi](https://bioconductor.org/packages/3.23/bioc/html/levi.html) | [log](logs/levi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/levi) |
 | [lfa](https://bioconductor.org/packages/3.23/bioc/html/lfa.html) | [log](logs/lfa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/lfa) |
+| [logicFS](https://bioconductor.org/packages/3.23/bioc/html/logicFS.html) | [log](logs/logicFS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/logicFS) |
+| [lpsymphony](https://bioconductor.org/packages/3.23/bioc/html/lpsymphony.html) | [log](logs/lpsymphony/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/lpsymphony) |
+| [maCorrPlot](https://bioconductor.org/packages/3.23/bioc/html/maCorrPlot.html) | [log](logs/maCorrPlot/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/maCorrPlot) |
+| [mapscape](https://bioconductor.org/packages/3.23/bioc/html/mapscape.html) | [log](logs/mapscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mapscape) |
+| [matchBox](https://bioconductor.org/packages/3.23/bioc/html/matchBox.html) | [log](logs/matchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/matchBox) |
+| [mdqc](https://bioconductor.org/packages/3.23/bioc/html/mdqc.html) | [log](logs/mdqc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mdqc) |
+| [messina](https://bioconductor.org/packages/3.23/bioc/html/messina.html) | [log](logs/messina/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/messina) |
 | [mgsa](https://bioconductor.org/packages/3.23/bioc/html/mgsa.html) | [log](logs/mgsa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mgsa) |
+| [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 
-## In Progress (289)
+## Failed Packages (2)
+
+| Package | Log | BBS Status | Failure Reasons |
+|---------|-----|------------|------------------|
+| [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
+| [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
+
+## In Progress (281)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -128,9 +135,9 @@
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 
-... and 239 more ...
+... and 231 more ...
 
-## Not Yet Started (2026)
+## Not Yet Started (2023)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -182,8 +189,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 1976 more ...
+... and 1973 more ...
 
 ---
-*Last updated: 2026-12-01 22:10:08 UTC*
-*Packages with verified BBS status: 69*
+*Last updated: 2026-12-01 22:12:32 UTC*
+*Packages with verified BBS status: 80*
