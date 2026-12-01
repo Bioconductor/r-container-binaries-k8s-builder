@@ -6,23 +6,26 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 157 (6%)
+- **Successfully Built:** 160 (6%)
 - **Failed:** 3 (0%)
-- **In Progress:** 223
-- **Not Started:** 2002
+- **In Progress:** 221
+- **Not Started:** 2001
 
 **Progress:** 6%
 ```
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (157)
+## Successfully Built Packages (160)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
 | [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
+| [ComPrAn](https://bioconductor.org/packages/3.23/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ComPrAn) |
+| [DART](https://bioconductor.org/packages/3.23/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DART) |
+| [DCATS](https://bioconductor.org/packages/3.23/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DCATS) |
 | [DTA](https://bioconductor.org/packages/3.23/bioc/html/DTA.html) | [log](logs/DTA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DTA) |
 | [DynDoc](https://bioconductor.org/packages/3.23/bioc/html/DynDoc.html) | [log](logs/DynDoc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DynDoc) |
 | [FitHiC](https://bioconductor.org/packages/3.23/bioc/html/FitHiC.html) | [log](logs/FitHiC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/FitHiC) |
@@ -42,11 +45,8 @@
 | [Heatplus](https://bioconductor.org/packages/3.23/bioc/html/Heatplus.html) | [log](logs/Heatplus/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Heatplus) |
 | [HuBMAPR](https://bioconductor.org/packages/3.23/bioc/html/HuBMAPR.html) | [log](logs/HuBMAPR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HuBMAPR) |
 | [HubPub](https://bioconductor.org/packages/3.23/bioc/html/HubPub.html) | [log](logs/HubPub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HubPub) |
-| [IMPCdata](https://bioconductor.org/packages/3.23/bioc/html/IMPCdata.html) | [log](logs/IMPCdata/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/IMPCdata) |
-| [INDEED](https://bioconductor.org/packages/3.23/bioc/html/INDEED.html) | [log](logs/INDEED/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INDEED) |
-| [INPower](https://bioconductor.org/packages/3.23/bioc/html/INPower.html) | [log](logs/INPower/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INPower) |
 
-*... and 107 more ...*
+*... and 110 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (223)
+## In Progress (221)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -117,9 +117,6 @@
 - ⏳ `Chicago`
 - ⏳ `Clomial`
 - ⏳ `ClusterJudge`
-- ⏳ `ComPrAn`
-- ⏳ `DART`
-- ⏳ `DCATS`
 - ⏳ `DEqMS`
 - ⏳ `DNABarcodeCompatibility`
 - ⏳ `DNABarcodes`
@@ -135,10 +132,13 @@
 - ⏳ `GAprediction`
 - ⏳ `GEM`
 - ⏳ `GENIE3`
+- ⏳ `GEOfastq`
+- ⏳ `GEOmetadb`
+- ⏳ `GEWIST`
 
-... and 173 more ...
+... and 171 more ...
 
-## Not Yet Started (2002)
+## Not Yet Started (2001)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -190,8 +190,8 @@
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
 
-... and 1952 more ...
+... and 1951 more ...
 
 ---
-*Last updated: 2026-12-01 22:35:51 UTC*
-*Packages with verified BBS status: 108*
+*Last updated: 2026-12-01 22:37:49 UTC*
+*Packages with verified BBS status: 111*
