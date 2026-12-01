@@ -7,17 +7,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2301 (96%)
-- **Failed:** 24 (1%)
-- **In Progress:** 41
+- **Successfully Built:** 2313 (96%)
+- **Failed:** 25 (1%)
+- **In Progress:** 28
 - **Not Started:** 19
 
-**Progress:** 97%
+**Progress:** 98%
 ```
-████████████████████████████████████████████████░░
+█████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2301)
+## Successfully Built Packages (2313)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2251 more ...*
+*... and 2263 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -77,7 +77,7 @@
 | [zinbwave](https://bioconductor.org/packages/3.23/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.23/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zitools) |
 
-## Failed Packages (24)
+## Failed Packages (25)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -91,6 +91,7 @@
 | [SpiecEasi](https://bioconductor.org/packages/3.23/bioc/html/SpiecEasi.html) | [log](logs/SpiecEasi/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SpiecEasi) | Missing dependency: pulsar |
 | [adductomicsR](https://bioconductor.org/packages/3.23/bioc/html/adductomicsR.html) | [log](logs/adductomicsR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/adductomicsR) | Missing dependency: smoother<br>[CRAN Package 'smoother'](https://cran.r-project.org/web/packages/smoother/index.html) archived on 2025-12-19 as issues were not corrected despite reminders. |
 | [cellmig](https://bioconductor.org/packages/3.23/bioc/html/cellmig.html) | [log](logs/cellmig/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellmig) | Syntax error in 'string', line 8, column 15 to column 16, parsing error: |
+| [decemedip](https://bioconductor.org/packages/3.23/bioc/html/decemedip.html) | [log](logs/decemedip/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/decemedip) | Syntax error in 'string', line 2, column 28 to column 29, parsing error: |
 | [geneXtendeR](https://bioconductor.org/packages/3.23/bioc/html/geneXtendeR.html) | [log](logs/geneXtendeR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/geneXtendeR) | Error: object ‘id’ is not exported by 'namespace:dplyr' |
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Missing dependency: biclust<br>[CRAN Package 'biclust'](https://cran.r-project.org/web/packages/biclust/index.html) archived on 2025-12-19 as issues were not corrected despite reminders. |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
@@ -106,21 +107,14 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (41)
-- ⏳ `AllelicImbalance`
-- ⏳ `CAFE`
-- ⏳ `ChIPexoQual`
-- ⏳ `Damsel`
+## In Progress (28)
 - ⏳ `FRASER`
 - ⏳ `GeneStructureTools`
-- ⏳ `GenomicOZone`
 - ⏳ `HiCaptuRe`
-- ⏳ `MAGAR`
 - ⏳ `NADfinder`
 - ⏳ `Pviz`
 - ⏳ `R3CPET`
 - ⏳ `ReportingTools`
-- ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
@@ -129,25 +123,19 @@
 - ⏳ `biscuiteer`
 - ⏳ `cageminer`
 - ⏳ `carnation`
-- ⏳ `chevreulShiny`
 - ⏳ `comapr`
 - ⏳ `compEpiTools`
 - ⏳ `crisprShiny`
 - ⏳ `crisprVerse`
-- ⏳ `decemedip`
 - ⏳ `geomeTriD`
 - ⏳ `karyoploteR`
-- ⏳ `lumi`
 - ⏳ `mCSEA`
 - ⏳ `magpie`
 - ⏳ `methylCC`
-- ⏳ `missMethyl`
 - ⏳ `mitoClone2`
 - ⏳ `primirTSS`
-- ⏳ `psichomics`
 - ⏳ `saseR`
 - ⏳ `svaNUMT`
-- ⏳ `svaRetro`
 
 ## Not Yet Started (19)
 - ⏸️ `AgiMicroRna`
@@ -171,5 +159,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 23:01:02 UTC*
-*Packages with verified BBS status: 243*
+*Last updated: 2026-12-01 23:15:43 UTC*
+*Packages with verified BBS status: 244*
