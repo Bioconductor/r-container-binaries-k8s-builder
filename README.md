@@ -8,8 +8,8 @@
 - **Total Packages:** 2385
 - **Successfully Built:** 187 (7%)
 - **Failed:** 3 (0%)
-- **In Progress:** 235
-- **Not Started:** 1960
+- **In Progress:** 236
+- **Not Started:** 1959
 
 **Progress:** 7%
 ```
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (235)
+## In Progress (236)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -136,9 +136,9 @@
 - ⏳ `Icens`
 - ⏳ `Informeasure`
 
-... and 185 more ...
+... and 186 more ...
 
-## Not Yet Started (1960)
+## Not Yet Started (1959)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -190,8 +190,8 @@
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 
-... and 1910 more ...
+... and 1909 more ...
 
 ---
-*Last updated: 2026-12-01 23:01:31 UTC*
+*Last updated: 2026-12-01 23:03:13 UTC*
 *Packages with verified BBS status: 133*
