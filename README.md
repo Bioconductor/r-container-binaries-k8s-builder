@@ -7,17 +7,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2256 (94%)
+- **Successfully Built:** 2260 (94%)
 - **Failed:** 23 (0%)
-- **In Progress:** 26
-- **Not Started:** 80
+- **In Progress:** 37
+- **Not Started:** 65
 
 **Progress:** 95%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2256)
+## Successfully Built Packages (2260)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2206 more ...*
+*... and 2210 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,40 +105,49 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (26)
+## In Progress (37)
+- ⏳ `BOBaFIT`
+- ⏳ `CAFE`
 - ⏳ `ChIPexoQual`
 - ⏳ `DEScan2`
+- ⏳ `Damsel`
 - ⏳ `FRASER`
 - ⏳ `GUIDEseq`
-- ⏳ `Gviz`
+- ⏳ `GenomicOZone`
 - ⏳ `IsoformSwitchAnalyzeR`
+- ⏳ `MAGAR`
+- ⏳ `R3CPET`
 - ⏳ `REDseq`
+- ⏳ `ReportingTools`
 - ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
-- ⏳ `Rqc`
 - ⏳ `SMITE`
 - ⏳ `SingleMoleculeFootprinting`
+- ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
 - ⏳ `biscuiteer`
+- ⏳ `cageminer`
+- ⏳ `chevreulShiny`
 - ⏳ `decemedip`
+- ⏳ `derfinderPlot`
+- ⏳ `intansv`
 - ⏳ `karyoploteR`
 - ⏳ `lumi`
 - ⏳ `magpie`
 - ⏳ `methylCC`
 - ⏳ `missMethyl`
 - ⏳ `mitoClone2`
-- ⏳ `mosdef`
+- ⏳ `msgbsR`
 - ⏳ `psichomics`
-- ⏳ `rgsepd`
+- ⏳ `scafari`
+- ⏳ `scruff`
 - ⏳ `svaNUMT`
 - ⏳ `svaRetro`
 
-## Not Yet Started (80)
+## Not Yet Started (65)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `BOBaFIT`
-- ⏸️ `CAFE`
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 - ⏸️ `CNVfilteR`
@@ -146,29 +155,23 @@
 - ⏸️ `ChAMP`
 - ⏸️ `CopyNumberPlots`
 - ⏸️ `DMRcate`
-- ⏸️ `Damsel`
 - ⏸️ `DuplexDiscovereR`
 - ⏸️ `ELMER`
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GeneTonic`
 - ⏸️ `GenomicInteractions`
-- ⏸️ `GenomicOZone`
 - ⏸️ `HiCDCPlus`
 - ⏸️ `HiCaptuRe`
-- ⏸️ `MAGAR`
 - ⏸️ `MEAL`
 - ⏸️ `MEAT`
 - ⏸️ `NADfinder`
 - ⏸️ `OGRE`
 - ⏸️ `Pviz`
-- ⏸️ `R3CPET`
 - ⏸️ `RNAmodR`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
-- ⏸️ `ReportingTools`
 - ⏸️ `SPLINTER`
-- ⏸️ `SomaticSignatures`
 - ⏸️ `TVTB`
 - ⏸️ `VariantFiltering`
 - ⏸️ `YAPSA`
@@ -177,16 +180,24 @@
 - ⏸️ `arrayMvout`
 - ⏸️ `bigmelon`
 - ⏸️ `biomvRCNS`
-- ⏸️ `cageminer`
 - ⏸️ `carnation`
-- ⏸️ `chevreulShiny`
 - ⏸️ `chimeraviz`
 - ⏸️ `cicero`
 - ⏸️ `comapr`
 - ⏸️ `compEpiTools`
+- ⏸️ `crisprShiny`
+- ⏸️ `crisprVerse`
+- ⏸️ `crisprViz`
+- ⏸️ `epimutacions`
+- ⏸️ `ffpe`
+- ⏸️ `fourSynergy`
+- ⏸️ `geomeTriD`
+- ⏸️ `iCheck`
+- ⏸️ `ideal`
+- ⏸️ `mCSEA`
 
-... and 30 more ...
+... and 15 more ...
 
 ---
-*Last updated: 2026-12-01 21:40:25 UTC*
+*Last updated: 2026-12-01 21:41:36 UTC*
 *Packages with verified BBS status: 242*
