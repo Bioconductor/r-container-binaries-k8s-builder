@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 314 (13%)
+- **Successfully Built:** 321 (13%)
 - **Failed:** 4 (0%)
-- **In Progress:** 264
-- **Not Started:** 1803
+- **In Progress:** 267
+- **Not Started:** 1793
 
 **Progress:** 13%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (314)
+## Successfully Built Packages (321)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -42,11 +42,11 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 | [BiocVersion](https://bioconductor.org/packages/3.23/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocVersion) |
+| [Biostrings](https://bioconductor.org/packages/3.23/bioc/html/Biostrings.html) | [log](logs/Biostrings/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biostrings) |
 | [BrowserViz](https://bioconductor.org/packages/3.23/bioc/html/BrowserViz.html) | [log](logs/BrowserViz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BrowserViz) |
 | [BumpyMatrix](https://bioconductor.org/packages/3.23/bioc/html/BumpyMatrix.html) | [log](logs/BumpyMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BumpyMatrix) |
-| [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
 
-*... and 264 more ...*
+*... and 271 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,7 +85,7 @@
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
 
-## In Progress (264)
+## In Progress (267)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -100,7 +100,6 @@
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocStyle`
-- ⏳ `Biostrings`
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
 - ⏳ `CMA`
@@ -111,6 +110,9 @@
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
+- ⏳ `DelayedDataFrame`
+- ⏳ `DelayedMatrixStats`
+- ⏳ `DelayedRandomArray`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
@@ -131,15 +133,13 @@
 - ⏳ `HilbertVis`
 - ⏳ `IHW`
 - ⏳ `Icens`
-- ⏳ `InteractiveComplexHeatmap`
 - ⏳ `IsoCorrectoR`
 - ⏳ `KinSwingR`
 - ⏳ `LEA`
-- ⏳ `LPE`
 
-... and 214 more ...
+... and 217 more ...
 
-## Not Yet Started (1803)
+## Not Yet Started (1793)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 
-... and 1753 more ...
+... and 1743 more ...
 
 ---
-*Last updated: 2026-12-01 23:40:49 UTC*
-*Packages with verified BBS status: 166*
+*Last updated: 2026-12-01 23:44:50 UTC*
+*Packages with verified BBS status: 167*
