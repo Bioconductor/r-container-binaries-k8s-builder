@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 321 (13%)
-- **Failed:** 4 (0%)
-- **In Progress:** 267
-- **Not Started:** 1793
+- **Successfully Built:** 333 (13%)
+- **Failed:** 5 (0%)
+- **In Progress:** 288
+- **Not Started:** 1759
 
-**Progress:** 13%
+**Progress:** 14%
 ```
-██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (321)
+## Successfully Built Packages (333)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,22 +46,16 @@
 | [BrowserViz](https://bioconductor.org/packages/3.23/bioc/html/BrowserViz.html) | [log](logs/BrowserViz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BrowserViz) |
 | [BumpyMatrix](https://bioconductor.org/packages/3.23/bioc/html/BumpyMatrix.html) | [log](logs/BumpyMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BumpyMatrix) |
 
-*... and 271 more ...*
+*... and 283 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [metabom8](https://bioconductor.org/packages/3.23/bioc/html/metabom8.html) | [log](logs/metabom8/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metabom8) |
-| [metapod](https://bioconductor.org/packages/3.23/bioc/html/metapod.html) | [log](logs/metapod/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metapod) |
-| [mgsa](https://bioconductor.org/packages/3.23/bioc/html/mgsa.html) | [log](logs/mgsa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mgsa) |
-| [miRBaseConverter](https://bioconductor.org/packages/3.23/bioc/html/miRBaseConverter.html) | [log](logs/miRBaseConverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/miRBaseConverter) |
-| [mirTarRnaSeq](https://bioconductor.org/packages/3.23/bioc/html/mirTarRnaSeq.html) | [log](logs/mirTarRnaSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mirTarRnaSeq) |
-| [multiClust](https://bioconductor.org/packages/3.23/bioc/html/multiClust.html) | [log](logs/multiClust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/multiClust) |
-| [nucleoSim](https://bioconductor.org/packages/3.23/bioc/html/nucleoSim.html) | [log](logs/nucleoSim/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/nucleoSim) |
 | [pcaMethods](https://bioconductor.org/packages/3.23/bioc/html/pcaMethods.html) | [log](logs/pcaMethods/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/pcaMethods) |
 | [pgca](https://bioconductor.org/packages/3.23/bioc/html/pgca.html) | [log](logs/pgca/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/pgca) |
 | [quantsmooth](https://bioconductor.org/packages/3.23/bioc/html/quantsmooth.html) | [log](logs/quantsmooth/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/quantsmooth) |
 | [randPack](https://bioconductor.org/packages/3.23/bioc/html/randPack.html) | [log](logs/randPack/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/randPack) |
 | [rexposome](https://bioconductor.org/packages/3.23/bioc/html/rexposome.html) | [log](logs/rexposome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rexposome) |
+| [rhdf5client](https://bioconductor.org/packages/3.23/bioc/html/rhdf5client.html) | [log](logs/rhdf5client/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rhdf5client) |
 | [rmelting](https://bioconductor.org/packages/3.23/bioc/html/rmelting.html) | [log](logs/rmelting/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rmelting) |
 | [scTHI](https://bioconductor.org/packages/3.23/bioc/html/scTHI.html) | [log](logs/scTHI/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/scTHI) |
 | [sigsquared](https://bioconductor.org/packages/3.23/bioc/html/sigsquared.html) | [log](logs/sigsquared/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sigsquared) |
@@ -70,13 +64,19 @@
 | [spkTools](https://bioconductor.org/packages/3.23/bioc/html/spkTools.html) | [log](logs/spkTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/spkTools) |
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [switchBox](https://bioconductor.org/packages/3.23/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/switchBox) |
+| [systemPipeShiny](https://bioconductor.org/packages/3.23/bioc/html/systemPipeShiny.html) | [log](logs/systemPipeShiny/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/systemPipeShiny) |
+| [tidysbml](https://bioconductor.org/packages/3.23/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
+| [tripr](https://bioconductor.org/packages/3.23/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tripr) |
+| [ttgsea](https://bioconductor.org/packages/3.23/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ttgsea) |
 | [twilight](https://bioconductor.org/packages/3.23/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/twilight) |
 | [updateObject](https://bioconductor.org/packages/3.23/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/updateObject) |
+| [vbmp](https://bioconductor.org/packages/3.23/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vbmp) |
+| [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
 
-## Failed Packages (4)
+## Failed Packages (5)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -84,8 +84,9 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
+| [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (267)
+## In Progress (288)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -94,8 +95,10 @@
 - ⏳ `AnVILBase`
 - ⏳ `BAGS`
 - ⏳ `BANDITS`
+- ⏳ `BCRANK`
 - ⏳ `BEclear`
 - ⏳ `BG2`
+- ⏳ `BRAIN`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
@@ -105,14 +108,12 @@
 - ⏳ `CMA`
 - ⏳ `Chicago`
 - ⏳ `ConsensusClusterPlus`
+- ⏳ `DECIPHER`
 - ⏳ `DEqMS`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
-- ⏳ `DelayedDataFrame`
-- ⏳ `DelayedMatrixStats`
-- ⏳ `DelayedRandomArray`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
@@ -125,7 +126,6 @@
 - ⏳ `GSAR`
 - ⏳ `GSEAlm`
 - ⏳ `GeneExpressionSignature`
-- ⏳ `GenomicRanges`
 - ⏳ `HELP`
 - ⏳ `HGC`
 - ⏳ `HVP`
@@ -134,12 +134,13 @@
 - ⏳ `IHW`
 - ⏳ `Icens`
 - ⏳ `IsoCorrectoR`
+- ⏳ `KEGGREST`
 - ⏳ `KinSwingR`
-- ⏳ `LEA`
+- ⏳ `LACHESIS`
 
-... and 217 more ...
+... and 238 more ...
 
-## Not Yet Started (1793)
+## Not Yet Started (1759)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -183,16 +184,16 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
-- ⏸️ `BCRANK`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
+- ⏸️ `BSgenome`
+- ⏸️ `BSgenomeForge`
 
-... and 1743 more ...
+... and 1709 more ...
 
 ---
-*Last updated: 2026-12-01 23:44:50 UTC*
-*Packages with verified BBS status: 167*
+*Last updated: 2026-12-01 23:50:12 UTC*
+*Packages with verified BBS status: 175*
