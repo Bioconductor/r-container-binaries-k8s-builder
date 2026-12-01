@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 117 (4%)
+- **Successfully Built:** 129 (5%)
 - **Failed:** 2 (0%)
-- **In Progress:** 261
-- **Not Started:** 2005
+- **In Progress:** 250
+- **Not Started:** 2004
 
-**Progress:** 4%
+**Progress:** 5%
 ```
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (117)
+## Successfully Built Packages (129)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -29,6 +29,12 @@
 | [GeneticsPed](https://bioconductor.org/packages/3.23/bioc/html/GeneticsPed.html) | [log](logs/GeneticsPed/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GeneticsPed) |
 | [HMMcopy](https://bioconductor.org/packages/3.23/bioc/html/HMMcopy.html) | [log](logs/HMMcopy/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HMMcopy) |
 | [HPAanalyze](https://bioconductor.org/packages/3.23/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPAanalyze) |
+| [HuBMAPR](https://bioconductor.org/packages/3.23/bioc/html/HuBMAPR.html) | [log](logs/HuBMAPR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HuBMAPR) |
+| [IMPCdata](https://bioconductor.org/packages/3.23/bioc/html/IMPCdata.html) | [log](logs/IMPCdata/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/IMPCdata) |
+| [INDEED](https://bioconductor.org/packages/3.23/bioc/html/INDEED.html) | [log](logs/INDEED/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INDEED) |
+| [INPower](https://bioconductor.org/packages/3.23/bioc/html/INPower.html) | [log](logs/INPower/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INPower) |
+| [ISAnalytics](https://bioconductor.org/packages/3.23/bioc/html/ISAnalytics.html) | [log](logs/ISAnalytics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ISAnalytics) |
+| [ISoLDE](https://bioconductor.org/packages/3.23/bioc/html/ISoLDE.html) | [log](logs/ISoLDE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ISoLDE) |
 | [LBE](https://bioconductor.org/packages/3.23/bioc/html/LBE.html) | [log](logs/LBE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/LBE) |
 | [MPFE](https://bioconductor.org/packages/3.23/bioc/html/MPFE.html) | [log](logs/MPFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MPFE) |
 | [MSstatsConvert](https://bioconductor.org/packages/3.23/bioc/html/MSstatsConvert.html) | [log](logs/MSstatsConvert/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MSstatsConvert) |
@@ -38,19 +44,12 @@
 | [MassArray](https://bioconductor.org/packages/3.23/bioc/html/MassArray.html) | [log](logs/MassArray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MassArray) |
 | [ModCon](https://bioconductor.org/packages/3.23/bioc/html/ModCon.html) | [log](logs/ModCon/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ModCon) |
 | [OSAT](https://bioconductor.org/packages/3.23/bioc/html/OSAT.html) | [log](logs/OSAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/OSAT) |
-| [PepsNMR](https://bioconductor.org/packages/3.23/bioc/html/PepsNMR.html) | [log](logs/PepsNMR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PepsNMR) |
-| [PhenoGeneRanker](https://bioconductor.org/packages/3.23/bioc/html/PhenoGeneRanker.html) | [log](logs/PhenoGeneRanker/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PhenoGeneRanker) |
-| [Polytect](https://bioconductor.org/packages/3.23/bioc/html/Polytect.html) | [log](logs/Polytect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Polytect) |
-| [ProtGenerics](https://bioconductor.org/packages/3.23/bioc/html/ProtGenerics.html) | [log](logs/ProtGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ProtGenerics) |
-| [RAREsim](https://bioconductor.org/packages/3.23/bioc/html/RAREsim.html) | [log](logs/RAREsim/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RAREsim) |
-| [RCASPAR](https://bioconductor.org/packages/3.23/bioc/html/RCASPAR.html) | [log](logs/RCASPAR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RCASPAR) |
-| [RDRToolbox](https://bioconductor.org/packages/3.23/bioc/html/RDRToolbox.html) | [log](logs/RDRToolbox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RDRToolbox) |
+| [PTMods](https://bioconductor.org/packages/3.23/bioc/html/PTMods.html) | [log](logs/PTMods/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PTMods) |
 
-*... and 67 more ...*
+*... and 79 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [iGC](https://bioconductor.org/packages/3.23/bioc/html/iGC.html) | [log](logs/iGC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iGC) |
 | [iSeq](https://bioconductor.org/packages/3.23/bioc/html/iSeq.html) | [log](logs/iSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iSeq) |
 | [ibh](https://bioconductor.org/packages/3.23/bioc/html/ibh.html) | [log](logs/ibh/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ibh) |
 | [illuminaio](https://bioconductor.org/packages/3.23/bioc/html/illuminaio.html) | [log](logs/illuminaio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/illuminaio) |
@@ -73,6 +72,7 @@
 | [metaCCA](https://bioconductor.org/packages/3.23/bioc/html/metaCCA.html) | [log](logs/metaCCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metaCCA) |
 | [metapod](https://bioconductor.org/packages/3.23/bioc/html/metapod.html) | [log](logs/metapod/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metapod) |
 | [mgsa](https://bioconductor.org/packages/3.23/bioc/html/mgsa.html) | [log](logs/mgsa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mgsa) |
+| [miRBaseConverter](https://bioconductor.org/packages/3.23/bioc/html/miRBaseConverter.html) | [log](logs/miRBaseConverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/miRBaseConverter) |
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 
@@ -83,7 +83,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (261)
+## In Progress (250)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -135,9 +135,9 @@
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 
-... and 211 more ...
+... and 200 more ...
 
-## Not Yet Started (2005)
+## Not Yet Started (2004)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -189,8 +189,8 @@
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
 
-... and 1955 more ...
+... and 1954 more ...
 
 ---
-*Last updated: 2026-12-01 22:23:42 UTC*
-*Packages with verified BBS status: 86*
+*Last updated: 2026-12-01 22:25:55 UTC*
+*Packages with verified BBS status: 94*
