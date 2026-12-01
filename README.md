@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 148 (6%)
+- **Successfully Built:** 157 (6%)
 - **Failed:** 3 (0%)
-- **In Progress:** 232
+- **In Progress:** 223
 - **Not Started:** 2002
 
 **Progress:** 6%
@@ -16,7 +16,7 @@
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (148)
+## Successfully Built Packages (157)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -30,9 +30,12 @@
 | [GRENITS](https://bioconductor.org/packages/3.23/bioc/html/GRENITS.html) | [log](logs/GRENITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GRENITS) |
 | [GSALightning](https://bioconductor.org/packages/3.23/bioc/html/GSALightning.html) | [log](logs/GSALightning/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GSALightning) |
 | [GSEAmining](https://bioconductor.org/packages/3.23/bioc/html/GSEAmining.html) | [log](logs/GSEAmining/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GSEAmining) |
+| [GSgalgoR](https://bioconductor.org/packages/3.23/bioc/html/GSgalgoR.html) | [log](logs/GSgalgoR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GSgalgoR) |
 | [GeneOverlap](https://bioconductor.org/packages/3.23/bioc/html/GeneOverlap.html) | [log](logs/GeneOverlap/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GeneOverlap) |
 | [GeneticsPed](https://bioconductor.org/packages/3.23/bioc/html/GeneticsPed.html) | [log](logs/GeneticsPed/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GeneticsPed) |
 | [GraphAlignment](https://bioconductor.org/packages/3.23/bioc/html/GraphAlignment.html) | [log](logs/GraphAlignment/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GraphAlignment) |
+| [HDTD](https://bioconductor.org/packages/3.23/bioc/html/HDTD.html) | [log](logs/HDTD/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HDTD) |
+| [HIREewas](https://bioconductor.org/packages/3.23/bioc/html/HIREewas.html) | [log](logs/HIREewas/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HIREewas) |
 | [HMMcopy](https://bioconductor.org/packages/3.23/bioc/html/HMMcopy.html) | [log](logs/HMMcopy/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HMMcopy) |
 | [HPAanalyze](https://bioconductor.org/packages/3.23/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPAanalyze) |
 | [HPiP](https://bioconductor.org/packages/3.23/bioc/html/HPiP.html) | [log](logs/HPiP/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPiP) |
@@ -42,11 +45,8 @@
 | [IMPCdata](https://bioconductor.org/packages/3.23/bioc/html/IMPCdata.html) | [log](logs/IMPCdata/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/IMPCdata) |
 | [INDEED](https://bioconductor.org/packages/3.23/bioc/html/INDEED.html) | [log](logs/INDEED/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INDEED) |
 | [INPower](https://bioconductor.org/packages/3.23/bioc/html/INPower.html) | [log](logs/INPower/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/INPower) |
-| [ISAnalytics](https://bioconductor.org/packages/3.23/bioc/html/ISAnalytics.html) | [log](logs/ISAnalytics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ISAnalytics) |
-| [ISoLDE](https://bioconductor.org/packages/3.23/bioc/html/ISoLDE.html) | [log](logs/ISoLDE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ISoLDE) |
-| [LBE](https://bioconductor.org/packages/3.23/bioc/html/LBE.html) | [log](logs/LBE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/LBE) |
 
-*... and 98 more ...*
+*... and 107 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (232)
+## In Progress (223)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -136,7 +136,7 @@
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 
-... and 182 more ...
+... and 173 more ...
 
 ## Not Yet Started (2002)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1952 more ...
 
 ---
-*Last updated: 2026-12-01 22:33:00 UTC*
-*Packages with verified BBS status: 105*
+*Last updated: 2026-12-01 22:35:51 UTC*
+*Packages with verified BBS status: 108*
