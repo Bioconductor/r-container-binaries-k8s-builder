@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 43 (1%)
+- **Successfully Built:** 47 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 316
+- **In Progress:** 312
 - **Not Started:** 2026
 
 **Progress:** 1%
@@ -16,7 +16,7 @@
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (43)
+## Successfully Built Packages (47)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -43,6 +43,7 @@
 | [RLMM](https://bioconductor.org/packages/3.23/bioc/html/RLMM.html) | [log](logs/RLMM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RLMM) |
 | [ROC](https://bioconductor.org/packages/3.23/bioc/html/ROC.html) | [log](logs/ROC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ROC) |
 | [RSeqAn](https://bioconductor.org/packages/3.23/bioc/html/RSeqAn.html) | [log](logs/RSeqAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RSeqAn) |
+| [RTCGA](https://bioconductor.org/packages/3.23/bioc/html/RTCGA.html) | [log](logs/RTCGA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RTCGA) |
 | [RankProd](https://bioconductor.org/packages/3.23/bioc/html/RankProd.html) | [log](logs/RankProd/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RankProd) |
 | [Rarr](https://bioconductor.org/packages/3.23/bioc/html/Rarr.html) | [log](logs/Rarr/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rarr) |
 | [Rbowtie](https://bioconductor.org/packages/3.23/bioc/html/Rbowtie.html) | [log](logs/Rbowtie/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rbowtie) |
@@ -63,8 +64,11 @@
 | [gemini](https://bioconductor.org/packages/3.23/bioc/html/gemini.html) | [log](logs/gemini/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gemini) |
 | [genArise](https://bioconductor.org/packages/3.23/bioc/html/genArise.html) | [log](logs/genArise/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genArise) |
 | [genomes](https://bioconductor.org/packages/3.23/bioc/html/genomes.html) | [log](logs/genomes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genomes) |
+| [geva](https://bioconductor.org/packages/3.23/bioc/html/geva.html) | [log](logs/geva/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/geva) |
+| [globalSeq](https://bioconductor.org/packages/3.23/bioc/html/globalSeq.html) | [log](logs/globalSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/globalSeq) |
+| [gpls](https://bioconductor.org/packages/3.23/bioc/html/gpls.html) | [log](logs/gpls/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gpls) |
 
-## In Progress (316)
+## In Progress (312)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -116,7 +120,7 @@
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
 
-... and 266 more ...
+... and 262 more ...
 
 ## Not Yet Started (2026)
 - ⏸️ `ABSSeq`
@@ -173,5 +177,5 @@
 ... and 1976 more ...
 
 ---
-*Last updated: 2026-12-01 22:03:15 UTC*
-*Packages with verified BBS status: 43*
+*Last updated: 2026-12-01 22:05:32 UTC*
+*Packages with verified BBS status: 47*
