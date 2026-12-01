@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 160 (6%)
+- **Successfully Built:** 162 (6%)
 - **Failed:** 3 (0%)
-- **In Progress:** 221
+- **In Progress:** 219
 - **Not Started:** 2001
 
 **Progress:** 6%
@@ -16,7 +16,7 @@
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (160)
+## Successfully Built Packages (162)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -26,6 +26,7 @@
 | [ComPrAn](https://bioconductor.org/packages/3.23/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.23/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DART) |
 | [DCATS](https://bioconductor.org/packages/3.23/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DCATS) |
+| [DNABarcodes](https://bioconductor.org/packages/3.23/bioc/html/DNABarcodes.html) | [log](logs/DNABarcodes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DNABarcodes) |
 | [DTA](https://bioconductor.org/packages/3.23/bioc/html/DTA.html) | [log](logs/DTA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DTA) |
 | [DynDoc](https://bioconductor.org/packages/3.23/bioc/html/DynDoc.html) | [log](logs/DynDoc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DynDoc) |
 | [FitHiC](https://bioconductor.org/packages/3.23/bioc/html/FitHiC.html) | [log](logs/FitHiC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/FitHiC) |
@@ -44,13 +45,11 @@
 | [HPiP](https://bioconductor.org/packages/3.23/bioc/html/HPiP.html) | [log](logs/HPiP/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPiP) |
 | [Heatplus](https://bioconductor.org/packages/3.23/bioc/html/Heatplus.html) | [log](logs/Heatplus/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Heatplus) |
 | [HuBMAPR](https://bioconductor.org/packages/3.23/bioc/html/HuBMAPR.html) | [log](logs/HuBMAPR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HuBMAPR) |
-| [HubPub](https://bioconductor.org/packages/3.23/bioc/html/HubPub.html) | [log](logs/HubPub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HubPub) |
 
-*... and 110 more ...*
+*... and 112 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [iSeq](https://bioconductor.org/packages/3.23/bioc/html/iSeq.html) | [log](logs/iSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iSeq) |
 | [ibh](https://bioconductor.org/packages/3.23/bioc/html/ibh.html) | [log](logs/ibh/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ibh) |
 | [illuminaio](https://bioconductor.org/packages/3.23/bioc/html/illuminaio.html) | [log](logs/illuminaio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/illuminaio) |
 | [imageTCGA](https://bioconductor.org/packages/3.23/bioc/html/imageTCGA.html) | [log](logs/imageTCGA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/imageTCGA) |
@@ -73,6 +72,7 @@
 | [metapod](https://bioconductor.org/packages/3.23/bioc/html/metapod.html) | [log](logs/metapod/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metapod) |
 | [mgsa](https://bioconductor.org/packages/3.23/bioc/html/mgsa.html) | [log](logs/mgsa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mgsa) |
 | [miRBaseConverter](https://bioconductor.org/packages/3.23/bioc/html/miRBaseConverter.html) | [log](logs/miRBaseConverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/miRBaseConverter) |
+| [sparseMatrixStats](https://bioconductor.org/packages/3.23/bioc/html/sparseMatrixStats.html) | [log](logs/sparseMatrixStats/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sparseMatrixStats) |
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (221)
+## In Progress (219)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -119,7 +119,6 @@
 - ⏳ `ClusterJudge`
 - ⏳ `DEqMS`
 - ⏳ `DNABarcodeCompatibility`
-- ⏳ `DNABarcodes`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
 - ⏳ `DiffLogo`
@@ -135,8 +134,9 @@
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
+- ⏳ `GGPA`
 
-... and 171 more ...
+... and 169 more ...
 
 ## Not Yet Started (2001)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1951 more ...
 
 ---
-*Last updated: 2026-12-01 22:37:49 UTC*
-*Packages with verified BBS status: 111*
+*Last updated: 2026-12-01 22:40:31 UTC*
+*Packages with verified BBS status: 113*
