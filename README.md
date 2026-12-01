@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 232 (9%)
+- **Successfully Built:** 237 (9%)
 - **Failed:** 3 (0%)
-- **In Progress:** 210
-- **Not Started:** 1940
+- **In Progress:** 222
+- **Not Started:** 1923
 
-**Progress:** 9%
+**Progress:** 10%
 ```
-████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (232)
+## Successfully Built Packages (237)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -30,23 +30,23 @@
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.23/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BeadDataPackR) |
+| [Biobase](https://bioconductor.org/packages/3.23/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase) |
 | [BiocBaseUtils](https://bioconductor.org/packages/3.23/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocBaseUtils) |
+| [BiocBook](https://bioconductor.org/packages/3.23/bioc/html/BiocBook.html) | [log](logs/BiocBook/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocBook) |
 | [BiocFileCache](https://bioconductor.org/packages/3.23/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocFileCache) |
 | [BiocGenerics](https://bioconductor.org/packages/3.23/bioc/html/BiocGenerics.html) | [log](logs/BiocGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocGenerics) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 | [BiocVersion](https://bioconductor.org/packages/3.23/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocVersion) |
+| [BrowserViz](https://bioconductor.org/packages/3.23/bioc/html/BrowserViz.html) | [log](logs/BrowserViz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BrowserViz) |
 | [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
 | [CFAssay](https://bioconductor.org/packages/3.23/bioc/html/CFAssay.html) | [log](logs/CFAssay/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CFAssay) |
 | [CGEN](https://bioconductor.org/packages/3.23/bioc/html/CGEN.html) | [log](logs/CGEN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CGEN) |
 | [CONSTANd](https://bioconductor.org/packages/3.23/bioc/html/CONSTANd.html) | [log](logs/CONSTANd/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CONSTANd) |
 | [COSNet](https://bioconductor.org/packages/3.23/bioc/html/COSNet.html) | [log](logs/COSNet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/COSNet) |
 | [CausalR](https://bioconductor.org/packages/3.23/bioc/html/CausalR.html) | [log](logs/CausalR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CausalR) |
-| [Clomial](https://bioconductor.org/packages/3.23/bioc/html/Clomial.html) | [log](logs/Clomial/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Clomial) |
-| [ClusterJudge](https://bioconductor.org/packages/3.23/bioc/html/ClusterJudge.html) | [log](logs/ClusterJudge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterJudge) |
-| [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
 
-*... and 182 more ...*
+*... and 187 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (210)
+## In Progress (222)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -95,26 +95,26 @@
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BioCartaImage`
-- ⏳ `Biobase`
-- ⏳ `BiocBook`
 - ⏳ `BiocBuildReporter`
+- ⏳ `BiocIO`
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
-- ⏳ `BrowserViz`
 - ⏳ `BufferedMatrix`
+- ⏳ `CTDquerier`
+- ⏳ `CellMapper`
 - ⏳ `ChemmineOB`
-- ⏳ `ChemmineR`
 - ⏳ `Chicago`
 - ⏳ `DEqMS`
 - ⏳ `DEsingle`
+- ⏳ `DFplyr`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
-- ⏳ `EBImage`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
+- ⏳ `ExploreModelMatrix`
 - ⏳ `FRGEpistasis`
 - ⏳ `FamAgg`
 - ⏳ `GEOfastq`
@@ -127,6 +127,7 @@
 - ⏳ `Herper`
 - ⏳ `HilbertVis`
 - ⏳ `IHW`
+- ⏳ `IRanges`
 - ⏳ `Icens`
 - ⏳ `IntramiRExploreR`
 - ⏳ `IsoCorrectoR`
@@ -134,11 +135,10 @@
 - ⏳ `LEA`
 - ⏳ `LPE`
 - ⏳ `LedPred`
-- ⏳ `Linnorm`
 
-... and 160 more ...
+... and 172 more ...
 
-## Not Yet Started (1940)
+## Not Yet Started (1923)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -190,8 +190,8 @@
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 
-... and 1890 more ...
+... and 1873 more ...
 
 ---
-*Last updated: 2026-12-01 23:21:30 UTC*
-*Packages with verified BBS status: 140*
+*Last updated: 2026-12-01 23:23:44 UTC*
+*Packages with verified BBS status: 143*
