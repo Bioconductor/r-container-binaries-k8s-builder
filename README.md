@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 90 (3%)
+- **Successfully Built:** 96 (4%)
 - **Failed:** 2 (0%)
-- **In Progress:** 270
-- **Not Started:** 2023
+- **In Progress:** 265
+- **Not Started:** 2022
 
-**Progress:** 3%
+**Progress:** 4%
 ```
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (90)
+## Successfully Built Packages (96)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [RCASPAR](https://bioconductor.org/packages/3.23/bioc/html/RCASPAR.html) | [log](logs/RCASPAR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RCASPAR) |
 | [RDRToolbox](https://bioconductor.org/packages/3.23/bioc/html/RDRToolbox.html) | [log](logs/RDRToolbox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RDRToolbox) |
 
-*... and 40 more ...*
+*... and 46 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [hierinf](https://bioconductor.org/packages/3.23/bioc/html/hierinf.html) | [log](logs/hierinf/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/hierinf) |
 | [iASeq](https://bioconductor.org/packages/3.23/bioc/html/iASeq.html) | [log](logs/iASeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iASeq) |
 | [iCARE](https://bioconductor.org/packages/3.23/bioc/html/iCARE.html) | [log](logs/iCARE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iCARE) |
 | [iGC](https://bioconductor.org/packages/3.23/bioc/html/iGC.html) | [log](logs/iGC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iGC) |
@@ -65,6 +64,7 @@
 | [les](https://bioconductor.org/packages/3.23/bioc/html/les.html) | [log](logs/les/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/les) |
 | [levi](https://bioconductor.org/packages/3.23/bioc/html/levi.html) | [log](logs/levi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/levi) |
 | [lfa](https://bioconductor.org/packages/3.23/bioc/html/lfa.html) | [log](logs/lfa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/lfa) |
+| [limma](https://bioconductor.org/packages/3.23/bioc/html/limma.html) | [log](logs/limma/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/limma) |
 | [logicFS](https://bioconductor.org/packages/3.23/bioc/html/logicFS.html) | [log](logs/logicFS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/logicFS) |
 | [lpsymphony](https://bioconductor.org/packages/3.23/bioc/html/lpsymphony.html) | [log](logs/lpsymphony/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/lpsymphony) |
 | [maCorrPlot](https://bioconductor.org/packages/3.23/bioc/html/maCorrPlot.html) | [log](logs/maCorrPlot/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/maCorrPlot) |
@@ -83,7 +83,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (270)
+## In Progress (265)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -135,9 +135,9 @@
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 
-... and 220 more ...
+... and 215 more ...
 
-## Not Yet Started (2023)
+## Not Yet Started (2022)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -189,8 +189,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 1973 more ...
+... and 1972 more ...
 
 ---
-*Last updated: 2026-12-01 22:14:39 UTC*
-*Packages with verified BBS status: 83*
+*Last updated: 2026-12-01 22:16:48 UTC*
+*Packages with verified BBS status: 84*
