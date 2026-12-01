@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 305 (12%)
+- **Successfully Built:** 314 (13%)
 - **Failed:** 4 (0%)
-- **In Progress:** 270
-- **Not Started:** 1806
+- **In Progress:** 264
+- **Not Started:** 1803
 
-**Progress:** 12%
+**Progress:** 13%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (305)
+## Successfully Built Packages (314)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BumpyMatrix](https://bioconductor.org/packages/3.23/bioc/html/BumpyMatrix.html) | [log](logs/BumpyMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BumpyMatrix) |
 | [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
 
-*... and 255 more ...*
+*... and 264 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,7 +85,7 @@
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
 
-## In Progress (270)
+## In Progress (264)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -100,20 +100,17 @@
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocStyle`
+- ⏳ `Biostrings`
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
-- ⏳ `CCPlotR`
 - ⏳ `CMA`
 - ⏳ `Chicago`
-- ⏳ `Chromatograms`
-- ⏳ `ClustAll`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DEqMS`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
-- ⏳ `DelayedArray`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
@@ -126,6 +123,7 @@
 - ⏳ `GSAR`
 - ⏳ `GSEAlm`
 - ⏳ `GeneExpressionSignature`
+- ⏳ `GenomicRanges`
 - ⏳ `HELP`
 - ⏳ `HGC`
 - ⏳ `HVP`
@@ -136,10 +134,12 @@
 - ⏳ `InteractiveComplexHeatmap`
 - ⏳ `IsoCorrectoR`
 - ⏳ `KinSwingR`
+- ⏳ `LEA`
+- ⏳ `LPE`
 
-... and 220 more ...
+... and 214 more ...
 
-## Not Yet Started (1806)
+## Not Yet Started (1803)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 
-... and 1756 more ...
+... and 1753 more ...
 
 ---
-*Last updated: 2026-12-01 23:37:10 UTC*
+*Last updated: 2026-12-01 23:40:49 UTC*
 *Packages with verified BBS status: 166*

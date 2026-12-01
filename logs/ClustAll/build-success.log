@@ -1,0 +1,155 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''ClustAll'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'ClustAll'
+also installing the dependencies ‘ff’, ‘rmutil’, ‘bigassertr’, ‘bigparallelr’, ‘rmio’, ‘prabclus’, ‘stable’, ‘statip’, ‘bigstatsr’, ‘clValid’, ‘fpc’, ‘modeest’, ‘flock’, ‘networkD3’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/ff_4.5.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/rmutil_1.1.10.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bigassertr_0.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bigparallelr_0.3.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/rmio_0.4.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/prabclus_2.3-5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/stable_1.1.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/statip_0.2.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bigstatsr_1.6.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/clValid_0.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/fpc_2.2-15.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/modeest_2.5.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/flock_0.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/networkD3_0.4.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/ClustAll_1.8.0.tar.gz'
+* installing *binary* package ‘ff’ ...
+* package ‘ff’ successfully unpacked and SHA256 sums checked
+* ‘ff’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ff’ as ‘ff_4.5.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ff)
+* installing *binary* package ‘rmutil’ ...
+* package ‘rmutil’ successfully unpacked and SHA256 sums checked
+* ‘rmutil’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rmutil’ as ‘rmutil_1.1.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rmutil)
+* installing *binary* package ‘bigassertr’ ...
+* package ‘bigassertr’ successfully unpacked and SHA256 sums checked
+* ‘bigassertr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigassertr’ as ‘bigassertr_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigassertr)
+* installing *binary* package ‘prabclus’ ...
+* package ‘prabclus’ successfully unpacked and SHA256 sums checked
+* ‘prabclus’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prabclus’ as ‘prabclus_2.3-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prabclus)
+* installing *binary* package ‘statip’ ...
+* package ‘statip’ successfully unpacked and SHA256 sums checked
+* ‘statip’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘statip’ as ‘statip_0.2.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (statip)
+* installing *binary* package ‘clValid’ ...
+* package ‘clValid’ successfully unpacked and SHA256 sums checked
+* ‘clValid’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘clValid’ as ‘clValid_0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (clValid)
+* installing *binary* package ‘flock’ ...
+* package ‘flock’ successfully unpacked and SHA256 sums checked
+* ‘flock’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘flock’ as ‘flock_0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (flock)
+* installing *binary* package ‘networkD3’ ...
+* package ‘networkD3’ successfully unpacked and SHA256 sums checked
+* ‘networkD3’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘networkD3’ as ‘networkD3_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (networkD3)
+* installing *binary* package ‘bigparallelr’ ...
+* package ‘bigparallelr’ successfully unpacked and SHA256 sums checked
+* ‘bigparallelr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigparallelr’ as ‘bigparallelr_0.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigparallelr)
+* installing *binary* package ‘rmio’ ...
+* package ‘rmio’ successfully unpacked and SHA256 sums checked
+* ‘rmio’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rmio’ as ‘rmio_0.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rmio)
+* installing *binary* package ‘stable’ ...
+* package ‘stable’ successfully unpacked and SHA256 sums checked
+* ‘stable’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘stable’ as ‘stable_1.1.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (stable)
+* installing *binary* package ‘fpc’ ...
+* package ‘fpc’ successfully unpacked and SHA256 sums checked
+* ‘fpc’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fpc’ as ‘fpc_2.2-15_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fpc)
+* installing *binary* package ‘bigstatsr’ ...
+* package ‘bigstatsr’ successfully unpacked and SHA256 sums checked
+* ‘bigstatsr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigstatsr’ as ‘bigstatsr_1.6.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigstatsr)
+* installing *binary* package ‘modeest’ ...
+* package ‘modeest’ successfully unpacked and SHA256 sums checked
+* ‘modeest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘modeest’ as ‘modeest_2.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (modeest)
+* installing *source* package ‘ClustAll’ ...
+** this is package ‘ClustAll’ version ‘1.8.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ClustAll’ as ‘ClustAll_1.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ClustAll)
+
+The downloaded source packages are in
+	‘/tmp/RtmpgkAAzs/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m39.886s
+user	0m31.255s
+sys	0m6.646s
