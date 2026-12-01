@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 38 (1%)
+- **Successfully Built:** 40 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 313
-- **Not Started:** 2034
+- **In Progress:** 318
+- **Not Started:** 2027
 
 **Progress:** 1%
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (38)
+## Successfully Built Packages (40)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -58,8 +58,10 @@
 | [fmrs](https://bioconductor.org/packages/3.23/bioc/html/fmrs.html) | [log](logs/fmrs/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/fmrs) |
 | [frenchFISH](https://bioconductor.org/packages/3.23/bioc/html/frenchFISH.html) | [log](logs/frenchFISH/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/frenchFISH) |
 | [garfield](https://bioconductor.org/packages/3.23/bioc/html/garfield.html) | [log](logs/garfield/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/garfield) |
+| [gdsfmt](https://bioconductor.org/packages/3.23/bioc/html/gdsfmt.html) | [log](logs/gdsfmt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gdsfmt) |
+| [gemini](https://bioconductor.org/packages/3.23/bioc/html/gemini.html) | [log](logs/gemini/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gemini) |
 
-## In Progress (313)
+## In Progress (318)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -111,9 +113,9 @@
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
 
-... and 263 more ...
+... and 268 more ...
 
-## Not Yet Started (2034)
+## Not Yet Started (2027)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -165,8 +167,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 1984 more ...
+... and 1977 more ...
 
 ---
-*Last updated: 2026-12-01 21:58:31 UTC*
-*Packages with verified BBS status: 38*
+*Last updated: 2026-12-01 22:00:47 UTC*
+*Packages with verified BBS status: 40*
