@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 168 (7%)
+- **Successfully Built:** 169 (7%)
 - **Failed:** 3 (0%)
-- **In Progress:** 213
+- **In Progress:** 212
 - **Not Started:** 2001
 
 **Progress:** 7%
@@ -16,7 +16,7 @@
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (168)
+## Successfully Built Packages (169)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -27,6 +27,7 @@
 | [CFAssay](https://bioconductor.org/packages/3.23/bioc/html/CFAssay.html) | [log](logs/CFAssay/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CFAssay) |
 | [CGEN](https://bioconductor.org/packages/3.23/bioc/html/CGEN.html) | [log](logs/CGEN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CGEN) |
 | [CONSTANd](https://bioconductor.org/packages/3.23/bioc/html/CONSTANd.html) | [log](logs/CONSTANd/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CONSTANd) |
+| [CausalR](https://bioconductor.org/packages/3.23/bioc/html/CausalR.html) | [log](logs/CausalR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CausalR) |
 | [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
 | [ComPrAn](https://bioconductor.org/packages/3.23/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.23/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DART) |
@@ -44,9 +45,8 @@
 | [GeneticsPed](https://bioconductor.org/packages/3.23/bioc/html/GeneticsPed.html) | [log](logs/GeneticsPed/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GeneticsPed) |
 | [GraphAlignment](https://bioconductor.org/packages/3.23/bioc/html/GraphAlignment.html) | [log](logs/GraphAlignment/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GraphAlignment) |
 | [HDTD](https://bioconductor.org/packages/3.23/bioc/html/HDTD.html) | [log](logs/HDTD/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HDTD) |
-| [HIREewas](https://bioconductor.org/packages/3.23/bioc/html/HIREewas.html) | [log](logs/HIREewas/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HIREewas) |
 
-*... and 118 more ...*
+*... and 119 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (213)
+## In Progress (212)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -108,7 +108,6 @@
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
 - ⏳ `COSNet`
-- ⏳ `CausalR`
 - ⏳ `Chicago`
 - ⏳ `Clomial`
 - ⏳ `ClusterJudge`
@@ -135,8 +134,9 @@
 - ⏳ `GSAR`
 - ⏳ `GWAS.BAYES`
 - ⏳ `GeneGA`
+- ⏳ `GladiaTOX`
 
-... and 163 more ...
+... and 162 more ...
 
 ## Not Yet Started (2001)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1951 more ...
 
 ---
-*Last updated: 2026-12-01 22:45:51 UTC*
-*Packages with verified BBS status: 118*
+*Last updated: 2026-12-01 22:47:25 UTC*
+*Packages with verified BBS status: 119*
