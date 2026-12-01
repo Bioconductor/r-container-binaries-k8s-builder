@@ -6,22 +6,25 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 162 (6%)
+- **Successfully Built:** 165 (6%)
 - **Failed:** 3 (0%)
-- **In Progress:** 219
+- **In Progress:** 216
 - **Not Started:** 2001
 
-**Progress:** 6%
+**Progress:** 7%
 ```
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (162)
+## Successfully Built Packages (165)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
+| [BiocVersion](https://bioconductor.org/packages/3.23/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocVersion) |
+| [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
+| [CFAssay](https://bioconductor.org/packages/3.23/bioc/html/CFAssay.html) | [log](logs/CFAssay/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CFAssay) |
 | [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
 | [ComPrAn](https://bioconductor.org/packages/3.23/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.23/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DART) |
@@ -42,11 +45,8 @@
 | [HIREewas](https://bioconductor.org/packages/3.23/bioc/html/HIREewas.html) | [log](logs/HIREewas/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HIREewas) |
 | [HMMcopy](https://bioconductor.org/packages/3.23/bioc/html/HMMcopy.html) | [log](logs/HMMcopy/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HMMcopy) |
 | [HPAanalyze](https://bioconductor.org/packages/3.23/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPAanalyze) |
-| [HPiP](https://bioconductor.org/packages/3.23/bioc/html/HPiP.html) | [log](logs/HPiP/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPiP) |
-| [Heatplus](https://bioconductor.org/packages/3.23/bioc/html/Heatplus.html) | [log](logs/Heatplus/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Heatplus) |
-| [HuBMAPR](https://bioconductor.org/packages/3.23/bioc/html/HuBMAPR.html) | [log](logs/HuBMAPR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HuBMAPR) |
 
-*... and 112 more ...*
+*... and 115 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (219)
+## In Progress (216)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -105,11 +105,8 @@
 - ⏳ `BiocMaintainerApp`
 - ⏳ `BiocParallel`
 - ⏳ `BiocStyle`
-- ⏳ `BiocVersion`
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
-- ⏳ `CARNIVAL`
-- ⏳ `CFAssay`
 - ⏳ `CGEN`
 - ⏳ `CONSTANd`
 - ⏳ `COSNet`
@@ -135,8 +132,11 @@
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
+- ⏳ `GIGSEA`
+- ⏳ `GLAD`
+- ⏳ `GSAR`
 
-... and 169 more ...
+... and 166 more ...
 
 ## Not Yet Started (2001)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1951 more ...
 
 ---
-*Last updated: 2026-12-01 22:40:31 UTC*
-*Packages with verified BBS status: 113*
+*Last updated: 2026-12-01 22:43:17 UTC*
+*Packages with verified BBS status: 116*
