@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2314 (97%)
+- **Successfully Built:** 2315 (97%)
 - **Failed:** 25 (1%)
-- **In Progress:** 34
+- **In Progress:** 33
 - **Not Started:** 12
 
 **Progress:** 98%
@@ -17,7 +17,7 @@
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2314)
+## Successfully Built Packages (2315)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2264 more ...*
+*... and 2265 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,7 +107,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (34)
+## In Progress (33)
 - ⏳ `DMRcate`
 - ⏳ `FRASER`
 - ⏳ `GeneStructureTools`
@@ -130,7 +130,6 @@
 - ⏳ `crisprShiny`
 - ⏳ `crisprVerse`
 - ⏳ `ffpe`
-- ⏳ `geomeTriD`
 - ⏳ `iCheck`
 - ⏳ `karyoploteR`
 - ⏳ `mCSEA`
@@ -158,5 +157,5 @@
 - ⏸️ `skewr`
 
 ---
-*Last updated: 2026-12-01 23:16:39 UTC*
+*Last updated: 2026-12-01 23:17:19 UTC*
 *Packages with verified BBS status: 244*
