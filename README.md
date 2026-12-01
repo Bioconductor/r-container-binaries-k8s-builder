@@ -6,22 +6,24 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 174 (7%)
+- **Successfully Built:** 176 (7%)
 - **Failed:** 3 (0%)
-- **In Progress:** 207
-- **Not Started:** 2001
+- **In Progress:** 236
+- **Not Started:** 1970
 
 **Progress:** 7%
 ```
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (174)
+## Successfully Built Packages (176)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
+| [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
+| [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 | [BiocVersion](https://bioconductor.org/packages/3.23/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocVersion) |
 | [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
@@ -43,10 +45,8 @@
 | [FitHiC](https://bioconductor.org/packages/3.23/bioc/html/FitHiC.html) | [log](logs/FitHiC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/FitHiC) |
 | [GPA](https://bioconductor.org/packages/3.23/bioc/html/GPA.html) | [log](logs/GPA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GPA) |
 | [GRENITS](https://bioconductor.org/packages/3.23/bioc/html/GRENITS.html) | [log](logs/GRENITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GRENITS) |
-| [GSALightning](https://bioconductor.org/packages/3.23/bioc/html/GSALightning.html) | [log](logs/GSALightning/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GSALightning) |
-| [GSEAmining](https://bioconductor.org/packages/3.23/bioc/html/GSEAmining.html) | [log](logs/GSEAmining/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GSEAmining) |
 
-*... and 124 more ...*
+*... and 126 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (207)
+## In Progress (236)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -92,11 +92,12 @@
 - ⏳ `ASGSCA`
 - ⏳ `ASSET`
 - ⏳ `AWAggregator`
+- ⏳ `AlphaBeta`
 - ⏳ `AnVILBase`
 - ⏳ `AnVILBilling`
-- ⏳ `BADER`
+- ⏳ `BANDITS`
+- ⏳ `BEclear`
 - ⏳ `BG2`
-- ⏳ `BaseSpaceR`
 - ⏳ `BeadDataPackR`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBaseUtils`
@@ -108,10 +109,13 @@
 - ⏳ `BufferedMatrix`
 - ⏳ `COSNet`
 - ⏳ `Chicago`
+- ⏳ `CytoGLMM`
 - ⏳ `DEqMS`
+- ⏳ `DEsingle`
 - ⏳ `DNABarcodeCompatibility`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
+- ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
 - ⏳ `EnhancedVolcano`
@@ -131,14 +135,10 @@
 - ⏳ `GeneGA`
 - ⏳ `GladiaTOX`
 - ⏳ `HGC`
-- ⏳ `HIBAG`
-- ⏳ `HVP`
-- ⏳ `Harman`
-- ⏳ `Herper`
 
-... and 157 more ...
+... and 186 more ...
 
-## Not Yet Started (2001)
+## Not Yet Started (1970)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -168,7 +168,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlphaBeta`
 - ⏸️ `AlphaMissenseR`
 - ⏸️ `AlpsNMR`
 - ⏸️ `AnVIL`
@@ -185,13 +184,14 @@
 - ⏸️ `ArrayExpress`
 - ⏸️ `AssessORF`
 - ⏸️ `BAGS`
-- ⏸️ `BANDITS`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
+- ⏸️ `BCRANK`
+- ⏸️ `BEAT`
 
-... and 1951 more ...
+... and 1920 more ...
 
 ---
-*Last updated: 2026-12-01 22:48:59 UTC*
-*Packages with verified BBS status: 124*
+*Last updated: 2026-12-01 22:51:32 UTC*
+*Packages with verified BBS status: 126*
