@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 129 (5%)
+- **Successfully Built:** 134 (5%)
 - **Failed:** 2 (0%)
-- **In Progress:** 250
+- **In Progress:** 245
 - **Not Started:** 2004
 
 **Progress:** 5%
@@ -16,7 +16,7 @@
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (129)
+## Successfully Built Packages (134)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -43,10 +43,10 @@
 | [MantelCorr](https://bioconductor.org/packages/3.23/bioc/html/MantelCorr.html) | [log](logs/MantelCorr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MantelCorr) |
 | [MassArray](https://bioconductor.org/packages/3.23/bioc/html/MassArray.html) | [log](logs/MassArray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MassArray) |
 | [ModCon](https://bioconductor.org/packages/3.23/bioc/html/ModCon.html) | [log](logs/ModCon/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ModCon) |
-| [OSAT](https://bioconductor.org/packages/3.23/bioc/html/OSAT.html) | [log](logs/OSAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/OSAT) |
-| [PTMods](https://bioconductor.org/packages/3.23/bioc/html/PTMods.html) | [log](logs/PTMods/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PTMods) |
+| [MultiMed](https://bioconductor.org/packages/3.23/bioc/html/MultiMed.html) | [log](logs/MultiMed/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MultiMed) |
+| [NTW](https://bioconductor.org/packages/3.23/bioc/html/NTW.html) | [log](logs/NTW/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/NTW) |
 
-*... and 79 more ...*
+*... and 84 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,7 +83,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (250)
+## In Progress (245)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -135,7 +135,7 @@
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 
-... and 200 more ...
+... and 195 more ...
 
 ## Not Yet Started (2004)
 - ⏸️ `ABarray`
@@ -192,5 +192,5 @@
 ... and 1954 more ...
 
 ---
-*Last updated: 2026-12-01 22:25:55 UTC*
-*Packages with verified BBS status: 94*
+*Last updated: 2026-12-01 22:27:44 UTC*
+*Packages with verified BBS status: 96*
