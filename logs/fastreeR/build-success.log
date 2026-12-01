@@ -1,0 +1,132 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''fastreeR'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'fastreeR'
+also installing the dependencies ‘gridGraphics’, ‘ggplotify’, ‘aplot’, ‘ggfun’, ‘hunspell’, ‘dynamicTreeCut’, ‘rJava’, ‘ggtree’, ‘memuse’, ‘spelling’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/gridGraphics_0.5-1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/ggplotify_0.1.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/aplot_0.3.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/ggfun_0.2.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/hunspell_3.0.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/dynamicTreeCut_1.63-1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/rJava_1.0-18.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/ggtree_4.2.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/memuse_4.2-3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/spelling_2.3.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/fastreeR_2.2.0.tar.gz'
+* installing *binary* package ‘gridGraphics’ ...
+* package ‘gridGraphics’ successfully unpacked and SHA256 sums checked
+* ‘gridGraphics’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gridGraphics’ as ‘gridGraphics_0.5-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gridGraphics)
+* installing *binary* package ‘ggfun’ ...
+* package ‘ggfun’ successfully unpacked and SHA256 sums checked
+* ‘ggfun’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggfun’ as ‘ggfun_0.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggfun)
+* installing *binary* package ‘hunspell’ ...
+* package ‘hunspell’ successfully unpacked and SHA256 sums checked
+* ‘hunspell’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hunspell’ as ‘hunspell_3.0.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hunspell)
+* installing *binary* package ‘dynamicTreeCut’ ...
+* package ‘dynamicTreeCut’ successfully unpacked and SHA256 sums checked
+* ‘dynamicTreeCut’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dynamicTreeCut’ as ‘dynamicTreeCut_1.63-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dynamicTreeCut)
+* installing *binary* package ‘rJava’ ...
+* package ‘rJava’ successfully unpacked and SHA256 sums checked
+* ‘rJava’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rJava’ as ‘rJava_1.0-18_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rJava)
+* installing *binary* package ‘memuse’ ...
+* package ‘memuse’ successfully unpacked and SHA256 sums checked
+* ‘memuse’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘memuse’ as ‘memuse_4.2-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (memuse)
+* installing *binary* package ‘ggplotify’ ...
+* package ‘ggplotify’ successfully unpacked and SHA256 sums checked
+* ‘ggplotify’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggplotify’ as ‘ggplotify_0.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggplotify)
+* installing *binary* package ‘spelling’ ...
+* package ‘spelling’ successfully unpacked and SHA256 sums checked
+* ‘spelling’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spelling’ as ‘spelling_2.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spelling)
+* installing *source* package ‘fastreeR’ ...
+** this is package ‘fastreeR’ version ‘2.2.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fastreeR’ as ‘fastreeR_2.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fastreeR)
+* installing *binary* package ‘aplot’ ...
+* package ‘aplot’ successfully unpacked and SHA256 sums checked
+* ‘aplot’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘aplot’ as ‘aplot_0.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (aplot)
+* installing *source* package ‘ggtree’ ...
+** this is package ‘ggtree’ version ‘4.2.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggtree’ as ‘ggtree_4.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggtree)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp0Amyvv/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m27.324s
+user	0m18.332s
+sys	0m5.394s
