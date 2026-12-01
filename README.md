@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 186 (7%)
+- **Successfully Built:** 187 (7%)
 - **Failed:** 3 (0%)
-- **In Progress:** 236
+- **In Progress:** 235
 - **Not Started:** 1960
 
 **Progress:** 7%
@@ -16,7 +16,7 @@
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (186)
+## Successfully Built Packages (187)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [DCATS](https://bioconductor.org/packages/3.23/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DCATS) |
 | [DNABarcodes](https://bioconductor.org/packages/3.23/bioc/html/DNABarcodes.html) | [log](logs/DNABarcodes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DNABarcodes) |
 
-*... and 136 more ...*
+*... and 137 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (236)
+## In Progress (235)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -115,7 +115,6 @@
 - ⏳ `DriverNet`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
-- ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
@@ -135,8 +134,9 @@
 - ⏳ `HilbertVis`
 - ⏳ `INTACT`
 - ⏳ `Icens`
+- ⏳ `Informeasure`
 
-... and 186 more ...
+... and 185 more ...
 
 ## Not Yet Started (1960)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1910 more ...
 
 ---
-*Last updated: 2026-12-01 22:59:52 UTC*
+*Last updated: 2026-12-01 23:01:31 UTC*
 *Packages with verified BBS status: 133*
