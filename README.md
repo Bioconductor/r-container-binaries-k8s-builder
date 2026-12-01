@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 79 (3%)
+- **Successfully Built:** 90 (3%)
 - **Failed:** 2 (0%)
-- **In Progress:** 281
+- **In Progress:** 270
 - **Not Started:** 2023
 
 **Progress:** 3%
@@ -16,7 +16,7 @@
 █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (79)
+## Successfully Built Packages (90)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -36,17 +36,17 @@
 | [MVCClass](https://bioconductor.org/packages/3.23/bioc/html/MVCClass.html) | [log](logs/MVCClass/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MVCClass) |
 | [MantelCorr](https://bioconductor.org/packages/3.23/bioc/html/MantelCorr.html) | [log](logs/MantelCorr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MantelCorr) |
 | [MassArray](https://bioconductor.org/packages/3.23/bioc/html/MassArray.html) | [log](logs/MassArray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MassArray) |
+| [ModCon](https://bioconductor.org/packages/3.23/bioc/html/ModCon.html) | [log](logs/ModCon/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ModCon) |
 | [OSAT](https://bioconductor.org/packages/3.23/bioc/html/OSAT.html) | [log](logs/OSAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/OSAT) |
+| [PepsNMR](https://bioconductor.org/packages/3.23/bioc/html/PepsNMR.html) | [log](logs/PepsNMR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PepsNMR) |
 | [PhenoGeneRanker](https://bioconductor.org/packages/3.23/bioc/html/PhenoGeneRanker.html) | [log](logs/PhenoGeneRanker/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PhenoGeneRanker) |
+| [Polytect](https://bioconductor.org/packages/3.23/bioc/html/Polytect.html) | [log](logs/Polytect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Polytect) |
 | [ProtGenerics](https://bioconductor.org/packages/3.23/bioc/html/ProtGenerics.html) | [log](logs/ProtGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ProtGenerics) |
 | [RAREsim](https://bioconductor.org/packages/3.23/bioc/html/RAREsim.html) | [log](logs/RAREsim/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RAREsim) |
 | [RCASPAR](https://bioconductor.org/packages/3.23/bioc/html/RCASPAR.html) | [log](logs/RCASPAR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RCASPAR) |
 | [RDRToolbox](https://bioconductor.org/packages/3.23/bioc/html/RDRToolbox.html) | [log](logs/RDRToolbox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RDRToolbox) |
-| [RLMM](https://bioconductor.org/packages/3.23/bioc/html/RLMM.html) | [log](logs/RLMM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RLMM) |
-| [ROC](https://bioconductor.org/packages/3.23/bioc/html/ROC.html) | [log](logs/ROC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ROC) |
-| [RSeqAn](https://bioconductor.org/packages/3.23/bioc/html/RSeqAn.html) | [log](logs/RSeqAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RSeqAn) |
 
-*... and 29 more ...*
+*... and 40 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,7 +83,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (281)
+## In Progress (270)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -135,7 +135,7 @@
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 
-... and 231 more ...
+... and 220 more ...
 
 ## Not Yet Started (2023)
 - ⏸️ `ABSSeq`
@@ -192,5 +192,5 @@
 ... and 1973 more ...
 
 ---
-*Last updated: 2026-12-01 22:12:32 UTC*
-*Packages with verified BBS status: 80*
+*Last updated: 2026-12-01 22:14:39 UTC*
+*Packages with verified BBS status: 83*
