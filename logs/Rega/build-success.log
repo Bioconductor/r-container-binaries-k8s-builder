@@ -1,0 +1,138 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''Rega'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'Rega'
+also installing the dependencies ‘rematch’, ‘hms’, ‘V8’, ‘filelock’, ‘cellranger’, ‘progress’, ‘settings’, ‘jsonvalidate’, ‘keyring’, ‘readxl’, ‘tidyr’, ‘validate’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/rematch_2.0.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/hms_1.1.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/V8_8.3.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/filelock_1.0.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/cellranger_1.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/progress_1.2.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/settings_0.2.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/jsonvalidate_1.5.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/keyring_1.4.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/readxl_1.6.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/tidyr_1.3.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/validate_1.1.7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/Rega_1.0.2.tar.gz'
+* installing *binary* package ‘rematch’ ...
+* package ‘rematch’ successfully unpacked and SHA256 sums checked
+* ‘rematch’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rematch’ as ‘rematch_2.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rematch)
+* installing *binary* package ‘hms’ ...
+* package ‘hms’ successfully unpacked and SHA256 sums checked
+* ‘hms’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hms’ as ‘hms_1.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hms)
+* installing *binary* package ‘V8’ ...
+* package ‘V8’ successfully unpacked and SHA256 sums checked
+* ‘V8’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘V8’ as ‘V8_8.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (V8)
+* installing *binary* package ‘filelock’ ...
+* package ‘filelock’ successfully unpacked and SHA256 sums checked
+* ‘filelock’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘filelock’ as ‘filelock_1.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (filelock)
+* installing *binary* package ‘settings’ ...
+* package ‘settings’ successfully unpacked and SHA256 sums checked
+* ‘settings’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘settings’ as ‘settings_0.2.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (settings)
+* installing *binary* package ‘tidyr’ ...
+* package ‘tidyr’ successfully unpacked and SHA256 sums checked
+* ‘tidyr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyr’ as ‘tidyr_1.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyr)
+* installing *binary* package ‘cellranger’ ...
+* package ‘cellranger’ successfully unpacked and SHA256 sums checked
+* ‘cellranger’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cellranger’ as ‘cellranger_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cellranger)
+* installing *binary* package ‘progress’ ...
+* package ‘progress’ successfully unpacked and SHA256 sums checked
+* ‘progress’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘progress’ as ‘progress_1.2.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (progress)
+* installing *binary* package ‘jsonvalidate’ ...
+* package ‘jsonvalidate’ successfully unpacked and SHA256 sums checked
+* ‘jsonvalidate’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘jsonvalidate’ as ‘jsonvalidate_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (jsonvalidate)
+* installing *binary* package ‘keyring’ ...
+* package ‘keyring’ successfully unpacked and SHA256 sums checked
+* ‘keyring’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘keyring’ as ‘keyring_1.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (keyring)
+* installing *binary* package ‘validate’ ...
+* package ‘validate’ successfully unpacked and SHA256 sums checked
+* ‘validate’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘validate’ as ‘validate_1.1.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (validate)
+* installing *binary* package ‘readxl’ ...
+* package ‘readxl’ successfully unpacked and SHA256 sums checked
+* ‘readxl’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘readxl’ as ‘readxl_1.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (readxl)
+* installing *source* package ‘Rega’ ...
+** this is package ‘Rega’ version ‘1.0.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Rega’ as ‘Rega_1.0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Rega)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp7gOJfP/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m23.400s
+user	0m17.751s
+sys	0m4.528s

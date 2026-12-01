@@ -1,154 +1,172 @@
-# R Binaries Kubernetes Builder
+# Build Cycle: 2026-11-09-164057-bioconductordocker-release323
+**Status:** In Progress
+**Container:** `ghcr.io/bioconductor/bioconductor_docker:RELEASE_3_23`
+**Bioconductor Version:** 3.23
+**R Version:** 4.6.1.
 
-A branch-based system for building Bioconductor R package binaries using Kubernetes.
+## Summary
+- **Total Packages:** 2385
+- **Successfully Built:** 38 (1%)
+- **Failed:** 0 (0%)
+- **In Progress:** 313
+- **Not Started:** 2034
 
-## Overview
-
-This system uses a **branch-based approach** where each build cycle runs on its own Git branch. This keeps the main branch clean with only the core code, while build branches contain all build state and artifacts.
-
-## How It Works
-
-### 1. Starting a New Build Cycle
-
-Run the **Start New Build Cycle** workflow from the GitHub Actions UI:
-
-1. Go to Actions → Start New Build Cycle
-2. Click "Run workflow"
-3. Enter the container image (e.g., `ghcr.io/bioconductor/bioconductor_docker:RELEASE_3_20`)
-4. Click "Run workflow"
-
-This will:
-- Create a new branch named `build/YYYY-MM-DD-HHMMSS-container-tag`
-- Initialize all required files and directories
-- Set up the build environment
-- Automatically trigger the first build run
-
-### 2. Build Process
-
-The **Build R Packages** workflow runs automatically on build branches:
-
-- **On main branch**: Schedule is disabled (commented out)
-- **On build branches**: Schedule is active (runs every 5 minutes)
-  - Edit the workflow on the build branch to uncomment the schedule trigger
-
-The build workflow:
-1. Sets up Kubernetes resources (namespace, PVC, init container for dependencies)
-2. Identifies packages that are ready to build (dependencies satisfied)
-3. Dispatches Kubernetes jobs for each ready package
-4. Monitors job completion and updates package status
-5. Commits progress to the branch
-
-### 3. Finishing a Build Cycle
-
-When all packages are built, run the **Finish Build Cycle** workflow:
-
-1. Switch to the build branch in GitHub
-2. Go to Actions → Finish Build Cycle
-3. Click "Run workflow"
-
-This will:
-- Create the PACKAGES index file
-- Preserve old packages from previous builds
-- Sync packages to the remote repository (via rclone)
-- Mark the cycle as complete
-
-## Branch Structure
-
-### Main Branch
-- Contains only the core code and workflows
-- No build artifacts or state files
-- Clean and minimal
-
-### Build Branches (build/*)
+**Progress:** 1%
 ```
-build/2025-10-30-123456-bioconductor-docker-release-3-20/
-├── .gitignore                    # Ignores large log files
-├── CONTAINER_BASE_IMAGE.bioc     # Container image used
-├── biocdeps.json                 # Package dependencies
-├── uniquedeps.json               # Unique dependency list
-├── ready_packages.txt            # Packages ready to build
-├── remaining-packages.json       # Remaining dependency graph
-├── bioc_version                  # Bioconductor version
-├── r_version                     # R version
-├── container_name                # Container name
-├── null_push_counter             # Counter for no-activity cycles
-├── reset_attempts_counter        # Counter for reset attempts
-├── logs/                         # Package build logs
-│   ├── dispatched-packages.txt   # Packages sent to build
-│   ├── successful-packages.txt   # Successfully built packages
-│   ├── failed-packages.txt       # Failed packages
-│   └── PackageName/              # Per-package logs
-│       ├── build-success.log     # Success log (committed)
-│       └── build-fail.log        # Failure log (committed)
-├── cache/                        # Build cache (not committed)
-├── PACKAGES                      # Final package index (after finish)
-├── indexed_packages_count        # Total packages in index
-└── cycle_complete_time           # Completion timestamp
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Key Files
+## Successfully Built Packages (38)
 
-- **CONTAINER_BASE_IMAGE.bioc**: The Docker container image used for builds
-- **biocdeps.json**: Complete dependency graph for all packages
-- **ready_packages.txt**: Packages with satisfied dependencies, ready to build
-- **logs/dispatched-packages.txt**: All packages that have been dispatched
-- **logs/successful-packages.txt**: Successfully built packages
-- **logs/failed-packages.txt**: Failed packages
-- **PACKAGES**: Final package index (created by finish_cycle)
+| Package | Log | BBS Status |
+|---------|-----|------------|
+| [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
+| [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
+| [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
+| [DTA](https://bioconductor.org/packages/3.23/bioc/html/DTA.html) | [log](logs/DTA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DTA) |
+| [FitHiC](https://bioconductor.org/packages/3.23/bioc/html/FitHiC.html) | [log](logs/FitHiC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/FitHiC) |
+| [HMMcopy](https://bioconductor.org/packages/3.23/bioc/html/HMMcopy.html) | [log](logs/HMMcopy/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HMMcopy) |
+| [HPAanalyze](https://bioconductor.org/packages/3.23/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HPAanalyze) |
+| [LBE](https://bioconductor.org/packages/3.23/bioc/html/LBE.html) | [log](logs/LBE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/LBE) |
+| [MPFE](https://bioconductor.org/packages/3.23/bioc/html/MPFE.html) | [log](logs/MPFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MPFE) |
+| [MSstatsConvert](https://bioconductor.org/packages/3.23/bioc/html/MSstatsConvert.html) | [log](logs/MSstatsConvert/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MSstatsConvert) |
+| [MSstatsLOBD](https://bioconductor.org/packages/3.23/bioc/html/MSstatsLOBD.html) | [log](logs/MSstatsLOBD/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MSstatsLOBD) |
+| [MVCClass](https://bioconductor.org/packages/3.23/bioc/html/MVCClass.html) | [log](logs/MVCClass/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MVCClass) |
+| [MantelCorr](https://bioconductor.org/packages/3.23/bioc/html/MantelCorr.html) | [log](logs/MantelCorr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MantelCorr) |
+| [MassArray](https://bioconductor.org/packages/3.23/bioc/html/MassArray.html) | [log](logs/MassArray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MassArray) |
+| [OSAT](https://bioconductor.org/packages/3.23/bioc/html/OSAT.html) | [log](logs/OSAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/OSAT) |
+| [PhenoGeneRanker](https://bioconductor.org/packages/3.23/bioc/html/PhenoGeneRanker.html) | [log](logs/PhenoGeneRanker/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/PhenoGeneRanker) |
+| [ProtGenerics](https://bioconductor.org/packages/3.23/bioc/html/ProtGenerics.html) | [log](logs/ProtGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ProtGenerics) |
+| [RAREsim](https://bioconductor.org/packages/3.23/bioc/html/RAREsim.html) | [log](logs/RAREsim/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RAREsim) |
+| [RCASPAR](https://bioconductor.org/packages/3.23/bioc/html/RCASPAR.html) | [log](logs/RCASPAR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RCASPAR) |
+| [RDRToolbox](https://bioconductor.org/packages/3.23/bioc/html/RDRToolbox.html) | [log](logs/RDRToolbox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RDRToolbox) |
+| [RLMM](https://bioconductor.org/packages/3.23/bioc/html/RLMM.html) | [log](logs/RLMM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RLMM) |
+| [ROC](https://bioconductor.org/packages/3.23/bioc/html/ROC.html) | [log](logs/ROC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ROC) |
+| [RSeqAn](https://bioconductor.org/packages/3.23/bioc/html/RSeqAn.html) | [log](logs/RSeqAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RSeqAn) |
+| [RankProd](https://bioconductor.org/packages/3.23/bioc/html/RankProd.html) | [log](logs/RankProd/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RankProd) |
+| [Rarr](https://bioconductor.org/packages/3.23/bioc/html/Rarr.html) | [log](logs/Rarr/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rarr) |
+| [Rbowtie](https://bioconductor.org/packages/3.23/bioc/html/Rbowtie.html) | [log](logs/Rbowtie/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rbowtie) |
+| [RedeR](https://bioconductor.org/packages/3.23/bioc/html/RedeR.html) | [log](logs/RedeR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RedeR) |
+| [Rega](https://bioconductor.org/packages/3.23/bioc/html/Rega.html) | [log](logs/Rega/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rega) |
+| [Rhtslib](https://bioconductor.org/packages/3.23/bioc/html/Rhtslib.html) | [log](logs/Rhtslib/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rhtslib) |
+| [SBMLR](https://bioconductor.org/packages/3.23/bioc/html/SBMLR.html) | [log](logs/SBMLR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SBMLR) |
+| [SCBN](https://bioconductor.org/packages/3.23/bioc/html/SCBN.html) | [log](logs/SCBN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SCBN) |
+| [cellscape](https://bioconductor.org/packages/3.23/bioc/html/cellscape.html) | [log](logs/cellscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellscape) |
+| [flowCyBar](https://bioconductor.org/packages/3.23/bioc/html/flowCyBar.html) | [log](logs/flowCyBar/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/flowCyBar) |
+| [flowGraph](https://bioconductor.org/packages/3.23/bioc/html/flowGraph.html) | [log](logs/flowGraph/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/flowGraph) |
+| [flowPlots](https://bioconductor.org/packages/3.23/bioc/html/flowPlots.html) | [log](logs/flowPlots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/flowPlots) |
+| [fmrs](https://bioconductor.org/packages/3.23/bioc/html/fmrs.html) | [log](logs/fmrs/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/fmrs) |
+| [frenchFISH](https://bioconductor.org/packages/3.23/bioc/html/frenchFISH.html) | [log](logs/frenchFISH/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/frenchFISH) |
+| [garfield](https://bioconductor.org/packages/3.23/bioc/html/garfield.html) | [log](logs/garfield/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/garfield) |
 
-## Workflows
+## In Progress (313)
+- ⏳ `AMOUNTAIN`
+- ⏳ `ANCOMBC`
+- ⏳ `ASEB`
+- ⏳ `ASGSCA`
+- ⏳ `ASSET`
+- ⏳ `AWAggregator`
+- ⏳ `AnVILBase`
+- ⏳ `AnVILBilling`
+- ⏳ `BADER`
+- ⏳ `BG2`
+- ⏳ `BaseSpaceR`
+- ⏳ `BeadDataPackR`
+- ⏳ `BioCartaImage`
+- ⏳ `BiocBaseUtils`
+- ⏳ `BiocFileCache`
+- ⏳ `BiocGenerics`
+- ⏳ `BiocMaintainerApp`
+- ⏳ `BiocParallel`
+- ⏳ `BiocStyle`
+- ⏳ `BiocVersion`
+- ⏳ `BridgeDbR`
+- ⏳ `BufferedMatrix`
+- ⏳ `CARNIVAL`
+- ⏳ `CFAssay`
+- ⏳ `CGEN`
+- ⏳ `CONSTANd`
+- ⏳ `COSNet`
+- ⏳ `CausalR`
+- ⏳ `Chicago`
+- ⏳ `Clomial`
+- ⏳ `ClusterJudge`
+- ⏳ `ComPrAn`
+- ⏳ `DART`
+- ⏳ `DCATS`
+- ⏳ `DNABarcodeCompatibility`
+- ⏳ `DNABarcodes`
+- ⏳ `DNAcopy`
+- ⏳ `DeMAND`
+- ⏳ `DiffLogo`
+- ⏳ `DriverNet`
+- ⏳ `DynDoc`
+- ⏳ `EBSeq`
+- ⏳ `EmpiricalBrownsMethod`
+- ⏳ `EnhancedVolcano`
+- ⏳ `FGNet`
+- ⏳ `FRGEpistasis`
+- ⏳ `GAprediction`
+- ⏳ `GEM`
+- ⏳ `GENIE3`
+- ⏳ `GEOfastq`
 
-### start_cycle.yaml
-Creates a new build branch and initializes the build environment.
+... and 263 more ...
 
-**Trigger**: Manual (workflow_dispatch)
+## Not Yet Started (2034)
+- ⏸️ `ABSSeq`
+- ⏸️ `ABarray`
+- ⏸️ `ACE`
+- ⏸️ `ACME`
+- ⏸️ `ADAM`
+- ⏸️ `ADAMgui`
+- ⏸️ `ADAPT`
+- ⏸️ `ADImpute`
+- ⏸️ `ADaCGH2`
+- ⏸️ `AGDEX`
+- ⏸️ `AHMassBank`
+- ⏸️ `AIMS`
+- ⏸️ `ALDEx2`
+- ⏸️ `AMARETTO`
+- ⏸️ `ANF`
+- ⏸️ `APAlyzer`
+- ⏸️ `APL`
+- ⏸️ `ASICS`
+- ⏸️ `ASSIGN`
+- ⏸️ `ASURAT`
+- ⏸️ `ASpli`
+- ⏸️ `ATACseqQC`
+- ⏸️ `ATACseqTFEA`
+- ⏸️ `AUCell`
+- ⏸️ `AWFisher`
+- ⏸️ `Aerith`
+- ⏸️ `AffiXcan`
+- ⏸️ `AffyRNADegradation`
+- ⏸️ `AgiMicroRna`
+- ⏸️ `AllelicImbalance`
+- ⏸️ `AlphaBeta`
+- ⏸️ `AlphaMissenseR`
+- ⏸️ `AlpsNMR`
+- ⏸️ `AnVIL`
+- ⏸️ `AnVILAz`
+- ⏸️ `AnVILGCP`
+- ⏸️ `AnVILPublish`
+- ⏸️ `AnVILWorkflow`
+- ⏸️ `Anaquin`
+- ⏸️ `AnnotationDbi`
+- ⏸️ `AnnotationFilter`
+- ⏸️ `AnnotationForge`
+- ⏸️ `AnnotationHub`
+- ⏸️ `AnnotationHubData`
+- ⏸️ `ArrayExpress`
+- ⏸️ `AssessORF`
+- ⏸️ `BAGS`
+- ⏸️ `BANDITS`
+- ⏸️ `BASiCS`
+- ⏸️ `BASiCStan`
 
-**Inputs**:
-- `container_image`: Docker container image for the build
+... and 1984 more ...
 
-### run.yaml
-Main build orchestration workflow.
-
-**Triggers**:
-- Manual (workflow_dispatch)
-- Schedule (every 5 minutes) - **Commented out on main, active on build branches**
-- Push to logs files (triggers next iteration)
-
-**On main branch**: Does not run automatically  
-**On build branches**: Edit to uncomment the schedule trigger
-
-### finish_cycle.yaml
-Finalizes the build cycle and publishes packages.
-
-**Trigger**: Manual (workflow_dispatch)
-
-## Kubernetes Resources
-
-Each build cycle creates:
-- **Namespace**: `ns-YYYY-MM-DD-HHMMSS-container-tag`
-- **PVC**: `bioc-pvc-YYYY-MM-DD-HHMMSS-container-tag` (500Gi NFS)
-- **Init Pod**: Runs deps_json.R to generate dependency graphs
-- **Build Jobs**: One job per package, labeled with `app=bioc-builder`
-
-## Monitoring Progress
-
-1. Check the build branch for updated files
-2. View logs in `logs/PackageName/`
-3. Check `logs/successful-packages.txt` for completed packages
-4. Check `logs/failed-packages.txt` for failures
-
-## Tips
-
-- Keep build branches until you're sure you don't need them
-- Delete old build branches to clean up the repository
-- The `null_push_counter` tracks cycles with no activity (helps identify stuck builds)
-- Build artifacts (logs) are committed to preserve history
-- Large log files are gitignored to keep branch size manageable
-
-## Quick Start
-
-See [QUICKSTART.md](QUICKSTART.md) for a quick reference guide.
-
-## Migration Guide
-
-Migrating from the old subdirectory-based system? See [MIGRATION.md](MIGRATION.md) for detailed instructions.
+---
+*Last updated: 2026-12-01 21:58:31 UTC*
+*Packages with verified BBS status: 38*

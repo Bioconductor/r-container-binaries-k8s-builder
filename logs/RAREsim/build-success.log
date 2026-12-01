@@ -1,0 +1,75 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''RAREsim'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'RAREsim'
+also installing the dependencies ‘xfun’, ‘litedown’, ‘nloptr’, ‘markdown’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/xfun_0.63.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/litedown_1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/nloptr_2.2.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/markdown_2.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/RAREsim_1.16.0.tar.gz'
+* installing *binary* package ‘xfun’ ...
+* package ‘xfun’ successfully unpacked and SHA256 sums checked
+* ‘xfun’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘xfun’ as ‘xfun_0.63_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (xfun)
+* installing *binary* package ‘nloptr’ ...
+* package ‘nloptr’ successfully unpacked and SHA256 sums checked
+* ‘nloptr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘nloptr’ as ‘nloptr_2.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (nloptr)
+* installing *binary* package ‘litedown’ ...
+* package ‘litedown’ successfully unpacked and SHA256 sums checked
+* ‘litedown’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘litedown’ as ‘litedown_1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (litedown)
+* installing *source* package ‘RAREsim’ ...
+** this is package ‘RAREsim’ version ‘1.16.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RAREsim’ as ‘RAREsim_1.16.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RAREsim)
+* installing *binary* package ‘markdown’ ...
+* package ‘markdown’ successfully unpacked and SHA256 sums checked
+* ‘markdown’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘markdown’ as ‘markdown_2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (markdown)
+
+The downloaded source packages are in
+	‘/tmp/RtmpuqluG2/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m8.234s
+user	0m4.348s
+sys	0m2.432s
