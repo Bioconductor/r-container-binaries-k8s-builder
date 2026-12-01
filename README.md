@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 300 (12%)
+- **Successfully Built:** 305 (12%)
 - **Failed:** 4 (0%)
-- **In Progress:** 260
-- **Not Started:** 1821
+- **In Progress:** 270
+- **Not Started:** 1806
 
 **Progress:** 12%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (300)
+## Successfully Built Packages (305)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BumpyMatrix](https://bioconductor.org/packages/3.23/bioc/html/BumpyMatrix.html) | [log](logs/BumpyMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BumpyMatrix) |
 | [CARNIVAL](https://bioconductor.org/packages/3.23/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CARNIVAL) |
 
-*... and 250 more ...*
+*... and 255 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [metaCCA](https://bioconductor.org/packages/3.23/bioc/html/metaCCA.html) | [log](logs/metaCCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metaCCA) |
 | [metabom8](https://bioconductor.org/packages/3.23/bioc/html/metabom8.html) | [log](logs/metabom8/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metabom8) |
 | [metapod](https://bioconductor.org/packages/3.23/bioc/html/metapod.html) | [log](logs/metapod/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/metapod) |
 | [mgsa](https://bioconductor.org/packages/3.23/bioc/html/mgsa.html) | [log](logs/mgsa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mgsa) |
@@ -72,6 +71,7 @@
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [switchBox](https://bioconductor.org/packages/3.23/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/switchBox) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
+| [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
 | [twilight](https://bioconductor.org/packages/3.23/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/twilight) |
 | [updateObject](https://bioconductor.org/packages/3.23/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/updateObject) |
@@ -85,7 +85,7 @@
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
 
-## In Progress (260)
+## In Progress (270)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -102,14 +102,18 @@
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
+- ⏳ `CCPlotR`
 - ⏳ `CMA`
 - ⏳ `Chicago`
+- ⏳ `Chromatograms`
+- ⏳ `ClustAll`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DEqMS`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
 - ⏳ `DeMAND`
+- ⏳ `DelayedArray`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
@@ -117,7 +121,6 @@
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FISHalyseR`
-- ⏳ `FRGEpistasis`
 - ⏳ `FamAgg`
 - ⏳ `GEOmetadb`
 - ⏳ `GSAR`
@@ -130,16 +133,13 @@
 - ⏳ `HilbertVis`
 - ⏳ `IHW`
 - ⏳ `Icens`
-- ⏳ `IntramiRExploreR`
+- ⏳ `InteractiveComplexHeatmap`
 - ⏳ `IsoCorrectoR`
 - ⏳ `KinSwingR`
-- ⏳ `LEA`
-- ⏳ `LPE`
-- ⏳ `LedPred`
 
-... and 210 more ...
+... and 220 more ...
 
-## Not Yet Started (1821)
+## Not Yet Started (1806)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 
-... and 1771 more ...
+... and 1756 more ...
 
 ---
-*Last updated: 2026-12-01 23:35:22 UTC*
-*Packages with verified BBS status: 165*
+*Last updated: 2026-12-01 23:37:10 UTC*
+*Packages with verified BBS status: 166*
