@@ -8,8 +8,8 @@
 ## Summary
 - **Total Packages:** 2385
 - **Successfully Built:** 2301 (96%)
-- **Failed:** 23 (0%)
-- **In Progress:** 42
+- **Failed:** 24 (1%)
+- **In Progress:** 41
 - **Not Started:** 19
 
 **Progress:** 97%
@@ -77,7 +77,7 @@
 | [zinbwave](https://bioconductor.org/packages/3.23/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.23/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zitools) |
 
-## Failed Packages (23)
+## Failed Packages (24)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -87,6 +87,7 @@
 | [ClustIRR](https://bioconductor.org/packages/3.23/bioc/html/ClustIRR.html) | [log](logs/ClustIRR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClustIRR) | Syntax error in 'string', line 2, column 20 to column 21, parsing error: |
 | [GOfuncR](https://bioconductor.org/packages/3.23/bioc/html/GOfuncR.html) | [log](logs/GOfuncR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GOfuncR) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Compilation failed:  ‘RbowtieCuda’ |
+| [SingleMoleculeFootprinting](https://bioconductor.org/packages/3.23/bioc/html/SingleMoleculeFootprinting.html) | [log](logs/SingleMoleculeFootprinting/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SingleMoleculeFootprinting) | Missing dependency: qs<br>[CRAN Package 'qs'](https://cran.r-project.org/web/packages/qs/index.html) archived on 2026-01-17 as issues were not corrected despite reminders. |
 | [SpiecEasi](https://bioconductor.org/packages/3.23/bioc/html/SpiecEasi.html) | [log](logs/SpiecEasi/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SpiecEasi) | Missing dependency: pulsar |
 | [adductomicsR](https://bioconductor.org/packages/3.23/bioc/html/adductomicsR.html) | [log](logs/adductomicsR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/adductomicsR) | Missing dependency: smoother<br>[CRAN Package 'smoother'](https://cran.r-project.org/web/packages/smoother/index.html) archived on 2025-12-19 as issues were not corrected despite reminders. |
 | [cellmig](https://bioconductor.org/packages/3.23/bioc/html/cellmig.html) | [log](logs/cellmig/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellmig) | Syntax error in 'string', line 8, column 15 to column 16, parsing error: |
@@ -105,7 +106,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (42)
+## In Progress (41)
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
 - ⏳ `ChIPexoQual`
@@ -121,7 +122,6 @@
 - ⏳ `ReportingTools`
 - ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
-- ⏳ `SingleMoleculeFootprinting`
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
 - ⏳ `VariantFiltering`
@@ -171,5 +171,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 23:00:25 UTC*
-*Packages with verified BBS status: 242*
+*Last updated: 2026-12-01 23:01:02 UTC*
+*Packages with verified BBS status: 243*
