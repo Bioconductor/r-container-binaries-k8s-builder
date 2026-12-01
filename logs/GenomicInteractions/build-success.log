@@ -1,0 +1,65 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''GenomicInteractions'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'GenomicInteractions'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/GenomicInteractions_1.46.0.tar.gz'
+Content type 'application/gzip' length 3647553 bytes (3.5 MB)
+==================================================
+downloaded 3.5 MB
+
+* installing *source* package ‘GenomicInteractions’ ...
+** this is package ‘GenomicInteractions’ version ‘1.46.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GenomicInteractions’ as ‘GenomicInteractions_1.46.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GenomicInteractions)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp9rw2tr/downloaded_packages’
+Old packages: 'admisc', 'agricolae', 'AhoCorasickTrie', 'arm', 'arrow',
+  'assertr', 'bamlss', 'bayesplot', 'BBmisc', 'bedbaser', 'beepr', 'biomaRt',
+  'blockmodeling', 'BreastSubtypeR', 'C50', 'caret', 'ChIPseeker', 'cobalt',
+  'collapse', 'ConsRank', 'covr', 'Cubist', 'curatedMetagenomicData',
+  'DataVisualizations', 'datawizard', 'DBI', 'dbscan', 'DHARMa',
+  'distributions3', 'duckdb', 'dunn.test', 'ecodive', 'ellmer', 'emmeans',
+  'EnvStats', 'eulerr', 'FCPS', 'flextable', 'fru', 'FSA', 'future', 'gam',
+  'gdtools', 'geomtextpath', 'GGally', 'ggforce', 'ggfortify', 'ggiraph',
+  'ggplot2', 'ggrastr', 'ggtangle', 'hardhat', 'Hmisc', 'ICSNP', 'ieugwasr',
+  'iq', 'jose', 'lava', 'LiblineaR', 'litedown', 'liver', 'mclust', 'MCMCpack',
+  'meta', 'mice', 'mirai', 'mlr3mbo', 'mlr3misc', 'mpath', 'mvtnorm', 'np',
+  'officer', 'OmnipathR', 'openair', 'partykit', 'performance', 'PERMANOVA',
+  'permute', 'philentropy', 'PMCMRplus', 'posterior', 'propagate', 'protViz',
+  'qap', 'QRscore', 'qs2', 'R2jags', 'RcppAlgos', 'RcppArmadillo', 'RcppDate',
+  'rjags', 'Rmpi', 'robin', 'roll', 'RSQLite', 'rsvd', 'S7', 'sccore',
+  'segmented', 'selectr', 'Seurat', 'shinyFiles', 'shinytest2', 'sparsepca',
+  'spatstat', 'spatstat.explore', 'spatstat.geom', 'spatstat.univar',
+  'spatstat.utils', 'spdep', 'StanHeaders', 'stars', 'STRINGdb', 'SurvMetrics',
+  'TeachingDemos', 'terra', 'tester', 'tidytree', 'TSP', 'tweedie', 'unittest',
+  'UPDhmm', 'V8', 'vegan', 'wrMisc', 'yardstick', 'yulab.utils', 'curl',
+  'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel', 'pak', 'processx',
+  'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts', 'textshaping',
+  'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth', 'lattice', 'mgcv',
+  'nlme', 'survival'
+
+real	1m55.967s
+user	1m38.292s
+sys	0m7.489s

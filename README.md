@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2283 (95%)
+- **Successfully Built:** 2290 (96%)
 - **Failed:** 23 (0%)
-- **In Progress:** 51
+- **In Progress:** 44
 - **Not Started:** 28
 
 **Progress:** 96%
@@ -17,7 +17,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2283)
+## Successfully Built Packages (2290)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2233 more ...*
+*... and 2240 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,24 +105,18 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (51)
-- ⏳ `ASpli`
+## In Progress (44)
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
 - ⏳ `ChIPexoQual`
 - ⏳ `DEScan2`
 - ⏳ `Damsel`
-- ⏳ `DuplexDiscovereR`
-- ⏳ `ELMER`
 - ⏳ `FRASER`
 - ⏳ `GUIDEseq`
 - ⏳ `GeneStructureTools`
-- ⏳ `GeneTonic`
-- ⏳ `GenomicInteractions`
 - ⏳ `GenomicOZone`
 - ⏳ `MAGAR`
 - ⏳ `NADfinder`
-- ⏳ `OGRE`
 - ⏳ `Pviz`
 - ⏳ `R3CPET`
 - ⏳ `RNAmodR`
@@ -130,7 +124,6 @@
 - ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SMITE`
-- ⏳ `SPLINTER`
 - ⏳ `SingleMoleculeFootprinting`
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
@@ -156,8 +149,7 @@
 - ⏳ `psichomics`
 - ⏳ `scruff`
 - ⏳ `svaNUMT`
-
-... and 1 more ...
+- ⏳ `svaRetro`
 
 ## Not Yet Started (28)
 - ⏸️ `AgiMicroRna`
@@ -190,5 +182,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:41:44 UTC*
+*Last updated: 2026-12-01 22:46:58 UTC*
 *Packages with verified BBS status: 242*
