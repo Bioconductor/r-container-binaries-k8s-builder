@@ -9,8 +9,8 @@
 - **Total Packages:** 2385
 - **Successfully Built:** 2291 (96%)
 - **Failed:** 23 (0%)
-- **In Progress:** 48
-- **Not Started:** 23
+- **In Progress:** 51
+- **Not Started:** 20
 
 **Progress:** 97%
 ```
@@ -105,7 +105,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (48)
+## In Progress (51)
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
 - ⏳ `CAGEfightR`
@@ -122,6 +122,9 @@
 - ⏳ `NADfinder`
 - ⏳ `Pviz`
 - ⏳ `R3CPET`
+- ⏳ `RNAmodR.AlkAnilineSeq`
+- ⏳ `RNAmodR.ML`
+- ⏳ `RNAmodR.RiboMethSeq`
 - ⏳ `ReportingTools`
 - ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
@@ -153,9 +156,10 @@
 - ⏳ `saseR`
 - ⏳ `scruff`
 - ⏳ `svaNUMT`
-- ⏳ `svaRetro`
 
-## Not Yet Started (23)
+... and 1 more ...
+
+## Not Yet Started (20)
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CAGEr`
 - ⏸️ `CNVfilteR`
@@ -165,9 +169,6 @@
 - ⏸️ `DMRcate`
 - ⏸️ `MEAL`
 - ⏸️ `MEAT`
-- ⏸️ `RNAmodR.AlkAnilineSeq`
-- ⏸️ `RNAmodR.ML`
-- ⏸️ `RNAmodR.RiboMethSeq`
 - ⏸️ `YAPSA`
 - ⏸️ `affycoretools`
 - ⏸️ `arrayMvout`
@@ -181,5 +182,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:47:45 UTC*
+*Last updated: 2026-12-01 22:48:49 UTC*
 *Packages with verified BBS status: 242*
