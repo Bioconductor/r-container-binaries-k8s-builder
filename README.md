@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2272 (95%)
+- **Successfully Built:** 2282 (95%)
 - **Failed:** 23 (0%)
-- **In Progress:** 56
+- **In Progress:** 46
 - **Not Started:** 34
 
 **Progress:** 96%
@@ -17,7 +17,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2272)
+## Successfully Built Packages (2282)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2222 more ...*
+*... and 2232 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,7 +105,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (56)
+## In Progress (46)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
@@ -133,31 +133,25 @@
 - ⏳ `SingleMoleculeFootprinting`
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
-- ⏳ `TVTB`
 - ⏳ `VariantFiltering`
 - ⏳ `biscuiteer`
 - ⏳ `cageminer`
 - ⏳ `chevreulShiny`
 - ⏳ `comapr`
-- ⏳ `crisprViz`
 - ⏳ `decemedip`
-- ⏳ `epimutacions`
-- ⏳ `ideal`
 - ⏳ `karyoploteR`
 - ⏳ `lumi`
 - ⏳ `mCSEA`
 - ⏳ `magpie`
-- ⏳ `maser`
 - ⏳ `methylCC`
-- ⏳ `methylPipe`
 - ⏳ `missMethyl`
 - ⏳ `mitoClone2`
 - ⏳ `primirTSS`
 - ⏳ `psichomics`
-- ⏳ `regutools`
 - ⏳ `scruff`
-
-... and 6 more ...
+- ⏳ `svaNUMT`
+- ⏳ `svaRetro`
+- ⏳ `uncoverappLib`
 
 ## Not Yet Started (34)
 - ⏸️ `AgiMicroRna`
@@ -196,5 +190,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:31:23 UTC*
+*Last updated: 2026-12-01 22:40:00 UTC*
 *Packages with verified BBS status: 242*
