@@ -7,17 +7,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2282 (95%)
+- **Successfully Built:** 2283 (95%)
 - **Failed:** 23 (0%)
-- **In Progress:** 46
-- **Not Started:** 34
+- **In Progress:** 51
+- **Not Started:** 28
 
 **Progress:** 96%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2282)
+## Successfully Built Packages (2283)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2232 more ...*
+*... and 2233 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,7 +105,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (46)
+## In Progress (51)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
@@ -121,6 +121,7 @@
 - ⏳ `GenomicInteractions`
 - ⏳ `GenomicOZone`
 - ⏳ `MAGAR`
+- ⏳ `NADfinder`
 - ⏳ `OGRE`
 - ⏳ `Pviz`
 - ⏳ `R3CPET`
@@ -134,11 +135,16 @@
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
 - ⏳ `VariantFiltering`
+- ⏳ `annoLinker`
 - ⏳ `biscuiteer`
 - ⏳ `cageminer`
 - ⏳ `chevreulShiny`
 - ⏳ `comapr`
+- ⏳ `compEpiTools`
+- ⏳ `crisprShiny`
+- ⏳ `crisprVerse`
 - ⏳ `decemedip`
+- ⏳ `geomeTriD`
 - ⏳ `karyoploteR`
 - ⏳ `lumi`
 - ⏳ `mCSEA`
@@ -150,10 +156,10 @@
 - ⏳ `psichomics`
 - ⏳ `scruff`
 - ⏳ `svaNUMT`
-- ⏳ `svaRetro`
-- ⏳ `uncoverappLib`
 
-## Not Yet Started (34)
+... and 1 more ...
+
+## Not Yet Started (28)
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
@@ -166,22 +172,16 @@
 - ⏸️ `HiCaptuRe`
 - ⏸️ `MEAL`
 - ⏸️ `MEAT`
-- ⏸️ `NADfinder`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
 - ⏸️ `YAPSA`
 - ⏸️ `affycoretools`
-- ⏸️ `annoLinker`
 - ⏸️ `arrayMvout`
 - ⏸️ `bigmelon`
 - ⏸️ `carnation`
-- ⏸️ `compEpiTools`
-- ⏸️ `crisprShiny`
-- ⏸️ `crisprVerse`
 - ⏸️ `ffpe`
 - ⏸️ `fourSynergy`
-- ⏸️ `geomeTriD`
 - ⏸️ `iCheck`
 - ⏸️ `methylGSA`
 - ⏸️ `multicrispr`
@@ -190,5 +190,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:40:00 UTC*
+*Last updated: 2026-12-01 22:40:56 UTC*
 *Packages with verified BBS status: 242*
