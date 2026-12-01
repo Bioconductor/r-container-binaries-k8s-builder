@@ -7,17 +7,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2266 (95%)
+- **Successfully Built:** 2268 (95%)
 - **Failed:** 23 (0%)
-- **In Progress:** 62
+- **In Progress:** 60
 - **Not Started:** 34
 
-**Progress:** 95%
+**Progress:** 96%
 ```
-███████████████████████████████████████████████░░░
+████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2266)
+## Successfully Built Packages (2268)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2216 more ...*
+*... and 2218 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,7 +105,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (62)
+## In Progress (60)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
@@ -136,7 +136,6 @@
 - ⏳ `TFHAZ`
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
-- ⏳ `biomvRCNS`
 - ⏳ `biscuiteer`
 - ⏳ `cageminer`
 - ⏳ `chevreulShiny`
@@ -156,8 +155,9 @@
 - ⏳ `methylCC`
 - ⏳ `methylPipe`
 - ⏳ `missMethyl`
+- ⏳ `mitoClone2`
 
-... and 12 more ...
+... and 10 more ...
 
 ## Not Yet Started (34)
 - ⏸️ `AgiMicroRna`
@@ -196,5 +196,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 21:44:33 UTC*
+*Last updated: 2026-12-01 21:45:19 UTC*
 *Packages with verified BBS status: 242*
