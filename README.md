@@ -1,22 +1,23 @@
 # Build Cycle: 2026-11-02-211309-bioconductordocker-release323
-**Status:** In Progress
+**Status:** Complete
 **Container:** `ghcr.io/bioconductor/bioconductor_docker:RELEASE_3_23`
 **Bioconductor Version:** 3.23
 **R Version:** 4.6.1.
+**Completed:** 2026-11-09 18:42:41 UTC
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2239 (93%)
+- **Successfully Built:** 2256 (94%)
 - **Failed:** 23 (0%)
-- **In Progress:** 43
+- **In Progress:** 26
 - **Not Started:** 80
 
-**Progress:** 94%
+**Progress:** 95%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2239)
+## Successfully Built Packages (2256)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,14 +47,13 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2189 more ...*
+*... and 2206 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [vmrseq](https://bioconductor.org/packages/3.23/bioc/html/vmrseq.html) | [log](logs/vmrseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vmrseq) |
-| [vsclust](https://bioconductor.org/packages/3.23/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.23/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vsn) |
 | [vtpnet](https://bioconductor.org/packages/3.23/bioc/html/vtpnet.html) | [log](logs/vtpnet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vtpnet) |
+| [vulcan](https://bioconductor.org/packages/3.23/bioc/html/vulcan.html) | [log](logs/vulcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vulcan) |
 | [waddR](https://bioconductor.org/packages/3.23/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/waddR) |
 | [wavClusteR](https://bioconductor.org/packages/3.23/bioc/html/wavClusteR.html) | [log](logs/wavClusteR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wavClusteR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.23/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wavFeatExt) |
@@ -70,6 +70,7 @@
 | [xenLite](https://bioconductor.org/packages/3.23/bioc/html/xenLite.html) | [log](logs/xenLite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xenLite) |
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [yamss](https://bioconductor.org/packages/3.23/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/yamss) |
+| [yarn](https://bioconductor.org/packages/3.23/bioc/html/yarn.html) | [log](logs/yarn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/yarn) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 | [zenith](https://bioconductor.org/packages/3.23/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zenith) |
@@ -104,50 +105,33 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (43)
-- ⏳ `ATACseqQC`
+## In Progress (26)
 - ⏳ `ChIPexoQual`
 - ⏳ `DEScan2`
 - ⏳ `FRASER`
-- ⏳ `GARS`
-- ⏳ `GNOSIS`
 - ⏳ `GUIDEseq`
 - ⏳ `Gviz`
 - ⏳ `IsoformSwitchAnalyzeR`
-- ⏳ `MetaboSignal`
 - ⏳ `REDseq`
-- ⏳ `RITAN`
-- ⏳ `RNAAgeCalc`
 - ⏳ `RiboCrypt`
-- ⏳ `RnBeads`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `Rqc`
 - ⏳ `SMITE`
 - ⏳ `SingleMoleculeFootprinting`
 - ⏳ `TFHAZ`
-- ⏳ `bioCancer`
 - ⏳ `biscuiteer`
-- ⏳ `canceR`
-- ⏳ `cbaf`
-- ⏳ `chevreulPlot`
 - ⏳ `decemedip`
-- ⏳ `ggbio`
 - ⏳ `karyoploteR`
 - ⏳ `lumi`
 - ⏳ `magpie`
 - ⏳ `methylCC`
-- ⏳ `methylclock`
 - ⏳ `missMethyl`
 - ⏳ `mitoClone2`
 - ⏳ `mosdef`
-- ⏳ `musicatk`
 - ⏳ `psichomics`
 - ⏳ `rgsepd`
-- ⏳ `scmeth`
 - ⏳ `svaNUMT`
 - ⏳ `svaRetro`
-- ⏳ `vulcan`
-- ⏳ `yarn`
 
 ## Not Yet Started (80)
 - ⏸️ `ASpli`
@@ -204,5 +188,5 @@
 ... and 30 more ...
 
 ---
-*Last updated: 2026-11-09 17:13:59 UTC*
-*Packages with verified BBS status: 240*
+*Last updated: 2026-12-01 21:40:25 UTC*
+*Packages with verified BBS status: 242*
