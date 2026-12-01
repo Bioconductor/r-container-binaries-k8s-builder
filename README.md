@@ -7,17 +7,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2296 (96%)
+- **Successfully Built:** 2297 (96%)
 - **Failed:** 23 (0%)
 - **In Progress:** 46
-- **Not Started:** 20
+- **Not Started:** 19
 
 **Progress:** 97%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2296)
+## Successfully Built Packages (2297)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2246 more ...*
+*... and 2247 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -108,6 +108,7 @@
 ## In Progress (46)
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
+- ⏳ `CAGEr`
 - ⏳ `ChIPexoQual`
 - ⏳ `DEScan2`
 - ⏳ `Damsel`
@@ -149,13 +150,11 @@
 - ⏳ `primirTSS`
 - ⏳ `psichomics`
 - ⏳ `saseR`
-- ⏳ `scruff`
 - ⏳ `svaNUMT`
 - ⏳ `svaRetro`
 
-## Not Yet Started (20)
+## Not Yet Started (19)
 - ⏸️ `AgiMicroRna`
-- ⏸️ `CAGEr`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CNViz`
 - ⏸️ `ChAMP`
@@ -176,5 +175,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:53:21 UTC*
+*Last updated: 2026-12-01 22:54:23 UTC*
 *Packages with verified BBS status: 242*
