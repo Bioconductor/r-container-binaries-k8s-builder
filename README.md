@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2291 (96%)
+- **Successfully Built:** 2296 (96%)
 - **Failed:** 23 (0%)
-- **In Progress:** 51
+- **In Progress:** 46
 - **Not Started:** 20
 
 **Progress:** 97%
@@ -17,7 +17,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2291)
+## Successfully Built Packages (2296)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2241 more ...*
+*... and 2246 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,10 +105,9 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (51)
+## In Progress (46)
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
-- ⏳ `CAGEfightR`
 - ⏳ `ChIPexoQual`
 - ⏳ `DEScan2`
 - ⏳ `Damsel`
@@ -116,15 +115,11 @@
 - ⏳ `GUIDEseq`
 - ⏳ `GeneStructureTools`
 - ⏳ `GenomicOZone`
-- ⏳ `HiCDCPlus`
 - ⏳ `HiCaptuRe`
 - ⏳ `MAGAR`
 - ⏳ `NADfinder`
 - ⏳ `Pviz`
 - ⏳ `R3CPET`
-- ⏳ `RNAmodR.AlkAnilineSeq`
-- ⏳ `RNAmodR.ML`
-- ⏳ `RNAmodR.RiboMethSeq`
 - ⏳ `ReportingTools`
 - ⏳ `RiboCrypt`
 - ⏳ `RnaSeqSampleSize`
@@ -156,8 +151,7 @@
 - ⏳ `saseR`
 - ⏳ `scruff`
 - ⏳ `svaNUMT`
-
-... and 1 more ...
+- ⏳ `svaRetro`
 
 ## Not Yet Started (20)
 - ⏸️ `AgiMicroRna`
@@ -182,5 +176,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 22:48:49 UTC*
+*Last updated: 2026-12-01 22:53:21 UTC*
 *Packages with verified BBS status: 242*
