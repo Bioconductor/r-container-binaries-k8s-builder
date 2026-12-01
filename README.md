@@ -200,5 +200,5 @@
 ... and 372 more ...
 
 ---
-*Last updated: 2026-11-09 17:13:03 UTC*
+*Last updated: 2026-12-01 21:40:07 UTC*
 *Packages with verified BBS status: 226*
