@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 229 (9%)
+- **Successfully Built:** 232 (9%)
 - **Failed:** 3 (0%)
-- **In Progress:** 194
-- **Not Started:** 1959
+- **In Progress:** 210
+- **Not Started:** 1940
 
 **Progress:** 9%
 ```
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (229)
+## Successfully Built Packages (232)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [ClusterJudge](https://bioconductor.org/packages/3.23/bioc/html/ClusterJudge.html) | [log](logs/ClusterJudge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterJudge) |
 | [ClusterSignificance](https://bioconductor.org/packages/3.23/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ClusterSignificance) |
 
-*... and 179 more ...*
+*... and 182 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [imageTCGA](https://bioconductor.org/packages/3.23/bioc/html/imageTCGA.html) | [log](logs/imageTCGA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/imageTCGA) |
 | [impute](https://bioconductor.org/packages/3.23/bioc/html/impute.html) | [log](logs/impute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/impute) |
 | [interacCircos](https://bioconductor.org/packages/3.23/bioc/html/interacCircos.html) | [log](logs/interacCircos/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/interacCircos) |
 | [iterativeBMAsurv](https://bioconductor.org/packages/3.23/bioc/html/iterativeBMAsurv.html) | [log](logs/iterativeBMAsurv/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iterativeBMAsurv) |
@@ -72,6 +71,7 @@
 | [miRBaseConverter](https://bioconductor.org/packages/3.23/bioc/html/miRBaseConverter.html) | [log](logs/miRBaseConverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/miRBaseConverter) |
 | [pgca](https://bioconductor.org/packages/3.23/bioc/html/pgca.html) | [log](logs/pgca/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/pgca) |
 | [rmelting](https://bioconductor.org/packages/3.23/bioc/html/rmelting.html) | [log](logs/rmelting/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rmelting) |
+| [snpStats](https://bioconductor.org/packages/3.23/bioc/html/snpStats.html) | [log](logs/snpStats/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/snpStats) |
 | [sparseMatrixStats](https://bioconductor.org/packages/3.23/bioc/html/sparseMatrixStats.html) | [log](logs/sparseMatrixStats/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sparseMatrixStats) |
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
@@ -84,7 +84,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (194)
+## In Progress (210)
 - ⏳ `ABSSeq`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
@@ -95,10 +95,15 @@
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BioCartaImage`
+- ⏳ `Biobase`
+- ⏳ `BiocBook`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
+- ⏳ `BrowserViz`
 - ⏳ `BufferedMatrix`
+- ⏳ `ChemmineOB`
+- ⏳ `ChemmineR`
 - ⏳ `Chicago`
 - ⏳ `DEqMS`
 - ⏳ `DEsingle`
@@ -107,9 +112,11 @@
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
+- ⏳ `EBImage`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FRGEpistasis`
+- ⏳ `FamAgg`
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 - ⏳ `GGPA`
@@ -119,6 +126,7 @@
 - ⏳ `HVP`
 - ⏳ `Herper`
 - ⏳ `HilbertVis`
+- ⏳ `IHW`
 - ⏳ `Icens`
 - ⏳ `IntramiRExploreR`
 - ⏳ `IsoCorrectoR`
@@ -127,18 +135,10 @@
 - ⏳ `LPE`
 - ⏳ `LedPred`
 - ⏳ `Linnorm`
-- ⏳ `MBttest`
-- ⏳ `MSstatsResponse`
-- ⏳ `MethylMix`
-- ⏳ `NPARC`
-- ⏳ `NuPoP`
-- ⏳ `OSTA.data`
-- ⏳ `OmnipathR`
-- ⏳ `OpenStats`
 
-... and 144 more ...
+... and 160 more ...
 
-## Not Yet Started (1959)
+## Not Yet Started (1940)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -190,8 +190,8 @@
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 
-... and 1909 more ...
+... and 1890 more ...
 
 ---
-*Last updated: 2026-12-01 23:19:16 UTC*
-*Packages with verified BBS status: 139*
+*Last updated: 2026-12-01 23:21:30 UTC*
+*Packages with verified BBS status: 140*
