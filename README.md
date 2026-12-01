@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 105 (4%)
+- **Successfully Built:** 117 (4%)
 - **Failed:** 2 (0%)
-- **In Progress:** 273
+- **In Progress:** 261
 - **Not Started:** 2005
 
 **Progress:** 4%
@@ -16,7 +16,7 @@
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (105)
+## Successfully Built Packages (117)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [RCASPAR](https://bioconductor.org/packages/3.23/bioc/html/RCASPAR.html) | [log](logs/RCASPAR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RCASPAR) |
 | [RDRToolbox](https://bioconductor.org/packages/3.23/bioc/html/RDRToolbox.html) | [log](logs/RDRToolbox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RDRToolbox) |
 
-*... and 55 more ...*
+*... and 67 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,7 +83,7 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (273)
+## In Progress (261)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
@@ -135,7 +135,7 @@
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 
-... and 223 more ...
+... and 211 more ...
 
 ## Not Yet Started (2005)
 - ⏸️ `ABarray`
@@ -192,5 +192,5 @@
 ... and 1955 more ...
 
 ---
-*Last updated: 2026-12-01 22:20:54 UTC*
+*Last updated: 2026-12-01 22:23:42 UTC*
 *Packages with verified BBS status: 86*
