@@ -1,0 +1,133 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''updateObject'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'updateObject'
+also installing the dependencies ‘sfsmisc’, ‘betareg’, ‘lokern’, ‘globaltest’, ‘InteractionSet’, ‘BiSeq’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/sfsmisc_1.1-26.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/betareg_3.2-6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/lokern_1.1-12.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/globaltest_5.66.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/InteractionSet_1.40.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/BiSeq_1.52.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/updateObject_1.16.0.tar.gz'
+* installing *binary* package ‘sfsmisc’ ...
+* package ‘sfsmisc’ successfully unpacked and SHA256 sums checked
+* ‘sfsmisc’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sfsmisc’ as ‘sfsmisc_1.1-26_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sfsmisc)
+* installing *binary* package ‘betareg’ ...
+* package ‘betareg’ successfully unpacked and SHA256 sums checked
+* ‘betareg’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘betareg’ as ‘betareg_3.2-6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (betareg)
+* installing *source* package ‘globaltest’ ...
+** this is package ‘globaltest’ version ‘5.66.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘globaltest’ as ‘globaltest_5.66.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (globaltest)
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package ‘InteractionSet’ ...
+** this is package ‘InteractionSet’ version ‘1.40.0’
+** using staged installation
+** libs
+specified C++11
+using C++ compiler: ‘g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c box_bounds.cpp -o box_bounds.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c detect_overlaps.cpp -o detect_overlaps.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c init.cpp -o init.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c link_overlaps.cpp -o link_overlaps.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c overlap_utils.cpp -o overlap_utils.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o InteractionSet.so box_bounds.o detect_overlaps.o init.o link_overlaps.o overlap_utils.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-InteractionSet/00new/InteractionSet/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘InteractionSet’ as ‘InteractionSet_1.40.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (InteractionSet)
+* installing *source* package ‘updateObject’ ...
+** this is package ‘updateObject’ version ‘1.16.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘updateObject’ as ‘updateObject_1.16.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (updateObject)
+* installing *binary* package ‘lokern’ ...
+* package ‘lokern’ successfully unpacked and SHA256 sums checked
+* ‘lokern’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lokern’ as ‘lokern_1.1-12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lokern)
+* installing *source* package ‘BiSeq’ ...
+** this is package ‘BiSeq’ version ‘1.52.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BiSeq’ as ‘BiSeq_1.52.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BiSeq)
+
+The downloaded source packages are in
+	‘/tmp/RtmpIZCRy7/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	1m55.347s
+user	1m41.725s
+sys	0m11.673s
