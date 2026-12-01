@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 40 (1%)
+- **Successfully Built:** 43 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 318
-- **Not Started:** 2027
+- **In Progress:** 316
+- **Not Started:** 2026
 
 **Progress:** 1%
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (40)
+## Successfully Built Packages (43)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -49,6 +49,7 @@
 | [RedeR](https://bioconductor.org/packages/3.23/bioc/html/RedeR.html) | [log](logs/RedeR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/RedeR) |
 | [Rega](https://bioconductor.org/packages/3.23/bioc/html/Rega.html) | [log](logs/Rega/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rega) |
 | [Rhtslib](https://bioconductor.org/packages/3.23/bioc/html/Rhtslib.html) | [log](logs/Rhtslib/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Rhtslib) |
+| [SANTA](https://bioconductor.org/packages/3.23/bioc/html/SANTA.html) | [log](logs/SANTA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SANTA) |
 | [SBMLR](https://bioconductor.org/packages/3.23/bioc/html/SBMLR.html) | [log](logs/SBMLR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SBMLR) |
 | [SCBN](https://bioconductor.org/packages/3.23/bioc/html/SCBN.html) | [log](logs/SCBN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/SCBN) |
 | [cellscape](https://bioconductor.org/packages/3.23/bioc/html/cellscape.html) | [log](logs/cellscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellscape) |
@@ -60,8 +61,10 @@
 | [garfield](https://bioconductor.org/packages/3.23/bioc/html/garfield.html) | [log](logs/garfield/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/garfield) |
 | [gdsfmt](https://bioconductor.org/packages/3.23/bioc/html/gdsfmt.html) | [log](logs/gdsfmt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gdsfmt) |
 | [gemini](https://bioconductor.org/packages/3.23/bioc/html/gemini.html) | [log](logs/gemini/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/gemini) |
+| [genArise](https://bioconductor.org/packages/3.23/bioc/html/genArise.html) | [log](logs/genArise/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genArise) |
+| [genomes](https://bioconductor.org/packages/3.23/bioc/html/genomes.html) | [log](logs/genomes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/genomes) |
 
-## In Progress (318)
+## In Progress (316)
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
 - ⏳ `ASEB`
@@ -113,9 +116,9 @@
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
 
-... and 268 more ...
+... and 266 more ...
 
-## Not Yet Started (2027)
+## Not Yet Started (2026)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -167,8 +170,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 1977 more ...
+... and 1976 more ...
 
 ---
-*Last updated: 2026-12-01 22:00:47 UTC*
-*Packages with verified BBS status: 40*
+*Last updated: 2026-12-01 22:03:15 UTC*
+*Packages with verified BBS status: 43*
