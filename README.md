@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2269 (95%)
+- **Successfully Built:** 2270 (95%)
 - **Failed:** 23 (0%)
-- **In Progress:** 59
+- **In Progress:** 58
 - **Not Started:** 34
 
 **Progress:** 96%
@@ -17,7 +17,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2269)
+## Successfully Built Packages (2270)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2219 more ...*
+*... and 2220 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,7 +105,7 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (59)
+## In Progress (58)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `CAFE`
@@ -139,7 +139,6 @@
 - ⏳ `biscuiteer`
 - ⏳ `cageminer`
 - ⏳ `chevreulShiny`
-- ⏳ `cicero`
 - ⏳ `comapr`
 - ⏳ `crisprViz`
 - ⏳ `decemedip`
@@ -156,8 +155,9 @@
 - ⏳ `missMethyl`
 - ⏳ `mitoClone2`
 - ⏳ `primirTSS`
+- ⏳ `psichomics`
 
-... and 9 more ...
+... and 8 more ...
 
 ## Not Yet Started (34)
 - ⏸️ `AgiMicroRna`
@@ -196,5 +196,5 @@
 - ⏸️ `wateRmelon`
 
 ---
-*Last updated: 2026-12-01 21:46:01 UTC*
+*Last updated: 2026-12-01 21:46:48 UTC*
 *Packages with verified BBS status: 242*
