@@ -6,22 +6,25 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 182 (7%)
+- **Successfully Built:** 186 (7%)
 - **Failed:** 3 (0%)
-- **In Progress:** 230
-- **Not Started:** 1970
+- **In Progress:** 236
+- **Not Started:** 1960
 
 **Progress:** 7%
 ```
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (182)
+## Successfully Built Packages (186)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
+| [ASEB](https://bioconductor.org/packages/3.23/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASEB) |
+| [ASGSCA](https://bioconductor.org/packages/3.23/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASGSCA) |
+| [AWAggregator](https://bioconductor.org/packages/3.23/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AWAggregator) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.23/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BeadDataPackR) |
@@ -42,11 +45,8 @@
 | [DART](https://bioconductor.org/packages/3.23/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DART) |
 | [DCATS](https://bioconductor.org/packages/3.23/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DCATS) |
 | [DNABarcodes](https://bioconductor.org/packages/3.23/bioc/html/DNABarcodes.html) | [log](logs/DNABarcodes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DNABarcodes) |
-| [DTA](https://bioconductor.org/packages/3.23/bioc/html/DTA.html) | [log](logs/DTA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DTA) |
-| [DynDoc](https://bioconductor.org/packages/3.23/bioc/html/DynDoc.html) | [log](logs/DynDoc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/DynDoc) |
-| [EBSeq](https://bioconductor.org/packages/3.23/bioc/html/EBSeq.html) | [log](logs/EBSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/EBSeq) |
 
-*... and 132 more ...*
+*... and 136 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,21 +84,20 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 
-## In Progress (230)
+## In Progress (236)
 - ⏳ `ABSSeq`
 - ⏳ `AMOUNTAIN`
 - ⏳ `ANCOMBC`
-- ⏳ `ASEB`
-- ⏳ `ASGSCA`
 - ⏳ `ASSET`
-- ⏳ `AWAggregator`
 - ⏳ `AlphaBeta`
+- ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
 - ⏳ `AnVILBilling`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BioCartaImage`
+- ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
@@ -114,10 +113,10 @@
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
+- ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
-- ⏳ `GEM`
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
@@ -135,10 +134,11 @@
 - ⏳ `Herper`
 - ⏳ `HilbertVis`
 - ⏳ `INTACT`
+- ⏳ `Icens`
 
-... and 180 more ...
+... and 186 more ...
 
-## Not Yet Started (1970)
+## Not Yet Started (1960)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -168,7 +168,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlphaMissenseR`
 - ⏸️ `AlpsNMR`
 - ⏸️ `AnVIL`
 - ⏸️ `AnVILAz`
@@ -189,9 +188,10 @@
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BCRANK`
 - ⏸️ `BEAT`
+- ⏸️ `BERT`
 
-... and 1920 more ...
+... and 1910 more ...
 
 ---
-*Last updated: 2026-12-01 22:54:31 UTC*
-*Packages with verified BBS status: 130*
+*Last updated: 2026-12-01 22:58:15 UTC*
+*Packages with verified BBS status: 133*
