@@ -1,0 +1,114 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''CytoGLMM'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'CytoGLMM'
+also installing the dependencies ‘bigmemory.sri’, ‘modeltools’, ‘bigmemory’, ‘sandwich’, ‘factoextra’, ‘flexmix’, ‘mbest’, ‘strucchange’, ‘logging’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bigmemory.sri_0.1.8.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/modeltools_0.2-25.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bigmemory_4.6.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/sandwich_3.1-3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/factoextra_2.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/flexmix_2.3-21.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/mbest_0.6.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/strucchange_1.6-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/logging_0.10-111.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/CytoGLMM_1.20.0.tar.gz'
+* installing *binary* package ‘bigmemory.sri’ ...
+* package ‘bigmemory.sri’ successfully unpacked and SHA256 sums checked
+* ‘bigmemory.sri’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigmemory.sri’ as ‘bigmemory.sri_0.1.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigmemory.sri)
+* installing *binary* package ‘modeltools’ ...
+* package ‘modeltools’ successfully unpacked and SHA256 sums checked
+* ‘modeltools’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘modeltools’ as ‘modeltools_0.2-25_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (modeltools)
+* installing *binary* package ‘sandwich’ ...
+* package ‘sandwich’ successfully unpacked and SHA256 sums checked
+* ‘sandwich’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sandwich’ as ‘sandwich_3.1-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sandwich)
+* installing *binary* package ‘factoextra’ ...
+* package ‘factoextra’ successfully unpacked and SHA256 sums checked
+* ‘factoextra’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘factoextra’ as ‘factoextra_2.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (factoextra)
+* installing *binary* package ‘logging’ ...
+* package ‘logging’ successfully unpacked and SHA256 sums checked
+* ‘logging’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘logging’ as ‘logging_0.10-111_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (logging)
+* installing *binary* package ‘bigmemory’ ...
+* package ‘bigmemory’ successfully unpacked and SHA256 sums checked
+* ‘bigmemory’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigmemory’ as ‘bigmemory_4.6.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigmemory)
+* installing *binary* package ‘flexmix’ ...
+* package ‘flexmix’ successfully unpacked and SHA256 sums checked
+* ‘flexmix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘flexmix’ as ‘flexmix_2.3-21_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (flexmix)
+* installing *binary* package ‘strucchange’ ...
+* package ‘strucchange’ successfully unpacked and SHA256 sums checked
+* ‘strucchange’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘strucchange’ as ‘strucchange_1.6-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (strucchange)
+* installing *binary* package ‘mbest’ ...
+* package ‘mbest’ successfully unpacked and SHA256 sums checked
+* ‘mbest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mbest’ as ‘mbest_0.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mbest)
+* installing *source* package ‘CytoGLMM’ ...
+** this is package ‘CytoGLMM’ version ‘1.20.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CytoGLMM’ as ‘CytoGLMM_1.20.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CytoGLMM)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpq4Ld8n/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m21.261s
+user	0m16.354s
+sys	0m4.091s
