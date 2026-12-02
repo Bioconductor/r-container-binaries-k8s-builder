@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 712 (29%)
+- **Successfully Built:** 721 (30%)
 - **Failed:** 8 (0%)
-- **In Progress:** 325
-- **Not Started:** 1340
+- **In Progress:** 332
+- **Not Started:** 1324
 
 **Progress:** 30%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (712)
+## Successfully Built Packages (721)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BUScorrect](https://bioconductor.org/packages/3.23/bioc/html/BUScorrect.html) | [log](logs/BUScorrect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BUScorrect) |
 
-*... and 662 more ...*
+*... and 671 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -89,7 +89,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (325)
+## In Progress (332)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -123,6 +123,7 @@
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
+- ⏳ `CrcBiomeScreen`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
@@ -139,11 +140,10 @@
 - ⏳ `FISHalyseR`
 - ⏳ `FamAgg`
 - ⏳ `GBScleanR`
-- ⏳ `GeneExpressionSignature`
 
-... and 275 more ...
+... and 282 more ...
 
-## Not Yet Started (1340)
+## Not Yet Started (1324)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -195,8 +195,8 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 
-... and 1290 more ...
+... and 1274 more ...
 
 ---
-*Last updated: 2026-12-02 01:44:59 UTC*
+*Last updated: 2026-12-02 01:47:57 UTC*
 *Packages with verified BBS status: 225*
