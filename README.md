@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 598 (25%)
+- **Successfully Built:** 604 (25%)
 - **Failed:** 7 (0%)
-- **In Progress:** 358
-- **Not Started:** 1422
+- **In Progress:** 367
+- **Not Started:** 1407
 
 **Progress:** 25%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (598)
+## Successfully Built Packages (604)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiFET](https://bioconductor.org/packages/3.23/bioc/html/BiFET.html) | [log](logs/BiFET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiFET) |
 | [Biobase](https://bioconductor.org/packages/3.23/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase) |
 
-*... and 548 more ...*
+*... and 554 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (358)
+## In Progress (367)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -96,6 +96,7 @@
 - ⏳ `AlphaBeta`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
+- ⏳ `AnnotationDbi`
 - ⏳ `BAGS`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
@@ -109,11 +110,14 @@
 - ⏳ `Bioc.gff`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocFHIR`
+- ⏳ `BiocHail`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
+- ⏳ `BiocSklearn`
 - ⏳ `BiocStyle`
 - ⏳ `CAEN`
 - ⏳ `CDI`
+- ⏳ `CHETAH`
 - ⏳ `CMA`
 - ⏳ `CSOA`
 - ⏳ `CaDrA`
@@ -124,25 +128,21 @@
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
-- ⏳ `DECIPHER`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
+- ⏳ `DNAcycP2`
 - ⏳ `DiffLogo`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
-- ⏳ `EnhancedVolcano`
-- ⏳ `FISHalyseR`
-- ⏳ `FamAgg`
-- ⏳ `FilterFFPE`
 
-... and 308 more ...
+... and 317 more ...
 
-## Not Yet Started (1422)
+## Not Yet Started (1407)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -170,7 +170,6 @@
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILWorkflow`
 - ⏸️ `Anaquin`
-- ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
@@ -193,9 +192,10 @@
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
+- ⏸️ `BatchSVG`
 
-... and 1372 more ...
+... and 1357 more ...
 
 ---
-*Last updated: 2026-12-02 01:08:52 UTC*
+*Last updated: 2026-12-02 01:11:22 UTC*
 *Packages with verified BBS status: 209*
