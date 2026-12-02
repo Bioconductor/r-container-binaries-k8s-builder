@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 883 (37%)
+- **Successfully Built:** 892 (37%)
 - **Failed:** 13 (0%)
-- **In Progress:** 341
-- **Not Started:** 1148
+- **In Progress:** 333
+- **Not Started:** 1147
 
 **Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (883)
+## Successfully Built Packages (892)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,11 @@
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 
-*... and 833 more ...*
+*... and 842 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tidysbml](https://bioconductor.org/packages/3.23/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidysbml) |
+| [tigre](https://bioconductor.org/packages/3.23/bioc/html/tigre.html) | [log](logs/tigre/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tigre) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.23/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.23/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tomoseqr) |
@@ -94,7 +94,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (341)
+## In Progress (333)
 - ⏳ `ADAMgui`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -146,9 +146,9 @@
 - ⏳ `GSEABase`
 - ⏳ `GeneExpressionSignature`
 
-... and 291 more ...
+... and 283 more ...
 
-## Not Yet Started (1148)
+## Not Yet Started (1147)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `BioCor`
 - ⏸️ `BioGA`
 
-... and 1098 more ...
+... and 1097 more ...
 
 ---
-*Last updated: 2026-12-02 02:32:44 UTC*
-*Packages with verified BBS status: 239*
+*Last updated: 2026-12-02 02:37:12 UTC*
+*Packages with verified BBS status: 240*
