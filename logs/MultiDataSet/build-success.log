@@ -1,0 +1,81 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''MultiDataSet'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'MultiDataSet'
+also installing the dependencies ‘calibrate’, ‘qqman’, ‘brgedata’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/calibrate_1.7.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/qqman_0.1.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/brgedata_1.34.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/MultiDataSet_1.40.0.tar.gz'
+* installing *binary* package ‘calibrate’ ...
+* package ‘calibrate’ successfully unpacked and SHA256 sums checked
+* ‘calibrate’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘calibrate’ as ‘calibrate_1.7.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (calibrate)
+* installing *source* package ‘brgedata’ ...
+** this is package ‘brgedata’ version ‘1.34.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘brgedata’ as ‘brgedata_1.34.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (brgedata)
+* installing *binary* package ‘qqman’ ...
+* package ‘qqman’ successfully unpacked and SHA256 sums checked
+* ‘qqman’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘qqman’ as ‘qqman_0.1.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (qqman)
+* installing *source* package ‘MultiDataSet’ ...
+** this is package ‘MultiDataSet’ version ‘1.40.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+in method for ‘add_methy’ with signature ‘"MultiDataSet","GenomicRatioSet"’: no definition for class “GenomicRatioSet”
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MultiDataSet’ as ‘MultiDataSet_1.40.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MultiDataSet)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpfn9shA/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	4m7.711s
+user	3m39.902s
+sys	0m14.139s

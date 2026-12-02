@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 464 (19%)
+- **Successfully Built:** 481 (20%)
 - **Failed:** 7 (0%)
-- **In Progress:** 373
-- **Not Started:** 1541
+- **In Progress:** 404
+- **Not Started:** 1493
 
-**Progress:** 19%
+**Progress:** 20%
 ```
-█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (464)
+## Successfully Built Packages (481)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 
-*... and 414 more ...*
+*... and 431 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [screenCounter](https://bioconductor.org/packages/3.23/bioc/html/screenCounter.html) | [log](logs/screenCounter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/screenCounter) |
 | [sechm](https://bioconductor.org/packages/3.23/bioc/html/sechm.html) | [log](logs/sechm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sechm) |
 | [siggenes](https://bioconductor.org/packages/3.23/bioc/html/siggenes.html) | [log](logs/siggenes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/siggenes) |
 | [sigsquared](https://bioconductor.org/packages/3.23/bioc/html/sigsquared.html) | [log](logs/sigsquared/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sigsquared) |
@@ -73,6 +72,7 @@
 | [updateObject](https://bioconductor.org/packages/3.23/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/updateObject) |
 | [vbmp](https://bioconductor.org/packages/3.23/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vbmp) |
 | [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
+| [widgetTools](https://bioconductor.org/packages/3.23/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/widgetTools) |
 | [wpm](https://bioconductor.org/packages/3.23/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wpm) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
@@ -88,11 +88,13 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (373)
+## In Progress (404)
 - ⏳ `ABSSeq`
+- ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASSET`
+- ⏳ `ASURAT`
 - ⏳ `AlphaBeta`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
@@ -104,6 +106,7 @@
 - ⏳ `BRAIN`
 - ⏳ `BUMHMM`
 - ⏳ `BUScorrect`
+- ⏳ `BUSseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
@@ -116,11 +119,15 @@
 - ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
 - ⏳ `CAEN`
+- ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `CSOA`
 - ⏳ `CaDrA`
 - ⏳ `CalibraCurve`
+- ⏳ `CellBench`
+- ⏳ `CellTrails`
 - ⏳ `Chicago`
+- ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DECIPHER`
@@ -132,22 +139,14 @@
 - ⏳ `DeMAND`
 - ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
-- ⏳ `Dune`
-- ⏳ `EBarrays`
-- ⏳ `EGAD`
-- ⏳ `EnMCB`
-- ⏳ `EnhancedVolcano`
-- ⏳ `FISHalyseR`
-- ⏳ `FamAgg`
 
-... and 323 more ...
+... and 354 more ...
 
-## Not Yet Started (1541)
+## Not Yet Started (1493)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADAPT`
-- ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -156,7 +155,6 @@
 - ⏸️ `APL`
 - ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
-- ⏸️ `ASURAT`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
@@ -191,11 +189,13 @@
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUS`
 - ⏸️ `BUSpaRse`
-- ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
+- ⏸️ `BadRegionFinder`
+- ⏸️ `Banksy`
+- ⏸️ `Basic4Cseq`
 
-... and 1491 more ...
+... and 1443 more ...
 
 ---
-*Last updated: 2026-12-02 00:25:31 UTC*
-*Packages with verified BBS status: 194*
+*Last updated: 2026-12-02 00:30:12 UTC*
+*Packages with verified BBS status: 195*
