@@ -60,8 +60,7 @@
     "AnnotationDbi",
     "UCSC.utils",
     "GenomeInfoDb",
-    "biomaRt",
-    "BSgenome"
+    "biomaRt"
   ],
   "APL": [
     "topGO",
@@ -87,14 +86,12 @@
     "txdbmaker",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "UCSC.utils",
     "VariantAnnotation"
   ],
   "ATACseqQC": [
-    "BSgenome",
     "ChIPpeakAnno",
     "GenomeInfoDb",
     "GenomicScores",
@@ -120,7 +117,6 @@
   "ATACseqTFEA": [
     "motifmatchr",
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "AUCell": [
@@ -155,7 +151,6 @@
     "genefilter",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -164,7 +159,6 @@
   ],
   "AllelicImbalance": [
     "AnnotationDbi",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "Gviz",
@@ -257,12 +251,10 @@
   "BBCAnalyzer": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "BEAT": [
-    "ShortRead",
-    "BSgenome"
+    "ShortRead"
   ],
   "BERT": [
     "sva",
@@ -285,7 +277,6 @@
     "plyranges",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -294,10 +285,8 @@
     "UCSC.utils",
     "RBGL"
   ],
-  "BSgenome": [],
   "BSgenomeForge": [
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "BUMHMM": [],
@@ -308,7 +297,6 @@
     "AnnotationDbi",
     "AnnotationHub",
     "biomaRt",
-    "BSgenome",
     "ensembldb",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -324,7 +312,6 @@
     "VariantAnnotation",
     "biomaRt",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "Banksy": [
@@ -332,9 +319,7 @@
     "GenomeInfoDb",
     "UCSC.utils"
   ],
-  "Basic4Cseq": [
-    "BSgenome"
-  ],
+  "Basic4Cseq": [],
   "BatChef": [
     "batchelor",
     "bluster",
@@ -521,7 +506,6 @@
     "edgeR"
   ],
   "BulkSignalR": [
-    "orthogene",
     "SpatialExperiment"
   ],
   "CAEN": [],
@@ -534,7 +518,6 @@
     "GenomicFeatures",
     "VariantAnnotation",
     "ensembldb",
-    "BSgenome",
     "OrganismDbi",
     "UCSC.utils",
     "RBGL"
@@ -549,12 +532,10 @@
     "VariantAnnotation",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "UCSC.utils"
   ],
   "CAGEr": [
-    "BSgenome",
     "CAGEfightR",
     "GenomicFeatures",
     "GenomicFiles",
@@ -611,7 +592,6 @@
   "CCAFE": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "CCPROMISE": [
@@ -717,7 +697,6 @@
     "biovizBase",
     "GenomicFeatures",
     "AnnotationDbi",
-    "BSgenome",
     "ensembldb",
     "rhdf5filters",
     "Rhdf5lib",
@@ -736,7 +715,6 @@
     "AnnotationDbi",
     "ensembldb",
     "UCSC.utils",
-    "BSgenome",
     "rhdf5filters",
     "Rhdf5lib",
     "biocmake"
@@ -745,13 +723,11 @@
     "VariantAnnotation",
     "DNAcopy",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "COCOA": [
     "MIRA",
     "bsseq",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -761,7 +737,6 @@
   ],
   "CODEX": [
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "COMPASS": [
@@ -782,13 +757,11 @@
     "BiocStyle"
   ],
   "CRISPRball": [
-    "dittoSeq",
     "PCAtools",
     "BiocSingular"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
-    "BSgenome",
     "rhdf5",
     "AnnotationDbi",
     "rhdf5filters",
@@ -885,8 +858,7 @@
     "biocmake"
   ],
   "CexoR": [
-    "genomation",
-    "BSgenome"
+    "genomation"
   ],
   "ChAMP": [
     "minfi",
@@ -914,7 +886,6 @@
     "GenomeInfoDb",
     "methylumi",
     "lumi",
-    "BSgenome",
     "rhdf5",
     "txdbmaker",
     "UCSC.utils",
@@ -926,9 +897,7 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "ChIPComp": [
-    "BSgenome"
-  ],
+  "ChIPComp": [],
   "ChIPQC": [
     "DiffBind",
     "chipseq",
@@ -937,8 +906,7 @@
     "systemPipeR",
     "DESeq2",
     "GreyListChIP",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "ChIPXpress": [
     "frma",
@@ -946,7 +914,6 @@
     "affxparser"
   ],
   "ChIPanalyser": [
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
@@ -957,8 +924,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "ChIPpeakAnno": [
     "AnnotationDbi",
@@ -968,8 +934,7 @@
     "biomaRt",
     "regioneR",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "ChIPseeker": [
     "AnnotationDbi",
@@ -1031,7 +996,6 @@
     "annotate"
   ],
   "CleanUpRNAseq": [
-    "BSgenome",
     "DESeq2",
     "edgeR",
     "ensembldb",
@@ -1047,7 +1011,6 @@
   "ClonalSim": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "CluMSID": [
@@ -1110,7 +1073,6 @@
     "biovizBase",
     "GenomicFeatures",
     "AnnotationDbi",
-    "BSgenome",
     "rhdf5filters",
     "Rhdf5lib",
     "ensembldb",
@@ -1218,8 +1180,7 @@
     "VariantAnnotation",
     "bumphunter",
     "GenomicFeatures",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "DAPAR": [
     "MSnbase",
@@ -1258,8 +1219,7 @@
     "biomaRt",
     "regioneR",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "DESeq2": [],
   "DESpace": [
@@ -1294,7 +1254,6 @@
   ],
   "DFP": [],
   "DMRcaller": [
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
@@ -1308,7 +1267,6 @@
     "Gviz",
     "biomaRt",
     "AnnotationDbi",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "GenomicFeatures",
@@ -1345,7 +1303,6 @@
   ],
   "DOTSeq": [
     "AnnotationDbi",
-    "BSgenome",
     "txdbmaker",
     "DESeq2",
     "GenomicFeatures",
@@ -1381,7 +1338,6 @@
   ],
   "DSS": [
     "bsseq",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -1412,7 +1368,6 @@
     "plyranges",
     "UCSC.utils",
     "biovizBase",
-    "BSgenome",
     "VariantAnnotation",
     "OrganismDbi",
     "ensembldb",
@@ -1490,7 +1445,6 @@
     "systemPipeR",
     "DESeq2",
     "GreyListChIP",
-    "BSgenome",
     "ShortRead"
   ],
   "DiffLogo": [],
@@ -1509,7 +1463,6 @@
     "biomaRt",
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "Doscheda": [],
@@ -1535,7 +1488,6 @@
   "DspikeIn": [
     "DESeq2",
     "edgeR",
-    "microbiome",
     "msa"
   ],
   "Dune": [],
@@ -1547,7 +1499,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "VariantAnnotation"
   ],
@@ -1595,7 +1546,6 @@
     "biomaRt",
     "AnnotationDbi",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -1631,7 +1581,6 @@
     "DESeq2"
   ],
   "EWCE": [
-    "orthogene",
     "ExperimentHub",
     "AnnotationHub",
     "AnnotationDbi"
@@ -1670,7 +1619,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GenomicFeatures",
-    "BSgenome",
     "UCSC.utils",
     "DOSE",
     "GOSemSim"
@@ -1710,7 +1658,6 @@
     "affxparser",
     "qvalue",
     "rhdf5",
-    "BSgenome",
     "aroma.light",
     "fgsea",
     "UCSC.utils",
@@ -1761,7 +1708,6 @@
     "scrapper",
     "scuttle",
     "scran",
-    "BSgenome",
     "GenomeInfoDb",
     "AnnotationDbi",
     "BiocNeighbors",
@@ -1775,7 +1721,6 @@
   "FRASER": [
     "AnnotationDbi",
     "biomaRt",
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "HDF5Array",
@@ -1789,7 +1734,6 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "FamAgg": [],
   "FastqCleaner": [
     "ShortRead"
   ],
@@ -1808,13 +1752,11 @@
   "G4SNVHunter": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "GA4GHclient": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "GA4GHshiny": [
@@ -1823,8 +1765,7 @@
     "GenomeInfoDb",
     "GenomicFeatures",
     "VariantAnnotation",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "GARS": [
     "DaMiRseq",
@@ -1889,7 +1830,6 @@
     "AnnotationDbi"
   ],
   "GOTHiC": [
-    "BSgenome",
     "ShortRead"
   ],
   "GOaGO": [
@@ -2009,7 +1949,6 @@
   "GUIDEseq": [
     "CRISPRseek",
     "ChIPpeakAnno",
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -2041,7 +1980,6 @@
     "AnnotationDbi",
     "biomaRt",
     "GenomicFeatures",
-    "BSgenome",
     "VariantAnnotation"
   ],
   "GeneBreak": [
@@ -2066,7 +2004,6 @@
   ],
   "GeneStructureTools": [
     "Gviz",
-    "BSgenome",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -2114,7 +2051,6 @@
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "GenomicInteractionNodes": [
@@ -2128,7 +2064,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -2140,7 +2075,6 @@
     "AnnotationDbi",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -2156,7 +2090,6 @@
     "genomation",
     "txdbmaker",
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils",
     "AnnotationDbi",
     "seqLogo",
@@ -2198,9 +2131,7 @@
   ],
   "GraphAT": [],
   "GraphExperiment": [],
-  "GreyListChIP": [
-    "BSgenome"
-  ],
+  "GreyListChIP": [],
   "Guitar": [
     "GenomicFeatures",
     "AnnotationDbi"
@@ -2210,7 +2141,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -2237,7 +2167,6 @@
     "annotate"
   ],
   "HelloRanges": [
-    "BSgenome",
     "GenomicFeatures",
     "VariantAnnotation",
     "AnnotationDbi"
@@ -2251,7 +2180,6 @@
   ],
   "HiCDCPlus": [
     "GenomicInteractions",
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils",
     "Gviz",
@@ -2286,7 +2214,6 @@
     "biocmake"
   ],
   "HiCaptuRe": [
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicInteractions",
     "UCSC.utils",
@@ -2322,7 +2249,6 @@
   ],
   "HiLDA": [
     "GenomicFeatures",
-    "BSgenome",
     "AnnotationDbi"
   ],
   "HiSpaR": [
@@ -2411,7 +2337,6 @@
   ],
   "InPAS": [
     "AnnotationDbi",
-    "BSgenome",
     "cleanUpdTSeq",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -2436,8 +2361,7 @@
     "GenomeInfoDb",
     "VariantAnnotation",
     "UCSC.utils",
-    "annotate",
-    "BSgenome"
+    "annotate"
   ],
   "InterCellar": [
     "biomaRt",
@@ -2446,7 +2370,6 @@
   "IsoformSwitchAnalyzeR": [
     "DEXSeq",
     "sva",
-    "BSgenome",
     "tximeta",
     "edgeR",
     "DESeq2",
@@ -2605,7 +2528,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "qvalue",
@@ -2651,7 +2573,6 @@
     "BiocSingular"
   ],
   "MEDIPS": [
-    "BSgenome",
     "edgeR",
     "DNAcopy",
     "biomaRt",
@@ -2689,7 +2610,6 @@
   ],
   "MIRA": [
     "bsseq",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -2723,9 +2643,7 @@
     "edgeR",
     "sSeq"
   ],
-  "MMDiff2": [
-    "BSgenome"
-  ],
+  "MMDiff2": [],
   "MMUPHin": [
     "maaslin3"
   ],
@@ -2852,13 +2770,11 @@
     "Rgraphviz"
   ],
   "Maaslin2": [
-    "edgeR",
-    "metagenomeSeq"
+    "edgeR"
   ],
   "Macarron": [
     "Maaslin2",
-    "edgeR",
-    "metagenomeSeq"
+    "edgeR"
   ],
   "MatrixQCvis": [
     "ExperimentHub",
@@ -2871,7 +2787,6 @@
   ],
   "MatrixRider": [
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "MeSHDbi": [
@@ -2948,7 +2863,6 @@
     "ExperimentHub",
     "TFBSTools",
     "AnnotationDbi",
-    "BSgenome",
     "seqLogo"
   ],
   "MethylAid": [
@@ -2967,7 +2881,6 @@
   ],
   "MethylMix": [],
   "MethylSeekR": [
-    "BSgenome",
     "geneplotter",
     "GenomeInfoDb",
     "annotate",
@@ -2986,13 +2899,11 @@
     "qvalue",
     "DOSE"
   ],
-  "MicrobiotaProcess": [],
   "MinimumDistance": [
     "VanillaICE",
     "DNAcopy",
     "GenomeInfoDb",
     "crlmm",
-    "BSgenome",
     "UCSC.utils"
   ],
   "MoleculeExperiment": [
@@ -3027,14 +2938,11 @@
     "biomaRt"
   ],
   "Motif2Site": [
-    "BSgenome",
     "GenomeInfoDb",
     "edgeR",
     "UCSC.utils"
   ],
-  "MotifPeeker": [
-    "BSgenome"
-  ],
+  "MotifPeeker": [],
   "MouseFM": [
     "biomaRt",
     "AnnotationDbi"
@@ -3072,21 +2980,18 @@
   "MultimodalExperiment": [],
   "MungeSumstats": [
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
     "GenomicFeatures"
   ],
   "MutSeqR": [
-    "BSgenome",
     "plyranges",
     "VariantAnnotation",
     "AnnotationDbi",
     "GenomicFeatures"
   ],
   "MutationalPatterns": [
-    "BSgenome",
     "VariantAnnotation",
     "GenomeInfoDb",
     "UCSC.utils",
@@ -3098,7 +3003,6 @@
     "trackViewer",
     "ATACseqQC",
     "csaw",
-    "BSgenome",
     "ChIPpeakAnno",
     "GenomicScores",
     "motifStack",
@@ -3142,7 +3046,6 @@
     "BiocSingular",
     "bsseq",
     "AnnotationDbi",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -3187,7 +3090,6 @@
     "biomaRt",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "VariantAnnotation"
   ],
@@ -3200,7 +3102,6 @@
   ],
   "OMICsPCA": [
     "HelloRanges",
-    "BSgenome",
     "GenomicFeatures",
     "VariantAnnotation",
     "AnnotationDbi"
@@ -3210,13 +3111,11 @@
   ],
   "ORFhunteR": [
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "ORFik": [
     "AnnotationDbi",
     "biomaRt",
-    "BSgenome",
     "DESeq2",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -3428,8 +3327,7 @@
     "GenomicFeatures",
     "VariantAnnotation",
     "UCSC.utils",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "ProteoMM": [
     "biomaRt",
@@ -3445,7 +3343,6 @@
     "AnnotationDbi",
     "rhdf5filters",
     "Rhdf5lib",
-    "BSgenome",
     "biocmake"
   ],
   "Pviz": [
@@ -3457,7 +3354,6 @@
     "VariantAnnotation",
     "ensembldb",
     "biomaRt",
-    "BSgenome",
     "UCSC.utils"
   ],
   "QDNAseq": [
@@ -3469,7 +3365,6 @@
   "QRscore": [],
   "QSutils": [],
   "QuasR": [
-    "BSgenome",
     "GenomicFeatures",
     "txdbmaker",
     "ShortRead",
@@ -3485,7 +3380,6 @@
     "ggbio",
     "UCSC.utils",
     "biovizBase",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -3496,7 +3390,6 @@
   "R453Plus1Toolbox": [
     "VariantAnnotation",
     "biomaRt",
-    "BSgenome",
     "ShortRead",
     "AnnotationDbi",
     "GenomicFeatures"
@@ -3506,7 +3399,6 @@
     "SNPRelate",
     "GENESIS",
     "ensembldb",
-    "BSgenome",
     "AnnotationDbi",
     "VariantAnnotation",
     "GenomicFeatures",
@@ -3524,14 +3416,12 @@
     "HDF5Array",
     "rhdf5",
     "bsseq",
-    "BSgenome",
     "h5mread",
     "rhdf5filters",
     "Rhdf5lib",
     "biocmake"
   ],
   "RCAS": [
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "txdbmaker",
@@ -3545,12 +3435,10 @@
     "edgeR"
   ],
   "RCSL": [],
-  "RCX": [],
   "RCy3": [],
   "RCyjs": [],
   "REBET": [],
   "REDseq": [
-    "BSgenome",
     "ChIPpeakAnno",
     "AnnotationDbi",
     "GenomeInfoDb",
@@ -3563,7 +3451,6 @@
   ],
   "REMP": [
     "minfi",
-    "BSgenome",
     "AnnotationHub",
     "AnnotationDbi",
     "bumphunter",
@@ -3578,7 +3465,6 @@
     "biocmake"
   ],
   "RESOLVE": [
-    "BSgenome",
     "GenomeInfoDb",
     "MutationalPatterns",
     "UCSC.utils",
@@ -3647,13 +3533,11 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "RNAmodR": [
     "txdbmaker",
     "GenomicFeatures",
-    "BSgenome",
     "Gviz",
     "AnnotationDbi",
     "biomaRt",
@@ -3670,7 +3554,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "txdbmaker",
@@ -3681,7 +3564,6 @@
     "RNAmodR",
     "txdbmaker",
     "GenomicFeatures",
-    "BSgenome",
     "Gviz",
     "AnnotationDbi",
     "biomaRt",
@@ -3698,7 +3580,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "txdbmaker",
@@ -3770,7 +3651,6 @@
     "VariantAnnotation",
     "GenomicFeatures",
     "GenomeInfoDb",
-    "BSgenome",
     "GenomicScores",
     "UCSC.utils",
     "AnnotationDbi",
@@ -3869,7 +3749,6 @@
     "genefilter",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -3897,7 +3776,6 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "biomaRt",
-    "BSgenome",
     "DESeq2",
     "GenomeInfoDb",
     "txdbmaker",
@@ -3951,8 +3829,7 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "Rnits": [
     "qvalue"
@@ -3971,8 +3848,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "Rvisdiff": [
     "edgeR"
@@ -4003,7 +3879,6 @@
   "SCOPE": [
     "GenomeInfoDb",
     "DNAcopy",
-    "BSgenome",
     "UCSC.utils"
   ],
   "SCnorm": [],
@@ -4015,8 +3890,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "GenomicFeatures",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "SETA": [],
   "SEraster": [
@@ -4070,7 +3944,6 @@
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "SOMNiBUS": [
@@ -4081,7 +3954,6 @@
     "AnnotationHub",
     "GenomicFeatures",
     "regioneR",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "UCSC.utils",
@@ -4095,8 +3967,7 @@
     "Rgraphviz"
   ],
   "SPIAT": [
-    "SpatialExperiment",
-    "dittoSeq"
+    "SpatialExperiment"
   ],
   "SPICEY": [
     "GenomicFeatures",
@@ -4110,7 +3981,6 @@
     "GenomicFeatures",
     "Gviz",
     "AnnotationDbi",
-    "BSgenome",
     "ensembldb",
     "biovizBase",
     "GenomeInfoDb",
@@ -4187,7 +4057,6 @@
     "AnnotationDbi"
   ],
   "SigsPack": [
-    "BSgenome",
     "VariantAnnotation",
     "GenomeInfoDb",
     "UCSC.utils",
@@ -4198,11 +4067,9 @@
   "SingleCellAlleleExperiment": [],
   "SingleCellSignalR": [
     "BulkSignalR",
-    "orthogene",
     "SpatialExperiment"
   ],
   "SingleMoleculeFootprinting": [
-    "BSgenome",
     "plyranges",
     "QuasR",
     "GenomicFeatures",
@@ -4230,7 +4097,6 @@
     "ggbio",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "GenomicFeatures",
     "OrganismDbi",
     "ensembldb",
@@ -4286,7 +4152,6 @@
     "biocmake"
   ],
   "SparseSignatures": [
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
@@ -4336,7 +4201,6 @@
   "SpliceWiz": [
     "ompBAM",
     "AnnotationHub",
-    "BSgenome",
     "genefilter",
     "GenomeInfoDb",
     "HDF5Array",
@@ -4397,8 +4261,7 @@
     "GenomicFeatures",
     "GenomeInfoDb",
     "UCSC.utils",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "SubCellBarCode": [
     "AnnotationDbi"
@@ -4426,7 +4289,6 @@
   ],
   "TAPseq": [
     "GenomeInfoDb",
-    "BSgenome",
     "GenomicFeatures",
     "UCSC.utils",
     "AnnotationDbi"
@@ -4483,7 +4345,6 @@
     "ExperimentHub",
     "AnnotationDbi",
     "GenomeInfoDb",
-    "BSgenome",
     "biomaRt",
     "UCSC.utils"
   ],
@@ -4497,7 +4358,6 @@
   ],
   "TEQC": [],
   "TFBSTools": [
-    "BSgenome",
     "seqLogo"
   ],
   "TFEA.ChIP": [
@@ -4511,7 +4371,6 @@
     "ORFik",
     "AnnotationDbi",
     "biomaRt",
-    "BSgenome",
     "DESeq2",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -4526,7 +4385,6 @@
     "VariantAnnotation",
     "annotate",
     "UCSC.utils",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "TIN": [
@@ -4571,7 +4429,6 @@
     "GenomeInfoDb",
     "AnnotationDbi",
     "biomaRt",
-    "BSgenome",
     "biovizBase",
     "UCSC.utils"
   ],
@@ -4609,7 +4466,6 @@
   "UMI4Cats": [
     "ShortRead",
     "regioneR",
-    "BSgenome",
     "DESeq2",
     "Rbowtie2",
     "GenomeInfoDb",
@@ -4623,7 +4479,6 @@
     "GenomeInfoDb",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "UniProt.ws": [
@@ -4632,7 +4487,6 @@
   "Uniquorn": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "VAExprs": [
@@ -4646,7 +4500,6 @@
     "GenomicFiles",
     "GenomeInfoDb",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures",
     "UCSC.utils"
   ],
@@ -4674,15 +4527,11 @@
   "VanillaICE": [
     "GenomeInfoDb",
     "crlmm",
-    "BSgenome",
     "UCSC.utils"
   ],
-  "VarCon": [
-    "BSgenome"
-  ],
+  "VarCon": [],
   "VariantAnnotation": [
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "VariantExperiment": [
@@ -4695,7 +4544,6 @@
     "AnnotationDbi",
     "GenomeInfoDb",
     "GenomicFeatures",
-    "BSgenome",
     "GenomicScores",
     "Gviz",
     "UCSC.utils",
@@ -4714,7 +4562,6 @@
     "VariantAnnotation",
     "GenomicFeatures",
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils",
     "AnnotationDbi"
   ],
@@ -4787,7 +4634,6 @@
     "SomaticSignatures",
     "VariantAnnotation",
     "gtrellis",
-    "BSgenome",
     "ggbio",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -4801,7 +4647,6 @@
   "ZygosityPredictor": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "a4": [
@@ -4853,7 +4698,6 @@
     "genefilter",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -4891,7 +4735,6 @@
     "rhdf5filters",
     "biocmake",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "alabaster.base": [
@@ -5016,7 +4859,6 @@
     "alabaster.ranges",
     "alabaster.matrix",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures",
     "HDF5Array",
     "rhdf5filters",
@@ -5053,7 +4895,6 @@
     "txdbmaker",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "rhdf5filters",
     "Rhdf5lib",
@@ -5069,7 +4910,6 @@
     "AnnotationHub",
     "GenomicFeatures",
     "regioneR",
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
@@ -5088,7 +4928,6 @@
   ],
   "appreci8R": [
     "VariantAnnotation",
-    "BSgenome",
     "GenomicFeatures",
     "GenomicScores",
     "AnnotationDbi",
@@ -5140,7 +4979,6 @@
     "marray"
   ],
   "atSNP": [
-    "BSgenome",
     "motifStack",
     "TFBSTools",
     "seqLogo"
@@ -5180,7 +5018,6 @@
     "annotate"
   ],
   "bambu": [
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "UCSC.utils",
@@ -5240,12 +5077,10 @@
     "ALDEx2",
     "MAST",
     "ANCOMBC",
-    "microbiome",
     "mixOmics",
     "NOISeq",
     "Maaslin2",
     "maaslin3",
-    "metagenomeSeq",
     "genefilter",
     "AnnotationDbi",
     "annotate"
@@ -5312,7 +5147,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -5327,8 +5161,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "biscuiteer": [
     "bsseq",
@@ -5339,7 +5172,6 @@
     "dmrseq",
     "ExperimentHub",
     "AnnotationHub",
-    "BSgenome",
     "rhdf5",
     "bumphunter",
     "annotatr",
@@ -5408,7 +5240,6 @@
   "borealis": [
     "bsseq",
     "DSS",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -5420,7 +5251,6 @@
     "biomaRt",
     "AnnotationDbi",
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "breakpointR": [
@@ -5444,7 +5274,6 @@
     "DOSE"
   ],
   "bsseq": [
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -5486,7 +5315,6 @@
     "minet",
     "UCSC.utils",
     "biovizBase",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -5525,7 +5353,6 @@
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "carnation": [
@@ -5616,7 +5443,6 @@
   "cfDNAPro": [
     "plyranges",
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "cfTools": [
@@ -5715,7 +5541,6 @@
     "GenomicFeatures",
     "UCSC.utils",
     "biomaRt",
-    "BSgenome",
     "biovizBase",
     "VariantAnnotation"
   ],
@@ -5733,7 +5558,6 @@
   ],
   "chromVAR": [
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "cicero": [
@@ -5743,7 +5567,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "biocViews",
@@ -5757,18 +5580,13 @@
     "GenomeInfoDb",
     "AnnotationHub",
     "gwascat",
-    "BSgenome",
     "AnnotationDbi",
     "UCSC.utils",
     "GenomicFeatures",
     "VariantAnnotation"
   ],
-  "cleanUpdTSeq": [
-    "BSgenome"
-  ],
-  "cliProfiler": [
-    "BSgenome"
-  ],
+  "cleanUpdTSeq": [],
+  "cliProfiler": [],
   "clippda": [],
   "clipper": [
     "qpgraph",
@@ -5860,7 +5678,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "VariantAnnotation"
   ],
@@ -5873,7 +5690,6 @@
     "Gviz",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -5970,15 +5786,10 @@
     "AnnotationDbi",
     "annotate"
   ],
-  "crisprBowtie": [
-    "BSgenome"
-  ],
-  "crisprBwa": [
-    "BSgenome"
-  ],
+  "crisprBowtie": [],
+  "crisprBwa": [],
   "crisprDesign": [
     "AnnotationDbi",
-    "BSgenome",
     "crisprBowtie",
     "crisprScore",
     "GenomeInfoDb",
@@ -5996,7 +5807,6 @@
     "AnnotationDbi"
   ],
   "crisprShiny": [
-    "BSgenome",
     "crisprDesign",
     "crisprScore",
     "crisprViz",
@@ -6019,7 +5829,6 @@
     "crisprScore",
     "crisprDesign",
     "crisprViz",
-    "BSgenome",
     "AnnotationDbi",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -6035,7 +5844,6 @@
   ],
   "crisprViz": [
     "crisprDesign",
-    "BSgenome",
     "GenomicFeatures",
     "Gviz",
     "txdbmaker",
@@ -6052,7 +5860,6 @@
     "AnnotationHub"
   ],
   "crlmm": [],
-  "crumblr": [],
   "crupR": [
     "GenomicFeatures",
     "AnnotationDbi"
@@ -6072,8 +5879,7 @@
     "GenomicFeatures",
     "VariantAnnotation",
     "txdbmaker",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "cyanoFilter": [
     "flowCore",
@@ -6156,7 +5962,6 @@
     "motifStack",
     "AnnotationDbi",
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "damidBind": [
@@ -6217,7 +6022,6 @@
   ],
   "decemedip": [
     "MEDIPS",
-    "BSgenome",
     "edgeR",
     "DNAcopy",
     "biomaRt",
@@ -6226,7 +6030,6 @@
   "decompTumor2Sig": [
     "GenomicFeatures",
     "VariantAnnotation",
-    "BSgenome",
     "AnnotationDbi"
   ],
   "decontX": [
@@ -6259,7 +6062,6 @@
   "deepSNV": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "deltaCaptureC": [
@@ -6271,7 +6073,6 @@
     "GenomicFeatures",
     "GenomeInfoDb",
     "AnnotationDbi",
-    "BSgenome",
     "UCSC.utils"
   ],
   "densvis": [],
@@ -6283,8 +6084,7 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "derfinderPlot": [
     "derfinder",
@@ -6297,7 +6097,6 @@
     "qvalue",
     "UCSC.utils",
     "biovizBase",
-    "BSgenome",
     "VariantAnnotation",
     "OrganismDbi",
     "ensembldb",
@@ -6305,7 +6104,6 @@
   ],
   "destiny": [],
   "diffHic": [
-    "BSgenome",
     "rhdf5",
     "edgeR",
     "csaw",
@@ -6348,7 +6146,6 @@
     "BiocNeighbors",
     "BiocSingular"
   ],
-  "dittoSeq": [],
   "dmGsea": [
     "AnnotationDbi"
   ],
@@ -6360,7 +6157,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "regioneR",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -6446,7 +6242,6 @@
     "edgeR"
   ],
   "enhancerHomologSearch": [
-    "BSgenome",
     "motifmatchr",
     "TFBSTools",
     "seqLogo"
@@ -6487,8 +6282,7 @@
     "enrichplot",
     "UCSC.utils",
     "DOSE",
-    "GOSemSim",
-    "BSgenome"
+    "GOSemSim"
   ],
   "epiSeeker": [
     "AnnotationDbi",
@@ -6496,7 +6290,6 @@
     "enrichplot",
     "GenomeInfoDb",
     "GenomicFeatures",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "DOSE",
@@ -6519,7 +6312,6 @@
     "rhdf5",
     "GreyListChIP",
     "edgeR",
-    "BSgenome",
     "rhdf5filters",
     "biocmake"
   ],
@@ -6535,7 +6327,6 @@
     "ExperimentHub",
     "ensembldb",
     "UCSC.utils",
-    "BSgenome",
     "biovizBase",
     "OrganismDbi",
     "genefilter",
@@ -6558,7 +6349,6 @@
     "motifmatchr",
     "scrapper",
     "AnnotationDbi",
-    "BSgenome",
     "UCSC.utils",
     "TFBSTools",
     "edgeR",
@@ -6636,7 +6426,6 @@
     "Rbowtie2",
     "ChIPseeker",
     "clusterProfiler",
-    "BSgenome",
     "AnnotationDbi",
     "GenomicFeatures",
     "TFBSTools",
@@ -6665,15 +6454,13 @@
     "UCSC.utils"
   ],
   "fCCAC": [
-    "genomation",
-    "BSgenome"
+    "genomation"
   ],
   "fRagmentomics": [
     "GenomeInfoDb",
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "factR": [
@@ -6706,7 +6493,6 @@
   "fcScan": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "fedup": [
@@ -6923,8 +6709,7 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "VariantAnnotation",
-    "ensembldb",
-    "BSgenome"
+    "ensembldb"
   ],
   "fraq": [
     "ShortRead"
@@ -6960,8 +6745,7 @@
     "AnnotationHub",
     "AnnotationDbi",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "gDR": [
     "gDRcore",
@@ -7007,7 +6791,6 @@
     "graphite",
     "DOSE"
   ],
-  "gVenn": [],
   "gaga": [
     "EBarrays"
   ],
@@ -7019,9 +6802,7 @@
     "RBGL",
     "AnnotationDbi"
   ],
-  "gcapc": [
-    "BSgenome"
-  ],
+  "gcapc": [],
   "geNetClassifier": [
     "EBarrays",
     "minet"
@@ -7047,9 +6828,7 @@
     "annotate",
     "AnnotationDbi"
   ],
-  "genomation": [
-    "BSgenome"
-  ],
+  "genomation": [],
   "genomicInstability": [],
   "geomeTriD": [
     "trackViewer",
@@ -7062,7 +6841,6 @@
     "UCSC.utils",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "rhdf5filters",
     "Rhdf5lib",
@@ -7088,7 +6866,6 @@
   "ggbio": [
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -7143,7 +6920,6 @@
   "gmapR": [
     "GenomicFeatures",
     "VariantAnnotation",
-    "BSgenome",
     "AnnotationDbi"
   ],
   "gmoviz": [
@@ -7189,7 +6965,6 @@
   "graphite": [
     "AnnotationDbi"
   ],
-  "groHMM": [],
   "gsean": [
     "fgsea",
     "PPInfer",
@@ -7203,8 +6978,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "AnnotationHub",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "gwasurvivr": [
     "GWASTools",
@@ -7212,7 +6986,6 @@
     "SNPRelate",
     "DNAcopy",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "h5mread": [
@@ -7264,7 +7037,6 @@
   "iCNV": [
     "CODEX",
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "iCheck": [
@@ -7365,8 +7137,7 @@
     "edgeR",
     "csaw",
     "DESeq2",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "ideal": [
     "topGO",
@@ -7409,7 +7180,6 @@
   "igvR": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "imageFeatureTCGA": [
@@ -7476,7 +7246,6 @@
     "ggbio",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -7515,11 +7284,9 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "katdetectr": [
-    "BSgenome",
     "GenomeInfoDb",
     "maftools",
     "plyranges",
@@ -7536,7 +7303,6 @@
     "DESeq2",
     "DSS",
     "bsseq",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -7582,7 +7348,6 @@
   "lineagespot": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "lipidr": [
@@ -7628,7 +7393,6 @@
     "biocmake"
   ],
   "m6Aboost": [
-    "BSgenome",
     "ExperimentHub",
     "AnnotationHub",
     "AnnotationDbi"
@@ -7644,7 +7408,6 @@
     "Gviz",
     "AnnotationDbi",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "OrganismDbi",
@@ -7689,7 +7452,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -7704,14 +7466,11 @@
     "ExperimentHub",
     "AnnotationHub"
   ],
-  "mbQTL": [
-    "metagenomeSeq"
-  ],
+  "mbQTL": [],
   "mbkmeans": [
     "Rhdf5lib",
     "biocmake"
   ],
-  "mdp": [],
   "meshes": [
     "AnnotationDbi",
     "GOSemSim",
@@ -7750,7 +7509,6 @@
     "GenomeInfoDb",
     "UCSC.utils"
   ],
-  "metagenomeSeq": [],
   "metahdep": [],
   "metapone": [
     "fgsea"
@@ -7772,7 +7530,6 @@
     "aroma.light",
     "annotate",
     "UCSC.utils",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -7792,7 +7549,6 @@
     "AnnotationHub",
     "BiocCheck",
     "BiocStyle",
-    "BSgenome",
     "bsseq",
     "ExperimentHub",
     "GenomeInfoDb",
@@ -7809,7 +7565,6 @@
   ],
   "methrix": [
     "HDF5Array",
-    "BSgenome",
     "h5mread",
     "rhdf5",
     "rhdf5filters",
@@ -7821,7 +7576,6 @@
     "bsseq",
     "bumphunter",
     "genefilter",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "GenomicFeatures",
@@ -7872,7 +7626,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -7881,7 +7634,6 @@
   "methylSig": [
     "bsseq",
     "DSS",
-    "BSgenome",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -7995,7 +7747,6 @@
     "miaViz",
     "BiocSingular"
   ],
-  "miaSim": [],
   "miaTime": [
     "mia",
     "bluster",
@@ -8012,12 +7763,8 @@
     "BiocNeighbors",
     "BiocSingular"
   ],
-  "microbiome": [],
-  "microbiomeDASim": [
-    "metagenomeSeq"
-  ],
+  "microbiomeDASim": [],
   "microbiomeExplorer": [
-    "metagenomeSeq",
     "DESeq2"
   ],
   "midasHLA": [],
@@ -8077,7 +7824,6 @@
     "deepSNV",
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "mitology": [
@@ -8114,7 +7860,6 @@
     "annotate"
   ],
   "monaLisa": [
-    "BSgenome",
     "TFBSTools",
     "seqLogo"
   ],
@@ -8141,12 +7886,10 @@
   ],
   "motifStack": [
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "motifbreakR": [
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "motifStack",
     "Gviz",
@@ -8161,7 +7904,6 @@
   ],
   "motifmatchr": [
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "msImpute": [
@@ -8179,7 +7921,6 @@
   ],
   "msa": [],
   "msgbsR": [
-    "BSgenome",
     "easyRNASeq",
     "edgeR",
     "GenomicFeatures",
@@ -8233,7 +7974,6 @@
     "AnnotationDbi"
   ],
   "multicrispr": [
-    "BSgenome",
     "CRISPRseek",
     "GenomicFeatures",
     "karyoploteR",
@@ -8269,7 +8009,6 @@
   ],
   "musicatk": [
     "VariantAnnotation",
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "decompTumor2Sig",
@@ -8295,7 +8034,6 @@
     "GenomeInfoDb",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "mzR": [
@@ -8316,9 +8054,7 @@
     "cytolib",
     "biocmake"
   ],
-  "ndexr": [
-    "RCX"
-  ],
+  "ndexr": [],
   "nearBynding": [
     "plyranges",
     "GenomicFeatures",
@@ -8488,7 +8224,6 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "orthogene": [],
   "orthos": [
     "AnnotationHub",
     "ExperimentHub",
@@ -8526,7 +8261,6 @@
   "pageRank": [
     "motifmatchr",
     "TFBSTools",
-    "BSgenome",
     "seqLogo"
   ],
   "paircompviz": [
@@ -8553,7 +8287,6 @@
     "GenomeInfoDb",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "parody": [],
@@ -8641,9 +8374,7 @@
   ],
   "pengls": [],
   "pepStat": [],
-  "periodicDNA": [
-    "BSgenome"
-  ],
+  "periodicDNA": [],
   "phantasus": [
     "edgeR",
     "rhdf5",
@@ -8665,7 +8396,6 @@
     "genefilter",
     "RBGL"
   ],
-  "philr": [],
   "phosphonormalizer": [],
   "piano": [
     "marray",
@@ -8680,9 +8410,7 @@
     "edgeR",
     "bluster"
   ],
-  "pipeFrame": [
-    "BSgenome"
-  ],
+  "pipeFrame": [],
   "plaid": [
     "GSVA",
     "fgsea",
@@ -8715,9 +8443,7 @@
     "plyranges"
   ],
   "plyranges": [],
-  "podkat": [
-    "BSgenome"
-  ],
+  "podkat": [],
   "poem": [
     "BiocNeighbors",
     "bluster",
@@ -8771,7 +8497,6 @@
     "Gviz",
     "TFBSTools",
     "GenomeInfoDb",
-    "BSgenome",
     "AnnotationHub",
     "rhdf5",
     "HDF5Array",
@@ -8851,8 +8576,7 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "ptairMS": [
     "MSnbase",
@@ -8880,9 +8604,7 @@
     "GenomicFeatures",
     "Rgraphviz"
   ],
-  "qsea": [
-    "BSgenome"
-  ],
+  "qsea": [],
   "qsmooth": [
     "sva",
     "genefilter",
@@ -8939,7 +8661,6 @@
   ],
   "rWikiPathways": [],
   "raer": [
-    "BSgenome",
     "GenomeInfoDb",
     "GenomicFeatures",
     "UCSC.utils",
@@ -8967,8 +8688,7 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "recount3": [],
   "recountmethylation": [
@@ -9006,21 +8726,18 @@
     "GenomicFiles",
     "qvalue",
     "UCSC.utils",
-    "VariantAnnotation",
-    "BSgenome"
+    "VariantAnnotation"
   ],
   "regionalpcs": [
     "PCAtools",
     "BiocSingular"
   ],
   "regioneR": [
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
   "regioneReloaded": [
     "regioneR",
-    "BSgenome",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
@@ -9035,7 +8752,6 @@
     "biomaRt",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -9078,7 +8794,6 @@
   ],
   "ribosomeProfilingQC": [
     "AnnotationDbi",
-    "BSgenome",
     "EDASeq",
     "GenomicFeatures",
     "GenomeInfoDb",
@@ -9152,7 +8867,6 @@
     "txdbmaker",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "UCSC.utils",
@@ -9170,7 +8884,6 @@
     "AnnotationDbi",
     "annotate"
   ],
-  "scBubbletree": [],
   "scCB2": [
     "edgeR",
     "rhdf5",
@@ -9390,7 +9103,6 @@
     "AnnotationDbi",
     "biovizBase",
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "GenomicFeatures",
     "OrganismDbi",
@@ -9452,7 +9164,6 @@
   "scmeth": [
     "bsseq",
     "AnnotationHub",
-    "BSgenome",
     "annotatr",
     "GenomeInfoDb",
     "HDF5Array",
@@ -9483,7 +9194,6 @@
   "scoreInvHap": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "scp": [
@@ -9510,7 +9220,6 @@
     "ggbio",
     "UCSC.utils",
     "biovizBase",
-    "BSgenome",
     "VariantAnnotation",
     "OrganismDbi",
     "ensembldb",
@@ -9546,7 +9255,6 @@
   "selectKSigs": [
     "HiLDA",
     "GenomicFeatures",
-    "BSgenome",
     "AnnotationDbi"
   ],
   "seq.hotSPOT": [],
@@ -9559,7 +9267,6 @@
     "GenomeInfoDb",
     "UCSC.utils",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "seqLogo": [],
@@ -9571,7 +9278,6 @@
     "AnnotationDbi"
   ],
   "sevenC": [],
-  "sevenbridges": [],
   "sfi": [
     "mzR",
     "Rhdf5lib",
@@ -9651,7 +9357,6 @@
   ],
   "signeR": [
     "GenomeInfoDb",
-    "BSgenome",
     "VariantAnnotation",
     "UCSC.utils",
     "AnnotationDbi",
@@ -9694,7 +9399,6 @@
   "simplifyEnrichment": [
     "AnnotationDbi"
   ],
-  "sincell": [],
   "singIST": [
     "GSEABase",
     "biomaRt",
@@ -9771,7 +9475,6 @@
     "UCSC.utils",
     "GenomeInfoDb"
   ],
-  "sitePath": [],
   "sizepower": [],
   "sketchR": [],
   "skewr": [
@@ -9870,7 +9573,6 @@
   "spikeLI": [],
   "spiky": [
     "GenomeInfoDb",
-    "BSgenome",
     "UCSC.utils"
   ],
   "spillR": [
@@ -9924,7 +9626,6 @@
     "AnnotationDbi",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "VariantAnnotation",
@@ -9978,7 +9679,6 @@
     "GenomicFeatures",
     "AnnotationDbi"
   ],
-  "structToolbox": [],
   "subSeq": [
     "qvalue"
   ],
@@ -9999,8 +9699,7 @@
     "GenomeInfoDb",
     "GenomicFeatures",
     "UCSC.utils",
-    "AnnotationDbi",
-    "BSgenome"
+    "AnnotationDbi"
   ],
   "svaRetro": [
     "StructuralVariantAnnotation",
@@ -10008,8 +9707,7 @@
     "AnnotationDbi",
     "GenomeInfoDb",
     "GenomicFeatures",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "switchde": [],
   "synergyfinder": [],
@@ -10024,7 +9722,6 @@
   "tLOH": [
     "VariantAnnotation",
     "AnnotationDbi",
-    "BSgenome",
     "GenomicFeatures"
   ],
   "tRNA": [],
@@ -10032,8 +9729,7 @@
     "tRNA"
   ],
   "tRNAscanImport": [
-    "tRNA",
-    "BSgenome"
+    "tRNA"
   ],
   "tRanslatome": [
     "anota",
@@ -10051,12 +9747,10 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "UCSC.utils"
   ],
-  "target": [],
   "tenXplore": [
     "ontoProc",
     "AnnotationDbi",
@@ -10145,7 +9839,6 @@
     "UCSC.utils",
     "biomaRt",
     "ensembldb",
-    "BSgenome",
     "biovizBase",
     "rhdf5filters",
     "Rhdf5lib",
@@ -10182,7 +9875,6 @@
   ],
   "transite": [],
   "transmogR": [
-    "BSgenome",
     "GenomicFeatures",
     "VariantAnnotation",
     "AnnotationDbi"
@@ -10190,9 +9882,7 @@
   "transomics2cytoscape": [
     "RCy3"
   ],
-  "traseR": [
-    "BSgenome"
-  ],
+  "traseR": [],
   "treeclimbR": [
     "edgeR",
     "diffcyt",
@@ -10263,7 +9953,6 @@
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
-    "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
     "RBGL",
@@ -10332,8 +10021,7 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "AnnotationHub",
-    "UCSC.utils",
-    "BSgenome"
+    "UCSC.utils"
   ],
   "vulcan": [
     "ChIPpeakAnno",
@@ -10351,7 +10039,6 @@
     "systemPipeR",
     "GreyListChIP",
     "UCSC.utils",
-    "BSgenome",
     "ShortRead"
   ],
   "waddR": [],
