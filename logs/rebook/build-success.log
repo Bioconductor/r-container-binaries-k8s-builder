@@ -1,0 +1,191 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''rebook'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'rebook'
+also installing the dependencies ‘batchelor’, ‘DropletTestFiles’, ‘EnsDb.Hsapiens.v86’, ‘HCAData’, ‘CodeDepends’, ‘OSCA.intro’, ‘OSCA.workflows’
+
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/batchelor_1.28.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/DropletTestFiles_1.22.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/annotation/src/contrib/EnsDb.Hsapiens.v86_2.99.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/HCAData_1.28.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/CodeDepends_0.6.7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/books/src/contrib/OSCA.intro_1.20.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/books/src/contrib/OSCA.workflows_1.20.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/rebook_1.22.0.tar.gz'
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package ‘batchelor’ ...
+** this is package ‘batchelor’ version ‘1.28.0’
+** using staged installation
+** libs
+specified C++11
+using C++ compiler: ‘g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c adjust_shift_variance.cpp -o adjust_shift_variance.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c find_mutual_nns.cpp -o find_mutual_nns.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c smooth_gaussian_kernel.cpp -o smooth_gaussian_kernel.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c utils.cpp -o utils.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o batchelor.so RcppExports.o adjust_shift_variance.o find_mutual_nns.o smooth_gaussian_kernel.o utils.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-batchelor/00new/batchelor/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘batchelor’ as ‘batchelor_1.28.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (batchelor)
+* installing *source* package ‘DropletTestFiles’ ...
+** this is package ‘DropletTestFiles’ version ‘1.22.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DropletTestFiles’ as ‘DropletTestFiles_1.22.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DropletTestFiles)
+* installing *source* package ‘EnsDb.Hsapiens.v86’ ...
+** this is package ‘EnsDb.Hsapiens.v86’ version ‘2.99.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EnsDb.Hsapiens.v86’ as ‘EnsDb.Hsapiens.v86_2.99.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EnsDb.Hsapiens.v86)
+* installing *source* package ‘HCAData’ ...
+** this is package ‘HCAData’ version ‘1.28.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘HCAData’ as ‘HCAData_1.28.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (HCAData)
+* installing *binary* package ‘CodeDepends’ ...
+* package ‘CodeDepends’ successfully unpacked and SHA256 sums checked
+* ‘CodeDepends’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CodeDepends’ as ‘CodeDepends_0.6.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CodeDepends)
+* installing *source* package ‘rebook’ ...
+** this is package ‘rebook’ version ‘1.22.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebook’ as ‘rebook_1.22.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebook)
+* installing *source* package ‘OSCA.intro’ ...
+** this is package ‘OSCA.intro’ version ‘1.20.0’
+** using staged installation
+** inst
+** help
+No man pages found in package  ‘OSCA.intro’ 
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OSCA.intro’ as ‘OSCA.intro_1.20.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OSCA.intro)
+* installing *source* package ‘OSCA.workflows’ ...
+** this is package ‘OSCA.workflows’ version ‘1.20.0’
+** using staged installation
+** inst
+** help
+No man pages found in package  ‘OSCA.workflows’ 
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import 'limma::plotMDS' by 'scater::plotMDS' when loading 'OSCA.workflows'
+Warning: replacing previous import 'igraph::normalize' by 'scater::normalize' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::fetchMetadata' by 'scRNAseq::fetchMetadata' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::fetchLatestVersion' by 'scRNAseq::fetchLatestVersion' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::listVersions' by 'scRNAseq::listVersions' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::HumanPrimaryCellAtlasData' by 'SingleR::HumanPrimaryCellAtlasData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::DatabaseImmuneCellExpressionData' by 'SingleR::DatabaseImmuneCellExpressionData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::MouseRNAseqData' by 'SingleR::MouseRNAseqData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::BlueprintEncodeData' by 'SingleR::BlueprintEncodeData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::ImmGenData' by 'SingleR::ImmGenData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::NovershternHematopoieticData' by 'SingleR::NovershternHematopoieticData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::MonacoImmuneData' by 'SingleR::MonacoImmuneData' when loading 'OSCA.workflows'
+** testing if installed package can be loaded from final location
+Warning: replacing previous import 'limma::plotMDS' by 'scater::plotMDS' when loading 'OSCA.workflows'
+Warning: replacing previous import 'igraph::normalize' by 'scater::normalize' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::fetchMetadata' by 'scRNAseq::fetchMetadata' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::fetchLatestVersion' by 'scRNAseq::fetchLatestVersion' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::listVersions' by 'scRNAseq::listVersions' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::HumanPrimaryCellAtlasData' by 'SingleR::HumanPrimaryCellAtlasData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::DatabaseImmuneCellExpressionData' by 'SingleR::DatabaseImmuneCellExpressionData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::MouseRNAseqData' by 'SingleR::MouseRNAseqData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::BlueprintEncodeData' by 'SingleR::BlueprintEncodeData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::ImmGenData' by 'SingleR::ImmGenData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::NovershternHematopoieticData' by 'SingleR::NovershternHematopoieticData' when loading 'OSCA.workflows'
+Warning: replacing previous import 'celldex::MonacoImmuneData' by 'SingleR::MonacoImmuneData' when loading 'OSCA.workflows'
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OSCA.workflows’ as ‘OSCA.workflows_1.20.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OSCA.workflows)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp73EVCv/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	5m28.039s
+user	4m49.473s
+sys	0m26.428s

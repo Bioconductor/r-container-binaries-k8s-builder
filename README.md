@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 915 (38%)
+- **Successfully Built:** 923 (38%)
 - **Failed:** 15 (0%)
-- **In Progress:** 353
-- **Not Started:** 1102
+- **In Progress:** 365
+- **Not Started:** 1082
 
-**Progress:** 38%
+**Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (915)
+## Successfully Built Packages (923)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,6 +24,7 @@
 | [ABarray](https://bioconductor.org/packages/3.23/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABarray) |
 | [ACME](https://bioconductor.org/packages/3.23/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ACME) |
 | [ADAM](https://bioconductor.org/packages/3.23/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAM) |
+| [ADAMgui](https://bioconductor.org/packages/3.23/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAMgui) |
 | [ADAPT](https://bioconductor.org/packages/3.23/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAPT) |
 | [ADImpute](https://bioconductor.org/packages/3.23/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.23/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AIMS) |
@@ -44,9 +45,8 @@
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
-| [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 
-*... and 865 more ...*
+*... and 873 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,8 +96,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (353)
-- ⏳ `ADAMgui`
+## In Progress (365)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -116,7 +115,6 @@
 - ⏳ `BioCor`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
-- ⏳ `BiocWorkflowTools`
 - ⏳ `BloodGen3Module`
 - ⏳ `BulkSignalR`
 - ⏳ `CAEN`
@@ -127,11 +125,13 @@
 - ⏳ `CNTools`
 - ⏳ `COMPASS`
 - ⏳ `CSOA`
+- ⏳ `CSSQ`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
 - ⏳ `ClassifyR`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoCiteStats`
+- ⏳ `Cogito`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
@@ -139,18 +139,18 @@
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
+- ⏳ `DNAfusion`
 - ⏳ `DNEA`
 - ⏳ `DenoIST`
-- ⏳ `DiscoRhythm`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EWCE`
 - ⏳ `EnMCB`
 
-... and 303 more ...
+... and 315 more ...
 
-## Not Yet Started (1102)
+## Not Yet Started (1082)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
@@ -202,8 +202,8 @@
 - ⏸️ `BioQC`
 - ⏸️ `BioTIP`
 
-... and 1052 more ...
+... and 1032 more ...
 
 ---
-*Last updated: 2026-12-02 02:47:32 UTC*
-*Packages with verified BBS status: 242*
+*Last updated: 2026-12-02 02:51:02 UTC*
+*Packages with verified BBS status: 243*
