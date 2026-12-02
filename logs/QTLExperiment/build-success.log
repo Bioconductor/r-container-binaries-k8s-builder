@@ -1,0 +1,51 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''QTLExperiment'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'QTLExperiment'
+also installing the dependency ‘collapse’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/collapse_2.1.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/QTLExperiment_2.4.0.tar.gz'
+* installing *binary* package ‘collapse’ ...
+* package ‘collapse’ successfully unpacked and SHA256 sums checked
+* ‘collapse’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘collapse’ as ‘collapse_2.1.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (collapse)
+* installing *source* package ‘QTLExperiment’ ...
+** this is package ‘QTLExperiment’ version ‘2.4.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Creating a new generic function for ‘subset’ in package ‘QTLExperiment’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘QTLExperiment’ as ‘QTLExperiment_2.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (QTLExperiment)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp2Ur59v/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m35.578s
+user	0m29.093s
+sys	0m4.340s

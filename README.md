@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 447 (18%)
+- **Successfully Built:** 464 (19%)
 - **Failed:** 7 (0%)
-- **In Progress:** 377
-- **Not Started:** 1554
+- **In Progress:** 373
+- **Not Started:** 1541
 
 **Progress:** 19%
 ```
 █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (447)
+## Successfully Built Packages (464)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 
-*... and 397 more ...*
+*... and 414 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (377)
+## In Progress (373)
 - ⏳ `ABSSeq`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -109,6 +109,7 @@
 - ⏳ `BioCartaImage`
 - ⏳ `Bioc.gff`
 - ⏳ `BiocBuildReporter`
+- ⏳ `BiocFHIR`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
 - ⏳ `BiocStyle`
@@ -138,11 +139,10 @@
 - ⏳ `EnhancedVolcano`
 - ⏳ `FISHalyseR`
 - ⏳ `FamAgg`
-- ⏳ `FilterFFPE`
 
-... and 327 more ...
+... and 323 more ...
 
-## Not Yet Started (1554)
+## Not Yet Started (1541)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1504 more ...
+... and 1491 more ...
 
 ---
-*Last updated: 2026-12-02 00:20:20 UTC*
+*Last updated: 2026-12-02 00:25:31 UTC*
 *Packages with verified BBS status: 194*
