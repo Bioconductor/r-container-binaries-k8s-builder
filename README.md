@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 764 (32%)
-- **Failed:** 9 (0%)
-- **In Progress:** 314
+- **Successfully Built:** 777 (32%)
+- **Failed:** 10 (0%)
+- **In Progress:** 300
 - **Not Started:** 1298
 
 **Progress:** 32%
@@ -16,7 +16,7 @@
 ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (764)
+## Successfully Built Packages (777)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 714 more ...*
+*... and 727 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,11 +76,12 @@
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
-## Failed Packages (9)
+## Failed Packages (10)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
+| [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [cellmig](https://bioconductor.org/packages/3.23/bioc/html/cellmig.html) | [log](logs/cellmig/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellmig) | Build failed with unknown error |
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
@@ -90,7 +91,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (314)
+## In Progress (300)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -120,7 +121,6 @@
 - ⏳ `CalibraCurve`
 - ⏳ `CellBench`
 - ⏳ `CellTrails`
-- ⏳ `ChIPComp`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
@@ -141,8 +141,9 @@
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GenomAutomorphism`
 - ⏳ `GenomicDataCommons`
+- ⏳ `GloScope`
 
-... and 264 more ...
+... and 250 more ...
 
 ## Not Yet Started (1298)
 - ⏸️ `ACE`
@@ -199,5 +200,5 @@
 ... and 1248 more ...
 
 ---
-*Last updated: 2026-12-02 02:02:11 UTC*
-*Packages with verified BBS status: 228*
+*Last updated: 2026-12-02 02:03:59 UTC*
+*Packages with verified BBS status: 229*
