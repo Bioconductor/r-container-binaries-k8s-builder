@@ -26,7 +26,6 @@
     "vsn",
     "genefilter",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -167,18 +166,15 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
   "AffyRNADegradation": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "AgiMicroRna": [
     "affy",
-    "preprocessCore",
     "affycoretools",
     "affyio",
     "GOstats",
@@ -284,8 +280,7 @@
     "oligo",
     "oligoClasses",
     "affyio",
-    "affxparser",
-    "preprocessCore"
+    "affxparser"
   ],
   "AssessORF": [
     "DECIPHER"
@@ -416,7 +411,6 @@
     "BSgenome",
     "rtracklayer"
   ],
-  "BasicSTARRseq": [],
   "BatChef": [
     "batchelor",
     "bluster",
@@ -544,15 +538,13 @@
   "BioNAR": [
     "fgsea",
     "AnnotationDbi",
-    "KEGGREST",
-    "preprocessCore"
+    "KEGGREST"
   ],
   "BioNERO": [
     "sva",
     "minet",
     "genefilter",
     "edgeR",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -622,7 +614,6 @@
   ],
   "BloodGen3Module": [
     "ExperimentHub",
-    "preprocessCore",
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
@@ -645,7 +636,6 @@
     "affy",
     "annotate",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -704,7 +694,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "CARDspa": [
@@ -765,7 +754,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "preprocessCore",
     "KEGGREST",
     "DOSE",
     "ggtree",
@@ -937,9 +925,7 @@
     "BiocSingular",
     "BiocStyle"
   ],
-  "CPSM": [
-    "preprocessCore"
-  ],
+  "CPSM": [],
   "CRISPRball": [
     "dittoSeq",
     "PCAtools",
@@ -1000,12 +986,9 @@
   ],
   "CalibraCurve": [],
   "Cardinal": [
-    "CardinalIO",
-    "matter"
+    "CardinalIO"
   ],
-  "CardinalIO": [
-    "matter"
-  ],
+  "CardinalIO": [],
   "Category": [
     "AnnotationDbi",
     "RBGL",
@@ -1078,7 +1061,6 @@
     "globaltest",
     "sva",
     "DNAcopy",
-    "preprocessCore",
     "marray",
     "wateRmelon",
     "goseq",
@@ -1137,7 +1119,6 @@
     "frma",
     "affy",
     "affyio",
-    "preprocessCore",
     "oligo",
     "oligoClasses",
     "affxparser"
@@ -1280,7 +1261,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
@@ -1365,8 +1345,7 @@
   ],
   "Cormotif": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "CoverageView": [
     "rtracklayer"
@@ -1476,7 +1455,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -1585,7 +1563,6 @@
     "biovizBase",
     "GenomeInfoDb",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "methylumi",
     "KEGGREST",
@@ -1818,8 +1795,7 @@
   "Doscheda": [
     "vsn",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "DropletUtils": [
     "HDF5Array",
@@ -1838,7 +1814,6 @@
     "qvalue",
     "annotate",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "oligo",
     "KEGGREST",
@@ -1938,9 +1913,7 @@
     "biomaRt",
     "KEGGREST"
   ],
-  "EMDomics": [
-    "preprocessCore"
-  ],
+  "EMDomics": [],
   "ENmix": [
     "geneplotter",
     "minfi",
@@ -1950,7 +1923,6 @@
     "AnnotationDbi",
     "annotate",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "KEGGREST",
     "GenomicFeatures",
@@ -2082,8 +2054,7 @@
   ],
   "ExiMiR": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "ExperimentHub": [
     "AnnotationHub",
@@ -2269,8 +2240,7 @@
   "GEOmetadb": [],
   "GEOsubmission": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "GNOSIS": [
     "maftools",
@@ -2455,9 +2425,7 @@
   "GWASTools": [
     "DNAcopy"
   ],
-  "GWENA": [
-    "preprocessCore"
-  ],
+  "GWENA": [],
   "GateFinder": [
     "flowCore",
     "flowFP",
@@ -2662,8 +2630,7 @@
     "genefilter",
     "annotate",
     "AnnotationForge",
-    "Rgraphviz",
-    "preprocessCore"
+    "Rgraphviz"
   ],
   "GraphAT": [],
   "GraphExperiment": [],
@@ -2706,10 +2673,8 @@
   ],
   "HTqPCR": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
-  "HVP": [],
   "HarmonizR": [
     "sva",
     "genefilter",
@@ -2896,15 +2861,13 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "ITALICS": [
     "oligo",
     "affxparser",
     "oligoClasses",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "IVAS": [
     "GenomicFeatures",
@@ -2939,7 +2902,6 @@
     "GenomeInfoDb",
     "GenomicFeatures",
     "plyranges",
-    "preprocessCore",
     "KEGGREST",
     "rtracklayer",
     "UCSC.utils"
@@ -3040,7 +3002,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "LPE": [],
@@ -3097,7 +3058,6 @@
     "RnBeads",
     "crlmm",
     "oligoClasses",
-    "preprocessCore",
     "affyio",
     "h5mread",
     "rhdf5",
@@ -3130,7 +3090,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "MANOR": [],
@@ -3141,9 +3100,7 @@
     "biocmake"
   ],
   "MAST": [],
-  "MBCB": [
-    "preprocessCore"
-  ],
+  "MBCB": [],
   "MBECS": [
     "phyloseq",
     "sva",
@@ -3153,14 +3110,11 @@
     "annotate",
     "KEGGREST"
   ],
-  "MBQN": [
-    "preprocessCore"
-  ],
+  "MBQN": [],
   "MBttest": [],
   "MCbiclust": [
     "AnnotationDbi",
-    "KEGGREST",
-    "preprocessCore"
+    "KEGGREST"
   ],
   "MDSvis": [
     "CytoMDS",
@@ -3194,7 +3148,6 @@
     "GenomeInfoDb",
     "qvalue",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "methylumi",
@@ -3214,7 +3167,6 @@
     "minfi",
     "wateRmelon",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "methylumi",
@@ -3247,7 +3199,6 @@
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -3337,9 +3288,7 @@
   "MMUPHin": [
     "maaslin3"
   ],
-  "MODA": [
-    "preprocessCore"
-  ],
+  "MODA": [],
   "MOFA2": [
     "rhdf5",
     "HDF5Array",
@@ -3388,7 +3337,6 @@
     "pwalign"
   ],
   "MSPrep": [
-    "preprocessCore",
     "sva",
     "genefilter",
     "edgeR",
@@ -3412,7 +3360,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
@@ -3422,36 +3369,30 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
   ],
   "MSstats": [
-    "preprocessCore",
     "marray"
   ],
   "MSstatsBig": [
     "MSstats",
-    "preprocessCore",
     "marray"
   ],
   "MSstatsBioNet": [
     "MSstats",
-    "preprocessCore",
     "marray"
   ],
   "MSstatsLiP": [
     "MSstats",
     "MSstatsPTM",
-    "preprocessCore",
     "marray",
     "MSstatsTMT"
   ],
   "MSstatsPTM": [
     "MSstatsTMT",
     "MSstats",
-    "preprocessCore",
     "marray"
   ],
   "MSstatsQC": [
@@ -3462,7 +3403,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -3476,7 +3416,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -3489,12 +3428,10 @@
     "MSstatsPTM",
     "marray",
     "MSstatsBioNet",
-    "MSstatsResponse",
-    "preprocessCore"
+    "MSstatsResponse"
   ],
   "MSstatsTMT": [
     "MSstats",
-    "preprocessCore",
     "marray"
   ],
   "MWASTools": [
@@ -3512,7 +3449,6 @@
     "Maaslin2",
     "edgeR",
     "metagenomeSeq",
-    "preprocessCore",
     "Wrench"
   ],
   "MatrixQCvis": [
@@ -3524,7 +3460,6 @@
     "edgeR",
     "affy",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -3598,7 +3533,6 @@
     "MsFeatures",
     "MsExperiment",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "Rhdf5lib",
     "biocmake"
@@ -3633,7 +3567,6 @@
     "ExperimentHub",
     "TFBSTools",
     "AnnotationDbi",
-    "preprocessCore",
     "pwalign",
     "BSgenome",
     "rtracklayer",
@@ -3646,7 +3579,6 @@
   "MethylAid": [
     "minfi",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -3703,7 +3635,6 @@
     "GenomeInfoDb",
     "crlmm",
     "BSgenome",
-    "preprocessCore",
     "UCSC.utils",
     "rtracklayer"
   ],
@@ -3910,12 +3841,10 @@
   "NetSAM": [
     "biomaRt",
     "AnnotationDbi",
-    "KEGGREST",
-    "preprocessCore"
+    "KEGGREST"
   ],
   "NewWave": [
-    "BiocSingular",
-    "SharedObject"
+    "BiocSingular"
   ],
   "NoRCE": [
     "KEGGREST",
@@ -3927,7 +3856,6 @@
   ],
   "NormalyzerDE": [
     "vsn",
-    "preprocessCore",
     "affy",
     "affyio"
   ],
@@ -4073,7 +4001,6 @@
     "ROTS",
     "affy",
     "genefilter",
-    "preprocessCore",
     "affyio",
     "AnnotationDbi",
     "annotate",
@@ -4126,7 +4053,6 @@
   "PRONE": [
     "NormalyzerDE",
     "edgeR",
-    "preprocessCore",
     "ROTS",
     "MSnbase",
     "vsn",
@@ -4170,7 +4096,6 @@
   "PanomiR": [
     "clusterProfiler",
     "GSEABase",
-    "preprocessCore",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
@@ -4208,9 +4133,7 @@
     "marray",
     "fgsea"
   ],
-  "PhosR": [
-    "preprocessCore"
-  ],
+  "PhosR": [],
   "PhyloProfile": [
     "bioDist",
     "BiocStyle"
@@ -4218,7 +4141,6 @@
   "Pigengene": [
     "BiocStyle",
     "Rgraphviz",
-    "preprocessCore",
     "clusterProfiler",
     "ReactomePA",
     "DOSE",
@@ -4244,7 +4166,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -4257,7 +4178,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -4441,7 +4361,6 @@
     "AnnotationHub",
     "AnnotationDbi",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "KEGGREST",
@@ -4496,7 +4415,6 @@
     "treeio",
     "biocmake"
   ],
-  "RGSEA": [],
   "RGraph2js": [],
   "RITAN": [
     "BgeeDB",
@@ -4530,7 +4448,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
@@ -4632,8 +4549,7 @@
     "affy",
     "BiocStyle",
     "phyloseq",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "RSVSim": [
     "ShortRead",
@@ -4752,7 +4668,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "preprocessCore",
     "KEGGREST",
     "DOSE",
     "ggtree",
@@ -4767,8 +4682,7 @@
     "BiocStyle",
     "AnnotationDbi",
     "KEGGREST",
-    "GOSemSim",
-    "preprocessCore"
+    "GOSemSim"
   ],
   "RegionalST": [
     "scater",
@@ -4886,7 +4800,6 @@
     "UCSC.utils",
     "rtracklayer",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "h5mread",
     "rhdf5",
@@ -4914,8 +4827,7 @@
   "Rnits": [
     "affy",
     "qvalue",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "RolDE": [
     "ROTS",
@@ -4954,7 +4866,6 @@
     "affy",
     "affyio",
     "sva",
-    "preprocessCore",
     "oligoClasses",
     "affxparser",
     "genefilter",
@@ -5127,8 +5038,7 @@
   "SPOTlight": [],
   "SPsimSeq": [
     "edgeR",
-    "phyloseq",
-    "preprocessCore"
+    "phyloseq"
   ],
   "SRAdb": [],
   "STADyUM": [
@@ -5139,8 +5049,7 @@
   "STATegRa": [
     "edgeR",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "SVMDO": [
     "DOSE",
@@ -5194,7 +5103,6 @@
   "Seqtometry": [
     "BiocSingular"
   ],
-  "SharedObject": [],
   "ShortRead": [
     "pwalign"
   ],
@@ -5257,8 +5165,7 @@
     "marray",
     "fgsea",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "SomaticSignatures": [
     "VariantAnnotation",
@@ -5481,8 +5388,7 @@
     "Rhdf5lib",
     "phyloseq",
     "KEGGREST",
-    "biocmake",
-    "preprocessCore"
+    "biocmake"
   ],
   "SynExtend": [
     "DECIPHER"
@@ -5565,7 +5471,6 @@
     "AnnotationDbi",
     "GenomeInfoDb",
     "BSgenome",
-    "preprocessCore",
     "biomaRt",
     "KEGGREST",
     "UCSC.utils"
@@ -5621,7 +5526,6 @@
     "GenomicFeatures"
   ],
   "TIN": [
-    "preprocessCore",
     "aroma.light",
     "DNAcopy"
   ],
@@ -5708,8 +5612,7 @@
     "convert",
     "marray",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "UCSC.utils": [],
   "UCell": [
@@ -5801,7 +5704,6 @@
     "GenomeInfoDb",
     "crlmm",
     "BSgenome",
-    "preprocessCore",
     "affyio",
     "UCSC.utils",
     "rtracklayer"
@@ -5993,25 +5895,21 @@
   ],
   "affxparser": [],
   "affy": [
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyContam": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyILM": [
     "gcrma",
     "affxparser",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyPLM": [
     "affy",
     "gcrma",
-    "preprocessCore",
     "affyio"
   ],
   "affycoretools": [
@@ -6024,7 +5922,6 @@
     "edgeR",
     "Glimma",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "DESeq2",
     "Category",
@@ -6052,7 +5949,6 @@
     "affyPLM",
     "gcrma",
     "AnnotationDbi",
-    "preprocessCore",
     "KEGGREST"
   ],
   "aggregateBioVar": [],
@@ -6223,8 +6119,7 @@
     "affy",
     "makecdfenv",
     "hypergraph",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "amplican": [
     "pwalign",
@@ -6325,7 +6220,6 @@
     "affyContam",
     "lumi",
     "affyio",
-    "preprocessCore",
     "methylumi",
     "GenomicFeatures",
     "annotate",
@@ -6354,7 +6248,6 @@
     "genefilter",
     "vsn",
     "affyio",
-    "preprocessCore",
     "gcrma",
     "AnnotationDbi",
     "annotate",
@@ -6364,7 +6257,6 @@
     "AnnotationDbi",
     "MSstats",
     "KEGGREST",
-    "preprocessCore",
     "marray"
   ],
   "asuri": [
@@ -6409,8 +6301,7 @@
     "edgeR",
     "vsn",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "ballgown": [
     "sva",
@@ -6441,7 +6332,6 @@
     "MLInterfaces",
     "biomaRt",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "genefilter",
@@ -6521,7 +6411,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "lumi",
     "KEGGREST",
@@ -6664,7 +6553,6 @@
   ],
   "bnbc": [
     "rhdf5",
-    "preprocessCore",
     "sva",
     "rhdf5filters",
     "Rhdf5lib",
@@ -6684,7 +6572,6 @@
     "sva",
     "vsn",
     "affyio",
-    "preprocessCore",
     "RBGL",
     "minet",
     "Linnorm",
@@ -6798,7 +6685,6 @@
     "RBGL",
     "genefilter",
     "edgeR",
-    "preprocessCore",
     "annotate"
   ],
   "canceR": [
@@ -6908,7 +6794,6 @@
   ],
   "ccImpute": [],
   "ccfindR": [],
-  "ceRNAnetsim": [],
   "celaref": [
     "MAST"
   ],
@@ -7147,7 +7032,6 @@
     "MsFeatures",
     "MsExperiment",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "Rhdf5lib",
     "biocmake"
@@ -7207,7 +7091,6 @@
     "affxparser",
     "oligo",
     "DNAcopy",
-    "preprocessCore",
     "affyio"
   ],
   "cn.mops": [],
@@ -7313,7 +7196,6 @@
     "DNAcopy",
     "rtracklayer",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -7347,7 +7229,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "cosmosR": [
@@ -7474,7 +7355,6 @@
   ],
   "crlmm": [
     "oligoClasses",
-    "preprocessCore",
     "affyio"
   ],
   "crumblr": [
@@ -7483,7 +7363,6 @@
     "treeio"
   ],
   "crupR": [
-    "preprocessCore",
     "rtracklayer",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -7492,9 +7371,7 @@
   "csaw": [
     "edgeR"
   ],
-  "csdR": [
-    "preprocessCore"
-  ],
+  "csdR": [],
   "ctsGE": [],
   "customCMPdb": [
     "AnnotationHub",
@@ -7535,7 +7412,6 @@
   ],
   "cypress": [
     "TOAST",
-    "preprocessCore",
     "PROPER",
     "edgeR",
     "DESeq2",
@@ -7679,7 +7555,6 @@
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -7707,7 +7582,6 @@
     "qvalue",
     "rtracklayer",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -7807,9 +7681,7 @@
     "KEGGREST",
     "annotate"
   ],
-  "diffcoexp": [
-    "preprocessCore"
-  ],
+  "diffcoexp": [],
   "diffcyt": [
     "flowCore",
     "FlowSOM",
@@ -7919,7 +7791,6 @@
     "DESeq2",
     "ExperimentHub",
     "AnnotationHub",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -8068,7 +7939,6 @@
     "BSgenome",
     "biovizBase",
     "OrganismDbi",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "VariantAnnotation",
@@ -8259,7 +8129,6 @@
   ],
   "fastLiquidAssociation": [
     "LiquidAssociation",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -8284,7 +8153,6 @@
     "lumi",
     "methylumi",
     "affyio",
-    "preprocessCore",
     "GenomicFeatures",
     "annotate",
     "AnnotationDbi",
@@ -8323,7 +8191,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "flowAI": [
@@ -8514,13 +8381,11 @@
     "affy",
     "oligo",
     "oligoClasses",
-    "preprocessCore",
     "affyio",
     "affxparser"
   ],
   "frmaTools": [
     "affy",
-    "preprocessCore",
     "affyio"
   ],
   "funOmics": [
@@ -8533,7 +8398,6 @@
     "GenomeInfoDb",
     "UCSC.utils",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -8629,8 +8493,7 @@
   ],
   "gcrma": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "geNetClassifier": [
     "EBarrays",
@@ -8920,9 +8783,7 @@
   "hicVennDiagram": [
     "rtracklayer"
   ],
-  "hipathia": [
-    "preprocessCore"
-  ],
+  "hipathia": [],
   "hmdbQuery": [],
   "hoodscanR": [
     "SpatialExperiment"
@@ -8951,7 +8812,6 @@
   ],
   "iCheck": [
     "lumi",
-    "preprocessCore",
     "affy",
     "affyio",
     "methylumi",
@@ -8976,7 +8836,6 @@
   "iModMix": [
     "ExperimentHub",
     "AnnotationHub",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -8988,7 +8847,6 @@
     "OrganismDbi",
     "GenomicFeatures",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "Rgraphviz",
@@ -9292,7 +9150,6 @@
     "Rhdf5lib",
     "MsFeatures",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "leapR": [
@@ -9362,7 +9219,6 @@
     "methylumi",
     "GenomicFeatures",
     "annotate",
-    "preprocessCore",
     "AnnotationDbi",
     "affyio",
     "KEGGREST",
@@ -9415,7 +9271,6 @@
     "gcrma",
     "AnnotationDbi",
     "affyio",
-    "preprocessCore",
     "KEGGREST"
   ],
   "maaslin3": [],
@@ -9433,8 +9288,7 @@
   "magrene": [],
   "makecdfenv": [
     "affyio",
-    "affy",
-    "preprocessCore"
+    "affy"
   ],
   "mariner": [
     "GenomeInfoDb",
@@ -9472,8 +9326,7 @@
   "maskBAD": [
     "gcrma",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "mastR": [
     "AnnotationDbi",
@@ -9484,7 +9337,6 @@
     "ExperimentHub",
     "AnnotationHub"
   ],
-  "matter": [],
   "mbQTL": [
     "metagenomeSeq",
     "Wrench"
@@ -9530,7 +9382,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "metaSeq": [
@@ -9578,7 +9429,6 @@
     "UCSC.utils",
     "affy",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "BSgenome",
     "HDF5Array",
@@ -9640,7 +9490,6 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "annotate",
-    "preprocessCore",
     "KEGGREST",
     "rtracklayer",
     "h5mread",
@@ -9666,7 +9515,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "rtracklayer",
     "treeio",
@@ -9718,7 +9566,6 @@
   "methylclock": [
     "ExperimentHub",
     "minfi",
-    "preprocessCore",
     "planet",
     "AnnotationHub",
     "ExperimentHubData",
@@ -9758,7 +9605,6 @@
     "UCSC.utils",
     "rtracklayer",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "h5mread",
     "rhdf5",
@@ -9802,7 +9648,6 @@
     "qvalue",
     "annotate",
     "graphite",
-    "preprocessCore",
     "KEGGREST",
     "ggtree",
     "treeio"
@@ -9895,7 +9740,6 @@
     "BiocSingular"
   ],
   "mimager": [
-    "preprocessCore",
     "affy",
     "affyPLM",
     "oligo",
@@ -9908,7 +9752,6 @@
   "minet": [],
   "minfi": [
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -9940,7 +9783,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "rtracklayer",
     "h5mread",
@@ -10118,7 +9960,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -10133,7 +9974,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "QFeatures",
     "biocmake"
@@ -10165,9 +10005,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "multiWGCNA": [
-    "preprocessCore"
-  ],
+  "multiWGCNA": [],
   "multicrispr": [
     "BSgenome",
     "CRISPRseek",
@@ -10260,7 +10098,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "ncRNAtools": [],
@@ -10308,9 +10145,7 @@
     "biocmake",
     "KEGGREST"
   ],
-  "netboost": [
-    "preprocessCore"
-  ],
+  "netboost": [],
   "nethet": [],
   "netresponse": [
     "BiocStyle",
@@ -10331,8 +10166,7 @@
   "nondetects": [
     "HTqPCR",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "normr": [
     "GenomeInfoDb",
@@ -10346,7 +10180,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "nuCpos": [],
   "nucleR": [
     "ShortRead",
     "pwalign"
@@ -10389,8 +10222,7 @@
   "oligo": [
     "oligoClasses",
     "affyio",
-    "affxparser",
-    "preprocessCore"
+    "affxparser"
   ],
   "oligoClasses": [
     "affyio"
@@ -10403,7 +10235,6 @@
     "affy",
     "QFeatures",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "biocmake"
   ],
@@ -10513,7 +10344,6 @@
     "vsn",
     "affy",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "Rhdf5lib",
     "QFeatures",
@@ -10529,7 +10359,6 @@
     "MLInterfaces",
     "biomaRt",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "genefilter",
@@ -10572,8 +10401,7 @@
   ],
   "panp": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "parati": [
     "VariantAnnotation",
@@ -10585,7 +10413,6 @@
     "GenomicFeatures",
     "KEGGREST"
   ],
-  "parglms": [],
   "parody": [],
   "partCNV": [
     "AnnotationHub",
@@ -10668,8 +10495,7 @@
     "affxparser",
     "oligo",
     "oligoClasses",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "peakCombiner": [],
   "peakPantheR": [
@@ -10680,7 +10506,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
@@ -10765,8 +10590,7 @@
   "plgem": [],
   "plier": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "plotGrouper": [],
   "plotgardener": [
@@ -10786,7 +10610,6 @@
   "plyranges": [
     "rtracklayer"
   ],
-  "pmm": [],
   "podkat": [
     "BSgenome",
     "rtracklayer"
@@ -10843,7 +10666,6 @@
     "affy",
     "RPA",
     "affyio",
-    "preprocessCore",
     "BiocStyle",
     "phyloseq"
   ],
@@ -10854,11 +10676,9 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "rtracklayer"
   ],
-  "preprocessCore": [],
   "primirTSS": [
     "rtracklayer",
     "GenomicScores",
@@ -10907,7 +10727,6 @@
   ],
   "proBatch": [
     "QFeatures",
-    "preprocessCore",
     "pvca",
     "sva",
     "vsn",
@@ -10922,7 +10741,6 @@
   "procoil": [
     "kebabs"
   ],
-  "profileScoreDist": [],
   "profileplyr": [
     "ChIPseeker",
     "GenomicFeatures",
@@ -10954,7 +10772,6 @@
     "annotate",
     "affy",
     "affyio",
-    "preprocessCore",
     "KEGGREST"
   ],
   "proteinProfiles": [],
@@ -10985,7 +10802,6 @@
     "rhdf5filters",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "biocmake"
   ],
@@ -10994,24 +10810,20 @@
     "oligoClasses",
     "affy",
     "affyio",
-    "preprocessCore",
     "affxparser"
   ],
   "pvac": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pvca": [
     "vsn",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pwalign": [],
   "qPLEXanalyzer": [
     "MSnbase",
-    "preprocessCore",
     "mzR",
     "PSMatch",
     "vsn",
@@ -11024,8 +10836,7 @@
   "qcmetrics": [],
   "qpcrNorm": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "qpgraph": [
     "annotate",
@@ -11055,13 +10866,10 @@
     "annotate",
     "KEGGREST"
   ],
-  "quantiseqr": [
-    "preprocessCore"
-  ],
+  "quantiseqr": [],
   "quantro": [
     "minfi",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -11089,7 +10897,6 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "rtracklayer"
   ],
@@ -11169,7 +10976,6 @@
     "basilisk",
     "h5mread",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "rhdf5filters",
     "Rhdf5lib",
@@ -11844,7 +11650,6 @@
   "seq2pathway": [
     "biomaRt",
     "AnnotationDbi",
-    "preprocessCore",
     "KEGGREST"
   ],
   "seqCAT": [
@@ -11864,7 +11669,6 @@
     "rtracklayer"
   ],
   "sesame": [
-    "preprocessCore",
     "ExperimentHub",
     "AnnotationHub",
     "AnnotationDbi",
@@ -11904,7 +11708,6 @@
   "shinyMethyl": [
     "minfi",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -11923,7 +11726,6 @@
     "minfi",
     "rtracklayer",
     "bumphunter",
-    "preprocessCore",
     "genefilter",
     "HDF5Array",
     "GenomicFeatures",
@@ -12118,7 +11920,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "bumphunter",
-    "preprocessCore",
     "HDF5Array",
     "lumi",
     "KEGGREST",
@@ -12272,7 +12073,6 @@
     "affy",
     "MsFeatures",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "biocmake"
   ],
@@ -12536,7 +12336,6 @@
     "vsn",
     "genefilter",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -12563,7 +12362,6 @@
     "Rhdf5lib",
     "QFeatures",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "tpSVG": [
@@ -12798,8 +12596,7 @@
   ],
   "vsn": [
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "vtpnet": [
     "gwascat",
@@ -12845,7 +12642,6 @@
     "affy",
     "GenomicFeatures",
     "annotate",
-    "preprocessCore",
     "AnnotationDbi",
     "GenomeInfoDb",
     "genefilter",
@@ -12881,7 +12677,6 @@
     "gcrma",
     "qvalue",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -12914,7 +12709,6 @@
     "affy",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "biocmake"
   ],
   "xcore": [
@@ -12938,7 +12732,6 @@
   "yarn": [
     "biomaRt",
     "edgeR",
-    "preprocessCore",
     "quantro",
     "AnnotationDbi",
     "minfi",
