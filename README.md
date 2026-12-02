@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 777 (32%)
-- **Failed:** 10 (0%)
-- **In Progress:** 300
+- **Successfully Built:** 782 (32%)
+- **Failed:** 11 (0%)
+- **In Progress:** 294
 - **Not Started:** 1298
 
-**Progress:** 32%
+**Progress:** 33%
 ```
 ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (777)
+## Successfully Built Packages (782)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 727 more ...*
+*... and 732 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
-## Failed Packages (10)
+## Failed Packages (11)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -89,9 +89,10 @@
 | [mosbi](https://bioconductor.org/packages/3.23/bioc/html/mosbi.html) | [log](logs/mosbi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mosbi) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
+| [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (300)
+## In Progress (294)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -143,7 +144,7 @@
 - ⏳ `GenomicDataCommons`
 - ⏳ `GloScope`
 
-... and 250 more ...
+... and 244 more ...
 
 ## Not Yet Started (1298)
 - ⏸️ `ACE`
@@ -200,5 +201,5 @@
 ... and 1248 more ...
 
 ---
-*Last updated: 2026-12-02 02:03:59 UTC*
-*Packages with verified BBS status: 229*
+*Last updated: 2026-12-02 02:07:26 UTC*
+*Packages with verified BBS status: 230*
