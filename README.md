@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 979 (41%)
+- **Successfully Built:** 998 (41%)
 - **Failed:** 19 (0%)
-- **In Progress:** 344
-- **Not Started:** 1043
+- **In Progress:** 326
+- **Not Started:** 1042
 
-**Progress:** 41%
+**Progress:** 42%
 ```
-████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (979)
+## Successfully Built Packages (998)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -40,20 +40,20 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.23/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.23/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.23/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlphaMissenseR) |
+| [AlpsNMR](https://bioconductor.org/packages/3.23/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlpsNMR) |
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
-| [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 
-*... and 929 more ...*
+*... and 948 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tomoseqr](https://bioconductor.org/packages/3.23/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
 | [tpSVG](https://bioconductor.org/packages/3.23/bioc/html/tpSVG.html) | [log](logs/tpSVG/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tpSVG) |
+| [tracktables](https://bioconductor.org/packages/3.23/bioc/html/tracktables.html) | [log](logs/tracktables/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tracktables) |
 | [transmogR](https://bioconductor.org/packages/3.23/bioc/html/transmogR.html) | [log](logs/transmogR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transmogR) |
 | [transomics2cytoscape](https://bioconductor.org/packages/3.23/bioc/html/transomics2cytoscape.html) | [log](logs/transomics2cytoscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transomics2cytoscape) |
 | [treeio](https://bioconductor.org/packages/3.23/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/treeio) |
@@ -100,26 +100,22 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (344)
+## In Progress (326)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
 - ⏳ `AUCell`
-- ⏳ `AlpsNMR`
 - ⏳ `AnVILBase`
-- ⏳ `BBCAnalyzer`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUSseq`
-- ⏳ `BadRegionFinder`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BiSeq`
 - ⏳ `BicARE`
 - ⏳ `BioCartaImage`
 - ⏳ `BioCor`
-- ⏳ `BioNAR`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
 - ⏳ `BloodGen3Module`
@@ -127,7 +123,6 @@
 - ⏳ `CAEN`
 - ⏳ `CARDspa`
 - ⏳ `CBN2Path`
-- ⏳ `CCAFE`
 - ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `CNTools`
@@ -135,26 +130,31 @@
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
 - ⏳ `ClassifyR`
-- ⏳ `ClonalSim`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoCiteStats`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
-- ⏳ `DAMEfinder`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DNEA`
-- ⏳ `DeepTarget`
 - ⏳ `DenoIST`
-- ⏳ `DepecheR`
 - ⏳ `Doscheda`
+- ⏳ `Dune`
+- ⏳ `EBarrays`
+- ⏳ `EWCE`
+- ⏳ `EpiDISH`
+- ⏳ `EpipwR`
+- ⏳ `ExperimentSubset`
+- ⏳ `FISHalyseR`
+- ⏳ `G4SNVHunter`
+- ⏳ `GA4GHclient`
 
-... and 294 more ...
+... and 276 more ...
 
-## Not Yet Started (1043)
+## Not Yet Started (1042)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
@@ -206,8 +206,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 993 more ...
+... and 992 more ...
 
 ---
-*Last updated: 2026-12-02 03:24:18 UTC*
-*Packages with verified BBS status: 251*
+*Last updated: 2026-12-02 03:27:01 UTC*
+*Packages with verified BBS status: 253*
