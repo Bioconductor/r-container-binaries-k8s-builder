@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 682 (28%)
+- **Successfully Built:** 695 (29%)
 - **Failed:** 7 (0%)
-- **In Progress:** 318
-- **Not Started:** 1378
+- **In Progress:** 307
+- **Not Started:** 1376
 
-**Progress:** 28%
+**Progress:** 29%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (682)
+## Successfully Built Packages (695)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -39,14 +39,14 @@
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
+| [BANDITS](https://bioconductor.org/packages/3.23/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BANDITS) |
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
 | [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BUScorrect](https://bioconductor.org/packages/3.23/bioc/html/BUScorrect.html) | [log](logs/BUScorrect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BUScorrect) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
-| [BasicSTARRseq](https://bioconductor.org/packages/3.23/bioc/html/BasicSTARRseq.html) | [log](logs/BasicSTARRseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BasicSTARRseq) |
 
-*... and 632 more ...*
+*... and 645 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (318)
+## In Progress (307)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -97,7 +97,6 @@
 - ⏳ `AnVILBase`
 - ⏳ `AnnotationDbi`
 - ⏳ `BAGS`
-- ⏳ `BANDITS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUMHMM`
@@ -139,10 +138,11 @@
 - ⏳ `FELLA`
 - ⏳ `FISHalyseR`
 - ⏳ `FamAgg`
+- ⏳ `GBScleanR`
 
-... and 268 more ...
+... and 257 more ...
 
-## Not Yet Started (1378)
+## Not Yet Started (1376)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
 
-... and 1328 more ...
+... and 1326 more ...
 
 ---
-*Last updated: 2026-12-02 01:36:46 UTC*
-*Packages with verified BBS status: 221*
+*Last updated: 2026-12-02 01:39:08 UTC*
+*Packages with verified BBS status: 222*
