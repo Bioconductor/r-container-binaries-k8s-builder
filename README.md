@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 529 (22%)
+- **Successfully Built:** 541 (22%)
 - **Failed:** 7 (0%)
-- **In Progress:** 385
-- **Not Started:** 1464
+- **In Progress:** 387
+- **Not Started:** 1450
 
 **Progress:** 22%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (529)
+## Successfully Built Packages (541)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocFileCache](https://bioconductor.org/packages/3.23/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocFileCache) |
 | [BiocGenerics](https://bioconductor.org/packages/3.23/bioc/html/BiocGenerics.html) | [log](logs/BiocGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocGenerics) |
 
-*... and 479 more ...*
+*... and 491 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (385)
+## In Progress (387)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -116,15 +116,14 @@
 - ⏳ `BiocSingular`
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
-- ⏳ `BufferedMatrixMethods`
 - ⏳ `CAEN`
 - ⏳ `CDI`
 - ⏳ `CMA`
+- ⏳ `CPSM`
 - ⏳ `CSOA`
 - ⏳ `CaDrA`
 - ⏳ `CalibraCurve`
 - ⏳ `CellBench`
-- ⏳ `CellMentor`
 - ⏳ `CellTrails`
 - ⏳ `Chicago`
 - ⏳ `ClusterFoldSimilarity`
@@ -139,10 +138,11 @@
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
+- ⏳ `EnMCB`
 
-... and 335 more ...
+... and 337 more ...
 
-## Not Yet Started (1464)
+## Not Yet Started (1450)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BatChef`
 
-... and 1414 more ...
+... and 1400 more ...
 
 ---
-*Last updated: 2026-12-02 00:43:13 UTC*
+*Last updated: 2026-12-02 00:47:31 UTC*
 *Packages with verified BBS status: 200*
