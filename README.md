@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 604 (25%)
+- **Successfully Built:** 612 (25%)
 - **Failed:** 7 (0%)
-- **In Progress:** 367
-- **Not Started:** 1407
+- **In Progress:** 363
+- **Not Started:** 1403
 
 **Progress:** 25%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (604)
+## Successfully Built Packages (612)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiFET](https://bioconductor.org/packages/3.23/bioc/html/BiFET.html) | [log](logs/BiFET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiFET) |
 | [Biobase](https://bioconductor.org/packages/3.23/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase) |
 
-*... and 554 more ...*
+*... and 562 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (367)
+## In Progress (363)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -97,6 +97,7 @@
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
 - ⏳ `AnnotationDbi`
+- ⏳ `AssessORF`
 - ⏳ `BAGS`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
@@ -138,11 +139,10 @@
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
-- ⏳ `EnMCB`
 
-... and 317 more ...
+... and 313 more ...
 
-## Not Yet Started (1407)
+## Not Yet Started (1403)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -174,7 +174,6 @@
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
-- ⏸️ `AssessORF`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
@@ -193,9 +192,10 @@
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
+- ⏸️ `BayesSpace`
 
-... and 1357 more ...
+... and 1353 more ...
 
 ---
-*Last updated: 2026-12-02 01:11:22 UTC*
+*Last updated: 2026-12-02 01:15:50 UTC*
 *Packages with verified BBS status: 209*
