@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 826 (34%)
+- **Successfully Built:** 837 (35%)
 - **Failed:** 12 (0%)
-- **In Progress:** 291
-- **Not Started:** 1256
+- **In Progress:** 283
+- **Not Started:** 1253
 
 **Progress:** 35%
 ```
 █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (826)
+## Successfully Built Packages (837)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,6 +24,7 @@
 | [ABarray](https://bioconductor.org/packages/3.23/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABarray) |
 | [ACME](https://bioconductor.org/packages/3.23/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ACME) |
 | [ADAPT](https://bioconductor.org/packages/3.23/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAPT) |
+| [ADImpute](https://bioconductor.org/packages/3.23/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.23/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AIMS) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.23/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AMOUNTAIN) |
 | [ANF](https://bioconductor.org/packages/3.23/bioc/html/ANF.html) | [log](logs/ANF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ANF) |
@@ -44,9 +45,8 @@
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
 | [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
-| [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 776 more ...*
+*... and 787 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,8 +93,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (291)
-- ⏳ `ADImpute`
+## In Progress (283)
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
@@ -144,10 +143,11 @@
 - ⏳ `HELP`
 - ⏳ `HIPPO`
 - ⏳ `HoloFoodR`
+- ⏳ `ILoReg`
 
-... and 241 more ...
+... and 233 more ...
 
-## Not Yet Started (1256)
+## Not Yet Started (1253)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -199,8 +199,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1206 more ...
+... and 1203 more ...
 
 ---
-*Last updated: 2026-12-02 02:15:08 UTC*
-*Packages with verified BBS status: 233*
+*Last updated: 2026-12-02 02:17:21 UTC*
+*Packages with verified BBS status: 234*
