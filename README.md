@@ -6,23 +6,24 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 847 (35%)
+- **Successfully Built:** 854 (35%)
 - **Failed:** 12 (0%)
-- **In Progress:** 276
-- **Not Started:** 1250
+- **In Progress:** 315
+- **Not Started:** 1204
 
 **Progress:** 36%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (847)
+## Successfully Built Packages (854)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ABSSeq](https://bioconductor.org/packages/3.23/bioc/html/ABSSeq.html) | [log](logs/ABSSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABSSeq) |
 | [ABarray](https://bioconductor.org/packages/3.23/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABarray) |
 | [ACME](https://bioconductor.org/packages/3.23/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ACME) |
+| [ADAM](https://bioconductor.org/packages/3.23/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAM) |
 | [ADAPT](https://bioconductor.org/packages/3.23/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAPT) |
 | [ADImpute](https://bioconductor.org/packages/3.23/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.23/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AIMS) |
@@ -44,9 +45,8 @@
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.23/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BANDITS) |
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
-| [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
 
-*... and 797 more ...*
+*... and 804 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,12 +93,14 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (276)
+## In Progress (315)
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
+- ⏳ `AnnotationForge`
+- ⏳ `AnnotationHub`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUSseq`
@@ -106,8 +108,8 @@
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocNeighbors`
+- ⏳ `BiocSet`
 - ⏳ `BiocSingular`
-- ⏳ `BiocStyle`
 - ⏳ `BulkSignalR`
 - ⏳ `CAEN`
 - ⏳ `CARDspa`
@@ -116,6 +118,7 @@
 - ⏳ `CSOA`
 - ⏳ `CatsCradle`
 - ⏳ `ClusterFoldSimilarity`
+- ⏳ `CoCiteStats`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
@@ -131,25 +134,21 @@
 - ⏳ `ExperimentSubset`
 - ⏳ `FISHalyseR`
 - ⏳ `GBScleanR`
+- ⏳ `GOSemSim`
+- ⏳ `GOfan`
+- ⏳ `GOfuncR`
+- ⏳ `GOpro`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GenomAutomorphism`
 - ⏳ `GenomicDataCommons`
+- ⏳ `GenomicFeatures`
 - ⏳ `GloScope`
 - ⏳ `GraphAT`
-- ⏳ `GraphExperiment`
-- ⏳ `HELP`
-- ⏳ `HIPPO`
-- ⏳ `HoloFoodR`
-- ⏳ `ILoReg`
-- ⏳ `LinkHD`
-- ⏳ `MAST`
-- ⏳ `MBttest`
 
-... and 226 more ...
+... and 265 more ...
 
-## Not Yet Started (1250)
+## Not Yet Started (1204)
 - ⏸️ `ACE`
-- ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -174,8 +173,6 @@
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILWorkflow`
 - ⏸️ `Anaquin`
-- ⏸️ `AnnotationForge`
-- ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
 - ⏸️ `BASiCS`
@@ -198,9 +195,12 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
+- ⏸️ `BicARE`
+- ⏸️ `BindingSiteFinder`
+- ⏸️ `BioCor`
 
-... and 1200 more ...
+... and 1154 more ...
 
 ---
-*Last updated: 2026-12-02 02:18:55 UTC*
-*Packages with verified BBS status: 235*
+*Last updated: 2026-12-02 02:23:46 UTC*
+*Packages with verified BBS status: 236*
