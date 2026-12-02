@@ -26,7 +26,6 @@
   "ADaCGH2": [
     "DNAcopy",
     "tilingArray",
-    "aCGH",
     "affy",
     "vsn",
     "genefilter",
@@ -39,7 +38,6 @@
   "AGDEX": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -50,7 +48,6 @@
     "rtracklayer",
     "biocViews",
     "BiocCheck",
-    "graph",
     "AnnotationDbi",
     "GenomeInfoDb",
     "OrganismDbi",
@@ -95,7 +92,6 @@
     "SingleCellExperiment",
     "topGO",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "ASICS": [
@@ -148,7 +144,6 @@
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "KEGGREST",
     "regioneR",
@@ -179,7 +174,6 @@
   "AUCell": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -223,7 +217,6 @@
     "KEGGREST",
     "DESeq2",
     "Category",
-    "graph",
     "RBGL",
     "annotate",
     "AnnotationForge",
@@ -309,7 +302,6 @@
     "rtracklayer",
     "biocViews",
     "BiocCheck",
-    "graph",
     "AnnotationDbi",
     "GenomeInfoDb",
     "OrganismDbi",
@@ -390,7 +382,6 @@
   "BLMA": [
     "ROntoTools",
     "PADOG",
-    "graph",
     "AnnotationDbi",
     "KEGGREST",
     "KEGGgraph",
@@ -412,7 +403,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "BRAIN": [],
@@ -568,7 +558,6 @@
   ],
   "BgeeDB": [
     "topGO",
-    "graph",
     "zellkonverter",
     "HDF5Array",
     "h5mread",
@@ -594,7 +583,6 @@
     "GSEABase",
     "AnnotationDbi",
     "annotate",
-    "graph",
     "KEGGREST"
   ],
   "BindingSiteFinder": [
@@ -611,25 +599,21 @@
   "BioCor": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "BioGA": [
     "biocViews",
     "BiocStyle",
-    "graph",
     "RBGL"
   ],
   "BioMVCClass": [
-    "graph",
     "Rgraphviz"
   ],
   "BioNAR": [
     "fgsea",
     "AnnotationDbi",
     "KEGGREST",
-    "graph",
     "preprocessCore"
   ],
   "BioNERO": [
@@ -643,7 +627,6 @@
     "KEGGREST"
   ],
   "BioNet": [
-    "graph",
     "RBGL",
     "AnnotationDbi",
     "KEGGREST"
@@ -671,12 +654,9 @@
   "BiocBuildReporter": [],
   "BiocCheck": [
     "biocViews",
-    "graph",
     "RBGL"
   ],
-  "BiocFHIR": [
-    "graph"
-  ],
+  "BiocFHIR": [],
   "BiocHail": [
     "basilisk"
   ],
@@ -692,13 +672,11 @@
     "BiocPkgTools",
     "shinybiocloader",
     "biocViews",
-    "RBGL",
-    "graph"
+    "RBGL"
   ],
   "BiocPkgTools": [
     "biocViews",
-    "RBGL",
-    "graph"
+    "RBGL"
   ],
   "BiocSet": [
     "AnnotationDbi",
@@ -754,7 +732,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "CAGEfightR": [
@@ -800,7 +777,6 @@
   "CAMERA": [
     "xcms",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -850,7 +826,6 @@
     "AnnotationHub",
     "DOSE",
     "ggtree",
-    "graph",
     "KEGGREST",
     "treeio"
   ],
@@ -868,7 +843,6 @@
     "PROMISE",
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -912,7 +886,6 @@
   ],
   "CHRONOS": [
     "RBGL",
-    "graph",
     "biomaRt",
     "AnnotationDbi",
     "KEGGREST"
@@ -939,11 +912,9 @@
   "CNORdt": [
     "CellNOptR",
     "RBGL",
-    "graph",
     "Rgraphviz"
   ],
   "CNORfeeder": [
-    "graph",
     "CellNOptR",
     "RBGL",
     "Rgraphviz"
@@ -951,13 +922,11 @@
   "CNORfuzzy": [
     "CellNOptR",
     "RBGL",
-    "graph",
     "Rgraphviz"
   ],
   "CNORode": [
     "CellNOptR",
     "RBGL",
-    "graph",
     "Rgraphviz"
   ],
   "CNTools": [
@@ -1064,7 +1033,6 @@
     "flowClust",
     "flowMeans",
     "flowMerge",
-    "graph",
     "cytolib",
     "Rgraphviz",
     "Rhdf5lib",
@@ -1098,8 +1066,7 @@
     "cigarillo"
   ],
   "CRImage": [
-    "DNAcopy",
-    "aCGH"
+    "DNAcopy"
   ],
   "CSOA": [],
   "CSSQ": [
@@ -1154,7 +1121,6 @@
   ],
   "Category": [
     "AnnotationDbi",
-    "graph",
     "RBGL",
     "GSEABase",
     "genefilter",
@@ -1173,7 +1139,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "graph",
     "KEGGREST",
     "DOSE",
     "ggtree",
@@ -1201,7 +1166,6 @@
   ],
   "CellNOptR": [
     "RBGL",
-    "graph",
     "Rgraphviz"
   ],
   "CellTrails": [
@@ -1220,7 +1184,6 @@
     "HDF5Array",
     "SingleCellExperiment",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -1296,7 +1259,6 @@
     "ShortRead",
     "systemPipeR",
     "DESeq2",
-    "apeglm",
     "GreyListChIP",
     "cigarillo",
     "AnnotationDbi",
@@ -1344,7 +1306,6 @@
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "KEGGREST",
     "regioneR",
@@ -1533,7 +1494,6 @@
     "ncdfFlow",
     "flowWorkspace",
     "Rhdf5lib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -1634,7 +1594,6 @@
     "Rhdf5lib",
     "ncdfFlow",
     "flowWorkspace",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -1646,7 +1605,6 @@
     "openCyto",
     "RBGL",
     "Rgraphviz",
-    "graph",
     "ggcyto",
     "Rhdf5lib",
     "ncdfFlow",
@@ -1663,7 +1621,6 @@
     "ncdfFlow",
     "flowWorkspace",
     "Rhdf5lib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -1678,7 +1635,6 @@
     "Rhdf5lib",
     "ncdfFlow",
     "flowWorkspace",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -1714,7 +1670,6 @@
     "edgeR"
   ],
   "DEGraph": [
-    "graph",
     "KEGGgraph",
     "RBGL",
     "Rgraphviz",
@@ -1742,7 +1697,6 @@
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "KEGGREST",
     "regioneR",
@@ -1774,7 +1728,6 @@
   "DEqMS": [],
   "DEsingle": [],
   "DEsubs": [
-    "graph",
     "RBGL",
     "edgeR",
     "DESeq2",
@@ -1856,7 +1809,6 @@
   "DNEA": [
     "AnnotationDbi",
     "genefilter",
-    "graph",
     "graphite",
     "RCy3",
     "KEGGREST",
@@ -1962,7 +1914,6 @@
     "ensembldb",
     "txdbmaker",
     "cigarillo",
-    "graph",
     "RBGL",
     "biomaRt"
   ],
@@ -2056,7 +2007,6 @@
     "GenomicAlignments",
     "systemPipeR",
     "DESeq2",
-    "apeglm",
     "GreyListChIP",
     "cigarillo",
     "BSgenome",
@@ -2190,7 +2140,6 @@
     "edgeR",
     "safe",
     "KEGGREST",
-    "graph",
     "annotate",
     "HDF5Array",
     "GSEABase",
@@ -2261,8 +2210,7 @@
   ],
   "ERSSA": [
     "edgeR",
-    "DESeq2",
-    "apeglm"
+    "DESeq2"
   ],
   "EWCE": [
     "SingleCellExperiment",
@@ -2289,11 +2237,9 @@
   "EnMCB": [],
   "EnhancedVolcano": [],
   "EnrichDO": [
-    "Rgraphviz",
-    "graph"
+    "Rgraphviz"
   ],
   "EnrichmentBrowser": [
-    "graph",
     "AnnotationDbi",
     "GSEABase",
     "KEGGREST",
@@ -2369,7 +2315,6 @@
     "txdbmaker",
     "GenomeInfoDb",
     "RBGL",
-    "graph",
     "affxparser",
     "GenomicAlignments",
     "qvalue",
@@ -2411,7 +2356,6 @@
     "rtracklayer",
     "biocViews",
     "BiocCheck",
-    "graph",
     "AnnotationDbi",
     "GenomeInfoDb",
     "OrganismDbi",
@@ -2591,7 +2535,6 @@
     "qvalue",
     "KEGGgraph",
     "Rgraphviz",
-    "graph",
     "KEGGREST",
     "ggtree",
     "treeio"
@@ -2677,7 +2620,6 @@
   ],
   "GOstats": [
     "Category",
-    "graph",
     "AnnotationDbi",
     "RBGL",
     "annotate",
@@ -2698,7 +2640,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "UCSC.utils",
-    "graph",
     "KEGGREST",
     "GenomicAlignments",
     "cigarillo"
@@ -2719,7 +2660,6 @@
     "qvalue",
     "edgeR",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -2737,7 +2677,6 @@
   ],
   "GSEABase": [
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -2748,7 +2687,6 @@
     "EnrichmentBrowser",
     "ExperimentHub",
     "KEGGREST",
-    "graph",
     "GSEABase",
     "KEGGgraph",
     "Rgraphviz",
@@ -2764,7 +2702,6 @@
     "GSEABase",
     "AnnotationDbi",
     "annotate",
-    "graph",
     "KEGGREST"
   ],
   "GSReg": [
@@ -2773,7 +2710,6 @@
     "KEGGREST",
     "rtracklayer",
     "OrganismDbi",
-    "graph",
     "RBGL",
     "GenomicAlignments",
     "cigarillo"
@@ -2784,7 +2720,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -2805,7 +2740,6 @@
     "AnnotationDbi",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "KEGGREST",
     "regioneR",
@@ -2863,7 +2797,6 @@
     "KEGGREST"
   ],
   "GeneNetworkBuilder": [
-    "graph",
     "Rgraphviz",
     "RCy3"
   ],
@@ -2899,7 +2832,6 @@
     "qvalue",
     "rtracklayer",
     "GenomicFeatures",
-    "graph",
     "DOSE",
     "ggtree",
     "txdbmaker",
@@ -2951,7 +2883,6 @@
   ],
   "GenomicInteractionNodes": [
     "AnnotationDbi",
-    "graph",
     "GenomicFeatures",
     "RBGL",
     "KEGGREST",
@@ -2992,7 +2923,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "GenomicPlot": [
@@ -3050,8 +2980,7 @@
     "annotate",
     "AnnotationDbi",
     "GSEABase",
-    "KEGGREST",
-    "graph"
+    "KEGGREST"
   ],
   "GmicR": [
     "AnnotationDbi",
@@ -3059,7 +2988,6 @@
     "GSEABase",
     "GOstats",
     "KEGGREST",
-    "graph",
     "RBGL",
     "genefilter",
     "annotate",
@@ -3067,9 +2995,7 @@
     "Rgraphviz",
     "preprocessCore"
   ],
-  "GraphAT": [
-    "graph"
-  ],
+  "GraphAT": [],
   "GraphExperiment": [
     "SingleCellExperiment"
   ],
@@ -3345,7 +3271,6 @@
     "xcms",
     "CAMERA",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -3481,14 +3406,12 @@
   "KCsmart": [],
   "KEGGREST": [],
   "KEGGgraph": [
-    "graph",
     "Rgraphviz"
   ],
   "KEGGlincs": [
     "AnnotationDbi",
     "KEGGgraph",
     "KEGGREST",
-    "graph",
     "Rgraphviz"
   ],
   "KinSwingR": [],
@@ -3512,7 +3435,6 @@
     "xcms",
     "CAMERA",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -3616,7 +3538,6 @@
     "CAMERA",
     "xcms",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -3676,7 +3597,6 @@
     "Rhdf5lib",
     "ncdfFlow",
     "flowWorkspace",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -3770,7 +3690,6 @@
     "CNORode",
     "CellNOptR",
     "RBGL",
-    "graph",
     "Rgraphviz"
   ],
   "MGFM": [
@@ -3824,7 +3743,6 @@
     "DESeq2",
     "edgeR",
     "fgsea",
-    "graph",
     "graphite",
     "Rgraphviz",
     "KEGGREST",
@@ -3873,8 +3791,7 @@
     "biocmake"
   ],
   "MOGAMUN": [
-    "RCy3",
-    "graph"
+    "RCy3"
   ],
   "MOMA": [
     "MultiAssayExperiment",
@@ -3882,7 +3799,6 @@
   ],
   "MOSClip": [
     "MultiAssayExperiment",
-    "graph",
     "graphite",
     "AnnotationDbi",
     "qpgraph",
@@ -4041,7 +3957,6 @@
     "qvalue",
     "KEGGgraph",
     "KEGGREST",
-    "graph",
     "Rgraphviz"
   ],
   "Maaslin2": [
@@ -4109,7 +4024,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "graph",
     "KEGGREST",
     "DOSE",
     "ggtree",
@@ -4123,7 +4037,6 @@
     "GSEABase",
     "decoupleR",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -4167,7 +4080,6 @@
     "mygene",
     "ensembldb",
     "ExperimentHub",
-    "graph",
     "Rgraphviz",
     "qvalue",
     "GenomicFeatures",
@@ -4445,7 +4357,6 @@
     "pwalign",
     "RBGL",
     "biomaRt",
-    "graph",
     "regioneR",
     "universalmotif",
     "ensembldb",
@@ -4468,7 +4379,6 @@
     "KEGGREST"
   ],
   "NCIgraph": [
-    "graph",
     "KEGGgraph",
     "RBGL",
     "RCy3",
@@ -4625,7 +4535,6 @@
   "OVESEG": [],
   "OmaDB": [
     "topGO",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -4637,13 +4546,11 @@
     "KEGGREST"
   ],
   "OncoSimulR": [
-    "graph",
     "Rgraphviz"
   ],
   "OrganismDbi": [
     "AnnotationDbi",
     "GenomicFeatures",
-    "graph",
     "RBGL",
     "KEGGREST",
     "rtracklayer",
@@ -4742,7 +4649,6 @@
     "biomaRt",
     "fgsea",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "PREDA": [
@@ -4753,7 +4659,6 @@
   "PROMISE": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -4814,7 +4719,6 @@
     "GOSemSim",
     "qvalue",
     "annotate",
-    "graph",
     "KEGGREST",
     "DOSE",
     "ggtree",
@@ -4831,7 +4735,6 @@
     "flowCore",
     "flowWorkspace",
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "ncdfFlow",
@@ -4858,7 +4761,6 @@
     "BiocStyle"
   ],
   "Pigengene": [
-    "graph",
     "BiocStyle",
     "Rgraphviz",
     "preprocessCore",
@@ -5008,7 +4910,6 @@
     "AnnotationDbi",
     "KEGGREST",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "R453Plus1Toolbox": [
@@ -5043,9 +4944,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "RBGL": [
-    "graph"
-  ],
+  "RBGL": [],
   "RBM": [
     "marray"
   ],
@@ -5088,12 +4987,8 @@
     "SingleCellExperiment"
   ],
   "RCX": [],
-  "RCy3": [
-    "graph"
-  ],
-  "RCyjs": [
-    "graph"
-  ],
+  "RCy3": [],
+  "RCyjs": [],
   "REBET": [
     "ASSET"
   ],
@@ -5109,7 +5004,6 @@
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "regioneR",
     "universalmotif",
@@ -5185,15 +5079,12 @@
     "biocmake"
   ],
   "RGSEA": [],
-  "RGraph2js": [
-    "graph"
-  ],
+  "RGraph2js": [],
   "RITAN": [
     "BgeeDB",
     "GenomicFeatures",
     "ensembldb",
     "topGO",
-    "graph",
     "zellkonverter",
     "HDF5Array",
     "GenomeInfoDb",
@@ -5334,7 +5225,6 @@
   ],
   "ROTS": [],
   "ROntoTools": [
-    "graph",
     "KEGGREST",
     "KEGGgraph",
     "Rgraphviz"
@@ -5434,9 +5324,7 @@
     "cigarillo",
     "biocmake"
   ],
-  "RbcBook1": [
-    "graph"
-  ],
+  "RbcBook1": [],
   "Rbec": [
     "dada2",
     "ShortRead",
@@ -5474,7 +5362,6 @@
     "DOSE",
     "ggtree",
     "GOSemSim",
-    "graph",
     "treeio"
   ],
   "ReadqPCR": [],
@@ -5542,7 +5429,6 @@
     "DESeq2",
     "ggbio",
     "KEGGREST",
-    "graph",
     "RBGL",
     "genefilter",
     "biovizBase",
@@ -5560,9 +5446,7 @@
     "cigarillo"
   ],
   "Rfastp": [],
-  "Rgraphviz": [
-    "graph"
-  ],
+  "Rgraphviz": [],
   "Rhdf5lib": [
     "biocmake"
   ],
@@ -5614,7 +5498,6 @@
   "Rmagpie": [],
   "Rmmquant": [
     "DESeq2",
-    "apeglm",
     "BiocStyle",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -5702,8 +5585,7 @@
     "AnnotationDbi",
     "KEGGREST",
     "KEGGgraph",
-    "Rgraphviz",
-    "graph"
+    "Rgraphviz"
   ],
   "SC3": [
     "SingleCellExperiment"
@@ -5818,7 +5700,6 @@
     "KEGGREST",
     "BioNet",
     "goseq",
-    "graph",
     "RBGL",
     "rtracklayer",
     "GenomicFeatures",
@@ -5873,7 +5754,6 @@
   "SPEM": [],
   "SPIA": [
     "KEGGgraph",
-    "graph",
     "Rgraphviz"
   ],
   "SPIAT": [
@@ -5924,9 +5804,7 @@
     "biomformat",
     "preprocessCore"
   ],
-  "SRAdb": [
-    "graph"
-  ],
+  "SRAdb": [],
   "STADyUM": [
     "GenomeInfoDb",
     "rtracklayer",
@@ -6091,7 +5969,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "SpNeigh": [
@@ -6245,7 +6122,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "Rgraphviz",
-    "graph",
     "cigarillo",
     "AnnotationDbi",
     "rtracklayer",
@@ -6367,7 +6243,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -6404,13 +6279,9 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "TDbasedUFE": [],
-  "TDbasedUFEadv": [
-    "TDbasedUFE"
-  ],
+  "TDbasedUFEadv": [],
   "TEKRABber": [
     "AnnotationHub",
-    "apeglm",
     "biomaRt",
     "DESeq2",
     "rtracklayer",
@@ -6492,7 +6363,6 @@
     "GenomicAlignments",
     "VariantAnnotation",
     "annotate",
-    "graph",
     "UCSC.utils",
     "cigarillo",
     "BSgenome",
@@ -6506,7 +6376,6 @@
   "TMSig": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -6538,8 +6407,7 @@
     "cigarillo"
   ],
   "TRONCO": [
-    "Rgraphviz",
-    "graph"
+    "Rgraphviz"
   ],
   "TSAR": [],
   "TSCAN": [
@@ -6573,7 +6441,6 @@
   "TissueEnrich": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -6738,7 +6605,6 @@
   "VariantFiltering": [
     "VariantAnnotation",
     "RBGL",
-    "graph",
     "AnnotationDbi",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -6786,8 +6652,7 @@
     "AnnotationForge",
     "biomaRt",
     "fgsea",
-    "KEGGREST",
-    "graph"
+    "KEGGREST"
   ],
   "VisiumIO": [
     "TENxIO",
@@ -6868,7 +6733,6 @@
     "ensembldb",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "ZygosityPredictor": [
@@ -6907,7 +6771,6 @@
   ],
   "a4Core": [],
   "a4Preproc": [],
-  "aCGH": [],
   "abseqR": [
     "BiocStyle"
   ],
@@ -6961,7 +6824,6 @@
     "KEGGREST",
     "DESeq2",
     "Category",
-    "graph",
     "RBGL",
     "annotate",
     "AnnotationForge",
@@ -6997,7 +6859,6 @@
   "airpart": [
     "SingleCellExperiment",
     "scater",
-    "apeglm",
     "scuttle",
     "BiocNeighbors",
     "BiocSingular"
@@ -7175,8 +7036,7 @@
     "makecdfenv",
     "hypergraph",
     "affyio",
-    "preprocessCore",
-    "graph"
+    "preprocessCore"
   ],
   "amplican": [
     "pwalign",
@@ -7257,13 +7117,11 @@
     "edgeR"
   ],
   "apComplex": [
-    "graph",
     "RBGL",
     "Rgraphviz",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "apeglm": [],
   "appreci8R": [
     "VariantAnnotation",
     "BSgenome",
@@ -7279,7 +7137,6 @@
     "KEGGREST",
     "UCSC.utils",
     "h5mread",
-    "graph",
     "RBGL",
     "rhdf5filters",
     "Rhdf5lib",
@@ -7374,7 +7231,6 @@
     "GOstats",
     "KEGGREST",
     "Category",
-    "graph",
     "RBGL",
     "annotate",
     "AnnotationForge",
@@ -7390,7 +7246,6 @@
     "affyio",
     "preprocessCore"
   ],
-  "awst": [],
   "ballgown": [
     "sva",
     "rtracklayer",
@@ -7435,7 +7290,6 @@
     "MultiAssayExperiment",
     "biocmake"
   ],
-  "barbieQ": [],
   "basecallQC": [
     "ShortRead",
     "GenomicAlignments",
@@ -7557,7 +7411,6 @@
     "AnVILBase",
     "GCPtools",
     "ggtree",
-    "graph",
     "GenomeInfoDb",
     "GenomicFeatures",
     "GenomicDataCommons",
@@ -7572,14 +7425,12 @@
   "biobroom": [],
   "biocGraph": [
     "Rgraphviz",
-    "graph",
     "geneplotter",
     "annotate",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "biocViews": [
-    "graph",
     "RBGL"
   ],
   "biocmake": [],
@@ -7651,7 +7502,6 @@
     "cigarillo",
     "rhdf5filters",
     "Rhdf5lib",
-    "graph",
     "RBGL",
     "biocmake"
   ],
@@ -7698,7 +7548,6 @@
     "Rgraphviz",
     "epiNEM",
     "mnem",
-    "graph",
     "affy",
     "sva",
     "vsn",
@@ -7830,7 +7679,6 @@
     "AnnotationDbi",
     "KEGGREST",
     "cigarillo",
-    "graph",
     "RBGL",
     "genefilter",
     "edgeR",
@@ -7850,7 +7698,6 @@
     "EBarrays",
     "minet",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "Category",
     "biomaRt",
@@ -7899,7 +7746,6 @@
     "qvalue",
     "rtracklayer",
     "GenomicFeatures",
-    "graph",
     "txdbmaker",
     "GenomicAlignments",
     "cigarillo",
@@ -7927,7 +7773,6 @@
     "Category",
     "GOstats",
     "annotate",
-    "graph",
     "RCy3",
     "KEGGREST",
     "RBGL",
@@ -7984,8 +7829,7 @@
   "cellity": [
     "AnnotationDbi",
     "topGO",
-    "KEGGREST",
-    "graph"
+    "KEGGREST"
   ],
   "cellmig": [
     "ggtree",
@@ -8123,7 +7967,6 @@
     "GenomeInfoDb",
     "GenomicAlignments",
     "AnnotationDbi",
-    "graph",
     "Rgraphviz",
     "BiocStyle",
     "KEGGREST",
@@ -8179,7 +8022,6 @@
     "GenomeInfoDb",
     "biocViews",
     "KEGGREST",
-    "graph",
     "RBGL",
     "VariantAnnotation",
     "UCSC.utils",
@@ -8218,7 +8060,6 @@
   ],
   "clippda": [],
   "clipper": [
-    "graph",
     "qpgraph",
     "KEGGgraph",
     "Rgraphviz",
@@ -8366,7 +8207,6 @@
     "marray",
     "Gviz",
     "GenomicAlignments",
-    "graph",
     "cigarillo",
     "biomaRt",
     "ensembldb",
@@ -8396,7 +8236,6 @@
     "BiocSingular"
   ],
   "consICA": [
-    "graph",
     "topGO",
     "AnnotationDbi",
     "KEGGREST"
@@ -8412,7 +8251,6 @@
     "SpatialExperiment",
     "AnnotationDbi",
     "annotate",
-    "graph",
     "h5mread",
     "rhdf5",
     "KEGGREST",
@@ -8478,7 +8316,6 @@
     "GSEABase",
     "decoupleR",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -8502,7 +8339,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "annotate",
-    "graph",
     "KEGGREST",
     "GenomicAlignments",
     "cigarillo"
@@ -8663,7 +8499,6 @@
     "flowCore",
     "flowDensity",
     "flowClust",
-    "graph",
     "cytolib",
     "flowViz",
     "Rhdf5lib",
@@ -8694,7 +8529,6 @@
     "annotate",
     "KEGGREST"
   ],
-  "cytoKernel": [],
   "cytoMEM": [
     "flowCore",
     "cytolib",
@@ -8826,14 +8660,12 @@
     "sva",
     "enrichplot",
     "pathview",
-    "apeglm",
     "KEGGREST",
     "GOSemSim",
     "qvalue",
     "ggtree",
     "KEGGgraph",
     "Rgraphviz",
-    "graph",
     "genefilter",
     "treeio"
   ],
@@ -8957,7 +8789,6 @@
     "ensembldb",
     "KEGGREST",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "destiny": [
@@ -9025,7 +8856,6 @@
   "dittoSeq": [
     "SingleCellExperiment"
   ],
-  "divergence": [],
   "dks": [],
   "dmGsea": [
     "AnnotationDbi",
@@ -9053,7 +8883,6 @@
     "UCSC.utils",
     "biocmake"
   ],
-  "dominatR": [],
   "dominoSignal": [
     "biomaRt",
     "AnnotationDbi",
@@ -9088,7 +8917,6 @@
     "GSEABase",
     "zenith",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "EnrichmentBrowser",
     "KEGGREST",
@@ -9173,7 +9001,6 @@
     "DOSE",
     "ggtree",
     "GOSemSim",
-    "graph",
     "AnnotationDbi",
     "treeio",
     "KEGGREST"
@@ -9198,7 +9025,6 @@
   ],
   "epiNEM": [
     "minet",
-    "graph",
     "mnem",
     "Rgraphviz",
     "Linnorm",
@@ -9298,7 +9124,6 @@
     "cigarillo",
     "h5mread",
     "rhdf5",
-    "graph",
     "RBGL",
     "rhdf5filters",
     "Rhdf5lib",
@@ -9349,7 +9174,6 @@
     "ggtree",
     "treeio"
   ],
-  "epistack": [],
   "epistasisGA": [],
   "epivizr": [
     "epivizrData",
@@ -9362,7 +9186,6 @@
     "UCSC.utils",
     "KEGGREST",
     "rtracklayer",
-    "graph",
     "RBGL",
     "GenomicAlignments",
     "cigarillo"
@@ -9375,7 +9198,6 @@
     "GenomeInfoDb",
     "AnnotationDbi",
     "rtracklayer",
-    "graph",
     "RBGL",
     "KEGGREST",
     "UCSC.utils",
@@ -9389,7 +9211,6 @@
     "GenomeInfoDb",
     "AnnotationDbi",
     "rtracklayer",
-    "graph",
     "RBGL",
     "KEGGREST",
     "UCSC.utils",
@@ -9410,7 +9231,6 @@
     "UCSC.utils",
     "GenomicAlignments",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "erccdashboard": [
@@ -9511,8 +9331,7 @@
     "DOSE",
     "ggtree",
     "graphite",
-    "treeio",
-    "graph"
+    "treeio"
   ],
   "fastLiquidAssociation": [
     "LiquidAssociation",
@@ -9535,8 +9354,7 @@
     "cigarillo"
   ],
   "fedup": [
-    "RCy3",
-    "graph"
+    "RCy3"
   ],
   "fenr": [],
   "ffpe": [
@@ -9565,11 +9383,9 @@
     "biocmake"
   ],
   "fgga": [
-    "RBGL",
-    "graph"
+    "RBGL"
   ],
   "fgsea": [],
-  "findIPs": [],
   "fishpond": [
     "qvalue",
     "SingleCellExperiment"
@@ -9578,7 +9394,6 @@
     "xcms",
     "CAMERA",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -9627,7 +9442,6 @@
     "biocmake"
   ],
   "flowClust": [
-    "graph",
     "flowCore",
     "cytolib",
     "Rhdf5lib",
@@ -9665,7 +9479,6 @@
     "ggcyto",
     "flowCore",
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "ncdfFlow",
@@ -9685,7 +9498,6 @@
     "biocmake"
   ],
   "flowMerge": [
-    "graph",
     "flowClust",
     "Rgraphviz",
     "flowCore",
@@ -9711,7 +9523,6 @@
     "ncdfFlow",
     "flowViz",
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "Rhdf5lib",
@@ -9727,7 +9538,6 @@
     "flowCore",
     "flowViz",
     "flowClust",
-    "graph",
     "cytolib",
     "Rhdf5lib",
     "biocmake"
@@ -9740,7 +9550,6 @@
     "flowWorkspace",
     "ncdfFlow",
     "Rhdf5lib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "biocmake"
@@ -9753,7 +9562,6 @@
   ],
   "flowWorkspace": [
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "flowCore",
@@ -9871,7 +9679,6 @@
     "BiocCheck",
     "BiocStyle",
     "biocViews",
-    "graph",
     "RBGL"
   ],
   "gDRutils": [
@@ -9897,7 +9704,6 @@
     "treeio",
     "graphite",
     "DOSE",
-    "graph",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -9910,13 +9716,11 @@
     "EBarrays"
   ],
   "gage": [
-    "graph",
     "KEGGREST",
     "AnnotationDbi"
   ],
   "gatom": [
     "BioNet",
-    "graph",
     "RBGL",
     "AnnotationDbi",
     "KEGGREST"
@@ -10007,7 +9811,6 @@
     "GSEABase",
     "rhdf5",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "rhdf5filters",
     "Rhdf5lib",
@@ -10035,7 +9838,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "ggcyto": [
@@ -10043,7 +9845,6 @@
     "ncdfFlow",
     "flowWorkspace",
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "Rhdf5lib",
@@ -10180,10 +9981,8 @@
     "GenomeInfoDb",
     "biomaRt"
   ],
-  "graph": [],
   "graphite": [
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "groHMM": [
@@ -10196,7 +9995,6 @@
     "PPInfer",
     "biomaRt",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "gtrellis": [],
@@ -10283,13 +10081,10 @@
     "BiocStyle"
   ],
   "hyperdraw": [
-    "graph",
     "hypergraph",
     "Rgraphviz"
   ],
-  "hypergraph": [
-    "graph"
-  ],
+  "hypergraph": [],
   "iBBiG": [],
   "iCNV": [
     "CODEX",
@@ -10345,7 +10140,6 @@
     "preprocessCore",
     "genefilter",
     "HDF5Array",
-    "graph",
     "Rgraphviz",
     "clusterProfiler",
     "ReactomePA",
@@ -10452,7 +10246,6 @@
     "rtracklayer",
     "GenomicFeatures",
     "Category",
-    "graph",
     "RBGL",
     "annotate",
     "AnnotationForge",
@@ -10587,7 +10380,6 @@
     "KEGGREST",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "ipdDb": [
@@ -10595,7 +10387,6 @@
     "AnnotationHub",
     "KEGGREST"
   ],
-  "iscream": [],
   "islify": [
     "RBioFormats"
   ],
@@ -10652,7 +10443,6 @@
   ],
   "kebabs": [],
   "keggorthology": [
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -10767,7 +10557,6 @@
   ],
   "lpNet": [
     "KEGGgraph",
-    "graph",
     "Rgraphviz"
   ],
   "lumi": [
@@ -10827,7 +10616,6 @@
     "VariantAnnotation",
     "UCSC.utils",
     "cigarillo",
-    "graph",
     "RBGL"
   ],
   "maPredictDSC": [
@@ -10909,7 +10697,6 @@
     "SingleCellExperiment",
     "KEGGREST",
     "annotate",
-    "graph",
     "ExperimentHub",
     "AnnotationHub"
   ],
@@ -10940,7 +10727,6 @@
     "MeSHDbi",
     "Category",
     "AnnotationDbi",
-    "graph",
     "RBGL",
     "GSEABase",
     "genefilter",
@@ -10951,7 +10737,6 @@
     "CAMERA",
     "xcms",
     "RBGL",
-    "graph",
     "MSnbase",
     "mzR",
     "MsFeatures",
@@ -11055,7 +10840,6 @@
     "rtracklayer",
     "AnnotationDbi",
     "biocViews",
-    "graph",
     "UCSC.utils",
     "h5mread",
     "rhdf5filters",
@@ -11196,7 +10980,6 @@
     "rtracklayer",
     "biocViews",
     "BiocCheck",
-    "graph",
     "GenomeInfoDb",
     "OrganismDbi",
     "AnnotationForge",
@@ -11240,7 +11023,6 @@
     "Category",
     "GOstats",
     "AnnotationDbi",
-    "graph",
     "RBGL",
     "GSEABase",
     "genefilter",
@@ -11270,7 +11052,6 @@
     "GOSemSim",
     "qvalue",
     "annotate",
-    "graph",
     "graphite",
     "preprocessCore",
     "KEGGREST",
@@ -11290,7 +11071,6 @@
     "biomaRt",
     "KEGGREST",
     "ggtree",
-    "graph",
     "treeio"
   ],
   "mia": [
@@ -11411,7 +11191,6 @@
     "cigarillo"
   ],
   "mirIntegrator": [
-    "graph",
     "ROntoTools",
     "AnnotationDbi",
     "Rgraphviz",
@@ -11473,19 +11252,16 @@
     "qvalue",
     "treeio",
     "graphite",
-    "DOSE",
-    "graph"
+    "DOSE"
   ],
   "mixOmics": [],
   "mnem": [
-    "graph",
     "Rgraphviz",
     "Linnorm"
   ],
   "moanin": [
     "topGO",
     "edgeR",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -11504,7 +11280,6 @@
     "GSEABase",
     "AnnotationDbi",
     "annotate",
-    "graph",
     "KEGGREST"
   ],
   "monaLisa": [
@@ -11518,7 +11293,6 @@
   ],
   "monocle": [
     "biocViews",
-    "graph",
     "RBGL"
   ],
   "mosaics": [
@@ -11538,7 +11312,6 @@
     "qvalue",
     "rtracklayer",
     "GenomicFeatures",
-    "graph",
     "DOSE",
     "ggtree",
     "txdbmaker",
@@ -11627,7 +11400,6 @@
     "ensembldb",
     "KEGGREST",
     "UCSC.utils",
-    "graph",
     "RBGL",
     "pwalign"
   ],
@@ -11679,7 +11451,6 @@
     "AnnotationDbi",
     "fgsea",
     "KEGGREST",
-    "graph",
     "AnnotationHub"
   ],
   "multiHiCcompare": [
@@ -11833,7 +11604,6 @@
     "mnem",
     "epiNEM",
     "minet",
-    "graph",
     "Rgraphviz",
     "Linnorm",
     "RBGL"
@@ -11862,15 +11632,12 @@
   "netboost": [
     "preprocessCore"
   ],
-  "nethet": [
-    "graph"
-  ],
+  "nethet": [],
   "netprioR": [],
   "netresponse": [
     "BiocStyle",
     "Rgraphviz",
     "minet",
-    "graph",
     "qvalue"
   ],
   "ngsReports": [],
@@ -11904,7 +11671,6 @@
   "npGSEA": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -11946,7 +11712,6 @@
     "KEGGREST",
     "rtracklayer",
     "annotate",
-    "graph",
     "h5mread",
     "biocmake",
     "GenomicAlignments",
@@ -12016,7 +11781,6 @@
   "oncoscanR": [],
   "onlineFDR": [],
   "ontoProc": [
-    "graph",
     "Rgraphviz",
     "AnnotationHub",
     "basilisk",
@@ -12031,7 +11795,6 @@
     "flowWorkspace",
     "flowClust",
     "RBGL",
-    "graph",
     "cytolib",
     "Rgraphviz",
     "Rhdf5lib",
@@ -12043,7 +11806,6 @@
   ],
   "oposSOM": [
     "biomaRt",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -12051,7 +11813,6 @@
     "GSEABase",
     "GSVA",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "HDF5Array",
     "SingleCellExperiment",
@@ -12143,8 +11904,7 @@
     "cigarillo"
   ],
   "paircompviz": [
-    "Rgraphviz",
-    "graph"
+    "Rgraphviz"
   ],
   "pairedGSEA": [
     "DESeq2",
@@ -12201,7 +11961,6 @@
     "SpatialExperiment",
     "edgeR",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -12211,7 +11970,6 @@
     "biocmake"
   ],
   "pathRender": [
-    "graph",
     "Rgraphviz",
     "AnnotationDbi",
     "KEGGREST"
@@ -12232,7 +11990,6 @@
   "pathview": [
     "KEGGgraph",
     "Rgraphviz",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -12248,7 +12005,6 @@
     "KEGGREST",
     "annotate",
     "Category",
-    "graph",
     "RBGL",
     "AnnotationForge",
     "Rgraphviz",
@@ -12314,7 +12070,6 @@
     "fgsea",
     "AnnotationDbi",
     "DESeq2",
-    "apeglm",
     "phantasusLite",
     "KEGGREST",
     "rhdf5filters",
@@ -12330,7 +12085,6 @@
     "GSEABase",
     "genefilter",
     "KEGGREST",
-    "graph",
     "RBGL"
   ],
   "philr": [
@@ -12373,7 +12127,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
-    "graph",
     "h5mread",
     "rhdf5",
     "rhdf5filters",
@@ -12428,7 +12181,6 @@
   ],
   "pogos": [
     "ontoProc",
-    "graph",
     "Rgraphviz",
     "AnnotationHub",
     "basilisk",
@@ -12457,7 +12209,6 @@
     "edgeR",
     "enrichplot",
     "GOSemSim",
-    "graph",
     "KEGGREST",
     "annotate",
     "universalmotif",
@@ -12492,7 +12243,6 @@
     "affy",
     "GenomicFeatures",
     "AnnotationDbi",
-    "aCGH",
     "affyio",
     "preprocessCore",
     "KEGGREST",
@@ -12687,7 +12437,6 @@
   ],
   "qpgraph": [
     "annotate",
-    "graph",
     "AnnotationDbi",
     "GenomicFeatures",
     "Rgraphviz",
@@ -12755,7 +12504,6 @@
     "affy",
     "GenomicFeatures",
     "AnnotationDbi",
-    "aCGH",
     "affyio",
     "preprocessCore",
     "KEGGREST",
@@ -12819,8 +12567,7 @@
   "rawrr": [],
   "rbsurv": [],
   "rebook": [
-    "BiocStyle",
-    "graph"
+    "BiocStyle"
   ],
   "reconsi": [
     "phyloseq",
@@ -12937,7 +12684,6 @@
     "biovizBase",
     "GenomicAlignments",
     "GenomeInfoDb",
-    "graph",
     "VariantAnnotation",
     "UCSC.utils",
     "cigarillo"
@@ -13056,9 +12802,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "rsbml": [
-    "graph"
-  ],
+  "rsbml": [],
   "rsemmed": [],
   "rtracklayer": [
     "GenomicAlignments",
@@ -13069,7 +12813,6 @@
     "graphite",
     "edgeR",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "sSeq": [],
@@ -13155,7 +12898,6 @@
     "HDF5Array",
     "SingleCellExperiment",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -13165,8 +12907,7 @@
     "biocmake"
   ],
   "scConform": [
-    "Rgraphviz",
-    "graph"
+    "Rgraphviz"
   ],
   "scDD": [
     "SingleCellExperiment",
@@ -13241,7 +12982,6 @@
     "KEGGREST",
     "UCSC.utils",
     "annotate",
-    "graph",
     "h5mread",
     "rhdf5",
     "GenomicAlignments",
@@ -13256,8 +12996,7 @@
   ],
   "scGraphVerse": [
     "MultiAssayExperiment",
-    "SingleCellExperiment",
-    "graph"
+    "SingleCellExperiment"
   ],
   "scHOT": [
     "SingleCellExperiment"
@@ -13355,7 +13094,6 @@
     "BiocStyle",
     "schex",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -13372,7 +13110,6 @@
     "DOSE",
     "schex",
     "KEGGREST",
-    "graph",
     "RBGL",
     "GSEABase",
     "genefilter",
@@ -13405,7 +13142,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "UCSC.utils",
-    "graph",
     "RBGL",
     "KEGGREST",
     "GenomicAlignments",
@@ -13442,7 +13178,6 @@
     "UCSC.utils",
     "KEGGREST",
     "cigarillo",
-    "graph",
     "RBGL",
     "biocmake"
   ],
@@ -13606,7 +13341,6 @@
     "ensembldb",
     "pwalign",
     "biomaRt",
-    "graph",
     "RBGL"
   ],
   "scry": [
@@ -13772,7 +13506,6 @@
   ],
   "sigFeature": [
     "biocViews",
-    "graph",
     "RBGL"
   ],
   "sights": [
@@ -13791,7 +13524,6 @@
     "KEGGREST",
     "GOSemSim",
     "annotate",
-    "graph",
     "h5mread",
     "rhdf5filters",
     "Rhdf5lib",
@@ -13827,7 +13559,6 @@
     "biomaRt",
     "UCSC.utils",
     "annotate",
-    "graph",
     "h5mread",
     "rhdf5",
     "GenomicAlignments",
@@ -13868,7 +13599,6 @@
     "scuttle",
     "AnnotationDbi",
     "annotate",
-    "graph",
     "ExperimentHub",
     "AnnotationHub",
     "edgeR",
@@ -13917,7 +13647,6 @@
     "rtracklayer",
     "treeio",
     "annotate",
-    "graph",
     "SpatialExperiment",
     "scrapper",
     "bluster",
@@ -13939,7 +13668,6 @@
     "GSEABase",
     "edgeR",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -13993,7 +13721,6 @@
     "GSEABase",
     "SingleCellExperiment",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -14038,8 +13765,7 @@
     "GSEABase",
     "AnnotationDbi",
     "KEGGREST",
-    "annotate",
-    "graph"
+    "annotate"
   ],
   "sparsenetgls": [],
   "spatialDE": [
@@ -14131,7 +13857,6 @@
   "splineTimeR": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -14212,7 +13937,6 @@
     "flowCore",
     "flowWorkspace",
     "cytolib",
-    "graph",
     "RBGL",
     "Rgraphviz",
     "ncdfFlow",
@@ -14354,7 +14078,6 @@
     "GOSemSim",
     "qvalue",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "tadar": [
@@ -14382,7 +14105,6 @@
     "ontoProc",
     "AnnotationDbi",
     "KEGGREST",
-    "graph",
     "Rgraphviz",
     "AnnotationHub",
     "basilisk",
@@ -14481,7 +14203,6 @@
   "tomoda": [],
   "tomoseqr": [],
   "topGO": [
-    "graph",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -14549,7 +14270,6 @@
     "biomaRt",
     "topGO",
     "AnnotationDbi",
-    "graph",
     "KEGGREST"
   ],
   "transformGamPoi": [
@@ -14575,8 +14295,7 @@
   ],
   "transomics2cytoscape": [
     "RCy3",
-    "KEGGREST",
-    "graph"
+    "KEGGREST"
   ],
   "traseR": [
     "BSgenome",
@@ -14668,7 +14387,6 @@
   "uSORT": [
     "monocle",
     "biocViews",
-    "graph",
     "RBGL"
   ],
   "uncoverappLib": [
@@ -14683,7 +14401,6 @@
     "biovizBase",
     "GenomicAlignments",
     "GenomeInfoDb",
-    "graph",
     "RBGL",
     "KEGGREST",
     "VariantAnnotation",
@@ -14732,7 +14449,6 @@
   "vissE": [
     "GSEABase",
     "annotate",
-    "graph",
     "AnnotationDbi",
     "ExperimentHub",
     "AnnotationHub",
@@ -14771,7 +14487,6 @@
     "preprocessCore"
   ],
   "vtpnet": [
-    "graph",
     "gwascat",
     "GenomeInfoDb",
     "GenomicFeatures",
@@ -14798,7 +14513,6 @@
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
-    "graph",
     "InteractionSet",
     "KEGGREST",
     "regioneR",
@@ -14807,7 +14521,6 @@
     "ensembldb",
     "edgeR",
     "systemPipeR",
-    "apeglm",
     "GreyListChIP",
     "UCSC.utils",
     "cigarillo",
@@ -14888,8 +14601,7 @@
     "GSEABase",
     "edgeR",
     "KEGGREST",
-    "annotate",
-    "graph"
+    "annotate"
   ],
   "xcms": [
     "MSnbase",
@@ -14958,7 +14670,6 @@
     "variancePartition",
     "EnrichmentBrowser",
     "GSEABase",
-    "graph",
     "AnnotationDbi",
     "KEGGREST",
     "KEGGgraph",

@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 435 (18%)
+- **Successfully Built:** 447 (18%)
 - **Failed:** 7 (0%)
-- **In Progress:** 384
-- **Not Started:** 1559
+- **In Progress:** 377
+- **Not Started:** 1554
 
-**Progress:** 18%
+**Progress:** 19%
 ```
 █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (435)
+## Successfully Built Packages (447)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 
-*... and 385 more ...*
+*... and 397 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (384)
+## In Progress (377)
 - ⏳ `ABSSeq`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -140,9 +140,9 @@
 - ⏳ `FamAgg`
 - ⏳ `FilterFFPE`
 
-... and 334 more ...
+... and 327 more ...
 
-## Not Yet Started (1559)
+## Not Yet Started (1554)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1509 more ...
+... and 1504 more ...
 
 ---
-*Last updated: 2026-12-02 00:17:12 UTC*
+*Last updated: 2026-12-02 00:20:20 UTC*
 *Packages with verified BBS status: 194*
