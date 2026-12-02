@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 803 (33%)
+- **Successfully Built:** 811 (34%)
 - **Failed:** 11 (0%)
-- **In Progress:** 283
-- **Not Started:** 1288
+- **In Progress:** 301
+- **Not Started:** 1262
 
 **Progress:** 34%
 ```
 █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (803)
+## Successfully Built Packages (811)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 753 more ...*
+*... and 761 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tidyprint](https://bioconductor.org/packages/3.23/bioc/html/tidyprint.html) | [log](logs/tidyprint/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidyprint) |
 | [tidysbml](https://bioconductor.org/packages/3.23/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.23/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tkWidgets) |
@@ -75,6 +74,7 @@
 | [wppi](https://bioconductor.org/packages/3.23/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
+| [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
 ## Failed Packages (11)
 
@@ -92,7 +92,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (283)
+## In Progress (301)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -110,10 +110,13 @@
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
 - ⏳ `BiocStyle`
+- ⏳ `BulkSignalR`
 - ⏳ `CAEN`
+- ⏳ `CARDspa`
 - ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `CSOA`
+- ⏳ `CatsCradle`
 - ⏳ `CellBench`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
@@ -123,30 +126,27 @@
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
+- ⏳ `DenoIST`
 - ⏳ `DiffLogo`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
-- ⏳ `EnrichDO`
+- ⏳ `ExperimentSubset`
 - ⏳ `FISHalyseR`
 - ⏳ `GBScleanR`
 - ⏳ `GeneExpressionSignature`
-- ⏳ `GeneNetworkBuilder`
 - ⏳ `GenomAutomorphism`
 - ⏳ `GenomicDataCommons`
 - ⏳ `GloScope`
 - ⏳ `GraphAT`
 - ⏳ `GraphExperiment`
 - ⏳ `HELP`
-- ⏳ `HIPPO`
-- ⏳ `HoloFoodR`
-- ⏳ `IHW`
 
-... and 233 more ...
+... and 251 more ...
 
-## Not Yet Started (1288)
+## Not Yet Started (1262)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -198,8 +198,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1238 more ...
+... and 1212 more ...
 
 ---
-*Last updated: 2026-12-02 02:09:41 UTC*
-*Packages with verified BBS status: 231*
+*Last updated: 2026-12-02 02:12:24 UTC*
+*Packages with verified BBS status: 232*

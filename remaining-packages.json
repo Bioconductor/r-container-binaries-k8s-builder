@@ -267,8 +267,7 @@
   "BLMA": [
     "ROntoTools",
     "PADOG",
-    "AnnotationDbi",
-    "KEGGgraph"
+    "AnnotationDbi"
   ],
   "BOBaFIT": [
     "ggbio",
@@ -323,7 +322,6 @@
     "scrapper",
     "splatter",
     "sva",
-    "zellkonverter",
     "BiocNeighbors",
     "BiocSingular",
     "scuttle",
@@ -388,7 +386,6 @@
   ],
   "BgeeDB": [
     "topGO",
-    "zellkonverter",
     "HDF5Array",
     "h5mread",
     "rhdf5",
@@ -1159,7 +1156,6 @@
     "edgeR"
   ],
   "DEGraph": [
-    "KEGGgraph",
     "RBGL",
     "NCIgraph"
   ],
@@ -1272,7 +1268,6 @@
     "biomaRt"
   ],
   "DOtools": [
-    "zellkonverter",
     "DropletUtils",
     "scDblFinder",
     "DESeq2",
@@ -1487,7 +1482,6 @@
     "annotate",
     "HDF5Array",
     "GSEABase",
-    "KEGGgraph",
     "h5mread",
     "rhdf5",
     "rhdf5filters",
@@ -1550,11 +1544,9 @@
     "DOSE"
   ],
   "EnMCB": [],
-  "EnrichDO": [],
   "EnrichmentBrowser": [
     "AnnotationDbi",
     "GSEABase",
-    "KEGGgraph",
     "SPIA",
     "edgeR",
     "graphite",
@@ -1745,8 +1737,7 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
-    "KEGGgraph"
+    "qvalue"
   ],
   "GDSArray": [
     "SNPRelate"
@@ -1858,7 +1849,6 @@
     "EnrichmentBrowser",
     "ExperimentHub",
     "GSEABase",
-    "KEGGgraph",
     "SPIA",
     "graphite",
     "pathview",
@@ -1937,7 +1927,6 @@
     "AnnotationDbi",
     "annotate"
   ],
-  "GeneNetworkBuilder": [],
   "GeneRegionScan": [
     "affxparser"
   ],
@@ -2319,10 +2308,8 @@
     "annotate",
     "UCSC.utils"
   ],
-  "KEGGgraph": [],
   "KEGGlincs": [
-    "AnnotationDbi",
-    "KEGGgraph"
+    "AnnotationDbi"
   ],
   "KinSwingR": [],
   "KnowSeq": [
@@ -2685,8 +2672,7 @@
     "marray"
   ],
   "MWASTools": [
-    "qvalue",
-    "KEGGgraph"
+    "qvalue"
   ],
   "Maaslin2": [
     "edgeR"
@@ -2756,7 +2742,6 @@
   ],
   "MetaboDynamics": [],
   "MetaboSignal": [
-    "KEGGgraph",
     "hpar",
     "biomaRt",
     "AnnotationDbi",
@@ -2945,7 +2930,6 @@
     "annotate"
   ],
   "NCIgraph": [
-    "KEGGgraph",
     "RBGL"
   ],
   "NOISeq": [],
@@ -3401,7 +3385,6 @@
     "GenomicFeatures",
     "ensembldb",
     "topGO",
-    "zellkonverter",
     "HDF5Array",
     "GenomeInfoDb",
     "AnnotationDbi",
@@ -3492,9 +3475,7 @@
     "edgeR"
   ],
   "ROTS": [],
-  "ROntoTools": [
-    "KEGGgraph"
-  ],
+  "ROntoTools": [],
   "RPA": [
     "BiocStyle"
   ],
@@ -3742,8 +3723,7 @@
   ],
   "SBGNview": [
     "pathview",
-    "AnnotationDbi",
-    "KEGGgraph"
+    "AnnotationDbi"
   ],
   "SC3": [],
   "SCAN.UPC": [
@@ -3846,9 +3826,7 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "SPIA": [
-    "KEGGgraph"
-  ],
+  "SPIA": [],
   "SPIAT": [],
   "SPICEY": [
     "GenomicFeatures",
@@ -4279,7 +4257,6 @@
     "GenomicFeatures",
     "AnnotationDbi"
   ],
-  "TRONCO": [],
   "TSAR": [],
   "TSCAN": [
     "TrajectoryUtils"
@@ -5432,7 +5409,6 @@
   "clippda": [],
   "clipper": [
     "qpgraph",
-    "KEGGgraph",
     "annotate",
     "AnnotationDbi",
     "GenomicFeatures"
@@ -5846,7 +5822,6 @@
     "pathview",
     "GOSemSim",
     "qvalue",
-    "KEGGgraph",
     "genefilter"
   ],
   "decemedip": [
@@ -6021,7 +5996,6 @@
     "annotate",
     "AnnotationDbi",
     "EnrichmentBrowser",
-    "KEGGgraph",
     "SPIA",
     "graphite",
     "pathview",
@@ -6893,34 +6867,23 @@
     "biocmake"
   ],
   "iPath": [],
-  "iSEE": [],
   "iSEEde": [
-    "iSEE",
     "DESeq2",
     "edgeR"
   ],
   "iSEEfier": [
-    "iSEE",
     "iSEEu",
     "iSEEhex"
   ],
-  "iSEEhex": [
-    "iSEE"
-  ],
+  "iSEEhex": [],
   "iSEEhub": [
     "ExperimentHub",
     "AnnotationHub",
-    "iSEE",
     "AnnotationDbi"
   ],
-  "iSEEindex": [
-    "iSEE"
-  ],
-  "iSEEpathways": [
-    "iSEE"
-  ],
+  "iSEEindex": [],
+  "iSEEpathways": [],
   "iSEEtree": [
-    "iSEE",
     "miaViz",
     "mia",
     "bluster",
@@ -6930,7 +6893,6 @@
     "BiocSingular"
   ],
   "iSEEu": [
-    "iSEE",
     "iSEEhex"
   ],
   "icetea": [
@@ -7165,9 +7127,7 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "lpNet": [
-    "KEGGgraph"
-  ],
+  "lpNet": [],
   "lumi": [
     "methylumi",
     "GenomicFeatures",
@@ -7250,7 +7210,6 @@
     "VariantAnnotation",
     "UCSC.utils"
   ],
-  "maskBAD": [],
   "mastR": [
     "AnnotationDbi",
     "edgeR",
@@ -7528,7 +7487,6 @@
     "BiocSingular"
   ],
   "miaDash": [
-    "iSEE",
     "bluster",
     "iSEEtree",
     "mia",
@@ -7586,8 +7544,7 @@
   ],
   "mirIntegrator": [
     "ROntoTools",
-    "AnnotationDbi",
-    "KEGGgraph"
+    "AnnotationDbi"
   ],
   "missMethyl": [
     "AnnotationDbi",
@@ -8097,7 +8054,6 @@
     "DOSE"
   ],
   "pathview": [
-    "KEGGgraph",
     "AnnotationDbi"
   ],
   "pathwayPCA": [],
@@ -8667,7 +8623,6 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "scConform": [],
   "scDD": [
     "scran",
     "scuttle",
@@ -9184,7 +9139,6 @@
     "TSCAN",
     "TrajectoryUtils",
     "scuttle",
-    "zellkonverter",
     "AnnotationDbi",
     "BiocNeighbors",
     "BiocSingular",
@@ -9677,7 +9631,6 @@
   ],
   "unifiedWMWqPCR": [],
   "velociraptor": [
-    "zellkonverter",
     "scuttle",
     "BiocSingular"
   ],
@@ -9844,12 +9797,10 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "zellkonverter": [],
   "zenith": [
     "EnrichmentBrowser",
     "GSEABase",
     "AnnotationDbi",
-    "KEGGgraph",
     "SPIA",
     "edgeR",
     "graphite",
