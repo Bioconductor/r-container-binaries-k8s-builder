@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 412 (17%)
-- **Failed:** 5 (0%)
-- **In Progress:** 391
-- **Not Started:** 1577
+- **Successfully Built:** 417 (17%)
+- **Failed:** 6 (0%)
+- **In Progress:** 403
+- **Not Started:** 1559
 
 **Progress:** 17%
 ```
 ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (412)
+## Successfully Built Packages (417)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,12 +46,12 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.23/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocParallel) |
 
-*... and 362 more ...*
+*... and 367 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [satuRn](https://bioconductor.org/packages/3.23/bioc/html/satuRn.html) | [log](logs/satuRn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/satuRn) |
 | [scTHI](https://bioconductor.org/packages/3.23/bioc/html/scTHI.html) | [log](logs/scTHI/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/scTHI) |
+| [screenCounter](https://bioconductor.org/packages/3.23/bioc/html/screenCounter.html) | [log](logs/screenCounter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/screenCounter) |
 | [sechm](https://bioconductor.org/packages/3.23/bioc/html/sechm.html) | [log](logs/sechm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sechm) |
 | [siggenes](https://bioconductor.org/packages/3.23/bioc/html/siggenes.html) | [log](logs/siggenes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/siggenes) |
 | [sigsquared](https://bioconductor.org/packages/3.23/bioc/html/sigsquared.html) | [log](logs/sigsquared/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sigsquared) |
@@ -76,7 +76,7 @@
 | [wpm](https://bioconductor.org/packages/3.23/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wpm) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
-## Failed Packages (5)
+## Failed Packages (6)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -84,9 +84,10 @@
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
+| [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (391)
+## In Progress (403)
 - ⏳ `ABSSeq`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -105,6 +106,7 @@
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
+- ⏳ `Bioc.gff`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
@@ -130,17 +132,16 @@
 - ⏳ `DiffLogo`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
+- ⏳ `EGAD`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FISHalyseR`
 - ⏳ `FamAgg`
-- ⏳ `FuseSOM`
-- ⏳ `GBScleanR`
-- ⏳ `GEOmetadb`
+- ⏳ `FilterFFPE`
 
-... and 341 more ...
+... and 353 more ...
 
-## Not Yet Started (1577)
+## Not Yet Started (1559)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +193,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1527 more ...
+... and 1509 more ...
 
 ---
-*Last updated: 2026-12-02 00:08:24 UTC*
-*Packages with verified BBS status: 190*
+*Last updated: 2026-12-02 00:12:01 UTC*
+*Packages with verified BBS status: 192*

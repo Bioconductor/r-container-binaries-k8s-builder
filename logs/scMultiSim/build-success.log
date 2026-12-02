@@ -1,0 +1,92 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''scMultiSim'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'scMultiSim'
+also installing the dependencies ‘clusterGeneration’, ‘DEoptim’, ‘optimParallel’, ‘phangorn’, ‘phytools’, ‘KernelKnn’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/clusterGeneration_1.3.8.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/DEoptim_2.2-8.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/optimParallel_1.0-3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/phangorn_2.12.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/phytools_2.5-2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/KernelKnn_1.1.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/scMultiSim_1.8.0.tar.gz'
+* installing *binary* package ‘clusterGeneration’ ...
+* package ‘clusterGeneration’ successfully unpacked and SHA256 sums checked
+* ‘clusterGeneration’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘clusterGeneration’ as ‘clusterGeneration_1.3.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (clusterGeneration)
+* installing *binary* package ‘DEoptim’ ...
+* package ‘DEoptim’ successfully unpacked and SHA256 sums checked
+* ‘DEoptim’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DEoptim’ as ‘DEoptim_2.2-8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DEoptim)
+* installing *binary* package ‘optimParallel’ ...
+* package ‘optimParallel’ successfully unpacked and SHA256 sums checked
+* ‘optimParallel’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘optimParallel’ as ‘optimParallel_1.0-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (optimParallel)
+* installing *binary* package ‘phangorn’ ...
+* package ‘phangorn’ successfully unpacked and SHA256 sums checked
+* ‘phangorn’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘phangorn’ as ‘phangorn_2.12.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (phangorn)
+* installing *binary* package ‘KernelKnn’ ...
+* package ‘KernelKnn’ successfully unpacked and SHA256 sums checked
+* ‘KernelKnn’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘KernelKnn’ as ‘KernelKnn_1.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (KernelKnn)
+* installing *binary* package ‘phytools’ ...
+* package ‘phytools’ successfully unpacked and SHA256 sums checked
+* ‘phytools’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘phytools’ as ‘phytools_2.5-2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (phytools)
+* installing *source* package ‘scMultiSim’ ...
+** this is package ‘scMultiSim’ version ‘1.8.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Note: wrong number of arguments to 'sqrt' 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scMultiSim’ as ‘scMultiSim_1.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scMultiSim)
+
+The downloaded source packages are in
+	‘/tmp/RtmpLf2O9h/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m37.107s
+user	0m31.708s
+sys	0m4.558s
