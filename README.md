@@ -9,8 +9,8 @@
 - **Total Packages:** 2385
 - **Successfully Built:** 2338 (98%)
 - **Failed:** 25 (1%)
-- **In Progress:** 11
-- **Not Started:** 11
+- **In Progress:** 12
+- **Not Started:** 10
 
 **Progress:** 99%
 ```
@@ -107,7 +107,8 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (11)
+## In Progress (12)
+- ⏳ `AgiMicroRna`
 - ⏳ `Pviz`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SomaticSignatures`
@@ -120,8 +121,7 @@
 - ⏳ `svaNUMT`
 - ⏳ `wateRmelon`
 
-## Not Yet Started (11)
-- ⏸️ `AgiMicroRna`
+## Not Yet Started (10)
 - ⏸️ `CNVfilteR`
 - ⏸️ `CNViz`
 - ⏸️ `ChAMP`
@@ -134,5 +134,5 @@
 - ⏸️ `skewr`
 
 ---
-*Last updated: 2026-12-02 02:02:12 UTC*
+*Last updated: 2026-12-02 02:02:48 UTC*
 *Packages with verified BBS status: 244*
