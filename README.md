@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 863 (36%)
+- **Successfully Built:** 883 (37%)
 - **Failed:** 13 (0%)
-- **In Progress:** 322
-- **Not Started:** 1187
+- **In Progress:** 341
+- **Not Started:** 1148
 
-**Progress:** 36%
+**Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (863)
+## Successfully Built Packages (883)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -41,12 +41,12 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
+| [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
-| [BANDITS](https://bioconductor.org/packages/3.23/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BANDITS) |
 
-*... and 813 more ...*
+*... and 833 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,14 +94,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (322)
+## In Progress (341)
 - ⏳ `ADAMgui`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
-- ⏳ `AnnotationForge`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUSseq`
@@ -134,21 +133,22 @@
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
+- ⏳ `ExperimentHub`
 - ⏳ `ExperimentSubset`
 - ⏳ `ExpressionAtlas`
 - ⏳ `FISHalyseR`
 - ⏳ `GBScleanR`
 - ⏳ `GOSemSim`
+- ⏳ `GOexpress`
 - ⏳ `GOfan`
 - ⏳ `GOfuncR`
 - ⏳ `GOpro`
+- ⏳ `GSEABase`
 - ⏳ `GeneExpressionSignature`
-- ⏳ `GenomAutomorphism`
-- ⏳ `GenomicDataCommons`
 
-... and 272 more ...
+... and 291 more ...
 
-## Not Yet Started (1187)
+## Not Yet Started (1148)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `BioCor`
 - ⏸️ `BioGA`
 
-... and 1137 more ...
+... and 1098 more ...
 
 ---
-*Last updated: 2026-12-02 02:26:49 UTC*
-*Packages with verified BBS status: 238*
+*Last updated: 2026-12-02 02:32:44 UTC*
+*Packages with verified BBS status: 239*

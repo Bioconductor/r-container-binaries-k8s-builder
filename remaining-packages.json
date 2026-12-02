@@ -22,7 +22,6 @@
     "BiocCheck",
     "GenomeInfoDb",
     "OrganismDbi",
-    "AnnotationForge",
     "RBGL",
     "UCSC.utils"
   ],
@@ -114,7 +113,6 @@
     "DESeq2",
     "Category",
     "RBGL",
-    "AnnotationForge",
     "GSEABase",
     "ggbio",
     "genefilter",
@@ -167,14 +165,12 @@
     "qvalue",
     "DESeq2"
   ],
-  "AnnotationForge": [],
   "AnnotationHubData": [
     "GenomicFeatures",
     "biocViews",
     "BiocCheck",
     "GenomeInfoDb",
     "OrganismDbi",
-    "AnnotationForge",
     "RBGL",
     "UCSC.utils"
   ],
@@ -473,7 +469,6 @@
     "TCGAbiolinks"
   ],
   "CBNplot": [
-    "graphite",
     "clusterProfiler",
     "enrichplot",
     "ExperimentHub",
@@ -789,7 +784,6 @@
   "ChIPsim": [
     "ShortRead"
   ],
-  "ChromHeatMap": [],
   "ChromSCape": [
     "batchelor",
     "scran",
@@ -1088,8 +1082,7 @@
     "GenomicFeatures"
   ],
   "DNEA": [
-    "genefilter",
-    "graphite"
+    "genefilter"
   ],
   "DOSE": [
     "GOSemSim"
@@ -1340,7 +1333,6 @@
   "EnrichmentBrowser": [
     "GSEABase",
     "edgeR",
-    "graphite",
     "pathview",
     "safe"
   ],
@@ -1396,7 +1388,6 @@
     "BiocCheck",
     "GenomeInfoDb",
     "OrganismDbi",
-    "AnnotationForge",
     "RBGL",
     "UCSC.utils"
   ],
@@ -1539,7 +1530,6 @@
   "GOstats": [
     "Category",
     "RBGL",
-    "AnnotationForge",
     "GSEABase",
     "genefilter"
   ],
@@ -1580,7 +1570,6 @@
     "EnrichmentBrowser",
     "ExperimentHub",
     "GSEABase",
-    "graphite",
     "pathview",
     "safe"
   ],
@@ -1751,8 +1740,7 @@
     "GSEABase",
     "GOstats",
     "RBGL",
-    "genefilter",
-    "AnnotationForge"
+    "genefilter"
   ],
   "GraphAT": [],
   "GraphExperiment": [],
@@ -2165,7 +2153,6 @@
     "DESeq2",
     "edgeR",
     "fgsea",
-    "graphite",
     "clusterProfiler",
     "enrichplot",
     "GOSemSim",
@@ -2196,7 +2183,6 @@
     "qvalue"
   ],
   "MOSClip": [
-    "graphite",
     "qpgraph",
     "GenomicFeatures"
   ],
@@ -2585,7 +2571,6 @@
   "OmaDB": [
     "topGO"
   ],
-  "OncoScore": [],
   "OrganismDbi": [
     "GenomicFeatures",
     "RBGL"
@@ -2635,7 +2620,6 @@
   "PPInfer": [
     "fgsea"
   ],
-  "PREDA": [],
   "PROMISE": [
     "GSEABase"
   ],
@@ -2705,8 +2689,7 @@
     "DOSE",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
-    "graphite"
+    "qvalue"
   ],
   "PolySTest": [
     "qvalue"
@@ -2730,7 +2713,6 @@
     "VariantAnnotation",
     "UCSC.utils"
   ],
-  "ProteoMM": [],
   "PureCN": [
     "DNAcopy",
     "VariantAnnotation",
@@ -3033,7 +3015,6 @@
   ],
   "ReactomePA": [
     "enrichplot",
-    "graphite",
     "DOSE",
     "GOSemSim"
   ],
@@ -3070,7 +3051,6 @@
     "bluster",
     "biocmake"
   ],
-  "RepViz": [],
   "ReportingTools": [
     "Category",
     "GOstats",
@@ -3086,7 +3066,6 @@
     "GenomicFeatures",
     "OrganismDbi",
     "ensembldb",
-    "AnnotationForge",
     "UCSC.utils"
   ],
   "Rfastp": [],
@@ -3275,7 +3254,6 @@
     "VariantAnnotation",
     "UCSC.utils"
   ],
-  "SPONGE": [],
   "SPOTlight": [],
   "SPsimSeq": [
     "edgeR"
@@ -3295,7 +3273,6 @@
   "SVP": [
     "BiocNeighbors"
   ],
-  "SWATH2stats": [],
   "SanityR": [
     "scuttle"
   ],
@@ -3754,7 +3731,6 @@
   "ViSEAGO": [
     "GOSemSim",
     "topGO",
-    "AnnotationForge",
     "fgsea"
   ],
   "VisiumIO": [
@@ -3829,7 +3805,6 @@
   "a4Base": [
     "genefilter"
   ],
-  "abseqR": [],
   "adSplit": [],
   "adductomicsR": [
     "ExperimentHub",
@@ -3850,7 +3825,6 @@
     "DESeq2",
     "Category",
     "RBGL",
-    "AnnotationForge",
     "GSEABase",
     "ggbio",
     "genefilter",
@@ -4098,7 +4072,6 @@
   ],
   "arrayQualityMetrics": [
     "affyPLM",
-    "beadarray",
     "genefilter"
   ],
   "artMS": [
@@ -4125,7 +4098,6 @@
     "GOstats",
     "Category",
     "RBGL",
-    "AnnotationForge",
     "GSEABase",
     "genefilter"
   ],
@@ -4171,7 +4143,6 @@
     "biocmake",
     "rhdf5filters"
   ],
-  "beadarray": [],
   "bedbaser": [
     "AnVIL",
     "GenomeInfoDb",
@@ -4225,7 +4196,6 @@
     "qvalue",
     "EBarrays",
     "minet",
-    "graphite",
     "AnVILBase",
     "GCPtools",
     "GenomeInfoDb",
@@ -4297,9 +4267,7 @@
     "BiocNeighbors",
     "BiocSingular"
   ],
-  "blima": [
-    "beadarray"
-  ],
+  "blima": [],
   "bluster": [
     "BiocNeighbors"
   ],
@@ -4452,8 +4420,7 @@
     "Category",
     "GOstats",
     "RBGL",
-    "genefilter",
-    "AnnotationForge"
+    "genefilter"
   ],
   "cbaf": [
     "cBioPortalData",
@@ -4470,7 +4437,6 @@
   ],
   "ccImpute": [],
   "ccfindR": [],
-  "celaref": [],
   "celda": [
     "scater",
     "scran",
@@ -5122,7 +5088,6 @@
     "GSEABase",
     "zenith",
     "EnrichmentBrowser",
-    "graphite",
     "pathview",
     "safe"
   ],
@@ -5211,7 +5176,6 @@
   ],
   "epigenomix": [
     "GenomeInfoDb",
-    "beadarray",
     "UCSC.utils"
   ],
   "epigraHMM": [
@@ -5368,8 +5332,7 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "DOSE",
-    "graphite"
+    "DOSE"
   ],
   "fastLiquidAssociation": [
     "LiquidAssociation"
@@ -5655,7 +5618,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "graphite",
     "DOSE"
   ],
   "gaga": [
@@ -5701,7 +5663,6 @@
     "Rhdf5lib",
     "biocmake"
   ],
-  "geyser": [],
   "gg4way": [
     "DESeq2",
     "edgeR"
@@ -5757,7 +5718,6 @@
   "gmoviz": [
     "GenomicFeatures"
   ],
-  "goSTAG": [],
   "goSorensen": [
     "clusterProfiler",
     "enrichplot",
@@ -5778,7 +5738,6 @@
     "UCSC.utils",
     "GenomeInfoDb"
   ],
-  "graphite": [],
   "gsean": [
     "fgsea",
     "PPInfer"
@@ -5814,7 +5773,6 @@
   "hammers": [
     "scLang"
   ],
-  "hdxmsqc": [],
   "heatmaps": [],
   "hermes": [
     "DESeq2",
@@ -5869,7 +5827,6 @@
     "h5mread",
     "rhdf5",
     "RBGL",
-    "graphite",
     "rhdf5filters",
     "Rhdf5lib",
     "biocmake"
@@ -5909,7 +5866,6 @@
     "GenomicFeatures",
     "Category",
     "RBGL",
-    "AnnotationForge",
     "clusterProfiler",
     "GSEABase",
     "genefilter",
@@ -5921,7 +5877,6 @@
     "UCSC.utils",
     "GenomeInfoDb"
   ],
-  "idiogram": [],
   "idr2d": [
     "GenomeInfoDb",
     "UCSC.utils"
@@ -5999,7 +5954,6 @@
     "UCSC.utils",
     "RBGL"
   ],
-  "ipdDb": [],
   "isobar": [],
   "isomiRs": [
     "DEGreport",
@@ -6341,7 +6295,6 @@
     "BiocCheck",
     "GenomeInfoDb",
     "OrganismDbi",
-    "AnnotationForge",
     "rhdf5filters",
     "Rhdf5lib",
     "RBGL",
@@ -6369,8 +6322,7 @@
     "GOstats",
     "RBGL",
     "GSEABase",
-    "genefilter",
-    "AnnotationForge"
+    "genefilter"
   ],
   "miRNAmeConverter": [],
   "miRNApath": [],
@@ -6383,18 +6335,15 @@
     "DOSE",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
-    "graphite"
+    "qvalue"
   ],
   "miRspongeR": [
-    "SPONGE",
     "clusterProfiler",
     "ReactomePA",
     "DOSE",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
-    "graphite"
+    "qvalue"
   ],
   "mia": [
     "bluster",
@@ -6487,7 +6436,6 @@
     "enrichplot",
     "GOSemSim",
     "qvalue",
-    "graphite",
     "DOSE"
   ],
   "mixOmics": [],
@@ -6502,7 +6450,6 @@
     "UCSC.utils"
   ],
   "mogsa": [
-    "graphite",
     "genefilter",
     "GSEABase"
   ],
@@ -6594,7 +6541,6 @@
     "biocmake"
   ],
   "multiGSEA": [
-    "graphite",
     "fgsea"
   ],
   "multiHiCcompare": [
@@ -6804,7 +6750,6 @@
     "biocmake"
   ],
   "openPrimeR": [],
-  "oposSOM": [],
   "oppar": [
     "GSEABase",
     "GSVA",
@@ -6873,7 +6818,6 @@
     "GenomicFeatures"
   ],
   "parody": [],
-  "partCNV": [],
   "pathMED": [
     "decoupleR",
     "GSVA",
@@ -6907,7 +6851,6 @@
     "GOstats",
     "Category",
     "RBGL",
-    "AnnotationForge",
     "clusterProfiler",
     "goseq",
     "GSEABase",
@@ -7165,7 +7108,6 @@
     "GenomeInfoDb",
     "UCSC.utils"
   ],
-  "rGenomeTracks": [],
   "rTRM": [],
   "rTRMui": [
     "rTRM"
@@ -7319,7 +7261,6 @@
   "rsemmed": [],
   "runibic": [],
   "sSNAPPY": [
-    "graphite",
     "edgeR"
   ],
   "sSeq": [],
@@ -7510,9 +7451,7 @@
     "GSEABase",
     "genefilter",
     "GOSemSim",
-    "AnnotationForge",
-    "enrichplot",
-    "graphite"
+    "enrichplot"
   ],
   "scTreeViz": [
     "epivizr",
@@ -8394,7 +8333,6 @@
     "EnrichmentBrowser",
     "GSEABase",
     "edgeR",
-    "graphite",
     "pathview",
     "safe"
   ],
