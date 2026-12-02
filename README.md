@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 1033 (43%)
+- **Successfully Built:** 1050 (44%)
 - **Failed:** 19 (0%)
-- **In Progress:** 298
-- **Not Started:** 1035
+- **In Progress:** 301
+- **Not Started:** 1015
 
 **Progress:** 44%
 ```
 ██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1033)
+## Successfully Built Packages (1050)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,14 +46,13 @@
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 
-*... and 983 more ...*
+*... and 1000 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
-| [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
 | [tpSVG](https://bioconductor.org/packages/3.23/bioc/html/tpSVG.html) | [log](logs/tpSVG/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tpSVG) |
 | [tracktables](https://bioconductor.org/packages/3.23/bioc/html/tracktables.html) | [log](logs/tracktables/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tracktables) |
+| [transcriptogramer](https://bioconductor.org/packages/3.23/bioc/html/transcriptogramer.html) | [log](logs/transcriptogramer/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transcriptogramer) |
 | [transmogR](https://bioconductor.org/packages/3.23/bioc/html/transmogR.html) | [log](logs/transmogR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transmogR) |
 | [transomics2cytoscape](https://bioconductor.org/packages/3.23/bioc/html/transomics2cytoscape.html) | [log](logs/transomics2cytoscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transomics2cytoscape) |
 | [treeio](https://bioconductor.org/packages/3.23/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/treeio) |
@@ -67,6 +66,7 @@
 | [vbmp](https://bioconductor.org/packages/3.23/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vbmp) |
 | [viper](https://bioconductor.org/packages/3.23/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/viper) |
 | [vsn](https://bioconductor.org/packages/3.23/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vsn) |
+| [wavFeatExt](https://bioconductor.org/packages/3.23/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
 | [weitrix](https://bioconductor.org/packages/3.23/bioc/html/weitrix.html) | [log](logs/weitrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weitrix) |
 | [widgetTools](https://bioconductor.org/packages/3.23/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/widgetTools) |
@@ -100,15 +100,16 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (298)
+## In Progress (301)
+- ⏳ `ADaCGH2`
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
+- ⏳ `APL`
 - ⏳ `ASURAT`
 - ⏳ `AUCell`
 - ⏳ `AnVILBase`
 - ⏳ `BEclear`
-- ⏳ `BG2`
 - ⏳ `BUSseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
@@ -125,7 +126,10 @@
 - ⏳ `CBN2Path`
 - ⏳ `CDI`
 - ⏳ `CMA`
+- ⏳ `CNAnorm`
 - ⏳ `CNTools`
+- ⏳ `CNVrd2`
+- ⏳ `CRImage`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
@@ -147,20 +151,14 @@
 - ⏳ `EpiDISH`
 - ⏳ `EpipwR`
 - ⏳ `ExperimentSubset`
-- ⏳ `FISHalyseR`
-- ⏳ `G4SNVHunter`
-- ⏳ `GA4GHclient`
-- ⏳ `GBScleanR`
 
-... and 248 more ...
+... and 251 more ...
 
-## Not Yet Started (1035)
+## Not Yet Started (1015)
 - ⏸️ `ACE`
-- ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `AMARETTO`
 - ⏸️ `APAlyzer`
-- ⏸️ `APL`
 - ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -205,9 +203,11 @@
 - ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
+- ⏸️ `BiocPkgTools`
+- ⏸️ `BreastSubtypeR`
 
-... and 985 more ...
+... and 965 more ...
 
 ---
-*Last updated: 2026-12-02 03:34:39 UTC*
-*Packages with verified BBS status: 253*
+*Last updated: 2026-12-02 03:39:23 UTC*
+*Packages with verified BBS status: 255*
