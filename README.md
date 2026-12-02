@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 748 (31%)
+- **Successfully Built:** 759 (31%)
 - **Failed:** 9 (0%)
-- **In Progress:** 306
-- **Not Started:** 1322
+- **In Progress:** 315
+- **Not Started:** 1302
 
-**Progress:** 31%
+**Progress:** 32%
 ```
-███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (748)
+## Successfully Built Packages (759)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 698 more ...*
+*... and 709 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -90,7 +90,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (306)
+## In Progress (315)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -102,6 +102,7 @@
 - ⏳ `BG2`
 - ⏳ `BUMHMM`
 - ⏳ `BUSseq`
+- ⏳ `Basic4Cseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
@@ -120,13 +121,13 @@
 - ⏳ `CalibraCurve`
 - ⏳ `CellBench`
 - ⏳ `CellTrails`
+- ⏳ `ChIPComp`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
-- ⏳ `DFP`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DiffLogo`
@@ -135,16 +136,15 @@
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
-- ⏳ `EnhancedVolcano`
 - ⏳ `FELLA`
 - ⏳ `FISHalyseR`
 - ⏳ `GBScleanR`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GenomAutomorphism`
 
-... and 256 more ...
+... and 265 more ...
 
-## Not Yet Started (1322)
+## Not Yet Started (1302)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -188,16 +188,16 @@
 - ⏸️ `BaalChIP`
 - ⏸️ `BadRegionFinder`
 - ⏸️ `Banksy`
-- ⏸️ `Basic4Cseq`
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
+- ⏸️ `BiSeq`
 
-... and 1272 more ...
+... and 1252 more ...
 
 ---
-*Last updated: 2026-12-02 01:56:12 UTC*
+*Last updated: 2026-12-02 01:58:26 UTC*
 *Packages with verified BBS status: 227*
