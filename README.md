@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 950 (39%)
+- **Successfully Built:** 968 (40%)
 - **Failed:** 19 (0%)
-- **In Progress:** 335
-- **Not Started:** 1081
+- **In Progress:** 355
+- **Not Started:** 1043
 
-**Progress:** 40%
+**Progress:** 41%
 ```
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (950)
+## Successfully Built Packages (968)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -39,23 +39,22 @@
 | [AffiXcan](https://bioconductor.org/packages/3.23/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.23/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.23/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlphaBeta) |
+| [AlphaMissenseR](https://bioconductor.org/packages/3.23/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlphaMissenseR) |
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
-| [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 
-*... and 900 more ...*
+*... and 918 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tigre](https://bioconductor.org/packages/3.23/bioc/html/tigre.html) | [log](logs/tigre/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tigre) |
-| [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.23/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.23/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
+| [tpSVG](https://bioconductor.org/packages/3.23/bioc/html/tpSVG.html) | [log](logs/tpSVG/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tpSVG) |
 | [transomics2cytoscape](https://bioconductor.org/packages/3.23/bioc/html/transomics2cytoscape.html) | [log](logs/transomics2cytoscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transomics2cytoscape) |
 | [treeio](https://bioconductor.org/packages/3.23/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/treeio) |
 | [tripr](https://bioconductor.org/packages/3.23/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tripr) |
@@ -69,6 +68,7 @@
 | [viper](https://bioconductor.org/packages/3.23/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/viper) |
 | [vsn](https://bioconductor.org/packages/3.23/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vsn) |
 | [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
+| [weitrix](https://bioconductor.org/packages/3.23/bioc/html/weitrix.html) | [log](logs/weitrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weitrix) |
 | [widgetTools](https://bioconductor.org/packages/3.23/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/widgetTools) |
 | [wpm](https://bioconductor.org/packages/3.23/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wpm) |
 | [wppi](https://bioconductor.org/packages/3.23/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wppi) |
@@ -100,23 +100,26 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (335)
+## In Progress (355)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
 - ⏳ `AUCell`
-- ⏳ `AlphaMissenseR`
+- ⏳ `AlpsNMR`
 - ⏳ `AnVILBase`
+- ⏳ `BBCAnalyzer`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUSseq`
+- ⏳ `BadRegionFinder`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BiSeq`
 - ⏳ `BicARE`
 - ⏳ `BioCartaImage`
 - ⏳ `BioCor`
+- ⏳ `BioNAR`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
 - ⏳ `BloodGen3Module`
@@ -124,6 +127,7 @@
 - ⏳ `CAEN`
 - ⏳ `CARDspa`
 - ⏳ `CBN2Path`
+- ⏳ `CCAFE`
 - ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `CNTools`
@@ -131,30 +135,26 @@
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
 - ⏳ `ClassifyR`
+- ⏳ `ClonalSim`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoCiteStats`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
+- ⏳ `DAMEfinder`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DNEA`
+- ⏳ `DeepTarget`
 - ⏳ `DenoIST`
+- ⏳ `DepecheR`
 - ⏳ `Doscheda`
-- ⏳ `Dune`
-- ⏳ `EBarrays`
-- ⏳ `EWCE`
-- ⏳ `EnMCB`
-- ⏳ `EpiDISH`
-- ⏳ `EpipwR`
-- ⏳ `ExperimentSubset`
-- ⏳ `FISHalyseR`
 
-... and 285 more ...
+... and 305 more ...
 
-## Not Yet Started (1081)
+## Not Yet Started (1043)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
@@ -170,7 +170,6 @@
 - ⏸️ `Aerith`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlpsNMR`
 - ⏸️ `AnVIL`
 - ⏸️ `AnVILAz`
 - ⏸️ `AnVILGCP`
@@ -181,7 +180,6 @@
 - ⏸️ `ArrayExpress`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
-- ⏸️ `BBCAnalyzer`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
@@ -190,7 +188,6 @@
 - ⏸️ `BUS`
 - ⏸️ `BUSpaRse`
 - ⏸️ `BaalChIP`
-- ⏸️ `BadRegionFinder`
 - ⏸️ `Banksy`
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
@@ -200,14 +197,17 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BindingSiteFinder`
 - ⏸️ `BioGA`
-- ⏸️ `BioNAR`
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 - ⏸️ `BioQC`
 - ⏸️ `BioTIP`
+- ⏸️ `BiocAzul`
+- ⏸️ `BiocCheck`
+- ⏸️ `BiocHubsShiny`
+- ⏸️ `BiocPkgDash`
 
-... and 1031 more ...
+... and 993 more ...
 
 ---
-*Last updated: 2026-12-02 03:13:12 UTC*
-*Packages with verified BBS status: 247*
+*Last updated: 2026-12-02 03:17:42 UTC*
+*Packages with verified BBS status: 250*
