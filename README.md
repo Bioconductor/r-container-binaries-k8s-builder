@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 695 (29%)
-- **Failed:** 7 (0%)
-- **In Progress:** 307
-- **Not Started:** 1376
+- **Successfully Built:** 702 (29%)
+- **Failed:** 8 (0%)
+- **In Progress:** 333
+- **Not Started:** 1342
 
 **Progress:** 29%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (695)
+## Successfully Built Packages (702)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BUScorrect](https://bioconductor.org/packages/3.23/bioc/html/BUScorrect.html) | [log](logs/BUScorrect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BUScorrect) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
 
-*... and 645 more ...*
+*... and 652 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [systemPipeShiny](https://bioconductor.org/packages/3.23/bioc/html/systemPipeShiny.html) | [log](logs/systemPipeShiny/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/systemPipeShiny) |
 | [tidySummarizedExperiment](https://bioconductor.org/packages/3.23/bioc/html/tidySummarizedExperiment.html) | [log](logs/tidySummarizedExperiment/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidySummarizedExperiment) |
 | [tidybulk](https://bioconductor.org/packages/3.23/bioc/html/tidybulk.html) | [log](logs/tidybulk/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidybulk) |
 | [tidyprint](https://bioconductor.org/packages/3.23/bioc/html/tidyprint.html) | [log](logs/tidyprint/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidyprint) |
@@ -60,6 +59,7 @@
 | [tomoseqr](https://bioconductor.org/packages/3.23/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
+| [treeio](https://bioconductor.org/packages/3.23/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/treeio) |
 | [tripr](https://bioconductor.org/packages/3.23/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tripr) |
 | [ttgsea](https://bioconductor.org/packages/3.23/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ttgsea) |
 | [twilight](https://bioconductor.org/packages/3.23/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/twilight) |
@@ -76,10 +76,11 @@
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
-## Failed Packages (7)
+## Failed Packages (8)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
+| [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
@@ -88,7 +89,8 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (307)
+## In Progress (333)
+- ⏳ `ADAPT`
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -96,9 +98,9 @@
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
 - ⏳ `AnnotationDbi`
-- ⏳ `BAGS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
+- ⏳ `BSgenome`
 - ⏳ `BUMHMM`
 - ⏳ `BUSseq`
 - ⏳ `Battlefield`
@@ -119,34 +121,32 @@
 - ⏳ `CalibraCurve`
 - ⏳ `CellBench`
 - ⏳ `CellTrails`
-- ⏳ `Chicago`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
+- ⏳ `CoverageView`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
+- ⏳ `DMCFB`
+- ⏳ `DMCHMM`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DiffLogo`
+- ⏳ `DifferentialRegulation`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
-- ⏳ `FELLA`
-- ⏳ `FISHalyseR`
-- ⏳ `FamAgg`
-- ⏳ `GBScleanR`
 
-... and 257 more ...
+... and 283 more ...
 
-## Not Yet Started (1376)
+## Not Yet Started (1342)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
-- ⏸️ `ADAPT`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -181,7 +181,6 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUS`
 - ⏸️ `BUSpaRse`
@@ -193,9 +192,11 @@
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
+- ⏸️ `BgeeCall`
+- ⏸️ `BgeeDB`
 
-... and 1326 more ...
+... and 1292 more ...
 
 ---
-*Last updated: 2026-12-02 01:39:08 UTC*
-*Packages with verified BBS status: 222*
+*Last updated: 2026-12-02 01:42:35 UTC*
+*Packages with verified BBS status: 224*
