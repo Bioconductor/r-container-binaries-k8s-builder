@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 837 (35%)
+- **Successfully Built:** 847 (35%)
 - **Failed:** 12 (0%)
-- **In Progress:** 283
-- **Not Started:** 1253
+- **In Progress:** 276
+- **Not Started:** 1250
 
-**Progress:** 35%
+**Progress:** 36%
 ```
-█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (837)
+## Successfully Built Packages (847)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -38,15 +38,15 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.23/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.23/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlphaBeta) |
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
+| [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.23/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BANDITS) |
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
 | [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
-| [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 
-*... and 787 more ...*
+*... and 797 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,16 +93,14 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (283)
+## In Progress (276)
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
-- ⏳ `AnnotationDbi`
 - ⏳ `BEclear`
 - ⏳ `BG2`
-- ⏳ `BUMHMM`
 - ⏳ `BUSseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
@@ -126,7 +124,6 @@
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DenoIST`
-- ⏳ `DiffLogo`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
@@ -144,10 +141,13 @@
 - ⏳ `HIPPO`
 - ⏳ `HoloFoodR`
 - ⏳ `ILoReg`
+- ⏳ `LinkHD`
+- ⏳ `MAST`
+- ⏳ `MBttest`
 
-... and 233 more ...
+... and 226 more ...
 
-## Not Yet Started (1253)
+## Not Yet Started (1250)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -199,8 +199,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1203 more ...
+... and 1200 more ...
 
 ---
-*Last updated: 2026-12-02 02:17:21 UTC*
-*Packages with verified BBS status: 234*
+*Last updated: 2026-12-02 02:18:55 UTC*
+*Packages with verified BBS status: 235*
