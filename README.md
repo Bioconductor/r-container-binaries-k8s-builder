@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 811 (34%)
-- **Failed:** 11 (0%)
-- **In Progress:** 301
-- **Not Started:** 1262
+- **Successfully Built:** 826 (34%)
+- **Failed:** 12 (0%)
+- **In Progress:** 291
+- **Not Started:** 1256
 
-**Progress:** 34%
+**Progress:** 35%
 ```
 █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (811)
+## Successfully Built Packages (826)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 761 more ...*
+*... and 776 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,13 +76,14 @@
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (11)
+## Failed Packages (12)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
 | [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
+| [ccfindR](https://bioconductor.org/packages/3.23/bioc/html/ccfindR.html) | [log](logs/ccfindR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ccfindR) | Build failed with unknown error |
 | [cellmig](https://bioconductor.org/packages/3.23/bioc/html/cellmig.html) | [log](logs/cellmig/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellmig) | Build failed with unknown error |
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.23/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/immunotation) | Build failed with unknown error |
@@ -92,7 +93,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (301)
+## In Progress (291)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -117,7 +118,6 @@
 - ⏳ `CMA`
 - ⏳ `CSOA`
 - ⏳ `CatsCradle`
-- ⏳ `CellBench`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
@@ -131,7 +131,6 @@
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
-- ⏳ `EGAD`
 - ⏳ `EnMCB`
 - ⏳ `ExperimentSubset`
 - ⏳ `FISHalyseR`
@@ -143,10 +142,12 @@
 - ⏳ `GraphAT`
 - ⏳ `GraphExperiment`
 - ⏳ `HELP`
+- ⏳ `HIPPO`
+- ⏳ `HoloFoodR`
 
-... and 251 more ...
+... and 241 more ...
 
-## Not Yet Started (1262)
+## Not Yet Started (1256)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -198,8 +199,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1212 more ...
+... and 1206 more ...
 
 ---
-*Last updated: 2026-12-02 02:12:24 UTC*
-*Packages with verified BBS status: 232*
+*Last updated: 2026-12-02 02:15:08 UTC*
+*Packages with verified BBS status: 233*
