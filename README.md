@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 927 (38%)
-- **Failed:** 15 (0%)
-- **In Progress:** 362
+- **Successfully Built:** 932 (39%)
+- **Failed:** 16 (0%)
+- **In Progress:** 356
 - **Not Started:** 1081
 
 **Progress:** 39%
@@ -16,7 +16,7 @@
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (927)
+## Successfully Built Packages (932)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 
-*... and 877 more ...*
+*... and 882 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,12 +76,13 @@
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (15)
+## Failed Packages (16)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
 | [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
+| [HiLDA](https://bioconductor.org/packages/3.23/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HiLDA) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.23/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [anansi](https://bioconductor.org/packages/3.23/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/anansi) | Build failed with unknown error |
@@ -96,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (362)
+## In Progress (356)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -148,7 +149,7 @@
 - ⏳ `EpiMix`
 - ⏳ `EpipwR`
 
-... and 312 more ...
+... and 306 more ...
 
 ## Not Yet Started (1081)
 - ⏸️ `ACE`
@@ -205,5 +206,5 @@
 ... and 1031 more ...
 
 ---
-*Last updated: 2026-12-02 02:57:40 UTC*
-*Packages with verified BBS status: 243*
+*Last updated: 2026-12-02 03:01:59 UTC*
+*Packages with verified BBS status: 244*
