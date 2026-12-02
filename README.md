@@ -7,9 +7,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 2338 (98%)
+- **Successfully Built:** 2341 (98%)
 - **Failed:** 25 (1%)
-- **In Progress:** 12
+- **In Progress:** 9
 - **Not Started:** 10
 
 **Progress:** 99%
@@ -17,7 +17,7 @@
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2338)
+## Successfully Built Packages (2341)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -47,7 +47,7 @@
 | [ASICS](https://bioconductor.org/packages/3.23/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.23/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASSET) |
 
-*... and 2288 more ...*
+*... and 2291 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,18 +107,15 @@
 | [sitadela](https://bioconductor.org/packages/3.23/bioc/html/sitadela.html) | [log](logs/sitadela/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sitadela) | Build failed: Log file missing |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Missing dependency: SpatialExtremes<br>[CRAN Package 'SpatialExtremes'](https://cran.r-project.org/web/packages/SpatialExtremes/index.html) archived on 2026-10-21 as issues were not corrected despite reminders. |
 
-## In Progress (12)
-- ⏳ `AgiMicroRna`
+## In Progress (9)
 - ⏳ `Pviz`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SomaticSignatures`
 - ⏳ `TFHAZ`
 - ⏳ `biscuiteer`
-- ⏳ `comapr`
 - ⏳ `karyoploteR`
 - ⏳ `mCSEA`
 - ⏳ `methylCC`
-- ⏳ `svaNUMT`
 - ⏳ `wateRmelon`
 
 ## Not Yet Started (10)
@@ -134,5 +131,5 @@
 - ⏸️ `skewr`
 
 ---
-*Last updated: 2026-12-02 02:02:48 UTC*
+*Last updated: 2026-12-02 02:26:44 UTC*
 *Packages with verified BBS status: 244*
