@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 934 (39%)
-- **Failed:** 18 (0%)
-- **In Progress:** 352
+- **Successfully Built:** 950 (39%)
+- **Failed:** 19 (0%)
+- **In Progress:** 335
 - **Not Started:** 1081
 
-**Progress:** 39%
+**Progress:** 40%
 ```
-███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (934)
+## Successfully Built Packages (950)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 
-*... and 884 more ...*
+*... and 900 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,11 +76,12 @@
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (18)
+## Failed Packages (19)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
+| [COMPASS](https://bioconductor.org/packages/3.23/bioc/html/COMPASS.html) | [log](logs/COMPASS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/COMPASS) | Build failed with unknown error |
 | [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
 | [EpiMix](https://bioconductor.org/packages/3.23/bioc/html/EpiMix.html) | [log](logs/EpiMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/EpiMix) | Build failed with unknown error |
 | [HiLDA](https://bioconductor.org/packages/3.23/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HiLDA) | Build failed with unknown error |
@@ -99,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (352)
+## In Progress (335)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -126,7 +127,6 @@
 - ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `CNTools`
-- ⏳ `COMPASS`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
@@ -150,8 +150,9 @@
 - ⏳ `EpiDISH`
 - ⏳ `EpipwR`
 - ⏳ `ExperimentSubset`
+- ⏳ `FISHalyseR`
 
-... and 302 more ...
+... and 285 more ...
 
 ## Not Yet Started (1081)
 - ⏸️ `ACE`
@@ -208,5 +209,5 @@
 ... and 1031 more ...
 
 ---
-*Last updated: 2026-12-02 03:08:32 UTC*
-*Packages with verified BBS status: 246*
+*Last updated: 2026-12-02 03:13:12 UTC*
+*Packages with verified BBS status: 247*
