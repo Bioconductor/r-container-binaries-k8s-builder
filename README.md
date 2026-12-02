@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 968 (40%)
+- **Successfully Built:** 974 (40%)
 - **Failed:** 19 (0%)
-- **In Progress:** 355
+- **In Progress:** 349
 - **Not Started:** 1043
 
 **Progress:** 41%
@@ -16,7 +16,7 @@
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (968)
+## Successfully Built Packages (974)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,15 +46,15 @@
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 
-*... and 918 more ...*
+*... and 924 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tkWidgets](https://bioconductor.org/packages/3.23/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.23/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.23/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/toppgene) |
 | [tpSVG](https://bioconductor.org/packages/3.23/bioc/html/tpSVG.html) | [log](logs/tpSVG/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tpSVG) |
+| [transmogR](https://bioconductor.org/packages/3.23/bioc/html/transmogR.html) | [log](logs/transmogR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transmogR) |
 | [transomics2cytoscape](https://bioconductor.org/packages/3.23/bioc/html/transomics2cytoscape.html) | [log](logs/transomics2cytoscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/transomics2cytoscape) |
 | [treeio](https://bioconductor.org/packages/3.23/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/treeio) |
 | [tripr](https://bioconductor.org/packages/3.23/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tripr) |
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (355)
+## In Progress (349)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -152,7 +152,7 @@
 - ⏳ `DepecheR`
 - ⏳ `Doscheda`
 
-... and 305 more ...
+... and 299 more ...
 
 ## Not Yet Started (1043)
 - ⏸️ `ACE`
@@ -209,5 +209,5 @@
 ... and 993 more ...
 
 ---
-*Last updated: 2026-12-02 03:17:42 UTC*
-*Packages with verified BBS status: 250*
+*Last updated: 2026-12-02 03:20:15 UTC*
+*Packages with verified BBS status: 251*
