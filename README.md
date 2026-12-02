@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 1016 (42%)
+- **Successfully Built:** 1033 (43%)
 - **Failed:** 19 (0%)
-- **In Progress:** 309
-- **Not Started:** 1041
+- **In Progress:** 298
+- **Not Started:** 1035
 
-**Progress:** 43%
+**Progress:** 44%
 ```
-█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1016)
+## Successfully Built Packages (1033)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 
-*... and 966 more ...*
+*... and 983 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (309)
+## In Progress (298)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -137,7 +137,6 @@
 - ⏳ `CrcBiomeScreen`
 - ⏳ `DESeq2`
 - ⏳ `DEsingle`
-- ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
 - ⏳ `DNEA`
 - ⏳ `DenoIST`
@@ -151,10 +150,11 @@
 - ⏳ `FISHalyseR`
 - ⏳ `G4SNVHunter`
 - ⏳ `GA4GHclient`
+- ⏳ `GBScleanR`
 
-... and 259 more ...
+... and 248 more ...
 
-## Not Yet Started (1041)
+## Not Yet Started (1035)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
@@ -206,8 +206,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 991 more ...
+... and 985 more ...
 
 ---
-*Last updated: 2026-12-02 03:30:22 UTC*
+*Last updated: 2026-12-02 03:34:39 UTC*
 *Packages with verified BBS status: 253*
