@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 892 (37%)
+- **Successfully Built:** 908 (38%)
 - **Failed:** 13 (0%)
-- **In Progress:** 333
-- **Not Started:** 1147
+- **In Progress:** 318
+- **Not Started:** 1146
 
-**Progress:** 37%
+**Progress:** 38%
 ```
-██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (892)
+## Successfully Built Packages (908)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 
-*... and 842 more ...*
+*... and 858 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (333)
+## In Progress (318)
 - ⏳ `ADAMgui`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -113,6 +113,7 @@
 - ⏳ `BulkSignalR`
 - ⏳ `CAEN`
 - ⏳ `CARDspa`
+- ⏳ `CBN2Path`
 - ⏳ `CDI`
 - ⏳ `CMA`
 - ⏳ `COMPASS`
@@ -133,7 +134,6 @@
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
-- ⏳ `ExperimentHub`
 - ⏳ `ExperimentSubset`
 - ⏳ `ExpressionAtlas`
 - ⏳ `FISHalyseR`
@@ -143,12 +143,12 @@
 - ⏳ `GOfan`
 - ⏳ `GOfuncR`
 - ⏳ `GOpro`
-- ⏳ `GSEABase`
 - ⏳ `GeneExpressionSignature`
+- ⏳ `GenomAutomorphism`
 
-... and 283 more ...
+... and 268 more ...
 
-## Not Yet Started (1147)
+## Not Yet Started (1146)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `BioCor`
 - ⏸️ `BioGA`
 
-... and 1097 more ...
+... and 1096 more ...
 
 ---
-*Last updated: 2026-12-02 02:37:12 UTC*
+*Last updated: 2026-12-02 02:41:27 UTC*
 *Packages with verified BBS status: 240*

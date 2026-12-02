@@ -1,0 +1,60 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''geneplotter'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'geneplotter'
+also installing the dependency ‘fibroEset’
+
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/fibroEset_1.54.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/geneplotter_1.90.0.tar.gz'
+* installing *source* package ‘fibroEset’ ...
+** this is package ‘fibroEset’ version ‘1.54.0’
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fibroEset’ as ‘fibroEset_1.54.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fibroEset)
+* installing *source* package ‘geneplotter’ ...
+** this is package ‘geneplotter’ version ‘1.90.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘geneplotter’ as ‘geneplotter_1.90.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (geneplotter)
+
+The downloaded source packages are in
+	‘/tmp/RtmpgWQE0z/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m23.403s
+user	0m18.043s
+sys	0m3.668s
