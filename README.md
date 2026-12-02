@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 908 (38%)
-- **Failed:** 13 (0%)
-- **In Progress:** 318
-- **Not Started:** 1146
+- **Successfully Built:** 915 (38%)
+- **Failed:** 15 (0%)
+- **In Progress:** 353
+- **Not Started:** 1102
 
 **Progress:** 38%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (908)
+## Successfully Built Packages (915)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 
-*... and 858 more ...*
+*... and 865 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (13)
+## Failed Packages (15)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -84,6 +84,7 @@
 | [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.23/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
+| [anansi](https://bioconductor.org/packages/3.23/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/anansi) | Build failed with unknown error |
 | [ccfindR](https://bioconductor.org/packages/3.23/bioc/html/ccfindR.html) | [log](logs/ccfindR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ccfindR) | Build failed with unknown error |
 | [cellmig](https://bioconductor.org/packages/3.23/bioc/html/cellmig.html) | [log](logs/cellmig/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/cellmig) | Build failed with unknown error |
 | [iBBiG](https://bioconductor.org/packages/3.23/bioc/html/iBBiG.html) | [log](logs/iBBiG/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/iBBiG) | Build failed with unknown error |
@@ -91,14 +92,17 @@
 | [mosbi](https://bioconductor.org/packages/3.23/bioc/html/mosbi.html) | [log](logs/mosbi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/mosbi) | Build failed with unknown error |
 | [rqubic](https://bioconductor.org/packages/3.23/bioc/html/rqubic.html) | [log](logs/rqubic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/rqubic) | Build failed with unknown error |
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
+| [scMET](https://bioconductor.org/packages/3.23/bioc/html/scMET.html) | [log](logs/scMET/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/scMET) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (318)
+## In Progress (353)
 - ⏳ `ADAMgui`
+- ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
 - ⏳ `ASURAT`
+- ⏳ `AUCell`
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
 - ⏳ `BEclear`
@@ -106,19 +110,26 @@
 - ⏳ `BUSseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
+- ⏳ `BiSeq`
+- ⏳ `BicARE`
 - ⏳ `BioCartaImage`
+- ⏳ `BioCor`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
 - ⏳ `BiocWorkflowTools`
+- ⏳ `BloodGen3Module`
 - ⏳ `BulkSignalR`
 - ⏳ `CAEN`
 - ⏳ `CARDspa`
 - ⏳ `CBN2Path`
 - ⏳ `CDI`
 - ⏳ `CMA`
+- ⏳ `CNTools`
 - ⏳ `COMPASS`
 - ⏳ `CSOA`
+- ⏳ `CTdata`
 - ⏳ `CatsCradle`
+- ⏳ `ClassifyR`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoCiteStats`
 - ⏳ `CompoundDb`
@@ -128,30 +139,20 @@
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
+- ⏳ `DNEA`
 - ⏳ `DenoIST`
 - ⏳ `DiscoRhythm`
 - ⏳ `Doscheda`
 - ⏳ `Dune`
 - ⏳ `EBarrays`
+- ⏳ `EWCE`
 - ⏳ `EnMCB`
-- ⏳ `ExperimentSubset`
-- ⏳ `ExpressionAtlas`
-- ⏳ `FISHalyseR`
-- ⏳ `GBScleanR`
-- ⏳ `GOSemSim`
-- ⏳ `GOexpress`
-- ⏳ `GOfan`
-- ⏳ `GOfuncR`
-- ⏳ `GOpro`
-- ⏳ `GeneExpressionSignature`
-- ⏳ `GenomAutomorphism`
 
-... and 268 more ...
+... and 303 more ...
 
-## Not Yet Started (1146)
+## Not Yet Started (1102)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
-- ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `AMARETTO`
 - ⏸️ `APAlyzer`
@@ -161,7 +162,6 @@
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
-- ⏸️ `AUCell`
 - ⏸️ `AWFisher`
 - ⏸️ `Aerith`
 - ⏸️ `AgiMicroRna`
@@ -194,14 +194,16 @@
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
-- ⏸️ `BiSeq`
-- ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
-- ⏸️ `BioCor`
 - ⏸️ `BioGA`
+- ⏸️ `BioNAR`
+- ⏸️ `BioNERO`
+- ⏸️ `BioNet`
+- ⏸️ `BioQC`
+- ⏸️ `BioTIP`
 
-... and 1096 more ...
+... and 1052 more ...
 
 ---
-*Last updated: 2026-12-02 02:41:27 UTC*
-*Packages with verified BBS status: 240*
+*Last updated: 2026-12-02 02:47:32 UTC*
+*Packages with verified BBS status: 242*
