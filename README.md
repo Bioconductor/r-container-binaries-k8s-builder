@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 974 (40%)
+- **Successfully Built:** 979 (41%)
 - **Failed:** 19 (0%)
-- **In Progress:** 349
+- **In Progress:** 344
 - **Not Started:** 1043
 
 **Progress:** 41%
@@ -16,7 +16,7 @@
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (974)
+## Successfully Built Packages (979)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 
-*... and 924 more ...*
+*... and 929 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (349)
+## In Progress (344)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -152,7 +152,7 @@
 - ⏳ `DepecheR`
 - ⏳ `Doscheda`
 
-... and 299 more ...
+... and 294 more ...
 
 ## Not Yet Started (1043)
 - ⏸️ `ACE`
@@ -209,5 +209,5 @@
 ... and 993 more ...
 
 ---
-*Last updated: 2026-12-02 03:20:15 UTC*
+*Last updated: 2026-12-02 03:24:18 UTC*
 *Packages with verified BBS status: 251*
