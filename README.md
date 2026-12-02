@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 782 (32%)
+- **Successfully Built:** 803 (33%)
 - **Failed:** 11 (0%)
-- **In Progress:** 294
-- **Not Started:** 1298
+- **In Progress:** 283
+- **Not Started:** 1288
 
-**Progress:** 33%
+**Progress:** 34%
 ```
-████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (782)
+## Successfully Built Packages (803)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BSgenome](https://bioconductor.org/packages/3.23/bioc/html/BSgenome.html) | [log](logs/BSgenome/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BSgenome) |
 
-*... and 732 more ...*
+*... and 753 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tidybulk](https://bioconductor.org/packages/3.23/bioc/html/tidybulk.html) | [log](logs/tidybulk/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidybulk) |
 | [tidyprint](https://bioconductor.org/packages/3.23/bioc/html/tidyprint.html) | [log](logs/tidyprint/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidyprint) |
 | [tidysbml](https://bioconductor.org/packages/3.23/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
@@ -73,6 +72,7 @@
 | [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
 | [widgetTools](https://bioconductor.org/packages/3.23/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/widgetTools) |
 | [wpm](https://bioconductor.org/packages/3.23/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wpm) |
+| [wppi](https://bioconductor.org/packages/3.23/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
@@ -92,7 +92,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (294)
+## In Progress (283)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -107,21 +107,14 @@
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
-- ⏳ `BiocFHIR`
-- ⏳ `BiocHail`
 - ⏳ `BiocNeighbors`
 - ⏳ `BiocSingular`
-- ⏳ `BiocSklearn`
 - ⏳ `BiocStyle`
 - ⏳ `CAEN`
 - ⏳ `CDI`
-- ⏳ `CHETAH`
 - ⏳ `CMA`
 - ⏳ `CSOA`
-- ⏳ `CaDrA`
-- ⏳ `CalibraCurve`
 - ⏳ `CellBench`
-- ⏳ `CellTrails`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
@@ -136,17 +129,24 @@
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
-- ⏳ `FELLA`
+- ⏳ `EnrichDO`
 - ⏳ `FISHalyseR`
 - ⏳ `GBScleanR`
 - ⏳ `GeneExpressionSignature`
+- ⏳ `GeneNetworkBuilder`
 - ⏳ `GenomAutomorphism`
 - ⏳ `GenomicDataCommons`
 - ⏳ `GloScope`
+- ⏳ `GraphAT`
+- ⏳ `GraphExperiment`
+- ⏳ `HELP`
+- ⏳ `HIPPO`
+- ⏳ `HoloFoodR`
+- ⏳ `IHW`
 
-... and 244 more ...
+... and 233 more ...
 
-## Not Yet Started (1298)
+## Not Yet Started (1288)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -198,8 +198,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1248 more ...
+... and 1238 more ...
 
 ---
-*Last updated: 2026-12-02 02:07:26 UTC*
-*Packages with verified BBS status: 230*
+*Last updated: 2026-12-02 02:09:41 UTC*
+*Packages with verified BBS status: 231*
