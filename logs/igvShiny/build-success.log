@@ -1,0 +1,74 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''igvShiny'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'igvShiny'
+also installing the dependencies ‘AsioHeaders’, ‘websocket’, ‘chromote’, ‘shinytest2’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/AsioHeaders_1.30.2-1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/websocket_1.4.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/chromote_0.5.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/shinytest2_0.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/igvShiny_1.8.3.tar.gz'
+* installing *binary* package ‘AsioHeaders’ ...
+* package ‘AsioHeaders’ successfully unpacked and SHA256 sums checked
+* ‘AsioHeaders’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘AsioHeaders’ as ‘AsioHeaders_1.30.2-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (AsioHeaders)
+* installing *source* package ‘igvShiny’ ...
+** this is package ‘igvShiny’ version ‘1.8.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘igvShiny’ as ‘igvShiny_1.8.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (igvShiny)
+* installing *binary* package ‘websocket’ ...
+* package ‘websocket’ successfully unpacked and SHA256 sums checked
+* ‘websocket’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘websocket’ as ‘websocket_1.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (websocket)
+* installing *binary* package ‘chromote’ ...
+* package ‘chromote’ successfully unpacked and SHA256 sums checked
+* ‘chromote’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘chromote’ as ‘chromote_0.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (chromote)
+* installing *binary* package ‘shinytest2’ ...
+* package ‘shinytest2’ successfully unpacked and SHA256 sums checked
+* ‘shinytest2’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinytest2’ as ‘shinytest2_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinytest2)
+
+The downloaded source packages are in
+	‘/tmp/RtmpZ9P9Pi/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+
+real	0m27.314s
+user	0m20.665s
+sys	0m4.146s

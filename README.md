@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 626 (26%)
+- **Successfully Built:** 642 (26%)
 - **Failed:** 7 (0%)
-- **In Progress:** 349
-- **Not Started:** 1403
+- **In Progress:** 341
+- **Not Started:** 1395
 
-**Progress:** 26%
+**Progress:** 27%
 ```
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (626)
+## Successfully Built Packages (642)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -41,12 +41,12 @@
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
 | [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
+| [BUScorrect](https://bioconductor.org/packages/3.23/bioc/html/BUScorrect.html) | [log](logs/BUScorrect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BUScorrect) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.23/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BaseSpaceR) |
 | [BasicSTARRseq](https://bioconductor.org/packages/3.23/bioc/html/BasicSTARRseq.html) | [log](logs/BasicSTARRseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BasicSTARRseq) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.23/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BeadDataPackR) |
-| [BiFET](https://bioconductor.org/packages/3.23/bioc/html/BiFET.html) | [log](logs/BiFET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiFET) |
 
-*... and 576 more ...*
+*... and 592 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (349)
+## In Progress (341)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -102,7 +102,6 @@
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BUMHMM`
-- ⏳ `BUScorrect`
 - ⏳ `BUSseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
@@ -139,10 +138,11 @@
 - ⏳ `EGAD`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
+- ⏳ `FELLA`
 
-... and 299 more ...
+... and 291 more ...
 
-## Not Yet Started (1403)
+## Not Yet Started (1395)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
 
-... and 1353 more ...
+... and 1345 more ...
 
 ---
-*Last updated: 2026-12-02 01:20:19 UTC*
-*Packages with verified BBS status: 212*
+*Last updated: 2026-12-02 01:25:16 UTC*
+*Packages with verified BBS status: 213*
