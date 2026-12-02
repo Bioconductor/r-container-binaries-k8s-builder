@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 612 (25%)
+- **Successfully Built:** 626 (26%)
 - **Failed:** 7 (0%)
-- **In Progress:** 363
+- **In Progress:** 349
 - **Not Started:** 1403
 
-**Progress:** 25%
+**Progress:** 26%
 ```
-████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (612)
+## Successfully Built Packages (626)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -36,6 +36,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.23/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AffyRNADegradation) |
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
+| [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 | [BADER](https://bioconductor.org/packages/3.23/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BADER) |
 | [BCRANK](https://bioconductor.org/packages/3.23/bioc/html/BCRANK.html) | [log](logs/BCRANK/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BCRANK) |
 | [BRAIN](https://bioconductor.org/packages/3.23/bioc/html/BRAIN.html) | [log](logs/BRAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BRAIN) |
@@ -44,20 +45,18 @@
 | [BasicSTARRseq](https://bioconductor.org/packages/3.23/bioc/html/BasicSTARRseq.html) | [log](logs/BasicSTARRseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BasicSTARRseq) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.23/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BeadDataPackR) |
 | [BiFET](https://bioconductor.org/packages/3.23/bioc/html/BiFET.html) | [log](logs/BiFET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiFET) |
-| [Biobase](https://bioconductor.org/packages/3.23/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/Biobase) |
 
-*... and 562 more ...*
+*... and 576 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [ssize](https://bioconductor.org/packages/3.23/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssize) |
-| [ssrch](https://bioconductor.org/packages/3.23/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssrch) |
 | [statTarget](https://bioconductor.org/packages/3.23/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/statTarget) |
 | [survcomp](https://bioconductor.org/packages/3.23/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.23/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.23/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/switchBox) |
 | [synapsis](https://bioconductor.org/packages/3.23/bioc/html/synapsis.html) | [log](logs/synapsis/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synapsis) |
 | [systemPipeShiny](https://bioconductor.org/packages/3.23/bioc/html/systemPipeShiny.html) | [log](logs/systemPipeShiny/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/systemPipeShiny) |
+| [tidySummarizedExperiment](https://bioconductor.org/packages/3.23/bioc/html/tidySummarizedExperiment.html) | [log](logs/tidySummarizedExperiment/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidySummarizedExperiment) |
 | [tidysbml](https://bioconductor.org/packages/3.23/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.23/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.23/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/topconfects) |
@@ -66,6 +65,7 @@
 | [ttgsea](https://bioconductor.org/packages/3.23/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ttgsea) |
 | [twilight](https://bioconductor.org/packages/3.23/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/twilight) |
 | [tximport](https://bioconductor.org/packages/3.23/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/tximport) |
+| [universalmotif](https://bioconductor.org/packages/3.23/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.23/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/updateObject) |
 | [vbmp](https://bioconductor.org/packages/3.23/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/vbmp) |
 | [viper](https://bioconductor.org/packages/3.23/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/viper) |
@@ -88,7 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (363)
+## In Progress (349)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -97,7 +97,6 @@
 - ⏳ `AlphaMissenseR`
 - ⏳ `AnVILBase`
 - ⏳ `AnnotationDbi`
-- ⏳ `AssessORF`
 - ⏳ `BAGS`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
@@ -109,7 +108,6 @@
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
 - ⏳ `Bioc.gff`
-- ⏳ `BiocBuildReporter`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocHail`
 - ⏳ `BiocNeighbors`
@@ -139,8 +137,10 @@
 - ⏳ `Dune`
 - ⏳ `EBarrays`
 - ⏳ `EGAD`
+- ⏳ `EnMCB`
+- ⏳ `EnhancedVolcano`
 
-... and 313 more ...
+... and 299 more ...
 
 ## Not Yet Started (1403)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 1353 more ...
 
 ---
-*Last updated: 2026-12-02 01:15:50 UTC*
-*Packages with verified BBS status: 209*
+*Last updated: 2026-12-02 01:20:19 UTC*
+*Packages with verified BBS status: 212*

@@ -1,0 +1,353 @@
++ Rscript -e 'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);
+  p <- .libPaths();
+  p <- c('\''/tmp/library'\'', '\''/mnt/library'\'', p);
+  .libPaths(p);
+  if(BiocManager::install('\''GeoTcgaData'\'', INSTALL_opts = '\''--build'\'', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/noble/latest
+Bioconductor version 3.23 (BiocManager 1.30.27), R 4.6.1 (2026-06-24)
+Installing package(s) 'GeoTcgaData'
+Warning: dependency ‘RPMM’ is not available
+also installing the dependencies ‘geneLenDataBase’, ‘IlluminaHumanMethylationEPICv2anno.20a1.hg38’, ‘IlluminaHumanMethylationEPICv2manifest’, ‘ruv’, ‘JADE’, ‘DMRcate’, ‘Illumina450ProbeVariants.db’, ‘IlluminaHumanMethylationEPICmanifest’, ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’, ‘marray’, ‘wateRmelon’, ‘goseq’, ‘missMethyl’, ‘isva’, ‘downloader’, ‘TCGAbiolinksGUI.data’, ‘ChAMP’, ‘NOISeq’, ‘CATT’, ‘TCGAbiolinks’
+
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/geneLenDataBase_1.48.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/annotation/src/contrib/IlluminaHumanMethylationEPICv2anno.20a1.hg38_1.0.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/annotation/src/contrib/IlluminaHumanMethylationEPICv2manifest_1.0.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/ruv_0.9.7.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/JADE_2.0-4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/DMRcate_3.8.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/Illumina450ProbeVariants.db_1.48.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/annotation/src/contrib/IlluminaHumanMethylationEPICmanifest_0.3.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/annotation/src/contrib/IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/marray_1.90.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/wateRmelon_2.18.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/goseq_1.64.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/missMethyl_1.46.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/isva_1.10.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/downloader_0.4.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/data/experiment/src/contrib/TCGAbiolinksGUI.data_1.32.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/ChAMP_2.42.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/NOISeq_2.56.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/noble/latest/src/contrib/CATT_2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/TCGAbiolinks_2.40.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.23/bioc/src/contrib/GeoTcgaData_2.12.0.tar.gz'
+* installing *source* package ‘geneLenDataBase’ ...
+** this is package ‘geneLenDataBase’ version ‘1.48.0’
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘geneLenDataBase’ as ‘geneLenDataBase_1.48.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (geneLenDataBase)
+* installing *source* package ‘IlluminaHumanMethylationEPICv2anno.20a1.hg38’ ...
+** this is package ‘IlluminaHumanMethylationEPICv2anno.20a1.hg38’ version ‘1.0.1’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IlluminaHumanMethylationEPICv2anno.20a1.hg38’ as ‘IlluminaHumanMethylationEPICv2anno.20a1.hg38_1.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IlluminaHumanMethylationEPICv2anno.20a1.hg38)
+* installing *source* package ‘IlluminaHumanMethylationEPICv2manifest’ ...
+** this is package ‘IlluminaHumanMethylationEPICv2manifest’ version ‘1.0.1’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IlluminaHumanMethylationEPICv2manifest’ as ‘IlluminaHumanMethylationEPICv2manifest_1.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IlluminaHumanMethylationEPICv2manifest)
+* installing *binary* package ‘ruv’ ...
+* package ‘ruv’ successfully unpacked and SHA256 sums checked
+* ‘ruv’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ruv’ as ‘ruv_0.9.7.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ruv)
+* installing *binary* package ‘JADE’ ...
+* package ‘JADE’ successfully unpacked and SHA256 sums checked
+* ‘JADE’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘JADE’ as ‘JADE_2.0-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (JADE)
+* installing *source* package ‘Illumina450ProbeVariants.db’ ...
+** this is package ‘Illumina450ProbeVariants.db’ version ‘1.48.0’
+** using staged installation
+** data
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Illumina450ProbeVariants.db’ as ‘Illumina450ProbeVariants.db_1.48.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Illumina450ProbeVariants.db)
+* installing *source* package ‘IlluminaHumanMethylationEPICmanifest’ ...
+** this is package ‘IlluminaHumanMethylationEPICmanifest’ version ‘0.3.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IlluminaHumanMethylationEPICmanifest’ as ‘IlluminaHumanMethylationEPICmanifest_0.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IlluminaHumanMethylationEPICmanifest)
+* installing *source* package ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’ ...
+** this is package ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’ version ‘0.6.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’ as ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IlluminaHumanMethylationEPICanno.ilm10b4.hg19)
+* installing *source* package ‘marray’ ...
+** this is package ‘marray’ version ‘1.90.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘marray’ as ‘marray_1.90.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (marray)
+* installing *source* package ‘wateRmelon’ ...
+** this is package ‘wateRmelon’ version ‘2.18.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+No methods found in package ‘RSQLite’ for request: ‘dbListFields’ when loading ‘lumi’
+Creating a generic function from function ‘as.methylumi’ in package ‘wateRmelon’
+Creating a generic function from function ‘smokp’ in package ‘wateRmelon’
+Creating a generic function from function ‘adjustedDasen’ in package ‘wateRmelon’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+No methods found in package ‘RSQLite’ for request: ‘dbListFields’ when loading ‘lumi’
+** testing if installed package can be loaded from final location
+No methods found in package ‘RSQLite’ for request: ‘dbListFields’ when loading ‘lumi’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘wateRmelon’ as ‘wateRmelon_2.18.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (wateRmelon)
+* installing *binary* package ‘downloader’ ...
+* package ‘downloader’ successfully unpacked and SHA256 sums checked
+* ‘downloader’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘downloader’ as ‘downloader_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (downloader)
+* installing *source* package ‘TCGAbiolinksGUI.data’ ...
+** this is package ‘TCGAbiolinksGUI.data’ version ‘1.32.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TCGAbiolinksGUI.data’ as ‘TCGAbiolinksGUI.data_1.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TCGAbiolinksGUI.data)
+* installing *source* package ‘NOISeq’ ...
+** this is package ‘NOISeq’ version ‘2.56.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘NOISeq’ as ‘NOISeq_2.56.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (NOISeq)
+* installing *binary* package ‘CATT’ ...
+* package ‘CATT’ successfully unpacked and SHA256 sums checked
+* ‘CATT’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CATT’ as ‘CATT_2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CATT)
+* installing *source* package ‘GeoTcgaData’ ...
+** this is package ‘GeoTcgaData’ version ‘2.12.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GeoTcgaData’ as ‘GeoTcgaData_2.12.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GeoTcgaData)
+* installing *source* package ‘goseq’ ...
+** this is package ‘goseq’ version ‘1.64.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘goseq’ as ‘goseq_1.64.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (goseq)
+* installing *source* package ‘missMethyl’ ...
+** this is package ‘missMethyl’ version ‘1.46.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘missMethyl’ as ‘missMethyl_1.46.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (missMethyl)
+* installing *binary* package ‘isva’ ...
+* package ‘isva’ successfully unpacked and SHA256 sums checked
+* ‘isva’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘isva’ as ‘isva_1.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (isva)
+* installing *source* package ‘TCGAbiolinks’ ...
+** this is package ‘TCGAbiolinks’ version ‘2.40.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TCGAbiolinks’ as ‘TCGAbiolinks_2.40.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TCGAbiolinks)
+* installing *source* package ‘DMRcate’ ...
+** this is package ‘DMRcate’ version ‘3.8.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DMRcate’ as ‘DMRcate_3.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DMRcate)
+ERROR: dependency ‘RPMM’ is not available for package ‘ChAMP’
+Perhaps try a variation of:
+install.packages('RPMM')
+* removing ‘/tmp/library/ChAMP’
+
+The downloaded source packages are in
+	‘/tmp/RtmpjdlZrp/downloaded_packages’
+Old packages: 'curl', 'diffobj', 'gert', 'knitr', 'littler', 'openssl', 'otel',
+  'pak', 'processx', 'rmarkdown', 'roxygen2', 'sass', 'shiny', 'systemfonts',
+  'textshaping', 'tinytex', 'usethis', 'xfun', 'foreign', 'KernSmooth',
+  'lattice', 'mgcv', 'nlme', 'survival'
+Warning message:
+In install.packages(...) :
+  installation of package ‘ChAMP’ had non-zero exit status
+
+real	35m28.708s
+user	32m55.431s
+sys	1m35.510s
