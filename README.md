@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 1064 (44%)
-- **Failed:** 19 (0%)
+- **Successfully Built:** 1068 (44%)
+- **Failed:** 21 (0%)
 - **In Progress:** 298
-- **Not Started:** 1004
+- **Not Started:** 998
 
 **Progress:** 45%
 ```
 ██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1064)
+## Successfully Built Packages (1068)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
 
-*... and 1014 more ...*
+*... and 1018 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,14 +76,16 @@
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.23/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (19)
+## Failed Packages (21)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [BAGS](https://bioconductor.org/packages/3.23/bioc/html/BAGS.html) | [log](logs/BAGS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BAGS) | Build failed with unknown error |
+| [CNVrd2](https://bioconductor.org/packages/3.23/bioc/html/CNVrd2.html) | [log](logs/CNVrd2/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/CNVrd2) | Build failed with unknown error |
 | [COMPASS](https://bioconductor.org/packages/3.23/bioc/html/COMPASS.html) | [log](logs/COMPASS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/COMPASS) | Build failed with unknown error |
 | [ChIPComp](https://bioconductor.org/packages/3.23/bioc/html/ChIPComp.html) | [log](logs/ChIPComp/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ChIPComp) | Build failed with unknown error |
 | [EpiMix](https://bioconductor.org/packages/3.23/bioc/html/EpiMix.html) | [log](logs/EpiMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/EpiMix) | Build failed with unknown error |
+| [GOfuncR](https://bioconductor.org/packages/3.23/bioc/html/GOfuncR.html) | [log](logs/GOfuncR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/GOfuncR) | Build failed with unknown error |
 | [HiLDA](https://bioconductor.org/packages/3.23/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/HiLDA) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.23/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.23/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
@@ -123,10 +125,8 @@
 - ⏳ `CARDspa`
 - ⏳ `CBN2Path`
 - ⏳ `CDI`
-- ⏳ `CIMICE`
 - ⏳ `CMA`
 - ⏳ `CNTools`
-- ⏳ `CNVrd2`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
@@ -151,10 +151,12 @@
 - ⏳ `FISHalyseR`
 - ⏳ `G4SNVHunter`
 - ⏳ `GA4GHclient`
+- ⏳ `GBScleanR`
+- ⏳ `GENESIS`
 
 ... and 248 more ...
 
-## Not Yet Started (1004)
+## Not Yet Started (998)
 - ⏸️ `ACE`
 - ⏸️ `AHMassBank`
 - ⏸️ `AMARETTO`
@@ -206,8 +208,8 @@
 - ⏸️ `BreastSubtypeR`
 - ⏸️ `CAFE`
 
-... and 954 more ...
+... and 948 more ...
 
 ---
-*Last updated: 2026-12-02 03:42:51 UTC*
-*Packages with verified BBS status: 257*
+*Last updated: 2026-12-02 03:45:04 UTC*
+*Packages with verified BBS status: 259*
