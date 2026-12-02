@@ -6,20 +6,21 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 500 (20%)
+- **Successfully Built:** 518 (21%)
 - **Failed:** 7 (0%)
-- **In Progress:** 404
-- **Not Started:** 1474
+- **In Progress:** 393
+- **Not Started:** 1467
 
-**Progress:** 21%
+**Progress:** 22%
 ```
-██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (500)
+## Successfully Built Packages (518)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
+| [ABSSeq](https://bioconductor.org/packages/3.23/bioc/html/ABSSeq.html) | [log](logs/ABSSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABSSeq) |
 | [ABarray](https://bioconductor.org/packages/3.23/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ABarray) |
 | [ACME](https://bioconductor.org/packages/3.23/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ACME) |
 | [AIMS](https://bioconductor.org/packages/3.23/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AIMS) |
@@ -44,15 +45,13 @@
 | [BiocFileCache](https://bioconductor.org/packages/3.23/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocFileCache) |
 | [BiocGenerics](https://bioconductor.org/packages/3.23/bioc/html/BiocGenerics.html) | [log](logs/BiocGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocGenerics) |
 | [BiocIO](https://bioconductor.org/packages/3.23/bioc/html/BiocIO.html) | [log](logs/BiocIO/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocIO) |
-| [BiocMaintainerApp](https://bioconductor.org/packages/3.23/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BiocMaintainerApp) |
 
-*... and 450 more ...*
+*... and 468 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [sechm](https://bioconductor.org/packages/3.23/bioc/html/sechm.html) | [log](logs/sechm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sechm) |
-| [siggenes](https://bioconductor.org/packages/3.23/bioc/html/siggenes.html) | [log](logs/siggenes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/siggenes) |
 | [sigsquared](https://bioconductor.org/packages/3.23/bioc/html/sigsquared.html) | [log](logs/sigsquared/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sigsquared) |
+| [similaRpeak](https://bioconductor.org/packages/3.23/bioc/html/similaRpeak.html) | [log](logs/similaRpeak/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/similaRpeak) |
 | [snpStats](https://bioconductor.org/packages/3.23/bioc/html/snpStats.html) | [log](logs/snpStats/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/snpStats) |
 | [sparseMatrixStats](https://bioconductor.org/packages/3.23/bioc/html/sparseMatrixStats.html) | [log](logs/sparseMatrixStats/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/sparseMatrixStats) |
 | [spkTools](https://bioconductor.org/packages/3.23/bioc/html/spkTools.html) | [log](logs/spkTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/spkTools) |
@@ -74,6 +73,7 @@
 | [weaver](https://bioconductor.org/packages/3.23/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/weaver) |
 | [widgetTools](https://bioconductor.org/packages/3.23/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/widgetTools) |
 | [wpm](https://bioconductor.org/packages/3.23/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/wpm) |
+| [xmapbridge](https://bioconductor.org/packages/3.23/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.23/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/zFPKM) |
 
 ## Failed Packages (7)
@@ -88,8 +88,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (404)
-- ⏳ `ABSSeq`
+## In Progress (393)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -107,6 +106,7 @@
 - ⏳ `BUMHMM`
 - ⏳ `BUScorrect`
 - ⏳ `BUSseq`
+- ⏳ `BasicSTARRseq`
 - ⏳ `Battlefield`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioCartaImage`
@@ -117,7 +117,6 @@
 - ⏳ `BiocSingular`
 - ⏳ `BiocStyle`
 - ⏳ `BridgeDbR`
-- ⏳ `BufferedMatrix`
 - ⏳ `CAEN`
 - ⏳ `CDI`
 - ⏳ `CMA`
@@ -132,17 +131,18 @@
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DECIPHER`
 - ⏳ `DESeq2`
-- ⏳ `DEqMS`
 - ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `DNAcopy`
-- ⏳ `DeMAND`
 - ⏳ `DiffLogo`
 - ⏳ `Dune`
+- ⏳ `EBarrays`
+- ⏳ `EGAD`
+- ⏳ `EnMCB`
 
-... and 354 more ...
+... and 343 more ...
 
-## Not Yet Started (1474)
+## Not Yet Started (1467)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,10 +192,10 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `Banksy`
 - ⏸️ `Basic4Cseq`
-- ⏸️ `BasicSTARRseq`
+- ⏸️ `BatChef`
 
-... and 1424 more ...
+... and 1417 more ...
 
 ---
-*Last updated: 2026-12-02 00:36:46 UTC*
-*Packages with verified BBS status: 196*
+*Last updated: 2026-12-02 00:40:25 UTC*
+*Packages with verified BBS status: 199*
