@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 721 (30%)
+- **Successfully Built:** 728 (30%)
 - **Failed:** 8 (0%)
-- **In Progress:** 332
+- **In Progress:** 325
 - **Not Started:** 1324
 
 **Progress:** 30%
@@ -16,7 +16,7 @@
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (721)
+## Successfully Built Packages (728)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BREW3R.r](https://bioconductor.org/packages/3.23/bioc/html/BREW3R.r.html) | [log](logs/BREW3R.r/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BREW3R.r) |
 | [BUScorrect](https://bioconductor.org/packages/3.23/bioc/html/BUScorrect.html) | [log](logs/BUScorrect/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/BUScorrect) |
 
-*... and 671 more ...*
+*... and 678 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -89,7 +89,7 @@
 | [runibic](https://bioconductor.org/packages/3.23/bioc/html/runibic.html) | [log](logs/runibic/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.23/bioc-LATEST/runibic) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (332)
+## In Progress (325)
 - ⏳ `ADImpute`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -141,7 +141,7 @@
 - ⏳ `FamAgg`
 - ⏳ `GBScleanR`
 
-... and 282 more ...
+... and 275 more ...
 
 ## Not Yet Started (1324)
 - ⏸️ `ACE`
@@ -198,5 +198,5 @@
 ... and 1274 more ...
 
 ---
-*Last updated: 2026-12-02 01:47:57 UTC*
+*Last updated: 2026-12-02 01:51:42 UTC*
 *Packages with verified BBS status: 225*
