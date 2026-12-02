@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 1050 (44%)
+- **Successfully Built:** 1064 (44%)
 - **Failed:** 19 (0%)
-- **In Progress:** 301
-- **Not Started:** 1015
+- **In Progress:** 298
+- **Not Started:** 1004
 
-**Progress:** 44%
+**Progress:** 45%
 ```
 ██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1050)
+## Successfully Built Packages (1064)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -27,9 +27,11 @@
 | [ADAMgui](https://bioconductor.org/packages/3.23/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAMgui) |
 | [ADAPT](https://bioconductor.org/packages/3.23/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADAPT) |
 | [ADImpute](https://bioconductor.org/packages/3.23/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADImpute) |
+| [ADaCGH2](https://bioconductor.org/packages/3.23/bioc/html/ADaCGH2.html) | [log](logs/ADaCGH2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ADaCGH2) |
 | [AIMS](https://bioconductor.org/packages/3.23/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AIMS) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.23/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AMOUNTAIN) |
 | [ANF](https://bioconductor.org/packages/3.23/bioc/html/ANF.html) | [log](logs/ANF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ANF) |
+| [APL](https://bioconductor.org/packages/3.23/bioc/html/APL.html) | [log](logs/APL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/APL) |
 | [ARRmNormalization](https://bioconductor.org/packages/3.23/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.23/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.23/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ASEB) |
@@ -43,10 +45,8 @@
 | [AlpsNMR](https://bioconductor.org/packages/3.23/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AlpsNMR) |
 | [AnVILBilling](https://bioconductor.org/packages/3.23/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnVILBilling) |
 | [AnnotationDbi](https://bioconductor.org/packages/3.23/bioc/html/AnnotationDbi.html) | [log](logs/AnnotationDbi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationDbi) |
-| [AnnotationFilter](https://bioconductor.org/packages/3.23/bioc/html/AnnotationFilter.html) | [log](logs/AnnotationFilter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationFilter) |
-| [AnnotationForge](https://bioconductor.org/packages/3.23/bioc/html/AnnotationForge.html) | [log](logs/AnnotationForge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationForge) |
 
-*... and 1000 more ...*
+*... and 1014 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,12 +100,10 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (301)
-- ⏳ `ADaCGH2`
+## In Progress (298)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
-- ⏳ `APL`
 - ⏳ `ASURAT`
 - ⏳ `AUCell`
 - ⏳ `AnVILBase`
@@ -125,11 +123,10 @@
 - ⏳ `CARDspa`
 - ⏳ `CBN2Path`
 - ⏳ `CDI`
+- ⏳ `CIMICE`
 - ⏳ `CMA`
-- ⏳ `CNAnorm`
 - ⏳ `CNTools`
 - ⏳ `CNVrd2`
-- ⏳ `CRImage`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
@@ -151,10 +148,13 @@
 - ⏳ `EpiDISH`
 - ⏳ `EpipwR`
 - ⏳ `ExperimentSubset`
+- ⏳ `FISHalyseR`
+- ⏳ `G4SNVHunter`
+- ⏳ `GA4GHclient`
 
-... and 251 more ...
+... and 248 more ...
 
-## Not Yet Started (1015)
+## Not Yet Started (1004)
 - ⏸️ `ACE`
 - ⏸️ `AHMassBank`
 - ⏸️ `AMARETTO`
@@ -180,7 +180,6 @@
 - ⏸️ `BASiCStan`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
-- ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUS`
@@ -205,9 +204,10 @@
 - ⏸️ `BiocPkgDash`
 - ⏸️ `BiocPkgTools`
 - ⏸️ `BreastSubtypeR`
+- ⏸️ `CAFE`
 
-... and 965 more ...
+... and 954 more ...
 
 ---
-*Last updated: 2026-12-02 03:39:23 UTC*
-*Packages with verified BBS status: 255*
+*Last updated: 2026-12-02 03:42:51 UTC*
+*Packages with verified BBS status: 257*
