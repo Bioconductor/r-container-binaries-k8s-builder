@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2385
-- **Successfully Built:** 923 (38%)
+- **Successfully Built:** 927 (38%)
 - **Failed:** 15 (0%)
-- **In Progress:** 365
-- **Not Started:** 1082
+- **In Progress:** 362
+- **Not Started:** 1081
 
 **Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (923)
+## Successfully Built Packages (927)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationHub](https://bioconductor.org/packages/3.23/bioc/html/AnnotationHub.html) | [log](logs/AnnotationHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AnnotationHub) |
 | [AssessORF](https://bioconductor.org/packages/3.23/bioc/html/AssessORF.html) | [log](logs/AssessORF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/AssessORF) |
 
-*... and 873 more ...*
+*... and 877 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,7 +96,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.23/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.23/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.23/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (365)
+## In Progress (362)
 - ⏳ `AGDEX`
 - ⏳ `ALDEx2`
 - ⏳ `ANCOMBC`
@@ -125,13 +125,11 @@
 - ⏳ `CNTools`
 - ⏳ `COMPASS`
 - ⏳ `CSOA`
-- ⏳ `CSSQ`
 - ⏳ `CTdata`
 - ⏳ `CatsCradle`
 - ⏳ `ClassifyR`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoCiteStats`
-- ⏳ `Cogito`
 - ⏳ `CompoundDb`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CrcBiomeScreen`
@@ -139,7 +137,6 @@
 - ⏳ `DEsingle`
 - ⏳ `DNAcopy`
 - ⏳ `DNAcycP2`
-- ⏳ `DNAfusion`
 - ⏳ `DNEA`
 - ⏳ `DenoIST`
 - ⏳ `Doscheda`
@@ -147,10 +144,13 @@
 - ⏳ `EBarrays`
 - ⏳ `EWCE`
 - ⏳ `EnMCB`
+- ⏳ `EpiDISH`
+- ⏳ `EpiMix`
+- ⏳ `EpipwR`
 
-... and 315 more ...
+... and 312 more ...
 
-## Not Yet Started (1082)
+## Not Yet Started (1081)
 - ⏸️ `ACE`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
@@ -202,8 +202,8 @@
 - ⏸️ `BioQC`
 - ⏸️ `BioTIP`
 
-... and 1032 more ...
+... and 1031 more ...
 
 ---
-*Last updated: 2026-12-02 02:51:02 UTC*
+*Last updated: 2026-12-02 02:53:27 UTC*
 *Packages with verified BBS status: 243*
