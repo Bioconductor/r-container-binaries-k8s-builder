@@ -497,7 +497,6 @@
     "genomation",
     "BSgenome",
     "GenomicAlignments",
-    "seqPattern",
     "cigarillo"
   ],
   "ChAMP": [
@@ -1007,7 +1006,6 @@
     "GEOquery"
   ],
   "EGSEA": [
-    "gage",
     "pathview",
     "GSVA",
     "globaltest",
@@ -1066,7 +1064,6 @@
     "GenomicFeatures",
     "BSgenome",
     "GenomicAlignments",
-    "seqPattern",
     "cigarillo"
   ],
   "EpiDISH": [
@@ -1403,7 +1400,6 @@
     "genomation",
     "txdbmaker",
     "BSgenome",
-    "seqPattern",
     "cigarillo",
     "biomaRt"
   ],
@@ -1423,7 +1419,6 @@
     "RBGL",
     "genefilter"
   ],
-  "GraphExperiment": [],
   "GreyListChIP": [
     "GenomicAlignments",
     "BSgenome",
@@ -2223,7 +2218,6 @@
     "txdbmaker",
     "genomation",
     "GenomicAlignments",
-    "seqPattern",
     "biomaRt",
     "cigarillo"
   ],
@@ -3056,7 +3050,6 @@
   "a4Base": [
     "genefilter"
   ],
-  "adSplit": [],
   "affycoretools": [
     "GOstats",
     "ReportingTools",
@@ -3083,10 +3076,8 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.sce",
     "alabaster.spatial",
     "alabaster.vcf",
-    "alabaster.mae",
     "SpatialExperiment",
     "VariantAnnotation",
     "rtracklayer",
@@ -3095,23 +3086,17 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "alabaster.mae": [],
-  "alabaster.sce": [],
   "alabaster.sfe": [
     "SpatialFeatureExperiment",
-    "alabaster.sce",
     "alabaster.spatial",
     "RBioFormats",
     "SpatialExperiment",
     "scuttle"
   ],
   "alabaster.spatial": [
-    "SpatialExperiment",
-    "alabaster.sce"
+    "SpatialExperiment"
   ],
-  "alabaster.treese": [
-    "alabaster.sce"
-  ],
+  "alabaster.treese": [],
   "alabaster.vcf": [
     "VariantAnnotation",
     "rtracklayer",
@@ -3205,13 +3190,8 @@
     "GSEABase",
     "genefilter"
   ],
-  "augere.de": [],
-  "augere.gsea": [
-    "augere.de"
-  ],
-  "augere.screen": [
-    "augere.de"
-  ],
+  "augere.gsea": [],
+  "augere.screen": [],
   "augere.solo": [
     "scater",
     "scuttle"
@@ -4191,7 +4171,6 @@
     "genomation",
     "BSgenome",
     "GenomicAlignments",
-    "seqPattern",
     "rtracklayer",
     "cigarillo"
   ],
@@ -4403,7 +4382,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "gage": [],
   "gatom": [
     "BioNet",
     "RBGL"
@@ -4437,7 +4415,6 @@
   "genomation": [
     "BSgenome",
     "GenomicAlignments",
-    "seqPattern",
     "rtracklayer",
     "cigarillo"
   ],
@@ -4522,7 +4499,6 @@
     "rtracklayer",
     "cigarillo"
   ],
-  "growkar": [],
   "gscreend": [],
   "gsean": [
     "PPInfer",
@@ -4697,7 +4673,6 @@
   "jazzPanda": [
     "SpatialExperiment"
   ],
-  "karioCaS": [],
   "karyoploteR": [
     "regioneR",
     "rtracklayer",
@@ -4752,7 +4727,6 @@
   "lisaClust": [
     "SpatialExperiment"
   ],
-  "loci2path": [],
   "lumi": [
     "methylumi",
     "GenomicFeatures",
@@ -4785,7 +4759,6 @@
     "RBGL"
   ],
   "maPredictDSC": [],
-  "made4": [],
   "magpie": [
     "rtracklayer",
     "GenomicFeatures",
@@ -4982,7 +4955,6 @@
     "scuttle",
     "miaViz"
   ],
-  "miaSim": [],
   "miaTime": [
     "mia",
     "scater",
@@ -5230,13 +5202,9 @@
   "omicRexposome": [
     "sva",
     "omicade4",
-    "made4",
     "genefilter"
   ],
-  "omicade4": [
-    "made4"
-  ],
-  "omicplotR": [],
+  "omicade4": [],
   "omicsGMF": [
     "scuttle",
     "scater"
@@ -5416,7 +5384,6 @@
   "postNet": [
     "anota2seq",
     "GSEABase",
-    "gage",
     "DESeq2"
   ],
   "pram": [
@@ -5497,7 +5464,6 @@
     "BSgenome"
   ],
   "ptairMS": [],
-  "punKEGGer": [],
   "qPLEXanalyzer": [],
   "qpgraph": [
     "GenomicFeatures",
@@ -5648,7 +5614,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "riboSeqR": [],
   "ribosomeProfilingQC": [
     "BSgenome",
     "cigarillo",
@@ -5943,7 +5908,6 @@
     "GenomicFeatures",
     "cigarillo"
   ],
-  "seqPattern": [],
   "seqRdna": [
     "methylKit",
     "rtracklayer",
@@ -6060,7 +6024,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "SpatialExperiment",
-    "alabaster.sce",
     "genefilter",
     "GenomicAlignments",
     "cigarillo"
