@@ -1872,7 +1872,6 @@
     "biomaRt"
   ],
   "MsBackendMassIVE": [],
-  "MsBackendMassbank": [],
   "MsQuality": [],
   "MultiAssaySpatialExperiment": [
     "SpatialExperiment"
@@ -3087,7 +3086,6 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.se",
     "alabaster.sce",
     "alabaster.spatial",
     "alabaster.vcf",
@@ -3100,34 +3098,25 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "alabaster.mae": [
-    "alabaster.se"
-  ],
-  "alabaster.sce": [
-    "alabaster.se"
-  ],
-  "alabaster.se": [],
+  "alabaster.mae": [],
+  "alabaster.sce": [],
   "alabaster.sfe": [
     "SpatialFeatureExperiment",
     "alabaster.sce",
     "alabaster.spatial",
     "RBioFormats",
-    "alabaster.se",
     "SpatialExperiment",
     "scuttle"
   ],
   "alabaster.spatial": [
     "SpatialExperiment",
-    "alabaster.sce",
-    "alabaster.se"
+    "alabaster.sce"
   ],
   "alabaster.treese": [
-    "alabaster.sce",
-    "alabaster.se"
+    "alabaster.sce"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
-    "alabaster.se",
     "rtracklayer",
     "BSgenome",
     "GenomicFeatures",
@@ -3219,16 +3208,12 @@
     "GSEABase",
     "genefilter"
   ],
-  "augere.de": [
-    "alabaster.se"
-  ],
+  "augere.de": [],
   "augere.gsea": [
-    "augere.de",
-    "alabaster.se"
+    "augere.de"
   ],
   "augere.screen": [
-    "augere.de",
-    "alabaster.se"
+    "augere.de"
   ],
   "augere.solo": [
     "scater",
@@ -4750,7 +4735,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "knowYourCG": [],
   "lantern": [
     "SeqVarTools"
   ],
@@ -4967,7 +4951,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "methylclock": [],
   "methylumi": [
     "minfi",
     "genefilter",
@@ -5226,8 +5209,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "notameStats": [],
-  "notameViz": [],
   "npGSEA": [
     "GSEABase"
   ],
@@ -5305,7 +5286,6 @@
     "txdbmaker",
     "cigarillo"
   ],
-  "orthos": [],
   "pRoloc": [
     "MLInterfaces",
     "biomaRt",
@@ -6087,7 +6067,6 @@
     "scDblFinder",
     "zellkonverter",
     "scuttle",
-    "alabaster.se",
     "GenomicFeatures",
     "rtracklayer",
     "SpatialExperiment",
