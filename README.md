@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1531 (61%)
+- **Successfully Built:** 1541 (61%)
 - **Failed:** 18 (0%)
-- **In Progress:** 104
-- **Not Started:** 847
+- **In Progress:** 114
+- **Not Started:** 827
 
 **Progress:** 62%
 ```
 ███████████████████████████████░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1531)
+## Successfully Built Packages (1541)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1481 more ...*
+*... and 1491 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,9 +99,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (104)
+## In Progress (114)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
+- ⏳ `ASSIGN`
+- ⏳ `BERT`
+- ⏳ `BatchVaria`
+- ⏳ `BioNERO`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
 - ⏳ `CanvasXpressBio`
@@ -115,14 +119,11 @@
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DESeq2`
-- ⏳ `DNEA`
-- ⏳ `DrugVsDisease`
+- ⏳ `DExMA`
+- ⏳ `DeMixT`
 - ⏳ `EDIRquery`
-- ⏳ `EpiDISH`
-- ⏳ `GOexpress`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
-- ⏳ `GeneMeta`
 - ⏳ `GeoTcgaData`
 - ⏳ `HiCDOC`
 - ⏳ `InterCellar`
@@ -148,16 +149,14 @@
 - ⏳ `PrInCE`
 - ⏳ `ProteinBatcher`
 - ⏳ `ProteoMM`
-- ⏳ `RMassBank`
-- ⏳ `RPBC`
+- ⏳ `RFGeneRank`
 
-... and 54 more ...
+... and 64 more ...
 
-## Not Yet Started (847)
+## Not Yet Started (827)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
-- ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
@@ -170,7 +169,6 @@
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BEAT`
-- ⏸️ `BERT`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
@@ -182,7 +180,6 @@
 - ⏸️ `BasicSTARRseq`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
-- ⏸️ `BatchVaria`
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
@@ -191,7 +188,6 @@
 - ⏸️ `BindingSiteFinder`
 - ⏸️ `BioCor`
 - ⏸️ `BioGA`
-- ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 - ⏸️ `BioTIP`
 - ⏸️ `BiocCheck`
@@ -204,9 +200,13 @@
 - ⏸️ `CAMERA`
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
+- ⏸️ `CCAFE`
+- ⏸️ `CCPROMISE`
+- ⏸️ `CHRONOS`
+- ⏸️ `CMEnt`
 
-... and 797 more ...
+... and 777 more ...
 
 ---
-*Last updated: 2026-12-22 23:14:42 UTC*
+*Last updated: 2026-12-22 23:16:54 UTC*
 *Packages with verified BBS status: 241*
