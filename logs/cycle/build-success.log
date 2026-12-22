@@ -1,0 +1,41 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'cycle\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'cycle'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/cycle_1.68.0.tar.gz'
+Content type 'application/gzip' length 253887 bytes (247 KB)
+==================================================
+downloaded 247 KB
+
+* installing *source* package ‘cycle’ ...
+** this is package ‘cycle’ version ‘1.68.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning message:
+no DISPLAY variable so Tk is not available 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: no DISPLAY variable so Tk is not available
+** testing if installed package can be loaded from final location
+Warning: no DISPLAY variable so Tk is not available
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cycle’ as ‘cycle_1.68.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cycle)
+
+The downloaded source packages are in
+	‘/tmp/RtmpHdXnyr/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m10.901s
+user	0m7.353s
+sys	0m1.158s

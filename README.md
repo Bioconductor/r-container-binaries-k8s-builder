@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 440 (17%)
+- **Successfully Built:** 453 (18%)
 - **Failed:** 5 (0%)
-- **In Progress:** 154
-- **Not Started:** 1889
+- **In Progress:** 144
+- **Not Started:** 1886
 
-**Progress:** 17%
+**Progress:** 18%
 ```
-████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (440)
+## Successfully Built Packages (453)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BioCartaImage](https://bioconductor.org/packages/3.24/bioc/html/BioCartaImage.html) | [log](logs/BioCartaImage/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BioCartaImage) |
 | [Biobase](https://bioconductor.org/packages/3.24/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Biobase) |
 
-*... and 390 more ...*
+*... and 403 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (154)
+## In Progress (144)
 - ⏳ `ABarray`
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
@@ -129,18 +129,18 @@
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MsStash`
-- ⏳ `Mulcom`
-- ⏳ `NOISeq`
 - ⏳ `NPARC`
-- ⏳ `NanoStringDiff`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
 - ⏳ `PCAN`
-- ⏳ `PLPE`
+- ⏳ `QRscore`
+- ⏳ `RImmPort`
+- ⏳ `RNASeqPower`
+- ⏳ `RUVcorr`
 
-... and 104 more ...
+... and 94 more ...
 
-## Not Yet Started (1889)
+## Not Yet Started (1886)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +192,8 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSpaRse`
 
-... and 1839 more ...
+... and 1836 more ...
 
 ---
-*Last updated: 2026-12-22 17:57:35 UTC*
+*Last updated: 2026-12-22 18:00:16 UTC*
 *Packages with verified BBS status: 177*
