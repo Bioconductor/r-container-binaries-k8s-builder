@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1222 (49%)
+- **Successfully Built:** 1236 (49%)
 - **Failed:** 16 (0%)
-- **In Progress:** 208
-- **Not Started:** 1048
+- **In Progress:** 196
+- **Not Started:** 1046
 
-**Progress:** 49%
+**Progress:** 50%
 ```
-████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1222)
+## Successfully Built Packages (1236)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1172 more ...*
+*... and 1186 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,12 +97,11 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (208)
+## In Progress (196)
 - ⏳ `ADAMgui`
 - ⏳ `ASURAT`
 - ⏳ `AnnotationFilter`
 - ⏳ `BLMA`
-- ⏳ `BREW3R.r`
 - ⏳ `BUSseq`
 - ⏳ `BatChef`
 - ⏳ `BiocHail`
@@ -144,14 +143,15 @@
 - ⏳ `GeoTcgaData`
 - ⏳ `GraphExperiment`
 - ⏳ `HERON`
-- ⏳ `HiSpaR`
-- ⏳ `IFAA`
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
+- ⏳ `KEGGemUP`
+- ⏳ `LRcell`
+- ⏳ `LimROTS`
 
-... and 158 more ...
+... and 146 more ...
 
-## Not Yet Started (1048)
+## Not Yet Started (1046)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 
-... and 998 more ...
+... and 996 more ...
 
 ---
-*Last updated: 2026-12-22 21:41:09 UTC*
+*Last updated: 2026-12-22 21:44:02 UTC*
 *Packages with verified BBS status: 232*
