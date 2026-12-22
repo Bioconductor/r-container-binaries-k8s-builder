@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 359 (14%)
+- **Successfully Built:** 363 (14%)
 - **Failed:** 5 (0%)
 - **In Progress:** 105
-- **Not Started:** 2019
+- **Not Started:** 2015
 
 **Progress:** 14%
 ```
 ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (359)
+## Successfully Built Packages (363)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -42,11 +42,11 @@
 | [BiocBaseUtils](https://bioconductor.org/packages/3.24/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBaseUtils) |
 | [BiocBuildReporter](https://bioconductor.org/packages/3.24/bioc/html/BiocBuildReporter.html) | [log](logs/BiocBuildReporter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBuildReporter) |
 | [BiocFileCache](https://bioconductor.org/packages/3.24/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocFileCache) |
+| [BiocGenerics](https://bioconductor.org/packages/3.24/bioc/html/BiocGenerics.html) | [log](logs/BiocGenerics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocGenerics) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.24/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
-| [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 309 more ...*
+*... and 313 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,8 +94,7 @@
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
-- ⏳ `BiocGenerics`
-- ⏳ `BiocVersion`
+- ⏳ `BUS`
 - ⏳ `CARNIVAL`
 - ⏳ `CausalR`
 - ⏳ `CytoGLMM`
@@ -103,11 +102,11 @@
 - ⏳ `DepInfeR`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
+- ⏳ `Fancy`
 - ⏳ `GGPA`
 - ⏳ `GRENITS`
 - ⏳ `GSEAmining`
 - ⏳ `GeneGA`
-- ⏳ `GladiaTOX`
 - ⏳ `GraphAlignment`
 - ⏳ `HVP`
 - ⏳ `Harman`
@@ -136,11 +135,12 @@
 - ⏳ `SuperCellCyto`
 - ⏳ `SwathXtend`
 - ⏳ `VennDetail`
+- ⏳ `XINA`
 - ⏳ `affxparser`
 
 ... and 55 more ...
 
-## Not Yet Started (2019)
+## Not Yet Started (2015)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -192,8 +192,8 @@
 - ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 
-... and 1969 more ...
+... and 1965 more ...
 
 ---
-*Last updated: 2026-12-22 17:44:37 UTC*
-*Packages with verified BBS status: 161*
+*Last updated: 2026-12-22 17:45:49 UTC*
+*Packages with verified BBS status: 162*
