@@ -1,0 +1,65 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ImageArray\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'ImageArray'
+also installing the dependency ‘RBioFormats’
+
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/RBioFormats_1.14.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/ImageArray_1.2.0.tar.gz'
+* installing *source* package ‘RBioFormats’ ...
+** this is package ‘RBioFormats’ version ‘1.14.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+trying URL 'https://downloads.openmicroscopy.org/bio-formats/7.3.0/artifacts/bioformats_package.jar'
+Warning in utils::download.file(bf_url, bf_jar, mode = "wb", quiet = FALSE) :
+  URL 'https://downloads.openmicroscopy.org/bio-formats/7.3.0/artifacts/bioformats_package.jar': Timeout of 600 seconds was reached
+Warning in file.remove(bf_jar) :
+  cannot remove file '/root/.cache/R/RBioFormats/bioformats_package_7.3.0.jar', reason 'No such file or directory'
+Error: package or namespace load failed for ‘RBioFormats’:
+ .onLoad failed in loadNamespace() for 'RBioFormats', details:
+  call: NULL
+  error: Failed to download Bio-Formats Java library.
+  Check your internet connection and try again. Consider setting the environment variable R_DEFAULT_INTERNET_TIMEOUT to a value higher than 100.
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing ‘/tmp/library/RBioFormats’
+* installing *source* package ‘ImageArray’ ...
+** this is package ‘ImageArray’ version ‘1.2.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ImageArray’ as ‘ImageArray_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ImageArray)
+
+The downloaded source packages are in
+	‘/tmp/RtmpvEsMz1/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+Warning message:
+In install.packages(...) :
+  installation of package ‘RBioFormats’ had non-zero exit status
+
+real	2m46.201s
+user	0m31.403s
+sys	0m3.329s
