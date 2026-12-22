@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1644 (66%)
+- **Successfully Built:** 1655 (66%)
 - **Failed:** 18 (0%)
-- **In Progress:** 76
-- **Not Started:** 763
+- **In Progress:** 88
+- **Not Started:** 740
 
-**Progress:** 66%
+**Progress:** 67%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1644)
+## Successfully Built Packages (1655)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -29,6 +29,7 @@
 | [ADAPT](https://bioconductor.org/packages/3.24/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAPT) |
 | [ADImpute](https://bioconductor.org/packages/3.24/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADImpute) |
 | [ADaCGH2](https://bioconductor.org/packages/3.24/bioc/html/ADaCGH2.html) | [log](logs/ADaCGH2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADaCGH2) |
+| [AGDEX](https://bioconductor.org/packages/3.24/bioc/html/AGDEX.html) | [log](logs/AGDEX/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AGDEX) |
 | [AIMS](https://bioconductor.org/packages/3.24/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.24/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ALDEx2) |
 | [AMARETTO](https://bioconductor.org/packages/3.24/bioc/html/AMARETTO.html) | [log](logs/AMARETTO/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AMARETTO) |
@@ -44,13 +45,11 @@
 | [ASSET](https://bioconductor.org/packages/3.24/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSET) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 | [AWAggregator](https://bioconductor.org/packages/3.24/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWAggregator) |
-| [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
 
-*... and 1594 more ...*
+*... and 1605 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [universalmotif](https://bioconductor.org/packages/3.24/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.24/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.24/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.24/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vbmp) |
@@ -58,6 +57,7 @@
 | [veloviz](https://bioconductor.org/packages/3.24/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/veloviz) |
 | [vidger](https://bioconductor.org/packages/3.24/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.24/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/viper) |
+| [vissE](https://bioconductor.org/packages/3.24/bioc/html/vissE.html) | [log](logs/vissE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vissE) |
 | [vsclust](https://bioconductor.org/packages/3.24/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.24/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsn) |
 | [wSIR](https://bioconductor.org/packages/3.24/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wSIR) |
@@ -99,45 +99,50 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (76)
+## In Progress (88)
 - ⏳ `ASSIGN`
+- ⏳ `AUCell`
 - ⏳ `BERT`
 - ⏳ `BatchVaria`
+- ⏳ `BicARE`
+- ⏳ `BioCor`
 - ⏳ `BioNERO`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
 - ⏳ `CellBench`
+- ⏳ `Cepo`
 - ⏳ `CluMSID`
-- ⏳ `CompoundDb`
 - ⏳ `CoreGx`
-- ⏳ `DAPAR`
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DExMA`
 - ⏳ `DeMixT`
 - ⏳ `GENESIS`
+- ⏳ `GSRI`
+- ⏳ `GSVA`
+- ⏳ `GlobalAncova`
 - ⏳ `MGFM`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MultiAssaySpatialExperiment`
-- ⏳ `MultiBaC`
 - ⏳ `OAtools`
 - ⏳ `OmaDB`
 - ⏳ `PACE`
-- ⏳ `PREDA`
-- ⏳ `ProteinBatcher`
+- ⏳ `PROMISE`
+- ⏳ `PanomiR`
 - ⏳ `ProteoMM`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
-- ⏳ `SingleCellAlleleExperiment`
 - ⏳ `SpNeigh`
 - ⏳ `SpaceMarkers`
 - ⏳ `SpotClean`
 - ⏳ `SpotSweeper`
 - ⏳ `Statial`
 - ⏳ `SynExtend`
+- ⏳ `TMSig`
 - ⏳ `TSENAT`
+- ⏳ `TissueEnrich`
 - ⏳ `VisiumIO`
 - ⏳ `cigarillo`
 - ⏳ `consICA`
@@ -145,21 +150,14 @@
 - ⏳ `epigenomix`
 - ⏳ `exploreSE`
 - ⏳ `geneplotter`
-- ⏳ `hpar`
-- ⏳ `imcRtools`
-- ⏳ `ipdDb`
-- ⏳ `lantern`
-- ⏳ `levi`
 
-... and 26 more ...
+... and 38 more ...
 
-## Not Yet Started (763)
-- ⏸️ `AGDEX`
+## Not Yet Started (740)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
-- ⏸️ `AUCell`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
 - ⏸️ `AnnotationHubData`
@@ -182,9 +180,7 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
-- ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
-- ⏸️ `BioCor`
 - ⏸️ `BioGA`
 - ⏸️ `BioNet`
 - ⏸️ `BioTIP`
@@ -204,9 +200,13 @@
 - ⏸️ `CMEnt`
 - ⏸️ `CNEr`
 - ⏸️ `CNORdt`
+- ⏸️ `CNORfeeder`
+- ⏸️ `CNORfuzzy`
+- ⏸️ `CNORode`
+- ⏸️ `CNVfilteR`
 
-... and 713 more ...
+... and 690 more ...
 
 ---
-*Last updated: 2026-12-22 23:43:51 UTC*
-*Packages with verified BBS status: 246*
+*Last updated: 2026-12-22 23:46:22 UTC*
+*Packages with verified BBS status: 248*
