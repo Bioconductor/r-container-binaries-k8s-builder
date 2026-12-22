@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 603 (24%)
+- **Successfully Built:** 610 (24%)
 - **Failed:** 7 (0%)
-- **In Progress:** 64
+- **In Progress:** 57
 - **Not Started:** 1814
 
 **Progress:** 24%
@@ -16,7 +16,7 @@
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (603)
+## Successfully Built Packages (610)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 553 more ...*
+*... and 560 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (64)
+## In Progress (57)
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -96,7 +96,6 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
-- ⏳ `DeepPINCS`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
@@ -124,23 +123,24 @@
 - ⏳ `a4Core`
 - ⏳ `affy`
 - ⏳ `affycomp`
-- ⏳ `alevinQC`
 - ⏳ `annotationTools`
 - ⏳ `antiProfiles`
 - ⏳ `bioDist`
 - ⏳ `biocroxytest`
 - ⏳ `cancerclass`
-- ⏳ `cellmigRation`
-- ⏳ `cellscape`
 - ⏳ `cellxgenedp`
-- ⏳ `clustComp`
-- ⏳ `coGPS`
 - ⏳ `covEB`
 - ⏳ `ddCt`
-- ⏳ `demuxmix`
 - ⏳ `diffuStats`
+- ⏳ `dir.expiry`
+- ⏳ `discordant`
+- ⏳ `dks`
+- ⏳ `dyebias`
+- ⏳ `ecolitk`
+- ⏳ `eds`
+- ⏳ `faers`
 
-... and 14 more ...
+... and 7 more ...
 
 ## Not Yet Started (1814)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 1764 more ...
 
 ---
-*Last updated: 2026-12-22 18:33:32 UTC*
+*Last updated: 2026-12-22 18:34:50 UTC*
 *Packages with verified BBS status: 203*
