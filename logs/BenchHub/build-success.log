@@ -1,0 +1,134 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'BenchHub\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'BenchHub'
+also installing the dependencies ‘performance’, ‘marginaleffects’, ‘survAUC’, ‘dotwhisker’, ‘splitTools’, ‘anndata’, ‘cvTools’, ‘funkyheatmap’, ‘DO.db’, ‘EnsDb.Hsapiens.v86’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/performance_0.20.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/marginaleffects_1.0.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/survAUC_1.4-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/dotwhisker_0.8.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/splitTools_1.0.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/anndata_0.8.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/cvTools_0.3.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/funkyheatmap_0.5.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/DO.db_2.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/EnsDb.Hsapiens.v86_2.99.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/BenchHub_1.0.0.tar.gz'
+* installing *binary* package ‘performance’ ...
+* package ‘performance’ successfully unpacked and SHA256 sums checked
+* ‘performance’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘performance’ as ‘performance_0.20.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (performance)
+* installing *binary* package ‘marginaleffects’ ...
+* package ‘marginaleffects’ successfully unpacked and SHA256 sums checked
+* ‘marginaleffects’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘marginaleffects’ as ‘marginaleffects_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (marginaleffects)
+* installing *binary* package ‘survAUC’ ...
+* package ‘survAUC’ successfully unpacked and SHA256 sums checked
+* ‘survAUC’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘survAUC’ as ‘survAUC_1.4-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (survAUC)
+* installing *binary* package ‘splitTools’ ...
+* package ‘splitTools’ successfully unpacked and SHA256 sums checked
+* ‘splitTools’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘splitTools’ as ‘splitTools_1.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (splitTools)
+* installing *binary* package ‘anndata’ ...
+* package ‘anndata’ successfully unpacked and SHA256 sums checked
+* ‘anndata’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘anndata’ as ‘anndata_0.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (anndata)
+* installing *binary* package ‘cvTools’ ...
+* package ‘cvTools’ successfully unpacked and SHA256 sums checked
+* ‘cvTools’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cvTools’ as ‘cvTools_0.3.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cvTools)
+* installing *binary* package ‘funkyheatmap’ ...
+* package ‘funkyheatmap’ successfully unpacked and SHA256 sums checked
+* ‘funkyheatmap’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘funkyheatmap’ as ‘funkyheatmap_0.5.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (funkyheatmap)
+* installing *source* package ‘DO.db’ ...
+** this is package ‘DO.db’ version ‘2.9’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DO.db’ as ‘DO.db_2.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DO.db)
+* installing *source* package ‘EnsDb.Hsapiens.v86’ ...
+** this is package ‘EnsDb.Hsapiens.v86’ version ‘2.99.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EnsDb.Hsapiens.v86’ as ‘EnsDb.Hsapiens.v86_2.99.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EnsDb.Hsapiens.v86)
+* installing *binary* package ‘dotwhisker’ ...
+* package ‘dotwhisker’ successfully unpacked and SHA256 sums checked
+* ‘dotwhisker’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dotwhisker’ as ‘dotwhisker_0.8.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dotwhisker)
+* installing *source* package ‘BenchHub’ ...
+** this is package ‘BenchHub’ version ‘1.0.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BenchHub’ as ‘BenchHub_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BenchHub)
+
+The downloaded source packages are in
+	‘/tmp/RtmpILisYt/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	2m33.579s
+user	2m18.753s
+sys	0m7.793s
