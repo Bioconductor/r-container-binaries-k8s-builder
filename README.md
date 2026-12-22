@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 275 (11%)
+- **Successfully Built:** 276 (11%)
 - **Failed:** 4 (0%)
-- **In Progress:** 169
-- **Not Started:** 2040
+- **In Progress:** 172
+- **Not Started:** 2036
 
 **Progress:** 11%
 ```
 █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (275)
+## Successfully Built Packages (276)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -33,6 +33,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
+| [BaseSpaceR](https://bioconductor.org/packages/3.24/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BaseSpaceR) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.24/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BeadDataPackR) |
 | [BioCartaImage](https://bioconductor.org/packages/3.24/bioc/html/BioCartaImage.html) | [log](logs/BioCartaImage/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BioCartaImage) |
 | [BiocBuildReporter](https://bioconductor.org/packages/3.24/bioc/html/BiocBuildReporter.html) | [log](logs/BiocBuildReporter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBuildReporter) |
@@ -44,9 +45,8 @@
 | [BufferedMatrix](https://bioconductor.org/packages/3.24/bioc/html/BufferedMatrix.html) | [log](logs/BufferedMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BufferedMatrix) |
 | [CFAssay](https://bioconductor.org/packages/3.24/bioc/html/CFAssay.html) | [log](logs/CFAssay/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/CFAssay) |
 | [CGEN](https://bioconductor.org/packages/3.24/bioc/html/CGEN.html) | [log](logs/CGEN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/CGEN) |
-| [COSNet](https://bioconductor.org/packages/3.24/bioc/html/COSNet.html) | [log](logs/COSNet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/COSNet) |
 
-*... and 225 more ...*
+*... and 226 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,19 +85,20 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (169)
+## In Progress (172)
 - ⏳ `AlphaBeta`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
-- ⏳ `BaseSpaceR`
 - ⏳ `BenchHub`
 - ⏳ `BiocBaseUtils`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocMaintainerApp`
 - ⏳ `BiocVersion`
+- ⏳ `BufferedMatrixMethods`
 - ⏳ `CARNIVAL`
+- ⏳ `CNAnorm`
 - ⏳ `CONSTANd`
 - ⏳ `CausalR`
 - ⏳ `Chicago`
@@ -135,11 +136,10 @@
 - ⏳ `LEA`
 - ⏳ `LPE`
 - ⏳ `LedPred`
-- ⏳ `MSstatsResponse`
 
-... and 119 more ...
+... and 122 more ...
 
-## Not Yet Started (2040)
+## Not Yet Started (2036)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -191,8 +191,8 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 
-... and 1990 more ...
+... and 1986 more ...
 
 ---
-*Last updated: 2026-12-22 17:23:49 UTC*
-*Packages with verified BBS status: 150*
+*Last updated: 2026-12-22 17:26:09 UTC*
+*Packages with verified BBS status: 151*
