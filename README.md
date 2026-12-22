@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 709 (28%)
+- **Successfully Built:** 710 (28%)
 - **Failed:** 7 (0%)
 - **In Progress:** 28
-- **Not Started:** 1744
+- **Not Started:** 1743
 
 **Progress:** 28%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (709)
+## Successfully Built Packages (710)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 659 more ...*
+*... and 660 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,11 +96,11 @@
 - ⏳ `OncoSimulR`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
-- ⏳ `RbcBook1`
 - ⏳ `Rnits`
 - ⏳ `SPIA`
 - ⏳ `STATegRa`
 - ⏳ `Seqinfo`
+- ⏳ `SparseArray`
 - ⏳ `Spectra`
 - ⏳ `TurboNorm`
 - ⏳ `a4Classif`
@@ -118,7 +118,7 @@
 - ⏳ `simona`
 - ⏳ `vsn`
 
-## Not Yet Started (1744)
+## Not Yet Started (1743)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -170,8 +170,8 @@
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 
-... and 1694 more ...
+... and 1693 more ...
 
 ---
-*Last updated: 2026-12-22 18:50:50 UTC*
+*Last updated: 2026-12-22 18:51:25 UTC*
 *Packages with verified BBS status: 205*
