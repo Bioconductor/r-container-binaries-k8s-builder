@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1047 (42%)
+- **Successfully Built:** 1054 (42%)
 - **Failed:** 12 (0%)
-- **In Progress:** 214
-- **Not Started:** 1216
+- **In Progress:** 209
+- **Not Started:** 1214
 
 **Progress:** 42%
 ```
 █████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1047)
+## Successfully Built Packages (1054)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 
-*... and 997 more ...*
+*... and 1004 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,9 +93,10 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (214)
+## In Progress (209)
 - ⏳ `ADAMgui`
 - ⏳ `AnnotationFilter`
+- ⏳ `BLMA`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
 - ⏳ `BiocHubsShiny`
@@ -143,11 +144,10 @@
 - ⏳ `MWASTools`
 - ⏳ `Macarron`
 - ⏳ `MetMashR`
-- ⏳ `MetNet`
 
-... and 164 more ...
+... and 159 more ...
 
-## Not Yet Started (1216)
+## Not Yet Started (1214)
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -172,7 +172,6 @@
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
-- ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
@@ -198,9 +197,10 @@
 - ⏸️ `BioGA`
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
+- ⏸️ `BioTIP`
 
-... and 1166 more ...
+... and 1164 more ...
 
 ---
-*Last updated: 2026-12-22 20:36:32 UTC*
+*Last updated: 2026-12-22 20:38:24 UTC*
 *Packages with verified BBS status: 223*
