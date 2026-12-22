@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 619 (24%)
+- **Successfully Built:** 630 (25%)
 - **Failed:** 7 (0%)
-- **In Progress:** 49
-- **Not Started:** 1813
+- **In Progress:** 46
+- **Not Started:** 1805
 
 **Progress:** 25%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (619)
+## Successfully Built Packages (630)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 569 more ...*
+*... and 580 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (49)
+## In Progress (46)
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -97,12 +97,6 @@
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `ExploreModelMatrix`
-- ⏳ `GenProSeq`
-- ⏳ `GeneExpressionSignature`
-- ⏳ `GeneSelectMMD`
-- ⏳ `HELP`
-- ⏳ `HEM`
-- ⏳ `HybridMTest`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBioNet`
@@ -125,21 +119,24 @@
 - ⏳ `affycomp`
 - ⏳ `annotationTools`
 - ⏳ `antiProfiles`
+- ⏳ `basilisk`
+- ⏳ `basilisk.utils`
 - ⏳ `bioDist`
-- ⏳ `biocroxytest`
+- ⏳ `biocmake`
 - ⏳ `cancerclass`
-- ⏳ `cellxgenedp`
 - ⏳ `covEB`
 - ⏳ `ddCt`
 - ⏳ `discordant`
-- ⏳ `dks`
 - ⏳ `dyebias`
 - ⏳ `ecolitk`
 - ⏳ `faers`
 - ⏳ `fgsea`
+- ⏳ `gdscloud`
 - ⏳ `hypergraph`
+- ⏳ `rawDiag`
+- ⏳ `rebook`
 
-## Not Yet Started (1813)
+## Not Yet Started (1805)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -191,8 +188,8 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 
-... and 1763 more ...
+... and 1755 more ...
 
 ---
-*Last updated: 2026-12-22 18:36:04 UTC*
+*Last updated: 2026-12-22 18:37:45 UTC*
 *Packages with verified BBS status: 203*
