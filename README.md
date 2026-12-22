@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 550 (22%)
+- **Successfully Built:** 557 (22%)
 - **Failed:** 6 (0%)
-- **In Progress:** 108
+- **In Progress:** 101
 - **Not Started:** 1824
 
 **Progress:** 22%
@@ -16,7 +16,7 @@
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (550)
+## Successfully Built Packages (557)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -36,6 +36,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
+| [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
@@ -44,17 +45,16 @@
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
 | [BG2](https://bioconductor.org/packages/3.24/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BG2) |
-| [BUS](https://bioconductor.org/packages/3.24/bioc/html/BUS.html) | [log](logs/BUS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BUS) |
 
-*... and 500 more ...*
+*... and 507 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [synapsis](https://bioconductor.org/packages/3.24/bioc/html/synapsis.html) | [log](logs/synapsis/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synapsis) |
 | [systemPipeShiny](https://bioconductor.org/packages/3.24/bioc/html/systemPipeShiny.html) | [log](logs/systemPipeShiny/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/systemPipeShiny) |
 | [tanggle](https://bioconductor.org/packages/3.24/bioc/html/tanggle.html) | [log](logs/tanggle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tanggle) |
 | [ternarynet](https://bioconductor.org/packages/3.24/bioc/html/ternarynet.html) | [log](logs/ternarynet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ternarynet) |
 | [tidysbml](https://bioconductor.org/packages/3.24/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tidysbml) |
+| [timeOmics](https://bioconductor.org/packages/3.24/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timeOmics) |
 | [timecourse](https://bioconductor.org/packages/3.24/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.24/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.24/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tkWidgets) |
@@ -87,8 +87,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (108)
-- ⏳ `AlpsNMR`
+## In Progress (101)
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
 - ⏳ `BEclear`
@@ -99,10 +98,8 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
-- ⏳ `DepecheR`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `ExploreModelMatrix`
-- ⏳ `GRENITS`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
 - ⏳ `GraphAT`
@@ -123,7 +120,6 @@
 - ⏳ `MsCoreUtils`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
-- ⏳ `PLSDAbatch`
 - ⏳ `Pedixplorer`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
@@ -138,8 +134,12 @@
 - ⏳ `SPEM`
 - ⏳ `SRAdb`
 - ⏳ `Summix`
+- ⏳ `TrIdent`
+- ⏳ `UCSC.utils`
+- ⏳ `a4Core`
+- ⏳ `a4Preproc`
 
-... and 58 more ...
+... and 51 more ...
 
 ## Not Yet Started (1824)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1774 more ...
 
 ---
-*Last updated: 2026-12-22 18:21:43 UTC*
-*Packages with verified BBS status: 192*
+*Last updated: 2026-12-22 18:23:27 UTC*
+*Packages with verified BBS status: 194*

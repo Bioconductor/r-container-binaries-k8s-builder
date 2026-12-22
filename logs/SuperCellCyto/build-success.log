@@ -1,0 +1,122 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'SuperCellCyto\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'SuperCellCyto'
+also installing the dependencies ‘weights’, ‘plotfunctions’, ‘cytolib’, ‘charport’, ‘SuperCell’, ‘flowCore’, ‘qs2’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/weights_1.1.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/plotfunctions_1.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/cytolib_2.26.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/charport_0.3.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/SuperCell_1.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/flowCore_2.26.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/qs2_0.5.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/SuperCellCyto_1.4.0.tar.gz'
+* installing *binary* package ‘weights’ ...
+* package ‘weights’ successfully unpacked and SHA256 sums checked
+* ‘weights’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘weights’ as ‘weights_1.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (weights)
+* installing *binary* package ‘plotfunctions’ ...
+* package ‘plotfunctions’ successfully unpacked and SHA256 sums checked
+* ‘plotfunctions’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘plotfunctions’ as ‘plotfunctions_1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (plotfunctions)
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package ‘cytolib’ ...
+** this is package ‘cytolib’ version ‘2.26.0’
+** using staged installation
+checking for a sed that does not truncate output... /usr/bin/sed
+'config' variable 'CXX11FLAGS' is defunct
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking how to run the C++ preprocessor... g++ -std=gnu++20 -E
+checking whether we are using the GNU C++ compiler... (cached) yes
+checking whether g++ -std=gnu++20 accepts -g... (cached) yes
+configure: Parsing cytolib version info ...
+configure: CYTOLIB_VERSION=2.26.0
+configure: creating ./config.status
+config.status: creating inst/include/cytolib/cytolibConfig.h
+config.status: creating src/Makevars
+** libs
+specified C++11
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c dummy.cpp -o dummy.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/system/src/error_code.cpp -o boost/libs/system/src/error_code.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/filesystem/src/codecvt_error_category.cpp -o boost/libs/filesystem/src/codecvt_error_category.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/filesystem/src/directory.cpp -o boost/libs/filesystem/src/directory.o
+boost/libs/filesystem/src/directory.cpp:92:28: error: no declaration matches ‘void boost::filesystem::directory_entry::refresh_impl(boost::system::error_code*) const’
+   92 | BOOST_FILESYSTEM_DECL void directory_entry::refresh_impl(system::error_code* ec) const
+      |                            ^~~~~~~~~~~~~~~
+compilation terminated due to -Wfatal-errors.
+make: *** [/usr/local/lib/R/etc/Makeconf:199: boost/libs/filesystem/src/directory.o] Error 1
+ERROR: compilation failed for package ‘cytolib’
+* removing ‘/tmp/library/cytolib’
+* installing *binary* package ‘charport’ ...
+* package ‘charport’ successfully unpacked and SHA256 sums checked
+* ‘charport’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘charport’ as ‘charport_0.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (charport)
+* installing *binary* package ‘SuperCell’ ...
+* package ‘SuperCell’ successfully unpacked and SHA256 sums checked
+* ‘SuperCell’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SuperCell’ as ‘SuperCell_1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SuperCell)
+ERROR: dependency ‘cytolib’ is not available for package ‘flowCore’
+Perhaps try a variation of:
+install.packages('cytolib')
+* removing ‘/tmp/library/flowCore’
+* installing *binary* package ‘qs2’ ...
+* package ‘qs2’ successfully unpacked and SHA256 sums checked
+* ‘qs2’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘qs2’ as ‘qs2_0.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (qs2)
+* installing *source* package ‘SuperCellCyto’ ...
+** this is package ‘SuperCellCyto’ version ‘1.4.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SuperCellCyto’ as ‘SuperCellCyto_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SuperCellCyto)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4ayJFQ/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘cytolib’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘flowCore’ had non-zero exit status
+
+real	0m25.283s
+user	0m18.317s
+sys	0m3.934s
