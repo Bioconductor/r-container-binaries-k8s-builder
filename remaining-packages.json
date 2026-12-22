@@ -109,7 +109,6 @@
     "InteractionSet",
     "KEGGREST",
     "regioneR",
-    "universalmotif",
     "ensembldb",
     "AnnotationHub",
     "TFBSTools",
@@ -1002,7 +1001,6 @@
     "KEGGREST",
     "regioneR",
     "rtracklayer",
-    "universalmotif",
     "ensembldb",
     "AnnotationFilter",
     "cigarillo",
@@ -1339,7 +1337,6 @@
     "InteractionSet",
     "KEGGREST",
     "regioneR",
-    "universalmotif",
     "ensembldb",
     "cigarillo",
     "AnnotationFilter",
@@ -2245,7 +2242,6 @@
     "InteractionSet",
     "KEGGREST",
     "regioneR",
-    "universalmotif",
     "ensembldb",
     "cigarillo",
     "AnnotationFilter"
@@ -3366,7 +3362,6 @@
     "cigarillo"
   ],
   "MotifPeeker": [
-    "universalmotif",
     "rtracklayer",
     "SummarizedExperiment",
     "GenomicAlignments",
@@ -3508,7 +3503,6 @@
     "RBGL",
     "biomaRt",
     "regioneR",
-    "universalmotif",
     "ensembldb",
     "AnnotationHub",
     "TFBSTools",
@@ -4065,7 +4059,6 @@
     "biomaRt",
     "InteractionSet",
     "regioneR",
-    "universalmotif",
     "ensembldb",
     "AnnotationFilter",
     "cigarillo"
@@ -4587,7 +4580,6 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "GenomicFeatures",
-    "universalmotif",
     "KEGGREST",
     "rtracklayer",
     "SummarizedExperiment",
@@ -5591,13 +5583,10 @@
   ],
   "alabaster": [
     "alabaster.matrix",
-    "alabaster.ranges",
     "alabaster.se",
     "alabaster.sce",
     "alabaster.spatial",
-    "alabaster.string",
     "alabaster.vcf",
-    "alabaster.bumpy",
     "alabaster.mae",
     "MultiAssayExperiment",
     "SingleCellExperiment",
@@ -5612,27 +5601,21 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "alabaster.bumpy": [],
-  "alabaster.files": [],
   "alabaster.mae": [
     "MultiAssayExperiment",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "alabaster.matrix": [],
-  "alabaster.ranges": [],
   "alabaster.sce": [
     "SingleCellExperiment",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "alabaster.se": [
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "alabaster.sfe": [
@@ -5645,7 +5628,6 @@
     "alabaster.se",
     "SpatialExperiment",
     "DropletUtils",
-    "alabaster.ranges",
     "alabaster.matrix",
     "DelayedMatrixStats",
     "scuttle"
@@ -5656,26 +5638,20 @@
     "SingleCellExperiment",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
-  "alabaster.string": [],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
     "alabaster.sce",
-    "alabaster.string",
     "SingleCellExperiment",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
     "alabaster.se",
-    "alabaster.string",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix",
     "AnnotationDbi",
     "rtracklayer",
@@ -5840,21 +5816,18 @@
   "augere.de": [
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "augere.gsea": [
     "augere.de",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "augere.screen": [
     "augere.de",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.ranges",
     "alabaster.matrix"
   ],
   "augere.solo": [
@@ -6477,7 +6450,6 @@
   "circRNAprofiler": [
     "rtracklayer",
     "DESeq2",
-    "universalmotif",
     "AnnotationHub",
     "gwascat",
     "BSgenome",
@@ -8744,9 +8716,7 @@
     "SummarizedExperiment"
   ],
   "megadepth": [],
-  "memes": [
-    "universalmotif"
-  ],
+  "memes": [],
   "mesa": [
     "qsea",
     "plyranges",
@@ -9221,9 +9191,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "motifTestR": [
-    "universalmotif"
-  ],
+  "motifTestR": [],
   "motifbreakR": [
     "MotifDb",
     "BSgenome",
@@ -9914,7 +9882,6 @@
     "GOSemSim",
     "KEGGREST",
     "annotate",
-    "universalmotif",
     "DOSE"
   ],
   "pqsfinder": [],
@@ -11084,7 +11051,6 @@
     "SpatialExperiment",
     "alabaster.sce",
     "genefilter",
-    "alabaster.ranges",
     "KEGGREST",
     "GenomicAlignments",
     "cigarillo"
@@ -11725,7 +11691,6 @@
     "VariantAnnotation",
     "AnnotationFilter"
   ],
-  "universalmotif": [],
   "velociraptor": [
     "SummarizedExperiment",
     "zellkonverter",
@@ -11808,7 +11773,6 @@
     "KEGGREST",
     "regioneR",
     "rtracklayer",
-    "universalmotif",
     "ensembldb",
     "systemPipeR",
     "apeglm",
