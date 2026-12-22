@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 601 (24%)
+- **Successfully Built:** 603 (24%)
 - **Failed:** 7 (0%)
 - **In Progress:** 64
-- **Not Started:** 1816
+- **Not Started:** 1814
 
 **Progress:** 24%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (601)
+## Successfully Built Packages (603)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 551 more ...*
+*... and 553 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tidysbml](https://bioconductor.org/packages/3.24/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tidysbml) |
 | [timeOmics](https://bioconductor.org/packages/3.24/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timeOmics) |
 | [timecourse](https://bioconductor.org/packages/3.24/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.24/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timescape) |
@@ -75,6 +74,7 @@
 | [weaver](https://bioconductor.org/packages/3.24/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/weaver) |
 | [widgetTools](https://bioconductor.org/packages/3.24/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/widgetTools) |
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
+| [xmapbridge](https://bioconductor.org/packages/3.24/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xmapbridge) |
 
 ## Failed Packages (7)
 
@@ -96,6 +96,7 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
+- ⏳ `DeepPINCS`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
@@ -118,12 +119,12 @@
 - ⏳ `Rgraphviz`
 - ⏳ `Rmagpie`
 - ⏳ `SRAdb`
-- ⏳ `TMixClust`
 - ⏳ `TrIdent`
 - ⏳ `UCSC.utils`
 - ⏳ `a4Core`
 - ⏳ `affy`
 - ⏳ `affycomp`
+- ⏳ `alevinQC`
 - ⏳ `annotationTools`
 - ⏳ `antiProfiles`
 - ⏳ `bioDist`
@@ -138,11 +139,10 @@
 - ⏳ `ddCt`
 - ⏳ `demuxmix`
 - ⏳ `diffuStats`
-- ⏳ `dir.expiry`
 
 ... and 14 more ...
 
-## Not Yet Started (1816)
+## Not Yet Started (1814)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 
-... and 1766 more ...
+... and 1764 more ...
 
 ---
-*Last updated: 2026-12-22 18:32:17 UTC*
-*Packages with verified BBS status: 202*
+*Last updated: 2026-12-22 18:33:32 UTC*
+*Packages with verified BBS status: 203*
