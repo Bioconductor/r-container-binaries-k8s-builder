@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 37 (1%)
+- **Successfully Built:** 41 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 313
-- **Not Started:** 2138
+- **In Progress:** 310
+- **Not Started:** 2137
 
 **Progress:** 1%
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (37)
+## Successfully Built Packages (41)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -51,14 +51,18 @@
 | [iSeq](https://bioconductor.org/packages/3.24/bioc/html/iSeq.html) | [log](logs/iSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/iSeq) |
 | [ibh](https://bioconductor.org/packages/3.24/bioc/html/ibh.html) | [log](logs/ibh/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ibh) |
 | [illuminaio](https://bioconductor.org/packages/3.24/bioc/html/illuminaio.html) | [log](logs/illuminaio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/illuminaio) |
+| [imageTCGA](https://bioconductor.org/packages/3.24/bioc/html/imageTCGA.html) | [log](logs/imageTCGA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/imageTCGA) |
 | [impute](https://bioconductor.org/packages/3.24/bioc/html/impute.html) | [log](logs/impute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/impute) |
 | [interacCircos](https://bioconductor.org/packages/3.24/bioc/html/interacCircos.html) | [log](logs/interacCircos/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/interacCircos) |
 | [iterativeBMAsurv](https://bioconductor.org/packages/3.24/bioc/html/iterativeBMAsurv.html) | [log](logs/iterativeBMAsurv/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/iterativeBMAsurv) |
 | [koinar](https://bioconductor.org/packages/3.24/bioc/html/koinar.html) | [log](logs/koinar/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/koinar) |
 | [les](https://bioconductor.org/packages/3.24/bioc/html/les.html) | [log](logs/les/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/les) |
 | [lfa](https://bioconductor.org/packages/3.24/bioc/html/lfa.html) | [log](logs/lfa/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/lfa) |
+| [logicFS](https://bioconductor.org/packages/3.24/bioc/html/logicFS.html) | [log](logs/logicFS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/logicFS) |
+| [lpsymphony](https://bioconductor.org/packages/3.24/bioc/html/lpsymphony.html) | [log](logs/lpsymphony/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/lpsymphony) |
+| [maCorrPlot](https://bioconductor.org/packages/3.24/bioc/html/maCorrPlot.html) | [log](logs/maCorrPlot/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/maCorrPlot) |
 
-## In Progress (313)
+## In Progress (310)
 - ⏳ `BG2`
 - ⏳ `BaseSpaceR`
 - ⏳ `BeadDataPackR`
@@ -110,9 +114,9 @@
 - ⏳ `GSEAmining`
 - ⏳ `GSgalgoR`
 
-... and 263 more ...
+... and 260 more ...
 
-## Not Yet Started (2138)
+## Not Yet Started (2137)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -164,8 +168,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 2088 more ...
+... and 2087 more ...
 
 ---
-*Last updated: 2026-12-22 16:17:27 UTC*
-*Packages with verified BBS status: 37*
+*Last updated: 2026-12-22 16:20:56 UTC*
+*Packages with verified BBS status: 41*
