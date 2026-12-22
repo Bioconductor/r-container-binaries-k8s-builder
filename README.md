@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 835 (33%)
+- **Successfully Built:** 843 (33%)
 - **Failed:** 10 (0%)
-- **In Progress:** 89
-- **Not Started:** 1555
+- **In Progress:** 103
+- **Not Started:** 1533
 
-**Progress:** 33%
+**Progress:** 34%
 ```
-████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (835)
+## Successfully Built Packages (843)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.24/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILGCP) |
 
-*... and 785 more ...*
+*... and 793 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,22 +91,30 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (89)
+## In Progress (103)
+- ⏳ `ADAPT`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
 - ⏳ `CGRphylo2`
 - ⏳ `Chromatograms`
+- ⏳ `ClustIRR`
 - ⏳ `DECIPHER`
 - ⏳ `DelayedMatrixStats`
 - ⏳ `DelayedRandomArray`
+- ⏳ `DuckDBArray`
+- ⏳ `DuckDBGRanges`
+- ⏳ `DuckDBSpatial`
+- ⏳ `FinfoMDS`
 - ⏳ `GeneRegionScan`
-- ⏳ `GeomxTools`
+- ⏳ `IMMAN`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `MEDME`
+- ⏳ `MSA2dist`
 - ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
+- ⏳ `MethTargetedNGS`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendMetaboLights`
@@ -118,37 +126,28 @@
 - ⏳ `MsBackendSql`
 - ⏳ `PWMEnrich`
 - ⏳ `PhyloProfile`
+- ⏳ `QSutils`
 - ⏳ `R4RNA`
+- ⏳ `RCM`
+- ⏳ `RPA`
 - ⏳ `Rcwl`
 - ⏳ `SAIGEgds`
 - ⏳ `SELEX`
+- ⏳ `SIAMCAT`
 - ⏳ `SeqVarTools`
+- ⏳ `SpiecEasi`
 - ⏳ `Structstrings`
 - ⏳ `SummarizedExperiment`
 - ⏳ `SynMut`
 - ⏳ `TDbasedUFE`
 - ⏳ `TFARM`
 - ⏳ `TargetDecoy`
-- ⏳ `TnT`
-- ⏳ `altcdfenvs`
-- ⏳ `bamsignals`
-- ⏳ `baySeq`
-- ⏳ `bcSeq`
-- ⏳ `chromDraw`
-- ⏳ `cigarillo`
-- ⏳ `cleaver`
-- ⏳ `cnvGSA`
-- ⏳ `coRdon`
-- ⏳ `cogeqc`
-- ⏳ `crisprBase`
-- ⏳ `cytolib`
 
-... and 39 more ...
+... and 53 more ...
 
-## Not Yet Started (1555)
+## Not Yet Started (1533)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
-- ⏸️ `ADAPT`
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -196,9 +195,10 @@
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BatchVaria`
+- ⏸️ `Battlefield`
 
-... and 1505 more ...
+... and 1483 more ...
 
 ---
-*Last updated: 2026-12-22 19:35:51 UTC*
+*Last updated: 2026-12-22 19:37:49 UTC*
 *Packages with verified BBS status: 212*
