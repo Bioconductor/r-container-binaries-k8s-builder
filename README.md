@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 589 (23%)
+- **Successfully Built:** 595 (23%)
 - **Failed:** 6 (0%)
-- **In Progress:** 74
-- **Not Started:** 1819
+- **In Progress:** 70
+- **Not Started:** 1817
 
-**Progress:** 23%
+**Progress:** 24%
 ```
-███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (589)
+## Successfully Built Packages (595)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 539 more ...*
+*... and 545 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,11 +87,12 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (74)
-- ⏳ `AnnotationGx`
+## In Progress (70)
 - ⏳ `BioQC`
+- ⏳ `BiocAzul`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
+- ⏳ `CIMICE`
 - ⏳ `CTDquerier`
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
@@ -99,14 +100,12 @@
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
-- ⏳ `GraphAT`
 - ⏳ `HELP`
 - ⏳ `HEM`
 - ⏳ `Harman`
 - ⏳ `HybridMTest`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
-- ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
 - ⏳ `MsCoreUtils`
@@ -119,12 +118,10 @@
 - ⏳ `RbcBook1`
 - ⏳ `Rgraphviz`
 - ⏳ `Rmagpie`
-- ⏳ `SPEM`
 - ⏳ `SRAdb`
 - ⏳ `TrIdent`
 - ⏳ `UCSC.utils`
 - ⏳ `a4Core`
-- ⏳ `a4Preproc`
 - ⏳ `affy`
 - ⏳ `affycomp`
 - ⏳ `annotationTools`
@@ -138,10 +135,13 @@
 - ⏳ `clustComp`
 - ⏳ `coGPS`
 - ⏳ `covEB`
+- ⏳ `ddCt`
+- ⏳ `demuxmix`
+- ⏳ `diffuStats`
 
-... and 24 more ...
+... and 20 more ...
 
-## Not Yet Started (1819)
+## Not Yet Started (1817)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 
-... and 1769 more ...
+... and 1767 more ...
 
 ---
-*Last updated: 2026-12-22 18:29:53 UTC*
+*Last updated: 2026-12-22 18:31:20 UTC*
 *Packages with verified BBS status: 198*
