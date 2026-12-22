@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1212 (48%)
-- **Failed:** 15 (0%)
-- **In Progress:** 215
-- **Not Started:** 1052
+- **Successfully Built:** 1222 (49%)
+- **Failed:** 16 (0%)
+- **In Progress:** 208
+- **Not Started:** 1048
 
 **Progress:** 49%
 ```
 ████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1212)
+## Successfully Built Packages (1222)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1162 more ...*
+*... and 1172 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.24/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.24/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zFPKM) |
 
-## Failed Packages (15)
+## Failed Packages (16)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -85,6 +85,7 @@
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
+| [anansi](https://bioconductor.org/packages/3.24/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/anansi) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.24/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ccImpute) | Build failed with unknown error |
 | [cellchatr](https://bioconductor.org/packages/3.24/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.24/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cytolib) | Build failed with unknown error |
@@ -96,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (215)
+## In Progress (208)
 - ⏳ `ADAMgui`
 - ⏳ `ASURAT`
 - ⏳ `AnnotationFilter`
@@ -143,14 +144,14 @@
 - ⏳ `GeoTcgaData`
 - ⏳ `GraphExperiment`
 - ⏳ `HERON`
+- ⏳ `HiSpaR`
 - ⏳ `IFAA`
-- ⏳ `ILoReg`
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
 
-... and 165 more ...
+... and 158 more ...
 
-## Not Yet Started (1052)
+## Not Yet Started (1048)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -202,8 +203,8 @@
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 
-... and 1002 more ...
+... and 998 more ...
 
 ---
-*Last updated: 2026-12-22 21:39:12 UTC*
-*Packages with verified BBS status: 231*
+*Last updated: 2026-12-22 21:41:09 UTC*
+*Packages with verified BBS status: 232*
