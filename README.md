@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1071 (43%)
+- **Successfully Built:** 1088 (43%)
 - **Failed:** 13 (0%)
-- **In Progress:** 191
-- **Not Started:** 1214
+- **In Progress:** 262
+- **Not Started:** 1126
 
-**Progress:** 43%
+**Progress:** 44%
 ```
-█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1071)
+## Successfully Built Packages (1088)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -26,6 +26,7 @@
 | [ACME](https://bioconductor.org/packages/3.24/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ACME) |
 | [ADAM](https://bioconductor.org/packages/3.24/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAM) |
 | [ADAPT](https://bioconductor.org/packages/3.24/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAPT) |
+| [ADImpute](https://bioconductor.org/packages/3.24/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.24/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.24/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ALDEx2) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.24/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AMOUNTAIN) |
@@ -44,9 +45,8 @@
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 | [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
-| [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 
-*... and 1021 more ...*
+*... and 1038 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,28 +94,39 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (191)
+## In Progress (262)
 - ⏳ `ADAMgui`
+- ⏳ `ASURAT`
 - ⏳ `AnnotationFilter`
 - ⏳ `BLMA`
 - ⏳ `BREW3R.r`
+- ⏳ `BUSseq`
+- ⏳ `BatChef`
 - ⏳ `BiocHail`
 - ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
 - ⏳ `BreastSubtypeR`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
+- ⏳ `CDI`
+- ⏳ `CHETAH`
 - ⏳ `CPSM`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CaDrA`
 - ⏳ `CalibraCurve`
 - ⏳ `CanvasXpressBio`
+- ⏳ `CellBench`
+- ⏳ `CellTrails`
+- ⏳ `ClusterFoldSimilarity`
+- ⏳ `CoGAPS`
 - ⏳ `DESeq2`
 - ⏳ `DOSE`
 - ⏳ `DeepTarget`
+- ⏳ `DifferentialRegulation`
 - ⏳ `DiscoRhythm`
 - ⏳ `Dune`
+- ⏳ `EWCE`
 - ⏳ `EpipwR`
 - ⏳ `ExpoRiskR`
 - ⏳ `FeatSeekR`
@@ -126,30 +137,18 @@
 - ⏳ `GenomicScores`
 - ⏳ `GenomicSuperSignature`
 - ⏳ `GeoTcgaData`
+- ⏳ `GloScope`
+- ⏳ `GraphExperiment`
 - ⏳ `HERON`
+- ⏳ `HIPPO`
 - ⏳ `IFAA`
+- ⏳ `ILoReg`
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
-- ⏳ `InteractionSet`
-- ⏳ `IntrinsicScan`
-- ⏳ `IsoBayes`
-- ⏳ `KEGGemUP`
-- ⏳ `LRDE`
-- ⏳ `LRcell`
-- ⏳ `LimROTS`
-- ⏳ `LipidTrend`
-- ⏳ `MACSr`
-- ⏳ `MPRAnalyze`
-- ⏳ `MRCCC`
-- ⏳ `MRManalyzeR`
-- ⏳ `MWASTools`
-- ⏳ `Macarron`
-- ⏳ `MetMashR`
 
-... and 141 more ...
+... and 212 more ...
 
-## Not Yet Started (1214)
-- ⏸️ `ADImpute`
+## Not Yet Started (1126)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -157,7 +156,6 @@
 - ⏸️ `APL`
 - ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
-- ⏸️ `ASURAT`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
@@ -177,14 +175,12 @@
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUSpaRse`
-- ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
-- ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BatchVaria`
@@ -199,9 +195,13 @@
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 - ⏸️ `BioTIP`
+- ⏸️ `BiocCheck`
+- ⏸️ `BiocDuckDB`
+- ⏸️ `BiocPkgDash`
+- ⏸️ `BiocPkgTools`
 
-... and 1164 more ...
+... and 1076 more ...
 
 ---
-*Last updated: 2026-12-22 20:51:16 UTC*
-*Packages with verified BBS status: 224*
+*Last updated: 2026-12-22 20:56:45 UTC*
+*Packages with verified BBS status: 225*
