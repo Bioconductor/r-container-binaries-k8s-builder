@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 947 (38%)
+- **Successfully Built:** 952 (38%)
 - **Failed:** 11 (0%)
-- **In Progress:** 94
-- **Not Started:** 1437
+- **In Progress:** 95
+- **Not Started:** 1431
 
 **Progress:** 38%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (947)
+## Successfully Built Packages (952)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 897 more ...*
+*... and 902 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,19 +92,17 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (94)
+## In Progress (95)
 - ⏳ `AnnotationFilter`
 - ⏳ `AnnotationForge`
 - ⏳ `BREW3R.r`
-- ⏳ `BioNAR`
 - ⏳ `BiocHail`
-- ⏳ `BiocSet`
-- ⏳ `CoCiteStats`
-- ⏳ `DelayedTensor`
 - ⏳ `EMMA`
+- ⏳ `ExperimentHub`
 - ⏳ `GOSemSim`
 - ⏳ `GOfan`
 - ⏳ `GOfuncR`
+- ⏳ `GenomicScores`
 - ⏳ `KEGGemUP`
 - ⏳ `KEGGlincs`
 - ⏳ `LRBaseDbi`
@@ -117,7 +115,6 @@
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendRawFileReader`
 - ⏳ `PADOG`
-- ⏳ `PCAtools`
 - ⏳ `PinPath`
 - ⏳ `ROntoTools`
 - ⏳ `ReUseData`
@@ -140,13 +137,16 @@
 - ⏳ `baySeq`
 - ⏳ `beadarray`
 - ⏳ `biomaRt`
+- ⏳ `cTRAP`
 - ⏳ `chromDraw`
 - ⏳ `cigarillo`
 - ⏳ `cnvGSA`
+- ⏳ `crisprBase`
+- ⏳ `customCMPdb`
 
-... and 44 more ...
+... and 45 more ...
 
-## Not Yet Started (1437)
+## Not Yet Started (1431)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -198,8 +198,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1387 more ...
+... and 1381 more ...
 
 ---
-*Last updated: 2026-12-22 20:01:02 UTC*
+*Last updated: 2026-12-22 20:03:00 UTC*
 *Packages with verified BBS status: 216*
