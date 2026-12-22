@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1638 (65%)
+- **Successfully Built:** 1644 (66%)
 - **Failed:** 18 (0%)
-- **In Progress:** 80
-- **Not Started:** 765
+- **In Progress:** 76
+- **Not Started:** 763
 
 **Progress:** 66%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1638)
+## Successfully Built Packages (1644)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.24/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
 
-*... and 1588 more ...*
+*... and 1594 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (80)
+## In Progress (76)
 - ⏳ `ASSIGN`
 - ⏳ `BERT`
 - ⏳ `BatchVaria`
@@ -115,22 +115,17 @@
 - ⏳ `DEP`
 - ⏳ `DExMA`
 - ⏳ `DeMixT`
-- ⏳ `GSEABase`
-- ⏳ `HiCDOC`
-- ⏳ `LRcell`
+- ⏳ `GENESIS`
 - ⏳ `MGFM`
 - ⏳ `MoleculeExperiment`
-- ⏳ `MsQuality`
 - ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `MultiBaC`
 - ⏳ `OAtools`
 - ⏳ `OmaDB`
 - ⏳ `PACE`
 - ⏳ `PREDA`
-- ⏳ `PRONE`
 - ⏳ `ProteinBatcher`
 - ⏳ `ProteoMM`
-- ⏳ `RFLOMICS`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 - ⏳ `SPIAT`
@@ -150,10 +145,15 @@
 - ⏳ `epigenomix`
 - ⏳ `exploreSE`
 - ⏳ `geneplotter`
+- ⏳ `hpar`
+- ⏳ `imcRtools`
+- ⏳ `ipdDb`
+- ⏳ `lantern`
+- ⏳ `levi`
 
-... and 30 more ...
+... and 26 more ...
 
-## Not Yet Started (765)
+## Not Yet Started (763)
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
@@ -205,8 +205,8 @@
 - ⏸️ `CNEr`
 - ⏸️ `CNORdt`
 
-... and 715 more ...
+... and 713 more ...
 
 ---
-*Last updated: 2026-12-22 23:42:23 UTC*
+*Last updated: 2026-12-22 23:43:51 UTC*
 *Packages with verified BBS status: 246*
