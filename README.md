@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 743 (29%)
+- **Successfully Built:** 752 (30%)
 - **Failed:** 10 (0%)
-- **In Progress:** 22
-- **Not Started:** 1714
+- **In Progress:** 56
+- **Not Started:** 1671
 
 **Progress:** 30%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (743)
+## Successfully Built Packages (752)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 693 more ...*
+*... and 702 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,14 +91,18 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (22)
+## In Progress (56)
 - ⏳ `BiocHail`
+- ⏳ `CGRphylo2`
 - ⏳ `Chromatograms`
-- ⏳ `DNAcycP2`
-- ⏳ `DelayedArray`
-- ⏳ `Doscheda`
+- ⏳ `DECIPHER`
+- ⏳ `GeneRegionScan`
 - ⏳ `GenomeInfoDb`
 - ⏳ `GenomicRanges`
+- ⏳ `KEGGREST`
+- ⏳ `LACHESIS`
+- ⏳ `MEDME`
+- ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
@@ -109,13 +113,39 @@
 - ⏳ `MsBackendParquet`
 - ⏳ `MsBackendRawFileReader`
 - ⏳ `MsBackendSql`
+- ⏳ `PWMEnrich`
+- ⏳ `PhyloProfile`
+- ⏳ `R4RNA`
 - ⏳ `Rcwl`
+- ⏳ `SELEX`
 - ⏳ `SpectraQL`
 - ⏳ `SpectriPy`
-- ⏳ `ldblock`
+- ⏳ `Structstrings`
+- ⏳ `SynMut`
+- ⏳ `altcdfenvs`
+- ⏳ `bcSeq`
+- ⏳ `cigarillo`
+- ⏳ `cleaver`
+- ⏳ `coRdon`
+- ⏳ `cogeqc`
+- ⏳ `cytolib`
+- ⏳ `fraq`
+- ⏳ `gcrma`
+- ⏳ `idpr`
+- ⏳ `kebabs`
+- ⏳ `microRNA`
+- ⏳ `muscle`
+- ⏳ `mzR`
+- ⏳ `ngsReports`
+- ⏳ `phyloseq`
 - ⏳ `pvca`
+- ⏳ `pwalign`
+- ⏳ `queeems`
+- ⏳ `rBLAST`
 
-## Not Yet Started (1714)
+... and 6 more ...
+
+## Not Yet Started (1671)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -149,12 +179,10 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
-- ⏸️ `BCRANK`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
@@ -166,9 +194,11 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
+- ⏸️ `Basic4Cseq`
+- ⏸️ `BasicSTARRseq`
 
-... and 1664 more ...
+... and 1621 more ...
 
 ---
-*Last updated: 2026-12-22 19:10:16 UTC*
+*Last updated: 2026-12-22 19:12:47 UTC*
 *Packages with verified BBS status: 209*
