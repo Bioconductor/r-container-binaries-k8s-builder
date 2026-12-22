@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1669 (67%)
+- **Successfully Built:** 1675 (67%)
 - **Failed:** 18 (0%)
-- **In Progress:** 80
-- **Not Started:** 734
+- **In Progress:** 75
+- **Not Started:** 733
 
-**Progress:** 67%
+**Progress:** 68%
 ```
-█████████████████████████████████░░░░░░░░░░░░░░░░░
+██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1669)
+## Successfully Built Packages (1675)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1619 more ...*
+*... and 1625 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,29 +99,26 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (80)
+## In Progress (75)
 - ⏳ `BERT`
-- ⏳ `BatchVaria`
 - ⏳ `BioCor`
 - ⏳ `BioNERO`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
-- ⏳ `CellBench`
 - ⏳ `Cepo`
 - ⏳ `CluMSID`
 - ⏳ `CoreGx`
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DeMixT`
-- ⏳ `GENESIS`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
+- ⏳ `GenomicAlignments`
 - ⏳ `GlobalAncova`
 - ⏳ `MGFM`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `OmaDB`
-- ⏳ `PACE`
 - ⏳ `PROMISE`
 - ⏳ `PanomiR`
 - ⏳ `ProteoMM`
@@ -143,17 +140,20 @@
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `epigenomix`
-- ⏳ `exploreSE`
 - ⏳ `geneplotter`
 - ⏳ `gep2pep`
 - ⏳ `hpar`
 - ⏳ `imcRtools`
 - ⏳ `ipdDb`
 - ⏳ `lantern`
+- ⏳ `lionessR`
+- ⏳ `mgcca`
+- ⏳ `miRSM`
+- ⏳ `miRspongeR`
 
-... and 30 more ...
+... and 25 more ...
 
-## Not Yet Started (734)
+## Not Yet Started (733)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -205,8 +205,8 @@
 - ⏸️ `CNORode`
 - ⏸️ `CNVfilteR`
 
-... and 684 more ...
+... and 683 more ...
 
 ---
-*Last updated: 2026-12-22 23:50:51 UTC*
+*Last updated: 2026-12-22 23:51:46 UTC*
 *Packages with verified BBS status: 251*
