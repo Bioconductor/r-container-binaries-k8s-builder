@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1478 (59%)
+- **Successfully Built:** 1484 (59%)
 - **Failed:** 16 (0%)
-- **In Progress:** 106
-- **Not Started:** 900
+- **In Progress:** 104
+- **Not Started:** 896
 
 **Progress:** 60%
 ```
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1478)
+## Successfully Built Packages (1484)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1428 more ...*
+*... and 1434 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,13 +97,12 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (106)
+## In Progress (104)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
-- ⏳ `CDI`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
@@ -117,7 +116,6 @@
 - ⏳ `DESeq2`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
-- ⏳ `ExpoRiskR`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
 - ⏳ `GeoTcgaData`
@@ -143,15 +141,17 @@
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 - ⏳ `RUCova`
-- ⏳ `RhyME`
 - ⏳ `RolDE`
 - ⏳ `SEraster`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
+- ⏳ `SeqVarTools`
+- ⏳ `SingleCellAlleleExperiment`
+- ⏳ `SpNeigh`
 
-... and 56 more ...
+... and 54 more ...
 
-## Not Yet Started (900)
+## Not Yet Started (896)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
 
-... and 850 more ...
+... and 846 more ...
 
 ---
-*Last updated: 2026-12-22 22:57:30 UTC*
+*Last updated: 2026-12-22 22:59:07 UTC*
 *Packages with verified BBS status: 239*
