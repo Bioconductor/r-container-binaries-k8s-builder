@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 938 (37%)
+- **Successfully Built:** 946 (38%)
 - **Failed:** 11 (0%)
-- **In Progress:** 54
-- **Not Started:** 1486
+- **In Progress:** 92
+- **Not Started:** 1440
 
 **Progress:** 38%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (938)
+## Successfully Built Packages (946)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 888 more ...*
+*... and 896 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,61 +92,61 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (54)
+## In Progress (92)
 - ⏳ `AnnotationFilter`
+- ⏳ `AnnotationForge`
+- ⏳ `AnnotationHub`
 - ⏳ `BREW3R.r`
+- ⏳ `BioNAR`
 - ⏳ `BiocHail`
-- ⏳ `DelayedMatrixStats`
-- ⏳ `DelayedRandomArray`
+- ⏳ `BiocSet`
+- ⏳ `CoCiteStats`
+- ⏳ `EMMA`
+- ⏳ `GOSemSim`
+- ⏳ `GOfan`
+- ⏳ `GOfuncR`
 - ⏳ `KEGGemUP`
+- ⏳ `KEGGlincs`
+- ⏳ `LRBaseDbi`
+- ⏳ `LiquidAssociation`
+- ⏳ `MLP`
+- ⏳ `MeSHDbi`
+- ⏳ `MesKit`
+- ⏳ `MiRaGE`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
-- ⏳ `MsBackendParquet`
 - ⏳ `MsBackendRawFileReader`
-- ⏳ `MsBackendSql`
+- ⏳ `PADOG`
+- ⏳ `PinPath`
 - ⏳ `ROntoTools`
-- ⏳ `SAIGEgds`
+- ⏳ `ReUseData`
 - ⏳ `SeqVarTools`
+- ⏳ `SubCellBarCode`
 - ⏳ `SummarizedExperiment`
 - ⏳ `SynExtend`
 - ⏳ `TDbasedUFE`
 - ⏳ `TFARM`
 - ⏳ `TargetDecoy`
 - ⏳ `TnT`
+- ⏳ `UniProt.ws`
+- ⏳ `adSplit`
+- ⏳ `affylmGUI`
+- ⏳ `annaffy`
+- ⏳ `annotate`
+- ⏳ `artMS`
 - ⏳ `bamsignals`
 - ⏳ `baySeq`
+- ⏳ `beadarray`
+- ⏳ `biomaRt`
 - ⏳ `chromDraw`
 - ⏳ `cigarillo`
 - ⏳ `cnvGSA`
 - ⏳ `crisprBase`
 - ⏳ `epialleleR`
-- ⏳ `fastRanges`
-- ⏳ `fastseg`
-- ⏳ `geneRxCluster`
-- ⏳ `genomeIntervals`
-- ⏳ `ggmanh`
-- ⏳ `gtrellis`
-- ⏳ `heatmaps`
-- ⏳ `idr2d`
-- ⏳ `igvShiny`
-- ⏳ `loci2path`
-- ⏳ `megadepth`
-- ⏳ `methimpute`
-- ⏳ `oncoscanR`
-- ⏳ `openPrimeR`
-- ⏳ `packFinder`
-- ⏳ `panelcn.mops`
-- ⏳ `peakCombiner`
-- ⏳ `pepStat`
-- ⏳ `pqsfinder`
-- ⏳ `punKEGGer`
-- ⏳ `ramr`
-- ⏳ `rigvf`
-- ⏳ `seqPattern`
 
-... and 4 more ...
+... and 42 more ...
 
-## Not Yet Started (1486)
+## Not Yet Started (1440)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -167,8 +167,6 @@
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
 - ⏸️ `Anaquin`
-- ⏸️ `AnnotationForge`
-- ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
 - ⏸️ `BASiCS`
@@ -197,9 +195,11 @@
 - ⏸️ `Battlefield`
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
+- ⏸️ `BgeeDB`
+- ⏸️ `BiSeq`
 
-... and 1436 more ...
+... and 1390 more ...
 
 ---
-*Last updated: 2026-12-22 19:57:38 UTC*
+*Last updated: 2026-12-22 19:59:56 UTC*
 *Packages with verified BBS status: 216*

@@ -104,7 +104,6 @@
     "BSgenome"
   ],
   "AUCell": [
-    "DelayedMatrixStats",
     "GSEABase",
     "SummarizedExperiment",
     "annotate"
@@ -189,8 +188,7 @@
     "scran",
     "scuttle",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "DelayedMatrixStats"
+    "SummarizedExperiment"
   ],
   "BBCAnalyzer": [
     "SummarizedExperiment",
@@ -576,7 +574,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "TFBSTools",
-    "DelayedMatrixStats",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -639,7 +636,6 @@
     "MIRA",
     "bsseq",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -670,8 +666,7 @@
     "dittoSeq",
     "PCAtools",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "DelayedMatrixStats"
+    "SingleCellExperiment"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
@@ -771,7 +766,6 @@
   ],
   "Cepo": [
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "annotate"
@@ -802,7 +796,6 @@
     "biomaRt",
     "annotate",
     "rtracklayer",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "methylumi",
@@ -903,7 +896,6 @@
     "scater",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle",
     "GenomicAlignments",
     "cigarillo"
@@ -1239,7 +1231,6 @@
     "Gviz",
     "SummarizedExperiment",
     "biomaRt",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicFeatures",
@@ -1290,7 +1281,6 @@
     "glmGamPoi",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle",
     "scater",
     "rtracklayer",
@@ -1300,7 +1290,6 @@
   "DSS": [
     "bsseq",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -1353,7 +1342,6 @@
   ],
   "DeconvoBuddies": [
     "AnnotationHub",
-    "DelayedMatrixStats",
     "ExperimentHub",
     "scuttle",
     "SingleCellExperiment",
@@ -1391,11 +1379,7 @@
     "rtracklayer",
     "biomaRt"
   ],
-  "DelayedMatrixStats": [],
-  "DelayedRandomArray": [],
-  "DelayedTensor": [
-    "DelayedRandomArray"
-  ],
+  "DelayedTensor": [],
   "DenoIST": [
     "SpatialExperiment",
     "SummarizedExperiment",
@@ -1444,7 +1428,6 @@
   "DropletUtils": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "DrugVsDisease": [
@@ -1518,7 +1501,6 @@
     "annotate",
     "SummarizedExperiment",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment"
   ],
@@ -1551,7 +1533,6 @@
     "AUCell",
     "GSEABase",
     "GSVA",
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "annotate",
     "SingleCellExperiment",
@@ -1566,7 +1547,6 @@
     "genefilter",
     "annotate",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicFeatures",
     "rtracklayer",
@@ -1710,7 +1690,6 @@
     "SummarizedExperiment",
     "biomaRt",
     "BSgenome",
-    "DelayedMatrixStats",
     "GenomicAlignments",
     "GenomicFeatures",
     "OUTRIDER",
@@ -1927,7 +1906,6 @@
   "GSVA": [
     "SummarizedExperiment",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
@@ -2489,7 +2467,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -2529,7 +2506,6 @@
   "MBQN": [
     "SummarizedExperiment"
   ],
-  "MCbiclust": [],
   "MDSvis": [
     "CytoMDS",
     "flowCore",
@@ -2561,7 +2537,6 @@
     "GenomicAlignments",
     "cigarillo",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "methylumi",
@@ -2575,7 +2550,6 @@
     "SummarizedExperiment",
     "wateRmelon",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "methylumi",
@@ -2627,7 +2601,6 @@
   "MIRA": [
     "bsseq",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -2829,7 +2802,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -2923,9 +2895,7 @@
   ],
   "MsBackendMassIVE": [],
   "MsBackendMassbank": [],
-  "MsBackendParquet": [],
   "MsBackendRawFileReader": [],
-  "MsBackendSql": [],
   "MsDataHub": [
     "ExperimentHub",
     "AnnotationHub"
@@ -3050,7 +3020,6 @@
   "NanoMethViz": [
     "SummarizedExperiment",
     "bsseq",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -3061,7 +3030,6 @@
     "SummarizedExperiment"
   ],
   "NetActivity": [
-    "DelayedMatrixStats",
     "DESeq2",
     "SummarizedExperiment"
   ],
@@ -3188,9 +3156,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "PCAtools": [
-    "DelayedMatrixStats"
-  ],
+  "PCAtools": [],
   "PDATK": [
     "SummarizedExperiment",
     "MultiAssayExperiment",
@@ -3454,7 +3420,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -3477,7 +3442,6 @@
     "cigarillo"
   ],
   "RBedMethyl": [
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "bsseq",
     "BSgenome",
@@ -3523,7 +3487,6 @@
     "BSgenome",
     "AnnotationHub",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicAlignments",
@@ -3750,7 +3713,6 @@
     "AUCell",
     "GSEABase",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "annotate"
   ],
   "Rcpi": [
@@ -3875,7 +3837,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -3912,7 +3873,6 @@
     "rtracklayer",
     "BSgenome"
   ],
-  "SAIGEgds": [],
   "SBGNview": [
     "pathview",
     "SummarizedExperiment"
@@ -3936,14 +3896,12 @@
     "cigarillo"
   ],
   "SCArray": [
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "SingleCellExperiment"
   ],
   "SCArray.sat": [
     "SCArray",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "SingleCellExperiment"
   ],
   "SCOPE": [
@@ -4020,7 +3978,6 @@
     "GenomicFeatures",
     "regioneR",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "GenomicAlignments",
     "cigarillo"
@@ -4071,8 +4028,7 @@
   "SVP": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "SpatialExperiment",
-    "DelayedMatrixStats"
+    "SpatialExperiment"
   ],
   "SWATH2stats": [
     "biomaRt"
@@ -4105,9 +4061,7 @@
     "AnnotationHub"
   ],
   "SeqVarTools": [],
-  "Seqtometry": [
-    "DelayedMatrixStats"
-  ],
+  "Seqtometry": [],
   "ShortRead": [
     "GenomicAlignments",
     "cigarillo"
@@ -4192,8 +4146,7 @@
     "scater",
     "scuttle",
     "SpatialExperimentIO",
-    "SingleCellExperiment",
-    "DelayedMatrixStats"
+    "SingleCellExperiment"
   ],
   "Spaniel": [
     "SingleCellExperiment",
@@ -4201,7 +4154,6 @@
     "scater",
     "scran",
     "DropletUtils",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "SparseSignatures": [
@@ -4240,7 +4192,6 @@
     "SpatialExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "SpatialFeatureExperiment": [
@@ -4248,7 +4199,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "SpatialOmicsOverlay": [
@@ -4269,7 +4219,6 @@
   "SpliceWiz": [
     "AnnotationHub",
     "BSgenome",
-    "DelayedMatrixStats",
     "genefilter",
     "rtracklayer",
     "SummarizedExperiment",
@@ -4362,7 +4311,6 @@
     "SummarizedExperiment",
     "sva",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
@@ -4529,8 +4477,7 @@
     "SummarizedExperiment",
     "Trendy",
     "GOSemSim",
-    "DOSE",
-    "DelayedMatrixStats"
+    "DOSE"
   ],
   "TissueEnrich": [
     "SummarizedExperiment",
@@ -4716,7 +4663,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "DropletUtils",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "VplotR": [
@@ -4868,7 +4814,6 @@
     "alabaster.se",
     "SpatialExperiment",
     "DropletUtils",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "alabaster.spatial": [
@@ -4974,7 +4919,6 @@
     "SummarizedExperiment",
     "genefilter",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -5088,7 +5032,6 @@
   "batchelor": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "bayNorm": [
@@ -5117,8 +5060,7 @@
     "SummarizedExperiment"
   ],
   "betterChromVAR": [
-    "SummarizedExperiment",
-    "DelayedMatrixStats"
+    "SummarizedExperiment"
   ],
   "bettr": [
     "SummarizedExperiment"
@@ -5133,7 +5075,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "DelayedMatrixStats",
     "lumi",
     "rtracklayer",
     "GenomicAlignments",
@@ -5202,7 +5143,6 @@
   "biscuiteer": [
     "bsseq",
     "VariantAnnotation",
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "rtracklayer",
     "dmrseq",
@@ -5254,7 +5194,6 @@
     "bsseq",
     "DSS",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -5285,7 +5224,6 @@
   ],
   "bsseq": [
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -5474,7 +5412,6 @@
     "megadepth",
     "SummarizedExperiment",
     "rtracklayer",
-    "DelayedMatrixStats",
     "AnnotationFilter",
     "GenomicAlignments",
     "cigarillo"
@@ -5489,7 +5426,6 @@
     "scran",
     "scuttle",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "AnnotationFilter",
     "rtracklayer",
     "GenomicAlignments",
@@ -5509,7 +5445,6 @@
     "megadepth",
     "SummarizedExperiment",
     "rtracklayer",
-    "DelayedMatrixStats",
     "AnnotationFilter",
     "GenomicAlignments",
     "cigarillo"
@@ -5722,7 +5657,6 @@
     "biomaRt",
     "SummarizedExperiment",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
@@ -5743,7 +5677,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicAlignments",
@@ -5916,7 +5849,6 @@
     "GSVA",
     "SummarizedExperiment",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
@@ -6021,7 +5953,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
-    "DelayedMatrixStats",
     "scater",
     "scuttle"
   ],
@@ -6080,7 +6011,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -6201,7 +6131,6 @@
   "dmrseq": [
     "bsseq",
     "bumphunter",
-    "DelayedMatrixStats",
     "annotatr",
     "AnnotationHub",
     "rtracklayer",
@@ -6222,7 +6151,6 @@
     "ExperimentHub",
     "genefilter",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "methylumi",
     "lumi",
@@ -6257,7 +6185,6 @@
   "dreamlet": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "GSEABase",
     "zenith",
     "annotate",
@@ -6351,7 +6278,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "DOSE",
     "GOSemSim",
@@ -6384,7 +6310,6 @@
     "SummarizedExperiment",
     "biomaRt",
     "rtracklayer",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "annotate",
@@ -6582,7 +6507,6 @@
     "genefilter",
     "rtracklayer",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -6754,7 +6678,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -6927,7 +6850,6 @@
     "cytolib",
     "RBGL"
   ],
-  "ggmanh": [],
   "ggsc": [
     "SingleCellExperiment",
     "SummarizedExperiment"
@@ -6941,7 +6863,6 @@
     "UniProt.ws"
   ],
   "glmGamPoi": [
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "SingleCellExperiment"
   ],
@@ -7102,7 +7023,6 @@
     "SummarizedExperiment",
     "genefilter",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -7119,7 +7039,6 @@
     "OrganismDbi",
     "GenomicFeatures",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "clusterProfiler",
@@ -7186,7 +7105,6 @@
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "MultiAssayExperiment",
-    "DelayedMatrixStats",
     "scater",
     "scuttle"
   ],
@@ -7389,7 +7307,6 @@
     "DSS",
     "SummarizedExperiment",
     "bsseq",
-    "DelayedMatrixStats",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -7425,15 +7342,13 @@
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
-    "DelayedMatrixStats",
     "scater",
     "scuttle"
   ],
   "lemur": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "glmGamPoi",
-    "DelayedMatrixStats"
+    "glmGamPoi"
   ],
   "levi": [
     "SummarizedExperiment"
@@ -7478,7 +7393,6 @@
     "SummarizedExperiment",
     "genefilter",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -7637,7 +7551,6 @@
     "ShortRead",
     "annotate",
     "cigarillo",
-    "DelayedMatrixStats",
     "BSgenome"
   ],
   "methInheritSim": [
@@ -7657,7 +7570,6 @@
     "ExperimentHub",
     "rtracklayer",
     "biocViews",
-    "DelayedMatrixStats",
     "GenomicAlignments",
     "RBGL",
     "cigarillo"
@@ -7666,7 +7578,6 @@
     "SummarizedExperiment",
     "rtracklayer",
     "BSgenome",
-    "DelayedMatrixStats",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -7679,7 +7590,6 @@
     "bumphunter",
     "genefilter",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "BSgenome",
     "GenomicFeatures",
     "annotate",
@@ -7701,7 +7611,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "rtracklayer",
     "GenomicAlignments",
@@ -7736,7 +7645,6 @@
   ],
   "methylSig": [
     "bsseq",
-    "DelayedMatrixStats",
     "DSS",
     "SummarizedExperiment",
     "BSgenome",
@@ -7762,7 +7670,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -7816,7 +7723,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
-    "DelayedMatrixStats",
     "scater",
     "scuttle"
   ],
@@ -7830,8 +7736,7 @@
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "miaViz",
-    "MultiAssayExperiment",
-    "DelayedMatrixStats"
+    "MultiAssayExperiment"
   ],
   "miaSim": [
     "TreeSummarizedExperiment",
@@ -7844,7 +7749,6 @@
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "MultiAssayExperiment",
-    "DelayedMatrixStats",
     "scater",
     "scuttle"
   ],
@@ -7855,7 +7759,6 @@
     "scater",
     "SingleCellExperiment",
     "MultiAssayExperiment",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "microbiomeExplorer": [
@@ -7878,7 +7781,6 @@
   "minfi": [
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -7898,7 +7800,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "rtracklayer",
     "GenomicAlignments",
@@ -8022,7 +7923,6 @@
   ],
   "msPurity": [
     "MsExperiment",
-    "MsBackendParquet",
     "SummarizedExperiment",
     "QFeatures",
     "MultiAssayExperiment",
@@ -8122,7 +8022,6 @@
   ],
   "mumosa": [
     "SingleCellExperiment",
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "scuttle",
     "scran",
@@ -8250,7 +8149,6 @@
     "biomaRt",
     "GenomicFeatures",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
@@ -8310,7 +8208,6 @@
   "oncomix": [
     "SummarizedExperiment"
   ],
-  "oncoscanR": [],
   "ontoProc": [
     "AnnotationHub",
     "SummarizedExperiment",
@@ -8334,7 +8231,6 @@
     "GSVA",
     "annotate",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment"
   ],
@@ -8528,7 +8424,6 @@
     "SummarizedExperiment",
     "BiocSet",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
@@ -8763,7 +8658,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -8839,7 +8733,6 @@
   ],
   "recountmethylation": [
     "minfi",
-    "DelayedMatrixStats",
     "SummarizedExperiment",
     "bumphunter",
     "genefilter",
@@ -8873,8 +8766,7 @@
     "BSgenome"
   ],
   "regionalpcs": [
-    "PCAtools",
-    "DelayedMatrixStats"
+    "PCAtools"
   ],
   "regioneR": [
     "BSgenome",
@@ -9052,7 +8944,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "DropletUtils",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "scCertify": [
@@ -9063,7 +8954,6 @@
   "scClassify": [
     "Cepo",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "annotate"
@@ -9123,7 +9013,6 @@
     "SummarizedExperiment"
   ],
   "scFeatures": [
-    "DelayedMatrixStats",
     "GSVA",
     "ensembldb",
     "AUCell",
@@ -9166,7 +9055,6 @@
     "SingleCellExperiment"
   ],
   "scMerge": [
-    "DelayedMatrixStats",
     "M3Drop",
     "scater",
     "batchelor",
@@ -9190,7 +9078,6 @@
     "MultiAssayExperiment",
     "rtracklayer",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle",
     "cigarillo"
   ],
@@ -9326,7 +9213,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "DropletUtils",
-    "DelayedMatrixStats",
     "scuttle"
   ],
   "scifer": [
@@ -9346,7 +9232,6 @@
     "GenomicFeatures",
     "regioneR",
     "rtracklayer",
-    "DelayedMatrixStats",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -9354,7 +9239,6 @@
     "SummarizedExperiment",
     "RUVSeq",
     "SingleCellExperiment",
-    "DelayedMatrixStats",
     "EDASeq",
     "ShortRead",
     "biomaRt",
@@ -9508,7 +9392,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
@@ -9522,7 +9405,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicAlignments",
@@ -9564,7 +9446,6 @@
     "AnnotationFilter",
     "rtracklayer",
     "GSEABase",
-    "DelayedMatrixStats",
     "SingleCellExperiment",
     "annotate",
     "biomaRt",
@@ -9606,7 +9487,6 @@
     "SingleCellExperiment",
     "AnnotationHub",
     "batchelor",
-    "DelayedMatrixStats",
     "DESeq2",
     "ExperimentHub",
     "ensembldb",
@@ -9660,7 +9540,6 @@
     "genefilter",
     "GenomicFeatures",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "lumi",
     "rtracklayer",
@@ -9722,7 +9601,6 @@
   ],
   "sparrow": [
     "BiocSet",
-    "DelayedMatrixStats",
     "GSEABase",
     "annotate"
   ],
@@ -9834,7 +9712,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "DelayedMatrixStats",
     "scuttle",
     "biomaRt",
     "GenomicAlignments",
@@ -10099,7 +9976,6 @@
   "transformGamPoi": [
     "glmGamPoi",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "SingleCellExperiment"
   ],
   "transite": [],
@@ -10205,7 +10081,6 @@
     "DropletUtils",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DelayedMatrixStats",
     "scuttle",
     "AnnotationHub",
     "scater",
@@ -10288,7 +10163,6 @@
     "genefilter",
     "rtracklayer",
     "bumphunter",
-    "DelayedMatrixStats",
     "GEOquery",
     "GenomicAlignments",
     "cigarillo"
@@ -10305,8 +10179,7 @@
     "annaffy"
   ],
   "weitrix": [
-    "SummarizedExperiment",
-    "DelayedMatrixStats"
+    "SummarizedExperiment"
   ],
   "wiggleplotr": [
     "rtracklayer",
@@ -10357,7 +10230,6 @@
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
-    "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
     "GenomicFeatures",
