@@ -6,21 +6,22 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 13 (0%)
+- **Successfully Built:** 25 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 336
+- **In Progress:** 324
 - **Not Started:** 2139
 
-**Progress:** 0%
+**Progress:** 1%
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (13)
+## Successfully Built Packages (25)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [AMOUNTAIN](https://bioconductor.org/packages/3.24/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AMOUNTAIN) |
+| [ANCOMBC](https://bioconductor.org/packages/3.24/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ANCOMBC) |
 | [ARRmNormalization](https://bioconductor.org/packages/3.24/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.24/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.24/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASEB) |
@@ -33,9 +34,19 @@
 | [ClusterSignificance](https://bioconductor.org/packages/3.24/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ClusterSignificance) |
 | [ComPrAn](https://bioconductor.org/packages/3.24/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.24/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DART) |
+| [DCATS](https://bioconductor.org/packages/3.24/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DCATS) |
+| [DNABarcodeCompatibility](https://bioconductor.org/packages/3.24/bioc/html/DNABarcodeCompatibility.html) | [log](logs/DNABarcodeCompatibility/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DNABarcodeCompatibility) |
+| [REBET](https://bioconductor.org/packages/3.24/bioc/html/REBET.html) | [log](logs/REBET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/REBET) |
+| [geva](https://bioconductor.org/packages/3.24/bioc/html/geva.html) | [log](logs/geva/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/geva) |
+| [gpls](https://bioconductor.org/packages/3.24/bioc/html/gpls.html) | [log](logs/gpls/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/gpls) |
+| [graper](https://bioconductor.org/packages/3.24/bioc/html/graper.html) | [log](logs/graper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/graper) |
+| [gypsum](https://bioconductor.org/packages/3.24/bioc/html/gypsum.html) | [log](logs/gypsum/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/gypsum) |
+| [hierGWAS](https://bioconductor.org/packages/3.24/bioc/html/hierGWAS.html) | [log](logs/hierGWAS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/hierGWAS) |
+| [hierinf](https://bioconductor.org/packages/3.24/bioc/html/hierinf.html) | [log](logs/hierinf/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/hierinf) |
+| [iASeq](https://bioconductor.org/packages/3.24/bioc/html/iASeq.html) | [log](logs/iASeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/iASeq) |
+| [iCARE](https://bioconductor.org/packages/3.24/bioc/html/iCARE.html) | [log](logs/iCARE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/iCARE) |
 
-## In Progress (336)
-- ⏳ `ANCOMBC`
+## In Progress (324)
 - ⏳ `BADER`
 - ⏳ `BG2`
 - ⏳ `BaseSpaceR`
@@ -59,8 +70,6 @@
 - ⏳ `CausalR`
 - ⏳ `Chicago`
 - ⏳ `Clomial`
-- ⏳ `DCATS`
-- ⏳ `DNABarcodeCompatibility`
 - ⏳ `DNABarcodes`
 - ⏳ `DNAcopy`
 - ⏳ `DTA`
@@ -85,8 +94,11 @@
 - ⏳ `GLAD`
 - ⏳ `GPA`
 - ⏳ `GRENITS`
+- ⏳ `GSALightning`
+- ⏳ `GSAR`
+- ⏳ `GSEAmining`
 
-... and 286 more ...
+... and 274 more ...
 
 ## Not Yet Started (2139)
 - ⏸️ `ABSSeq`
@@ -143,5 +155,5 @@
 ... and 2089 more ...
 
 ---
-*Last updated: 2026-12-22 16:03:55 UTC*
-*Packages with verified BBS status: 13*
+*Last updated: 2026-12-22 16:08:44 UTC*
+*Packages with verified BBS status: 25*

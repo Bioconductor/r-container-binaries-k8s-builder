@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'hierinf\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'hierinf'
+also installing the dependencies ‘shape’, ‘glmnet’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/shape_1.4.6.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/glmnet_5.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/hierinf_1.32.0.tar.gz'
+* installing *binary* package ‘shape’ ...
+* package ‘shape’ successfully unpacked and SHA256 sums checked
+* ‘shape’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shape’ as ‘shape_1.4.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shape)
+* installing *binary* package ‘glmnet’ ...
+* package ‘glmnet’ successfully unpacked and SHA256 sums checked
+* ‘glmnet’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘glmnet’ as ‘glmnet_5.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (glmnet)
+* installing *source* package ‘hierinf’ ...
+** this is package ‘hierinf’ version ‘1.32.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hierinf’ as ‘hierinf_1.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hierinf)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpe3VCod/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m13.439s
+user	0m6.119s
+sys	0m0.933s
