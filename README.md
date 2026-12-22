@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 682 (27%)
+- **Successfully Built:** 688 (27%)
 - **Failed:** 7 (0%)
-- **In Progress:** 20
-- **Not Started:** 1779
+- **In Progress:** 27
+- **Not Started:** 1766
 
 **Progress:** 27%
 ```
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (682)
+## Successfully Built Packages (688)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 632 more ...*
+*... and 638 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,29 +88,36 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (20)
+## In Progress (27)
+- ⏳ `ComplexHeatmap`
+- ⏳ `MOGAMUN`
+- ⏳ `MetaboCoreUtils`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
 - ⏳ `RCyjs`
 - ⏳ `RbcBook1`
-- ⏳ `Rgraphviz`
 - ⏳ `Rnits`
+- ⏳ `S4Arrays`
 - ⏳ `STATegRa`
-- ⏳ `TrIdent`
+- ⏳ `STRprofilerR`
+- ⏳ `Seqinfo`
 - ⏳ `TurboNorm`
-- ⏳ `UCSC.utils`
+- ⏳ `XVector`
 - ⏳ `a4Classif`
 - ⏳ `basilisk`
 - ⏳ `basilisk.utils`
 - ⏳ `biocmake`
+- ⏳ `dStruct`
+- ⏳ `derfinderHelper`
 - ⏳ `frmaTools`
 - ⏳ `gdscloud`
-- ⏳ `hypergraph`
+- ⏳ `nucleoSim`
 - ⏳ `rawDiag`
 - ⏳ `rebook`
+- ⏳ `toppgene`
 - ⏳ `vsn`
 
-## Not Yet Started (1779)
+## Not Yet Started (1766)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -162,8 +169,8 @@
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 
-... and 1729 more ...
+... and 1716 more ...
 
 ---
-*Last updated: 2026-12-22 18:45:43 UTC*
+*Last updated: 2026-12-22 18:47:06 UTC*
 *Packages with verified BBS status: 204*
