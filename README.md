@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 208 (8%)
+- **Successfully Built:** 216 (8%)
 - **Failed:** 3 (0%)
-- **In Progress:** 198
-- **Not Started:** 2079
+- **In Progress:** 222
+- **Not Started:** 2047
 
 **Progress:** 8%
 ```
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (208)
+## Successfully Built Packages (216)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -33,9 +33,11 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
+| [BeadDataPackR](https://bioconductor.org/packages/3.24/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BeadDataPackR) |
 | [BiocBuildReporter](https://bioconductor.org/packages/3.24/bioc/html/BiocBuildReporter.html) | [log](logs/BiocBuildReporter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBuildReporter) |
 | [BiocFileCache](https://bioconductor.org/packages/3.24/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocFileCache) |
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
+| [BridgeDbR](https://bioconductor.org/packages/3.24/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BridgeDbR) |
 | [Clomial](https://bioconductor.org/packages/3.24/bioc/html/Clomial.html) | [log](logs/Clomial/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Clomial) |
 | [ClusterJudge](https://bioconductor.org/packages/3.24/bioc/html/ClusterJudge.html) | [log](logs/ClusterJudge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ClusterJudge) |
 | [ClusterSignificance](https://bioconductor.org/packages/3.24/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ClusterSignificance) |
@@ -43,10 +45,8 @@
 | [DART](https://bioconductor.org/packages/3.24/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DART) |
 | [DCATS](https://bioconductor.org/packages/3.24/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DCATS) |
 | [DEGseq](https://bioconductor.org/packages/3.24/bioc/html/DEGseq.html) | [log](logs/DEGseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DEGseq) |
-| [DEqMS](https://bioconductor.org/packages/3.24/bioc/html/DEqMS.html) | [log](logs/DEqMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DEqMS) |
-| [DNABarcodeCompatibility](https://bioconductor.org/packages/3.24/bioc/html/DNABarcodeCompatibility.html) | [log](logs/DNABarcodeCompatibility/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DNABarcodeCompatibility) |
 
-*... and 158 more ...*
+*... and 166 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,11 +84,13 @@
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 
-## In Progress (198)
+## In Progress (222)
+- ⏳ `AlphaBeta`
 - ⏳ `AnnotationGx`
+- ⏳ `BANDITS`
+- ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BaseSpaceR`
-- ⏳ `BeadDataPackR`
 - ⏳ `BenchHub`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBaseUtils`
@@ -96,7 +98,6 @@
 - ⏳ `BiocMaintainerApp`
 - ⏳ `BiocStyle`
 - ⏳ `BiocVersion`
-- ⏳ `BridgeDbR`
 - ⏳ `BufferedMatrix`
 - ⏳ `CARNIVAL`
 - ⏳ `CFAssay`
@@ -105,12 +106,15 @@
 - ⏳ `COSNet`
 - ⏳ `CausalR`
 - ⏳ `Chicago`
+- ⏳ `CytoGLMM`
+- ⏳ `DEsingle`
 - ⏳ `DNABarcodes`
 - ⏳ `DNAcopy`
 - ⏳ `DTA`
 - ⏳ `DeMAND`
+- ⏳ `DepInfeR`
 - ⏳ `DriverNet`
-- ⏳ `EBSeq`
+- ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
@@ -125,20 +129,16 @@
 - ⏳ `GGPA`
 - ⏳ `GIGSEA`
 - ⏳ `GRENITS`
-- ⏳ `GSALightning`
 - ⏳ `GSAR`
 - ⏳ `GSEAmining`
-- ⏳ `GSgalgoR`
 - ⏳ `GeneGA`
 - ⏳ `GeneOverlap`
 - ⏳ `GeneticsPed`
 - ⏳ `GladiaTOX`
-- ⏳ `GraphAlignment`
-- ⏳ `HDTD`
 
-... and 148 more ...
+... and 172 more ...
 
-## Not Yet Started (2079)
+## Not Yet Started (2047)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -166,7 +166,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlphaBeta`
 - ⏸️ `AlphaMissenseR`
 - ⏸️ `AlpsNMR`
 - ⏸️ `AnVIL`
@@ -183,15 +182,16 @@
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
 - ⏸️ `AssessORF`
-- ⏸️ `BANDITS`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BCRANK`
 - ⏸️ `BEAT`
+- ⏸️ `BERT`
+- ⏸️ `BLMA`
 
-... and 2029 more ...
+... and 1997 more ...
 
 ---
-*Last updated: 2026-12-22 17:01:44 UTC*
-*Packages with verified BBS status: 131*
+*Last updated: 2026-12-22 17:04:31 UTC*
+*Packages with verified BBS status: 133*
