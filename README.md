@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 736 (29%)
+- **Successfully Built:** 737 (29%)
 - **Failed:** 10 (0%)
-- **In Progress:** 29
+- **In Progress:** 28
 - **Not Started:** 1714
 
-**Progress:** 29%
+**Progress:** 30%
 ```
-██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (736)
+## Successfully Built Packages (737)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 686 more ...*
+*... and 687 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (29)
+## In Progress (28)
 - ⏳ `BiocHail`
 - ⏳ `Biostrings`
 - ⏳ `Chromatograms`
@@ -115,7 +115,6 @@
 - ⏳ `Rigraphlib`
 - ⏳ `SpectraQL`
 - ⏳ `SpectriPy`
-- ⏳ `cbpManager`
 - ⏳ `densvis`
 - ⏳ `grayleafspotr`
 - ⏳ `ldblock`
@@ -177,5 +176,5 @@
 ... and 1664 more ...
 
 ---
-*Last updated: 2026-12-22 19:07:00 UTC*
+*Last updated: 2026-12-22 19:07:35 UTC*
 *Packages with verified BBS status: 209*
