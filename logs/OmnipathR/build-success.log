@@ -1,0 +1,77 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'OmnipathR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'OmnipathR'
+also installing the dependencies ‘deSolve’, ‘R.matlab’, ‘SBMLR’, ‘sigmajs’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/deSolve_1.42.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/R.matlab_3.8.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/SBMLR_2.10.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sigmajs_0.1.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/OmnipathR_4.2.0.tar.gz'
+* installing *binary* package ‘deSolve’ ...
+* package ‘deSolve’ successfully unpacked and SHA256 sums checked
+* ‘deSolve’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘deSolve’ as ‘deSolve_1.42_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (deSolve)
+* installing *binary* package ‘R.matlab’ ...
+* package ‘R.matlab’ successfully unpacked and SHA256 sums checked
+* ‘R.matlab’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘R.matlab’ as ‘R.matlab_3.8.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (R.matlab)
+* installing *binary* package ‘sigmajs’ ...
+* package ‘sigmajs’ successfully unpacked and SHA256 sums checked
+* ‘sigmajs’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sigmajs’ as ‘sigmajs_0.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sigmajs)
+* installing *source* package ‘OmnipathR’ ...
+** this is package ‘OmnipathR’ version ‘4.2.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OmnipathR’ as ‘OmnipathR_4.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OmnipathR)
+* installing *source* package ‘SBMLR’ ...
+** this is package ‘SBMLR’ version ‘2.10.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SBMLR’ as ‘SBMLR_2.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SBMLR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpyObq2p/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m30.449s
+user	0m25.967s
+sys	0m2.829s

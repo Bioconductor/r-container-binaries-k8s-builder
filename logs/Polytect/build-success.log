@@ -1,0 +1,235 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'Polytect\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'Polytect'
+also installing the dependencies ‘hexbin’, ‘IDPmisc’, ‘cytolib’, ‘flowViz’, ‘mlr’, ‘BBmisc’, ‘parallelMap’, ‘openxlsx’, ‘flowCore’, ‘flowDensity’, ‘SamSPECTRAL’, ‘sn’, ‘mlrMBO’, ‘DiceKriging’, ‘smoof’, ‘ParamHelpers’, ‘lhs’, ‘rgenoud’, ‘ddPCRclust’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/hexbin_1.28.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/IDPmisc_1.1.21.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/cytolib_2.26.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/flowViz_1.78.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/mlr_2.19.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/BBmisc_1.13.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/parallelMap_1.5.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/openxlsx_4.2.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/flowCore_2.26.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/flowDensity_1.48.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/SamSPECTRAL_1.68.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sn_2.1.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/mlrMBO_1.1.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/DiceKriging_1.6.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/smoof_1.7.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ParamHelpers_1.14.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/lhs_1.3.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rgenoud_5.9-0.11.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/ddPCRclust_1.34.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/Polytect_1.6.0.tar.gz'
+* installing *binary* package ‘hexbin’ ...
+* package ‘hexbin’ successfully unpacked and SHA256 sums checked
+* ‘hexbin’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hexbin’ as ‘hexbin_1.28.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hexbin)
+* installing *binary* package ‘IDPmisc’ ...
+* package ‘IDPmisc’ successfully unpacked and SHA256 sums checked
+* ‘IDPmisc’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IDPmisc’ as ‘IDPmisc_1.1.21_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IDPmisc)
+Warning: SystemRequirements specified C++11: support has been removed
+* installing *source* package ‘cytolib’ ...
+** this is package ‘cytolib’ version ‘2.26.0’
+** using staged installation
+checking for a sed that does not truncate output... /usr/bin/sed
+'config' variable 'CXX11FLAGS' is defunct
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking how to run the C++ preprocessor... g++ -std=gnu++20 -E
+checking whether we are using the GNU C++ compiler... (cached) yes
+checking whether g++ -std=gnu++20 accepts -g... (cached) yes
+configure: Parsing cytolib version info ...
+configure: CYTOLIB_VERSION=2.26.0
+configure: creating ./config.status
+config.status: creating inst/include/cytolib/cytolibConfig.h
+config.status: creating src/Makevars
+** libs
+specified C++11
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c dummy.cpp -o dummy.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/system/src/error_code.cpp -o boost/libs/system/src/error_code.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/filesystem/src/codecvt_error_category.cpp -o boost/libs/filesystem/src/codecvt_error_category.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DROUT -I../inst/include -w -Wfatal-errors -DBOOST_NO_AUTO_PTR -DBOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF -DBOOST_FILESYSTEM_SINGLE_THREADED  -I'/mnt/library/BH/include' -I'/mnt/library/RProtoBufLib/include' -I'/mnt/library/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c boost/libs/filesystem/src/directory.cpp -o boost/libs/filesystem/src/directory.o
+boost/libs/filesystem/src/directory.cpp:92:28: error: no declaration matches ‘void boost::filesystem::directory_entry::refresh_impl(boost::system::error_code*) const’
+   92 | BOOST_FILESYSTEM_DECL void directory_entry::refresh_impl(system::error_code* ec) const
+      |                            ^~~~~~~~~~~~~~~
+compilation terminated due to -Wfatal-errors.
+make: *** [/usr/local/lib/R/etc/Makeconf:199: boost/libs/filesystem/src/directory.o] Error 1
+ERROR: compilation failed for package ‘cytolib’
+* removing ‘/tmp/library/cytolib’
+* installing *binary* package ‘BBmisc’ ...
+* package ‘BBmisc’ successfully unpacked and SHA256 sums checked
+* ‘BBmisc’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BBmisc’ as ‘BBmisc_1.13.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BBmisc)
+* installing *binary* package ‘openxlsx’ ...
+* package ‘openxlsx’ successfully unpacked and SHA256 sums checked
+* ‘openxlsx’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘openxlsx’ as ‘openxlsx_4.2.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (openxlsx)
+* installing *source* package ‘SamSPECTRAL’ ...
+** this is package ‘SamSPECTRAL’ version ‘1.68.0’
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Rinit.c -o Rinit.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c conductance_computation.c -o conductance_computation.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c maximum_of_rows.c -o maximum_of_rows.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o SamSPECTRAL.so Rinit.o conductance_computation.o maximum_of_rows.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-SamSPECTRAL/00new/SamSPECTRAL/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SamSPECTRAL’ as ‘SamSPECTRAL_1.68.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SamSPECTRAL)
+* installing *binary* package ‘sn’ ...
+* package ‘sn’ successfully unpacked and SHA256 sums checked
+* ‘sn’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sn’ as ‘sn_2.1.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sn)
+* installing *binary* package ‘DiceKriging’ ...
+* package ‘DiceKriging’ successfully unpacked and SHA256 sums checked
+* ‘DiceKriging’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DiceKriging’ as ‘DiceKriging_1.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DiceKriging)
+* installing *binary* package ‘lhs’ ...
+* package ‘lhs’ successfully unpacked and SHA256 sums checked
+* ‘lhs’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lhs’ as ‘lhs_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lhs)
+* installing *binary* package ‘rgenoud’ ...
+* package ‘rgenoud’ successfully unpacked and SHA256 sums checked
+* ‘rgenoud’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rgenoud’ as ‘rgenoud_5.9-0.11_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rgenoud)
+* installing *binary* package ‘parallelMap’ ...
+* package ‘parallelMap’ successfully unpacked and SHA256 sums checked
+* ‘parallelMap’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘parallelMap’ as ‘parallelMap_1.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (parallelMap)
+ERROR: dependency ‘cytolib’ is not available for package ‘flowCore’
+Perhaps try a variation of:
+install.packages('cytolib')
+* removing ‘/tmp/library/flowCore’
+* installing *binary* package ‘ParamHelpers’ ...
+* package ‘ParamHelpers’ successfully unpacked and SHA256 sums checked
+* ‘ParamHelpers’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ParamHelpers’ as ‘ParamHelpers_1.14.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ParamHelpers)
+ERROR: dependency ‘flowCore’ is not available for package ‘flowViz’
+Perhaps try a variation of:
+install.packages('flowCore')
+* removing ‘/tmp/library/flowViz’
+* installing *binary* package ‘mlr’ ...
+* package ‘mlr’ successfully unpacked and SHA256 sums checked
+* ‘mlr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr’ as ‘mlr_2.19.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr)
+* installing *binary* package ‘smoof’ ...
+* package ‘smoof’ successfully unpacked and SHA256 sums checked
+* ‘smoof’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘smoof’ as ‘smoof_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (smoof)
+Warning: SystemRequirements specified C++11: support has been removed
+ERROR: dependencies ‘flowCore’, ‘flowViz’ are not available for package ‘flowDensity’
+Perhaps try a variation of:
+install.packages(c('flowCore', 'flowViz'))
+* removing ‘/tmp/library/flowDensity’
+* installing *binary* package ‘mlrMBO’ ...
+* package ‘mlrMBO’ successfully unpacked and SHA256 sums checked
+* ‘mlrMBO’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlrMBO’ as ‘mlrMBO_1.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlrMBO)
+ERROR: dependencies ‘flowCore’, ‘flowDensity’ are not available for package ‘ddPCRclust’
+Perhaps try a variation of:
+install.packages(c('flowCore', 'flowDensity'))
+* removing ‘/tmp/library/ddPCRclust’
+* installing *source* package ‘Polytect’ ...
+** this is package ‘Polytect’ version ‘1.6.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Polytect’ as ‘Polytect_1.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Polytect)
+
+The downloaded source packages are in
+	‘/tmp/RtmpqajKc3/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘cytolib’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘flowCore’ had non-zero exit status
+3: In install.packages(...) :
+  installation of package ‘flowViz’ had non-zero exit status
+4: In install.packages(...) :
+  installation of package ‘flowDensity’ had non-zero exit status
+5: In install.packages(...) :
+  installation of package ‘ddPCRclust’ had non-zero exit status
+
+real	0m30.452s
+user	0m25.602s
+sys	0m5.564s
