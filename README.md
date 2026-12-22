@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 565 (22%)
+- **Successfully Built:** 572 (22%)
 - **Failed:** 6 (0%)
-- **In Progress:** 93
-- **Not Started:** 1824
+- **In Progress:** 89
+- **Not Started:** 1821
 
-**Progress:** 22%
+**Progress:** 23%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (565)
+## Successfully Built Packages (572)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -37,6 +37,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 | [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
+| [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
@@ -44,9 +45,8 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
-| [BEclear](https://bioconductor.org/packages/3.24/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BEclear) |
 
-*... and 515 more ...*
+*... and 522 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,8 +87,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (93)
-- ⏳ `AnVIL`
+## In Progress (89)
 - ⏳ `AnnotationGx`
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
@@ -105,14 +104,12 @@
 - ⏳ `HEM`
 - ⏳ `HVP`
 - ⏳ `Harman`
-- ⏳ `HilbertVisGUI`
 - ⏳ `HybridMTest`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
-- ⏳ `MiCARA`
 - ⏳ `MsCoreUtils`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
@@ -123,7 +120,7 @@
 - ⏳ `RCyjs`
 - ⏳ `RImmPort`
 - ⏳ `RbcBook1`
-- ⏳ `Rbwa`
+- ⏳ `Rfastp`
 - ⏳ `Rgraphviz`
 - ⏳ `Rmagpie`
 - ⏳ `SPEM`
@@ -138,10 +135,13 @@
 - ⏳ `antiProfiles`
 - ⏳ `bioDist`
 - ⏳ `biocroxytest`
+- ⏳ `cancerclass`
+- ⏳ `cellmigRation`
+- ⏳ `cellscape`
 
-... and 43 more ...
+... and 39 more ...
 
-## Not Yet Started (1824)
+## Not Yet Started (1821)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1774 more ...
+... and 1771 more ...
 
 ---
-*Last updated: 2026-12-22 18:24:51 UTC*
-*Packages with verified BBS status: 195*
+*Last updated: 2026-12-22 18:25:53 UTC*
+*Packages with verified BBS status: 196*
