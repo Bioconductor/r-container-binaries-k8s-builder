@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 655 (26%)
+- **Successfully Built:** 665 (26%)
 - **Failed:** 7 (0%)
-- **In Progress:** 38
-- **Not Started:** 1788
+- **In Progress:** 34
+- **Not Started:** 1782
 
-**Progress:** 26%
+**Progress:** 27%
 ```
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (655)
+## Successfully Built Packages (665)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 605 more ...*
+*... and 615 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,16 +88,10 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (38)
-- ⏳ `BioQC`
-- ⏳ `BiocFHIR`
-- ⏳ `BiocIO`
-- ⏳ `CTDquerier`
-- ⏳ `CardinalIO`
+## In Progress (34)
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `ExploreModelMatrix`
-- ⏳ `HTqPCR`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBioNet`
@@ -119,16 +113,18 @@
 - ⏳ `basilisk`
 - ⏳ `basilisk.utils`
 - ⏳ `biocmake`
+- ⏳ `fobitools`
 - ⏳ `frmaTools`
 - ⏳ `gdscloud`
 - ⏳ `hypergraph`
+- ⏳ `piano`
 - ⏳ `plier`
 - ⏳ `pvac`
 - ⏳ `rawDiag`
 - ⏳ `rebook`
 - ⏳ `vsn`
 
-## Not Yet Started (1788)
+## Not Yet Started (1782)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -180,8 +176,8 @@
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 
-... and 1738 more ...
+... and 1732 more ...
 
 ---
-*Last updated: 2026-12-22 18:41:44 UTC*
+*Last updated: 2026-12-22 18:43:01 UTC*
 *Packages with verified BBS status: 204*
