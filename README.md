@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1484 (59%)
+- **Successfully Built:** 1489 (59%)
 - **Failed:** 16 (0%)
-- **In Progress:** 104
+- **In Progress:** 99
 - **Not Started:** 896
 
 **Progress:** 60%
@@ -16,7 +16,7 @@
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1484)
+## Successfully Built Packages (1489)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1434 more ...*
+*... and 1439 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (104)
+## In Progress (99)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
@@ -106,7 +106,6 @@
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
-- ⏳ `ChIPXpress`
 - ⏳ `CluMSID`
 - ⏳ `CompoundDb`
 - ⏳ `CoreGx`
@@ -114,7 +113,6 @@
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DESeq2`
-- ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
@@ -122,10 +120,8 @@
 - ⏳ `HiCDOC`
 - ⏳ `LRcell`
 - ⏳ `MGFM`
-- ⏳ `MPRAnalyze`
 - ⏳ `MRCCC`
 - ⏳ `MSstatsQC`
-- ⏳ `MWASTools`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MsQuality`
 - ⏳ `MultiAssaySpatialExperiment`
@@ -134,7 +130,6 @@
 - ⏳ `OmaDB`
 - ⏳ `PACE`
 - ⏳ `PREDA`
-- ⏳ `Pirat`
 - ⏳ `PrInCE`
 - ⏳ `ProteinBatcher`
 - ⏳ `RCSL`
@@ -148,8 +143,13 @@
 - ⏳ `SeqVarTools`
 - ⏳ `SingleCellAlleleExperiment`
 - ⏳ `SpNeigh`
+- ⏳ `SpaceMarkers`
+- ⏳ `SpotClean`
+- ⏳ `SpotSweeper`
+- ⏳ `Statial`
+- ⏳ `SynExtend`
 
-... and 54 more ...
+... and 49 more ...
 
 ## Not Yet Started (896)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 846 more ...
 
 ---
-*Last updated: 2026-12-22 22:59:07 UTC*
+*Last updated: 2026-12-22 23:00:05 UTC*
 *Packages with verified BBS status: 239*
