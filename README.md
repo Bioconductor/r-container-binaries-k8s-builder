@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 580 (23%)
+- **Successfully Built:** 589 (23%)
 - **Failed:** 6 (0%)
-- **In Progress:** 83
+- **In Progress:** 74
 - **Not Started:** 1819
 
 **Progress:** 23%
@@ -16,7 +16,7 @@
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (580)
+## Successfully Built Packages (589)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -42,11 +42,11 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.24/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILGCP) |
+| [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
-| [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
-| [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
+| [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 530 more ...*
+*... and 539 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,9 +87,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (83)
-- ⏳ `AnVILPublish`
-- ⏳ `AnVILWorkflow`
+## In Progress (74)
 - ⏳ `AnnotationGx`
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
@@ -138,8 +136,10 @@
 - ⏳ `cellscape`
 - ⏳ `cellxgenedp`
 - ⏳ `clustComp`
+- ⏳ `coGPS`
+- ⏳ `covEB`
 
-... and 33 more ...
+... and 24 more ...
 
 ## Not Yet Started (1819)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1769 more ...
 
 ---
-*Last updated: 2026-12-22 18:28:06 UTC*
-*Packages with verified BBS status: 196*
+*Last updated: 2026-12-22 18:29:53 UTC*
+*Packages with verified BBS status: 198*
