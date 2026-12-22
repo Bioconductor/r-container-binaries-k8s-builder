@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1236 (49%)
+- **Successfully Built:** 1247 (50%)
 - **Failed:** 16 (0%)
-- **In Progress:** 196
-- **Not Started:** 1046
+- **In Progress:** 186
+- **Not Started:** 1045
 
 **Progress:** 50%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1236)
+## Successfully Built Packages (1247)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1186 more ...*
+*... and 1197 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (196)
+## In Progress (186)
 - ⏳ `ADAMgui`
 - ⏳ `ASURAT`
 - ⏳ `AnnotationFilter`
@@ -145,13 +145,13 @@
 - ⏳ `HERON`
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
-- ⏳ `KEGGemUP`
 - ⏳ `LRcell`
 - ⏳ `LimROTS`
+- ⏳ `LoomExperiment`
 
-... and 146 more ...
+... and 136 more ...
 
-## Not Yet Started (1046)
+## Not Yet Started (1045)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 
-... and 996 more ...
+... and 995 more ...
 
 ---
-*Last updated: 2026-12-22 21:44:02 UTC*
+*Last updated: 2026-12-22 21:45:36 UTC*
 *Packages with verified BBS status: 232*
