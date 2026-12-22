@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1328 (53%)
+- **Successfully Built:** 1330 (53%)
 - **Failed:** 16 (0%)
 - **In Progress:** 179
-- **Not Started:** 971
+- **Not Started:** 969
 
 **Progress:** 54%
 ```
 ███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1328)
+## Successfully Built Packages (1330)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1278 more ...*
+*... and 1280 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -141,17 +141,17 @@
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
 - ⏳ `LRcell`
-- ⏳ `LoomExperiment`
 - ⏳ `MACSr`
 - ⏳ `MGFM`
 - ⏳ `MPRAnalyze`
 - ⏳ `MRCCC`
 - ⏳ `MSstatsQC`
 - ⏳ `MWASTools`
+- ⏳ `MetMashR`
 
 ... and 129 more ...
 
-## Not Yet Started (971)
+## Not Yet Started (969)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 
-... and 921 more ...
+... and 919 more ...
 
 ---
-*Last updated: 2026-12-22 22:18:59 UTC*
+*Last updated: 2026-12-22 22:20:15 UTC*
 *Packages with verified BBS status: 234*
