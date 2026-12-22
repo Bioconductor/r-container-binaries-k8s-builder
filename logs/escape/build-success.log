@@ -1,0 +1,115 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'escape\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'escape'
+also installing the dependencies ‘sparsesvd’, ‘qlcMatrix’, ‘AUCell’, ‘ggpointdensity’, ‘msigdb’, ‘plaid’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sparsesvd_0.2-3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/qlcMatrix_0.9.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/AUCell_1.36.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggpointdensity_0.2.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/msigdb_1.22.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/plaid_1.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/escape_2.10.0.tar.gz'
+* installing *binary* package ‘sparsesvd’ ...
+* package ‘sparsesvd’ successfully unpacked and SHA256 sums checked
+* ‘sparsesvd’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sparsesvd’ as ‘sparsesvd_0.2-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sparsesvd)
+* installing *source* package ‘AUCell’ ...
+** this is package ‘AUCell’ version ‘1.36.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘AUCell’ as ‘AUCell_1.36.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (AUCell)
+* installing *binary* package ‘ggpointdensity’ ...
+* package ‘ggpointdensity’ successfully unpacked and SHA256 sums checked
+* ‘ggpointdensity’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggpointdensity’ as ‘ggpointdensity_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggpointdensity)
+* installing *source* package ‘msigdb’ ...
+** this is package ‘msigdb’ version ‘1.22.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘msigdb’ as ‘msigdb_1.22.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (msigdb)
+* installing *source* package ‘escape’ ...
+** this is package ‘escape’ version ‘2.10.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘escape’ as ‘escape_2.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (escape)
+* installing *binary* package ‘qlcMatrix’ ...
+* package ‘qlcMatrix’ successfully unpacked and SHA256 sums checked
+* ‘qlcMatrix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘qlcMatrix’ as ‘qlcMatrix_0.9.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (qlcMatrix)
+* installing *source* package ‘plaid’ ...
+** this is package ‘plaid’ version ‘1.2.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘plaid’ as ‘plaid_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (plaid)
+
+The downloaded source packages are in
+	‘/tmp/RtmpUBBmix/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	1m53.556s
+user	1m38.870s
+sys	0m10.434s
