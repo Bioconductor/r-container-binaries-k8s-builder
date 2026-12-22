@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 688 (27%)
+- **Successfully Built:** 702 (28%)
 - **Failed:** 7 (0%)
-- **In Progress:** 27
-- **Not Started:** 1766
+- **In Progress:** 24
+- **Not Started:** 1755
 
-**Progress:** 27%
+**Progress:** 28%
 ```
-█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (688)
+## Successfully Built Packages (702)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,16 +46,16 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 638 more ...*
+*... and 652 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [timeOmics](https://bioconductor.org/packages/3.24/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timeOmics) |
 | [timecourse](https://bioconductor.org/packages/3.24/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.24/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.24/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.24/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.24/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/topconfects) |
+| [toppgene](https://bioconductor.org/packages/3.24/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/toppgene) |
 | [treeio](https://bioconductor.org/packages/3.24/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.24/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/trio) |
 | [tripr](https://bioconductor.org/packages/3.24/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tripr) |
@@ -88,13 +88,12 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (27)
-- ⏳ `ComplexHeatmap`
-- ⏳ `MOGAMUN`
+## In Progress (24)
+- ⏳ `KEGGgraph`
 - ⏳ `MetaboCoreUtils`
+- ⏳ `OncoSimulR`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
-- ⏳ `RCyjs`
 - ⏳ `RbcBook1`
 - ⏳ `Rnits`
 - ⏳ `S4Arrays`
@@ -107,17 +106,15 @@
 - ⏳ `basilisk`
 - ⏳ `basilisk.utils`
 - ⏳ `biocmake`
-- ⏳ `dStruct`
-- ⏳ `derfinderHelper`
 - ⏳ `frmaTools`
 - ⏳ `gdscloud`
-- ⏳ `nucleoSim`
+- ⏳ `hyperdraw`
+- ⏳ `mnem`
 - ⏳ `rawDiag`
 - ⏳ `rebook`
-- ⏳ `toppgene`
 - ⏳ `vsn`
 
-## Not Yet Started (1766)
+## Not Yet Started (1755)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -169,8 +166,8 @@
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 
-... and 1716 more ...
+... and 1705 more ...
 
 ---
-*Last updated: 2026-12-22 18:47:06 UTC*
-*Packages with verified BBS status: 204*
+*Last updated: 2026-12-22 18:48:59 UTC*
+*Packages with verified BBS status: 205*
