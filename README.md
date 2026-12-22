@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 957 (38%)
+- **Successfully Built:** 961 (38%)
 - **Failed:** 11 (0%)
-- **In Progress:** 91
-- **Not Started:** 1430
+- **In Progress:** 90
+- **Not Started:** 1427
 
-**Progress:** 38%
+**Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (957)
+## Successfully Built Packages (961)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 907 more ...*
+*... and 911 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,9 +92,8 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (91)
+## In Progress (90)
 - ⏳ `AnnotationFilter`
-- ⏳ `AnnotationForge`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
 - ⏳ `ExperimentHub`
@@ -102,9 +101,6 @@
 - ⏳ `GOfuncR`
 - ⏳ `GenomicScores`
 - ⏳ `KEGGemUP`
-- ⏳ `KEGGlincs`
-- ⏳ `LRBaseDbi`
-- ⏳ `LiquidAssociation`
 - ⏳ `MeSHDbi`
 - ⏳ `MesKit`
 - ⏳ `MiRaGE`
@@ -114,6 +110,7 @@
 - ⏳ `PADOG`
 - ⏳ `PinPath`
 - ⏳ `ROntoTools`
+- ⏳ `Rcpi`
 - ⏳ `ReUseData`
 - ⏳ `SeqVarTools`
 - ⏳ `SubCellBarCode`
@@ -140,13 +137,16 @@
 - ⏳ `crisprBase`
 - ⏳ `customCMPdb`
 - ⏳ `epialleleR`
+- ⏳ `esetVis`
 - ⏳ `fastRanges`
 - ⏳ `fastseg`
 - ⏳ `funOmics`
+- ⏳ `gage`
+- ⏳ `geneRxCluster`
 
-... and 41 more ...
+... and 40 more ...
 
-## Not Yet Started (1430)
+## Not Yet Started (1427)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -198,8 +198,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1380 more ...
+... and 1377 more ...
 
 ---
-*Last updated: 2026-12-22 20:04:23 UTC*
+*Last updated: 2026-12-22 20:05:58 UTC*
 *Packages with verified BBS status: 216*
