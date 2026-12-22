@@ -5536,8 +5536,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "affyILM": [],
-  "affyPLM": [],
   "affycoretools": [
     "GOstats",
     "AnnotationDbi",
@@ -5566,7 +5564,6 @@
     "cigarillo"
   ],
   "affylmGUI": [
-    "affyPLM",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -5582,7 +5579,6 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.matrix",
     "alabaster.se",
     "alabaster.sce",
     "alabaster.spatial",
@@ -5604,19 +5600,15 @@
   "alabaster.mae": [
     "MultiAssayExperiment",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
-  "alabaster.matrix": [],
   "alabaster.sce": [
     "SingleCellExperiment",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "alabaster.se": [
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "alabaster.sfe": [
     "SpatialFeatureExperiment",
@@ -5628,7 +5620,6 @@
     "alabaster.se",
     "SpatialExperiment",
     "DropletUtils",
-    "alabaster.matrix",
     "DelayedMatrixStats",
     "scuttle"
   ],
@@ -5637,22 +5628,19 @@
     "alabaster.sce",
     "SingleCellExperiment",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
     "alabaster.sce",
     "SingleCellExperiment",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
     "alabaster.se",
     "SummarizedExperiment",
-    "alabaster.matrix",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -5765,7 +5753,6 @@
     "cigarillo"
   ],
   "arrayQualityMetrics": [
-    "affyPLM",
     "beadarray",
     "genefilter",
     "AnnotationDbi",
@@ -5815,20 +5802,17 @@
   ],
   "augere.de": [
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "augere.gsea": [
     "augere.de",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "augere.screen": [
     "augere.de",
     "alabaster.se",
-    "SummarizedExperiment",
-    "alabaster.matrix"
+    "SummarizedExperiment"
   ],
   "augere.solo": [
     "scater",
@@ -5901,7 +5885,6 @@
   ],
   "baySeq": [],
   "bcSeq": [],
-  "beachmat.hdf5": [],
   "beadarray": [
     "AnnotationDbi",
     "KEGGREST"
@@ -6384,7 +6367,6 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "chihaya": [],
   "chimeraviz": [
     "Gviz",
     "ensembldb",
@@ -7981,7 +7963,6 @@
     "RBGL"
   ],
   "ggmanh": [],
-  "ggmsa": [],
   "ggsc": [
     "SingleCellExperiment",
     "SummarizedExperiment"
@@ -8700,7 +8681,6 @@
     "VariantAnnotation",
     "AnnotationFilter"
   ],
-  "maskBAD": [],
   "mastR": [
     "AnnotationDbi",
     "GSEABase",
@@ -9061,7 +9041,6 @@
     "SummarizedExperiment"
   ],
   "mimager": [
-    "affyPLM",
     "oligo",
     "oligoClasses",
     "SummarizedExperiment"
@@ -10257,7 +10236,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "rhinotypeR": [],
   "riboSeqR": [
     "baySeq"
   ],
@@ -11042,7 +11020,6 @@
     "zellkonverter",
     "AnnotationDbi",
     "scuttle",
-    "alabaster.matrix",
     "alabaster.se",
     "GenomicFeatures",
     "AnnotationFilter",

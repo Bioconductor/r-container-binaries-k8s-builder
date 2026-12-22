@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 891 (35%)
+- **Successfully Built:** 899 (36%)
 - **Failed:** 10 (0%)
-- **In Progress:** 84
-- **Not Started:** 1504
+- **In Progress:** 78
+- **Not Started:** 1502
 
 **Progress:** 36%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (891)
+## Successfully Built Packages (899)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 841 more ...*
+*... and 849 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (84)
+## In Progress (78)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
@@ -128,24 +128,24 @@
 - ⏳ `TFARM`
 - ⏳ `TargetDecoy`
 - ⏳ `TnT`
-- ⏳ `affyILM`
-- ⏳ `affyPLM`
-- ⏳ `alabaster.matrix`
 - ⏳ `altcdfenvs`
 - ⏳ `bamsignals`
 - ⏳ `baySeq`
 - ⏳ `bcSeq`
-- ⏳ `beachmat.hdf5`
-- ⏳ `chihaya`
 - ⏳ `chromDraw`
 - ⏳ `cigarillo`
 - ⏳ `cleaver`
 - ⏳ `cnvGSA`
 - ⏳ `coRdon`
+- ⏳ `cogeqc`
+- ⏳ `crisprBase`
+- ⏳ `cytolib`
+- ⏳ `epialleleR`
+- ⏳ `fastRanges`
 
-... and 34 more ...
+... and 28 more ...
 
-## Not Yet Started (1504)
+## Not Yet Started (1502)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -197,8 +197,8 @@
 - ⏸️ `BatchVaria`
 - ⏸️ `Battlefield`
 
-... and 1454 more ...
+... and 1452 more ...
 
 ---
-*Last updated: 2026-12-22 19:48:13 UTC*
+*Last updated: 2026-12-22 19:49:12 UTC*
 *Packages with verified BBS status: 214*
