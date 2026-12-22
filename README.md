@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 771 (30%)
+- **Successfully Built:** 778 (31%)
 - **Failed:** 10 (0%)
-- **In Progress:** 117
-- **Not Started:** 1591
+- **In Progress:** 113
+- **Not Started:** 1588
 
 **Progress:** 31%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (771)
+## Successfully Built Packages (778)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 721 more ...*
+*... and 728 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,11 +91,12 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (117)
+## In Progress (113)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
 - ⏳ `BiocHail`
+- ⏳ `BiocNeighbors`
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
@@ -121,10 +122,10 @@
 - ⏳ `HilbertCurve`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
+- ⏳ `LymphoSeq`
 - ⏳ `MEDME`
 - ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
-- ⏳ `Modstrings`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendMetaboLights`
@@ -134,18 +135,17 @@
 - ⏳ `MsBackendParquet`
 - ⏳ `MsBackendRawFileReader`
 - ⏳ `MsBackendSql`
-- ⏳ `OmicCircos`
-- ⏳ `PIPETS`
 - ⏳ `PWMEnrich`
 - ⏳ `PhyloProfile`
-- ⏳ `Qtlizer`
 - ⏳ `R4RNA`
 - ⏳ `Rcwl`
 - ⏳ `ResidualMatrix`
+- ⏳ `Rsamtools`
+- ⏳ `SELEX`
 
-... and 67 more ...
+... and 63 more ...
 
-## Not Yet Started (1591)
+## Not Yet Started (1588)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 
-... and 1541 more ...
+... and 1538 more ...
 
 ---
-*Last updated: 2026-12-22 19:20:27 UTC*
+*Last updated: 2026-12-22 19:21:45 UTC*
 *Packages with verified BBS status: 209*

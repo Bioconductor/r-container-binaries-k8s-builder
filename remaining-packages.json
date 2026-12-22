@@ -833,8 +833,7 @@
   "CNVRanger": [
     "RaggedExperiment",
     "GDSArray",
-    "SummarizedExperiment",
-    "SeqArray"
+    "SummarizedExperiment"
   ],
   "CNVfilteR": [
     "SummarizedExperiment",
@@ -2156,7 +2155,6 @@
   ],
   "EpiTxDb": [
     "AnnotationDbi",
-    "Modstrings",
     "GenomicFeatures",
     "txdbmaker",
     "tRNAdbImport",
@@ -2387,9 +2385,7 @@
     "pwalign",
     "cigarillo"
   ],
-  "GBScleanR": [
-    "SeqArray"
-  ],
+  "GBScleanR": [],
   "GDCRNATools": [
     "DESeq2",
     "clusterProfiler",
@@ -2403,14 +2399,9 @@
     "SummarizedExperiment",
     "KEGGREST"
   ],
-  "GDSAnnotator": [
-    "SeqArray"
-  ],
-  "GDSArray": [
-    "SeqArray"
-  ],
+  "GDSAnnotator": [],
+  "GDSArray": [],
   "GENESIS": [
-    "SeqArray",
     "SeqVarTools"
   ],
   "GEOquery": [
@@ -3855,7 +3846,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "Modstrings": [],
   "MoleculeExperiment": [
     "SpatialExperiment",
     "rhdf5",
@@ -4216,7 +4206,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "OmicCircos": [],
   "OmniCorr": [
     "SummarizedExperiment"
   ],
@@ -4294,7 +4283,6 @@
     "Rsamtools",
     "cigarillo"
   ],
-  "PIPETS": [],
   "PIUMA": [
     "SummarizedExperiment"
   ],
@@ -4538,7 +4526,6 @@
   "QTLExperiment": [
     "SummarizedExperiment"
   ],
-  "Qtlizer": [],
   "QuasR": [
     "BSgenome",
     "Rsamtools",
@@ -4601,7 +4588,6 @@
     "KEGGREST",
     "rtracklayer",
     "GenomicFeatures",
-    "SeqArray",
     "SeqVarTools",
     "SummarizedExperiment",
     "GenomicAlignments",
@@ -4813,7 +4799,6 @@
     "BSgenome"
   ],
   "RNAmodR": [
-    "Modstrings",
     "txdbmaker",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -4844,7 +4829,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo",
-    "Modstrings",
     "txdbmaker",
     "KEGGREST",
     "SummarizedExperiment",
@@ -4853,7 +4837,6 @@
   ],
   "RNAmodR.ML": [
     "RNAmodR",
-    "Modstrings",
     "txdbmaker",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -4884,7 +4867,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo",
-    "Modstrings",
     "txdbmaker",
     "KEGGREST",
     "SummarizedExperiment",
@@ -5230,9 +5212,7 @@
     "BSgenome"
   ],
   "Rsamtools": [],
-  "SAIGEgds": [
-    "SeqArray"
-  ],
+  "SAIGEgds": [],
   "SBGNview": [
     "pathview",
     "SummarizedExperiment",
@@ -5471,7 +5451,6 @@
     "annotate",
     "KEGGREST"
   ],
-  "SeqArray": [],
   "SeqGSEA": [
     "DESeq2",
     "biomaRt",
@@ -5488,9 +5467,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "SeqVarTools": [
-    "SeqArray"
-  ],
+  "SeqVarTools": [],
   "Seqtometry": [
     "BiocSingular",
     "DelayedMatrixStats",
@@ -6256,8 +6233,7 @@
   "VariantExperiment": [
     "SummarizedExperiment",
     "GDSArray",
-    "DelayedDataFrame",
-    "SeqArray"
+    "DelayedDataFrame"
   ],
   "VariantFiltering": [
     "VariantAnnotation",
@@ -9318,9 +9294,7 @@
     "cytolib",
     "RBGL"
   ],
-  "ggmanh": [
-    "SeqArray"
-  ],
+  "ggmanh": [],
   "ggmsa": [
     "R4RNA"
   ],
@@ -9735,7 +9709,6 @@
   ],
   "idpr": [],
   "idr2d": [],
-  "igblastr": [],
   "igvR": [
     "GenomicAlignments",
     "rtracklayer",
@@ -9948,7 +9921,6 @@
     "KEGGREST"
   ],
   "lantern": [
-    "SeqArray",
     "SeqVarTools"
   ],
   "lcmsPlot": [
@@ -10026,7 +9998,6 @@
     "SpatialExperiment",
     "SummarizedExperiment"
   ],
-  "lncRna": [],
   "loci2path": [],
   "looking4clusters": [
     "SummarizedExperiment",
@@ -11385,9 +11356,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "pgen2gds": [
-    "SeqArray"
-  ],
+  "pgen2gds": [],
   "phantasus": [
     "GEOquery",
     "rhdf5",
@@ -13322,11 +13291,9 @@
     "SummarizedExperiment"
   ],
   "tRNA": [
-    "Structstrings",
-    "Modstrings"
+    "Structstrings"
   ],
   "tRNAdbImport": [
-    "Modstrings",
     "Structstrings",
     "tRNA"
   ],
@@ -13337,7 +13304,6 @@
     "BSgenome",
     "Rsamtools",
     "GenomicAlignments",
-    "Modstrings",
     "cigarillo"
   ],
   "tRanslatome": [
@@ -13362,7 +13328,6 @@
     "BSgenome",
     "KEGGREST",
     "GenomicAlignments",
-    "Modstrings",
     "cigarillo"
   ],
   "tadar": [
