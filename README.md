@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1660 (66%)
+- **Successfully Built:** 1663 (66%)
 - **Failed:** 18 (0%)
 - **In Progress:** 86
-- **Not Started:** 737
+- **Not Started:** 734
 
 **Progress:** 67%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1660)
+## Successfully Built Packages (1663)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -43,10 +43,10 @@
 | [ASGSCA](https://bioconductor.org/packages/3.24/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASGSCA) |
 | [ASICS](https://bioconductor.org/packages/3.24/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.24/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSET) |
+| [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
-| [AUCell](https://bioconductor.org/packages/3.24/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AUCell) |
 
-*... and 1610 more ...*
+*... and 1613 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,6 @@
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
 ## In Progress (86)
-- ⏳ `ASSIGN`
 - ⏳ `BERT`
 - ⏳ `BatchVaria`
 - ⏳ `BioCor`
@@ -123,7 +122,6 @@
 - ⏳ `MetaboAnnotation`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MultiAssaySpatialExperiment`
-- ⏳ `OAtools`
 - ⏳ `OmaDB`
 - ⏳ `PACE`
 - ⏳ `PROMISE`
@@ -132,6 +130,7 @@
 - ⏳ `ProteoMM`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
+- ⏳ `RcisTarget`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
 - ⏳ `SpNeigh`
@@ -150,10 +149,11 @@
 - ⏳ `epigenomix`
 - ⏳ `exploreSE`
 - ⏳ `geneplotter`
+- ⏳ `gep2pep`
 
 ... and 36 more ...
 
-## Not Yet Started (737)
+## Not Yet Started (734)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -205,8 +205,8 @@
 - ⏸️ `CNORode`
 - ⏸️ `CNVfilteR`
 
-... and 687 more ...
+... and 684 more ...
 
 ---
-*Last updated: 2026-12-22 23:47:23 UTC*
-*Packages with verified BBS status: 249*
+*Last updated: 2026-12-22 23:48:22 UTC*
+*Packages with verified BBS status: 250*
