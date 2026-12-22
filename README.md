@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1468 (59%)
+- **Successfully Built:** 1478 (59%)
 - **Failed:** 16 (0%)
-- **In Progress:** 116
+- **In Progress:** 106
 - **Not Started:** 900
 
-**Progress:** 59%
+**Progress:** 60%
 ```
-█████████████████████████████░░░░░░░░░░░░░░░░░░░░░
+██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1468)
+## Successfully Built Packages (1478)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1418 more ...*
+*... and 1428 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (106)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
@@ -117,12 +117,10 @@
 - ⏳ `DESeq2`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
-- ⏳ `ExperimentSubset`
 - ⏳ `ExpoRiskR`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
 - ⏳ `GeoTcgaData`
-- ⏳ `HTAN`
 - ⏳ `HiCDOC`
 - ⏳ `LRcell`
 - ⏳ `MGFM`
@@ -134,11 +132,9 @@
 - ⏳ `MsQuality`
 - ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `MultiBaC`
-- ⏳ `NewWave`
 - ⏳ `OAtools`
 - ⏳ `OmaDB`
 - ⏳ `PACE`
-- ⏳ `PIUMA`
 - ⏳ `PREDA`
 - ⏳ `Pirat`
 - ⏳ `PrInCE`
@@ -148,8 +144,12 @@
 - ⏳ `RPBC`
 - ⏳ `RUCova`
 - ⏳ `RhyME`
+- ⏳ `RolDE`
+- ⏳ `SEraster`
+- ⏳ `SPIAT`
+- ⏳ `SVP`
 
-... and 66 more ...
+... and 56 more ...
 
 ## Not Yet Started (900)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 850 more ...
 
 ---
-*Last updated: 2026-12-22 22:55:42 UTC*
+*Last updated: 2026-12-22 22:57:30 UTC*
 *Packages with verified BBS status: 239*
