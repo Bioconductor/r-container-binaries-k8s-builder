@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1426 (57%)
+- **Successfully Built:** 1439 (57%)
 - **Failed:** 16 (0%)
-- **In Progress:** 106
-- **Not Started:** 952
+- **In Progress:** 139
+- **Not Started:** 906
 
-**Progress:** 57%
+**Progress:** 58%
 ```
-████████████████████████████░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1426)
+## Successfully Built Packages (1439)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -37,6 +37,7 @@
 | [ASAFE](https://bioconductor.org/packages/3.24/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.24/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASEB) |
 | [ASGSCA](https://bioconductor.org/packages/3.24/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASGSCA) |
+| [ASICS](https://bioconductor.org/packages/3.24/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.24/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSET) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 | [AWAggregator](https://bioconductor.org/packages/3.24/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWAggregator) |
@@ -44,9 +45,8 @@
 | [Aerith](https://bioconductor.org/packages/3.24/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Aerith) |
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
-| [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 
-*... and 1376 more ...*
+*... and 1389 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,16 +97,15 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (106)
+## In Progress (139)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
-- ⏳ `ASICS`
 - ⏳ `BiocHail`
-- ⏳ `BloodGen3Module`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
 - ⏳ `CDI`
 - ⏳ `CanvasXpressBio`
+- ⏳ `CatsCradle`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
 - ⏳ `CluMSID`
@@ -118,12 +117,12 @@
 - ⏳ `DESeq2`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
+- ⏳ `ExperimentSubset`
 - ⏳ `ExpoRiskR`
-- ⏳ `GEOquery`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
 - ⏳ `GeoTcgaData`
-- ⏳ `HERON`
+- ⏳ `HTAN`
 - ⏳ `HiCDOC`
 - ⏳ `LRcell`
 - ⏳ `MGFM`
@@ -131,27 +130,28 @@
 - ⏳ `MRCCC`
 - ⏳ `MSstatsQC`
 - ⏳ `MWASTools`
+- ⏳ `MoleculeExperiment`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsQuality`
+- ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `MultiBaC`
 - ⏳ `NewWave`
 - ⏳ `OAtools`
 - ⏳ `OmaDB`
+- ⏳ `PACE`
 - ⏳ `PIUMA`
 - ⏳ `PREDA`
 - ⏳ `Pirat`
-- ⏳ `PlinkMatrix`
 - ⏳ `PrInCE`
 - ⏳ `ProteinBatcher`
 - ⏳ `RCSL`
 - ⏳ `RMassBank`
+- ⏳ `RPBC`
 - ⏳ `RUCova`
-- ⏳ `RhyME`
-- ⏳ `RolDE`
 
-... and 56 more ...
+... and 89 more ...
 
-## Not Yet Started (952)
+## Not Yet Started (906)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -176,7 +176,6 @@
 - ⏸️ `BaalChIP`
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
-- ⏸️ `Banksy`
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
 - ⏸️ `BatchQC`
@@ -197,14 +196,15 @@
 - ⏸️ `BiocDuckDB`
 - ⏸️ `BiocPkgDash`
 - ⏸️ `BiocPkgTools`
-- ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 - ⏸️ `CAMERA`
+- ⏸️ `CATALYST`
+- ⏸️ `CBN2Path`
 
-... and 902 more ...
+... and 856 more ...
 
 ---
-*Last updated: 2026-12-22 22:42:41 UTC*
-*Packages with verified BBS status: 236*
+*Last updated: 2026-12-22 22:45:48 UTC*
+*Packages with verified BBS status: 237*
