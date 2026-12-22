@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 966 (38%)
+- **Successfully Built:** 969 (38%)
 - **Failed:** 11 (0%)
-- **In Progress:** 86
+- **In Progress:** 83
 - **Not Started:** 1426
 
 **Progress:** 39%
@@ -16,7 +16,7 @@
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (966)
+## Successfully Built Packages (969)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 916 more ...*
+*... and 919 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,7 +92,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (86)
+## In Progress (83)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
@@ -103,7 +103,6 @@
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendRawFileReader`
-- ⏳ `PADOG`
 - ⏳ `PinPath`
 - ⏳ `ROntoTools`
 - ⏳ `ReUseData`
@@ -132,8 +131,6 @@
 - ⏳ `crisprBase`
 - ⏳ `customCMPdb`
 - ⏳ `epialleleR`
-- ⏳ `esetVis`
-- ⏳ `fastLiquidAssociation`
 - ⏳ `fastRanges`
 - ⏳ `fastseg`
 - ⏳ `funOmics`
@@ -143,8 +140,11 @@
 - ⏳ `goProfiles`
 - ⏳ `goTools`
 - ⏳ `graphite`
+- ⏳ `gtrellis`
+- ⏳ `heatmaps`
+- ⏳ `idr2d`
 
-... and 36 more ...
+... and 33 more ...
 
 ## Not Yet Started (1426)
 - ⏸️ `ADAM`
@@ -201,5 +201,5 @@
 ... and 1376 more ...
 
 ---
-*Last updated: 2026-12-22 20:06:58 UTC*
+*Last updated: 2026-12-22 20:07:55 UTC*
 *Packages with verified BBS status: 216*
