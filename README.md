@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1259 (50%)
+- **Successfully Built:** 1269 (51%)
 - **Failed:** 16 (0%)
 - **In Progress:** 188
-- **Not Started:** 1031
+- **Not Started:** 1021
 
 **Progress:** 51%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1259)
+## Successfully Built Packages (1269)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1209 more ...*
+*... and 1219 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,6 +99,7 @@
 
 ## In Progress (188)
 - ⏳ `ADAMgui`
+- ⏳ `ASICS`
 - ⏳ `ASURAT`
 - ⏳ `BLMA`
 - ⏳ `BUSseq`
@@ -119,21 +120,18 @@
 - ⏳ `CellTrails`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoGAPS`
+- ⏳ `CompoundDb`
 - ⏳ `CoreGx`
 - ⏳ `CrcBiomeScreen`
 - ⏳ `DAssemble`
 - ⏳ `DESeq2`
-- ⏳ `DOSE`
 - ⏳ `DeepTarget`
 - ⏳ `DiPPER`
-- ⏳ `DifferentialRegulation`
 - ⏳ `DiscoRhythm`
 - ⏳ `Dune`
 - ⏳ `EDIRquery`
-- ⏳ `EWCE`
 - ⏳ `EpipwR`
 - ⏳ `ExpoRiskR`
-- ⏳ `FeatSeekR`
 - ⏳ `GEOquery`
 - ⏳ `GRmetrics`
 - ⏳ `GSEABase`
@@ -143,20 +141,21 @@
 - ⏳ `GeoTcgaData`
 - ⏳ `GraphExperiment`
 - ⏳ `HERON`
+- ⏳ `HiCDOC`
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
 - ⏳ `LRcell`
 - ⏳ `LimROTS`
 - ⏳ `LoomExperiment`
+- ⏳ `MACSr`
 
 ... and 138 more ...
 
-## Not Yet Started (1031)
+## Not Yet Started (1021)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `APL`
-- ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -202,9 +201,10 @@
 - ⏸️ `BiocPkgTools`
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
+- ⏸️ `CAGEfightR`
 
-... and 981 more ...
+... and 971 more ...
 
 ---
-*Last updated: 2026-12-22 21:48:43 UTC*
+*Last updated: 2026-12-22 21:50:45 UTC*
 *Packages with verified BBS status: 233*
