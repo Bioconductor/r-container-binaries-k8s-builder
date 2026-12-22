@@ -1,0 +1,71 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'methylTFR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'methylTFR'
+also installing the dependencies ‘RnBeads’, ‘RnBeads.hg38’
+
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/RnBeads_2.32.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/RnBeads.hg38_1.46.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/methylTFR_1.0.0.tar.gz'
+* installing *source* package ‘RnBeads’ ...
+** this is package ‘RnBeads’ version ‘2.32.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads’ as ‘RnBeads_2.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads)
+* installing *source* package ‘RnBeads.hg38’ ...
+** this is package ‘RnBeads.hg38’ version ‘1.46.0’
+** using staged installation
+** data
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads.hg38’ as ‘RnBeads.hg38_1.46.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads.hg38)
+* installing *source* package ‘methylTFR’ ...
+** this is package ‘methylTFR’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘methylTFR’ as ‘methylTFR_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (methylTFR)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp3c2cnn/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	2m23.876s
+user	2m3.601s
+sys	0m10.481s
