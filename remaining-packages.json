@@ -10,9 +10,7 @@
     "SummarizedExperiment",
     "AnnotationDbi"
   ],
-  "ADAPT": [
-    "phyloseq"
-  ],
+  "ADAPT": [],
   "ADImpute": [
     "SingleCellExperiment",
     "SummarizedExperiment"
@@ -109,7 +107,6 @@
     "rtracklayer",
     "motifStack",
     "AnnotationDbi",
-    "pwalign",
     "GenomicFeatures",
     "RBGL",
     "SummarizedExperiment",
@@ -134,8 +131,7 @@
     "motifmatchr",
     "TFBSTools",
     "rtracklayer",
-    "BSgenome",
-    "pwalign"
+    "BSgenome"
   ],
   "AUCell": [
     "DelayedMatrixStats",
@@ -237,8 +233,7 @@
     "scran",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "BASiCStan": [
     "BASiCS",
@@ -250,7 +245,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "BiocSingular",
-    "ScaledMatrix",
     "h5mread",
     "rhdf5",
     "rhdf5filters"
@@ -271,7 +265,6 @@
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "BERT": [
@@ -390,7 +383,6 @@
     "scuttle",
     "BiocSingular",
     "genefilter",
-    "ScaledMatrix",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -399,8 +391,7 @@
     "scry",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "BatchVaria": [
     "SummarizedExperiment",
@@ -420,7 +411,6 @@
     "SummarizedExperiment",
     "rhdf5",
     "BiocSingular",
-    "ScaledMatrix",
     "rhdf5filters",
     "scuttle"
   ],
@@ -505,15 +495,13 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "BiocCheck": [
     "biocViews",
     "RBGL"
   ],
   "BiocDuckDB": [
-    "DuckDBDataFrame",
     "DuckDBArray",
     "DuckDBGRanges",
     "SummarizedExperiment",
@@ -523,7 +511,6 @@
     "BiocSingular",
     "scran",
     "scuttle",
-    "ScaledMatrix",
     "SpatialExperiment"
   ],
   "BiocHail": [],
@@ -546,9 +533,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "BiocSingular": [
-    "ScaledMatrix"
-  ],
+  "BiocSingular": [],
   "BiocSklearn": [
     "SummarizedExperiment"
   ],
@@ -657,8 +642,7 @@
     "scater",
     "cytolib",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CBN2Path": [
     "TCGAbiolinks",
@@ -725,7 +709,6 @@
     "AnnotationDbi",
     "BSgenome",
     "bsseq",
-    "DelayedDataFrame",
     "GenomicFeatures",
     "HDF5Array",
     "rhdf5",
@@ -737,11 +720,9 @@
     "h5mread",
     "rhdf5filters",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "CNEr": [
-    "pwalign",
     "rtracklayer",
     "cigarillo",
     "GenomicAlignments",
@@ -841,8 +822,7 @@
     "BiocSingular",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "GEOquery",
-    "ScaledMatrix"
+    "GEOquery"
   ],
   "CPSM": [
     "SummarizedExperiment"
@@ -853,8 +833,7 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "DelayedMatrixStats",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
@@ -944,7 +923,6 @@
   "CellBarcode": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "CellBench": [
@@ -961,8 +939,7 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CellNOptR": [
     "RBGL"
@@ -1045,8 +1022,7 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "BSgenome",
-    "pwalign"
+    "BSgenome"
   ],
   "ChIPXpress": [
     "GEOquery",
@@ -1077,7 +1053,6 @@
   ],
   "ChIPpeakAnno": [
     "AnnotationDbi",
-    "pwalign",
     "GenomicAlignments",
     "GenomicFeatures",
     "RBGL",
@@ -1108,13 +1083,11 @@
   "ChIPseqR": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "ChIPsim": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "ChromHeatMap": [
@@ -1135,8 +1108,6 @@
     "BiocSingular",
     "DelayedMatrixStats",
     "scuttle",
-    "ResidualMatrix",
-    "ScaledMatrix",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -1147,7 +1118,6 @@
     "txdbmaker",
     "SGSeq",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -1163,8 +1133,7 @@
     "rhdf5",
     "rhdf5filters",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "ClassifyR": [
     "MultiAssayExperiment",
@@ -1210,9 +1179,7 @@
     "SummarizedExperiment",
     "AnnotationFilter"
   ],
-  "ClustIRR": [
-    "rBLAST"
-  ],
+  "ClustIRR": [],
   "ClusterFoldSimilarity": [
     "SingleCellExperiment",
     "SummarizedExperiment"
@@ -1288,8 +1255,7 @@
     "SummarizedExperiment",
     "scran",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CoreGx": [
     "SummarizedExperiment",
@@ -1327,8 +1293,7 @@
     "scater",
     "cytolib",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CyTOFpower": [
     "diffcyt",
@@ -1439,7 +1404,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "pwalign",
     "GenomicFeatures",
     "RBGL",
     "biomaRt",
@@ -1589,9 +1553,7 @@
     "scuttle",
     "BiocSingular",
     "scater",
-    "scrapper",
     "rtracklayer",
-    "ScaledMatrix",
     "h5mread",
     "rhdf5filters",
     "GenomicAlignments",
@@ -1624,7 +1586,6 @@
     "annotate",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "Damsel": [
@@ -1673,11 +1634,9 @@
     "SpatialExperiment",
     "scater",
     "rtracklayer",
-    "scrapper",
     "KEGGREST",
     "GenomicAlignments",
     "BiocSingular",
-    "ScaledMatrix",
     "cigarillo"
   ],
   "DeeDeeExperiment": [
@@ -1715,14 +1674,12 @@
     "biomaRt",
     "KEGGREST"
   ],
-  "DelayedDataFrame": [],
   "DelayedMatrixStats": [],
   "DelayedRandomArray": [],
   "DelayedTensor": [
     "HDF5Array",
     "BiocSingular",
     "DelayedRandomArray",
-    "ScaledMatrix",
     "h5mread",
     "rhdf5",
     "rhdf5filters"
@@ -1747,8 +1704,7 @@
     "cigarillo",
     "BSgenome",
     "rtracklayer",
-    "ShortRead",
-    "pwalign"
+    "ShortRead"
   ],
   "DifferentialRegulation": [
     "SingleCellExperiment",
@@ -1759,7 +1715,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scran",
-    "ScaledMatrix",
     "scuttle"
   ],
   "DiscoRhythm": [
@@ -1767,7 +1722,6 @@
   ],
   "DominoEffect": [
     "biomaRt",
-    "pwalign",
     "SummarizedExperiment",
     "VariantAnnotation",
     "AnnotationDbi",
@@ -1803,21 +1757,13 @@
     "DECIPHER",
     "DESeq2",
     "microbiome",
-    "phyloseq",
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "SingleCellExperiment"
   ],
-  "DuckDBArray": [
-    "DuckDBDataFrame"
-  ],
-  "DuckDBDataFrame": [],
-  "DuckDBGRanges": [
-    "DuckDBDataFrame"
-  ],
-  "DuckDBSpatial": [
-    "DuckDBDataFrame"
-  ],
+  "DuckDBArray": [],
+  "DuckDBGRanges": [],
+  "DuckDBSpatial": [],
   "Dune": [
     "SummarizedExperiment"
   ],
@@ -1857,7 +1803,6 @@
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "EDIRquery": [
@@ -2121,16 +2066,13 @@
     "SummarizedExperiment",
     "SpatialExperiment",
     "scater",
-    "scrapper",
     "scuttle",
     "scran",
     "BSgenome",
     "cigarillo",
     "AnnotationDbi",
     "BiocSingular",
-    "pwalign",
-    "KEGGREST",
-    "ScaledMatrix"
+    "KEGGREST"
   ],
   "FRASER": [
     "SummarizedExperiment",
@@ -2154,7 +2096,6 @@
   "FastqCleaner": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "FeatSeekR": [
@@ -2170,9 +2111,7 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "FinfoMDS": [
-    "phyloseq"
-  ],
+  "FinfoMDS": [],
   "FlowSOM": [
     "flowCore",
     "cytolib"
@@ -2230,7 +2169,6 @@
     "annotate",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "GDCRNATools": [
@@ -2291,7 +2229,6 @@
     "ShortRead",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "GOaGO": [
@@ -2428,7 +2365,6 @@
     "rhdf5filters"
   ],
   "GUIDEseq": [
-    "pwalign",
     "CRISPRseek",
     "ChIPpeakAnno",
     "BSgenome",
@@ -2874,9 +2810,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment"
   ],
-  "IMMAN": [
-    "pwalign"
-  ],
+  "IMMAN": [],
   "INSPEcT": [
     "GenomicFeatures",
     "GenomicAlignments",
@@ -3011,7 +2945,6 @@
     "rtracklayer",
     "tximeta",
     "SummarizedExperiment",
-    "pwalign",
     "DESeq2",
     "AnnotationDbi",
     "biomaRt",
@@ -3100,8 +3033,7 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "MACSr": [
     "ExperimentHub",
@@ -3161,7 +3093,6 @@
     "SummarizedExperiment"
   ],
   "MBECS": [
-    "phyloseq",
     "sva",
     "genefilter",
     "AnnotationDbi",
@@ -3248,8 +3179,7 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "MEDIPS": [
     "BSgenome",
@@ -3366,15 +3296,13 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "MPAC": [
     "SummarizedExperiment",
     "BiocSingular",
     "SingleCellExperiment",
     "scran",
-    "ScaledMatrix",
     "scuttle"
   ],
   "MPRAnalyze": [
@@ -3387,9 +3315,7 @@
     "struct",
     "SummarizedExperiment"
   ],
-  "MSA2dist": [
-    "pwalign"
-  ],
+  "MSA2dist": [],
   "MSnID": [
     "MSnbase",
     "msmsTests",
@@ -3458,7 +3384,6 @@
   ],
   "MatrixRider": [
     "TFBSTools",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -3549,9 +3474,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "MethTargetedNGS": [
-    "pwalign"
-  ],
+  "MethTargetedNGS": [],
   "MethylAid": [
     "minfi",
     "SummarizedExperiment",
@@ -3800,7 +3723,6 @@
     "rhdf5",
     "txdbmaker",
     "KEGGREST",
-    "pwalign",
     "RBGL",
     "biomaRt",
     "regioneR",
@@ -3830,7 +3752,6 @@
     "bsseq",
     "AnnotationDbi",
     "KEGGREST",
-    "ScaledMatrix",
     "DelayedMatrixStats",
     "BSgenome",
     "HDF5Array",
@@ -3858,8 +3779,7 @@
   "NewWave": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "NoRCE": [
     "KEGGREST",
@@ -3929,7 +3849,6 @@
   "OTUbase": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "OUTRIDER": [
@@ -4003,8 +3922,7 @@
   ],
   "PCAtools": [
     "DelayedMatrixStats",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "PDATK": [
     "SummarizedExperiment",
@@ -4105,7 +4023,6 @@
     "DOSE"
   ],
   "PathoStat": [
-    "phyloseq",
     "DESeq2",
     "SummarizedExperiment"
   ],
@@ -4201,7 +4118,6 @@
     "ExperimentHub",
     "TFBSTools",
     "AnnotationHub",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "AnnotationDbi",
@@ -4250,9 +4166,7 @@
     "SingleCellExperiment",
     "AnnotationFilter"
   ],
-  "QSutils": [
-    "pwalign"
-  ],
+  "QSutils": [],
   "QTLExperiment": [
     "SummarizedExperiment"
   ],
@@ -4268,7 +4182,6 @@
     "SummarizedExperiment",
     "GenomicAlignments",
     "VariantAnnotation",
-    "pwalign",
     "biomaRt",
     "cigarillo"
   ],
@@ -4291,7 +4204,6 @@
   ],
   "R453Plus1Toolbox": [
     "VariantAnnotation",
-    "pwalign",
     "SummarizedExperiment",
     "biomaRt",
     "BSgenome",
@@ -4378,9 +4290,7 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "RCM": [
-    "phyloseq"
-  ],
+  "RCM": [],
   "RCSL": [
     "SingleCellExperiment",
     "SummarizedExperiment"
@@ -4391,7 +4301,6 @@
     "AnnotationDbi",
     "KEGGREST",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "GenomicFeatures",
     "RBGL",
@@ -4595,9 +4504,7 @@
   "ROntoTools": [
     "KEGGREST"
   ],
-  "RPA": [
-    "phyloseq"
-  ],
+  "RPA": [],
   "RPBC": [
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -4606,7 +4513,6 @@
   "RSVSim": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "RTCGAToolbox": [
@@ -4646,7 +4552,6 @@
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "RadioGx": [
@@ -4681,7 +4586,6 @@
     "dada2",
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "RbowtieCuda": [],
@@ -4709,8 +4613,7 @@
   ],
   "ReactomeGSA": [
     "BiocSingular",
-    "SummarizedExperiment",
-    "ScaledMatrix"
+    "SummarizedExperiment"
   ],
   "ReactomePA": [
     "AnnotationDbi",
@@ -4751,7 +4654,6 @@
     "BiocSingular",
     "scuttle",
     "EpiDISH",
-    "ScaledMatrix",
     "genefilter",
     "rhdf5filters",
     "AnnotationDbi",
@@ -4787,7 +4689,6 @@
     "AnnotationForge",
     "cigarillo"
   ],
-  "ResidualMatrix": [],
   "Rhisat2": [
     "txdbmaker",
     "SGSeq",
@@ -4896,7 +4797,6 @@
     "AnnotationFilter",
     "cigarillo",
     "rtracklayer",
-    "pwalign",
     "KEGGREST",
     "BSgenome"
   ],
@@ -4931,14 +4831,12 @@
     "DelayedMatrixStats",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "SCArray.sat": [
     "SCArray",
     "BiocSingular",
     "SummarizedExperiment",
-    "ScaledMatrix",
     "DelayedMatrixStats",
     "SingleCellExperiment"
   ],
@@ -4996,9 +4894,7 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "SIAMCAT": [
-    "phyloseq"
-  ],
+  "SIAMCAT": [],
   "SIM": [
     "globaltest",
     "AnnotationDbi",
@@ -5057,7 +4953,6 @@
     "cigarillo"
   ],
   "SPLINTER": [
-    "pwalign",
     "biomaRt",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -5084,7 +4979,6 @@
   ],
   "SPsimSeq": [
     "SingleCellExperiment",
-    "phyloseq",
     "SummarizedExperiment"
   ],
   "STADyUM": [
@@ -5112,7 +5006,6 @@
   "Scale4C": [
     "SummarizedExperiment"
   ],
-  "ScaledMatrix": [],
   "Sconify": [
     "flowCore",
     "cytolib"
@@ -5141,12 +5034,10 @@
   "SeqVarTools": [],
   "Seqtometry": [
     "BiocSingular",
-    "DelayedMatrixStats",
-    "ScaledMatrix"
+    "DelayedMatrixStats"
   ],
   "ShortRead": [
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "SiPSiC": [
@@ -5173,7 +5064,6 @@
     "cigarillo"
   ],
   "SimBu": [
-    "phyloseq",
     "SummarizedExperiment"
   ],
   "SimiCviz": [
@@ -5223,7 +5113,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "BiocSingular",
-    "ScaledMatrix",
     "scuttle"
   ],
   "SpaceMarkers": [
@@ -5244,7 +5133,6 @@
     "HDF5Array",
     "rhdf5filters",
     "BiocSingular",
-    "ScaledMatrix",
     "h5mread"
   ],
   "Spaniel": [
@@ -5258,7 +5146,6 @@
     "rhdf5",
     "scuttle",
     "BiocSingular",
-    "ScaledMatrix",
     "h5mread",
     "rhdf5filters"
   ],
@@ -5336,13 +5223,10 @@
     "SummarizedExperiment",
     "rhdf5filters"
   ],
-  "SpiecEasi": [
-    "phyloseq"
-  ],
+  "SpiecEasi": [],
   "SpliceImpactR": [
     "SummarizedExperiment",
     "biomaRt",
-    "pwalign",
     "rtracklayer",
     "AnnotationDbi",
     "GenomicAlignments",
@@ -5398,13 +5282,11 @@
   ],
   "StabMap": [
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "StatescopeR": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "scrapper"
+    "SingleCellExperiment"
   ],
   "Statial": [
     "SingleCellExperiment",
@@ -5415,7 +5297,6 @@
   "StructuralVariantAnnotation": [
     "rtracklayer",
     "VariantAnnotation",
-    "pwalign",
     "GenomicFeatures",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -5442,7 +5323,6 @@
     "AnnotationDbi",
     "rhdf5filters",
     "SingleCellExperiment",
-    "phyloseq",
     "KEGGREST"
   ],
   "SwarnSeq": [
@@ -5557,7 +5437,6 @@
   ],
   "TFARM": [],
   "TFBSTools": [
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -5685,8 +5564,7 @@
     "DOSE",
     "DelayedMatrixStats",
     "BiocSingular",
-    "KEGGREST",
-    "ScaledMatrix"
+    "KEGGREST"
   ],
   "TissueEnrich": [
     "SummarizedExperiment",
@@ -5737,7 +5615,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "cigarillo",
-    "pwalign",
     "KEGGREST"
   ],
   "UPDhmm": [
@@ -5785,8 +5662,7 @@
     "SummarizedExperiment",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "VCFArray": [
     "VariantAnnotation",
@@ -5851,8 +5727,7 @@
     "cigarillo"
   ],
   "VariantExperiment": [
-    "SummarizedExperiment",
-    "DelayedDataFrame"
+    "SummarizedExperiment"
   ],
   "VariantFiltering": [
     "VariantAnnotation",
@@ -6065,8 +5940,7 @@
     "scater",
     "apeglm",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "alabaster": [
     "alabaster.base",
@@ -6232,7 +6106,6 @@
   ],
   "altcdfenvs": [],
   "amplican": [
-    "pwalign",
     "ShortRead",
     "GenomicAlignments",
     "cigarillo"
@@ -6366,7 +6239,6 @@
     "rtracklayer",
     "TFBSTools",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "atacInferCnv": [
@@ -6431,13 +6303,11 @@
     "rhdf5filters"
   ],
   "augere.solo": [
-    "scrapper",
     "scater",
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "autonomics": [
     "MultiAssayExperiment",
@@ -6497,9 +6367,7 @@
     "SummarizedExperiment",
     "BiocSingular",
     "DelayedMatrixStats",
-    "scuttle",
-    "ResidualMatrix",
-    "ScaledMatrix"
+    "scuttle"
   ],
   "bayNorm": [
     "SingleCellExperiment",
@@ -6523,7 +6391,6 @@
     "cigarillo"
   ],
   "benchdamic": [
-    "phyloseq",
     "TreeSummarizedExperiment",
     "zinbwave",
     "DESeq2",
@@ -6681,8 +6548,7 @@
     "SingleCellExperiment",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "blima": [
     "beadarray",
@@ -6979,8 +6845,6 @@
     "BiocSingular",
     "rtracklayer",
     "DelayedMatrixStats",
-    "ResidualMatrix",
-    "ScaledMatrix",
     "AnnotationFilter",
     "AnnotationDbi",
     "GenomicAlignments",
@@ -6999,8 +6863,6 @@
     "SummarizedExperiment",
     "BiocSingular",
     "DelayedMatrixStats",
-    "ResidualMatrix",
-    "ScaledMatrix",
     "AnnotationFilter",
     "AnnotationDbi",
     "rtracklayer",
@@ -7026,8 +6888,6 @@
     "rtracklayer",
     "BiocSingular",
     "DelayedMatrixStats",
-    "ResidualMatrix",
-    "ScaledMatrix",
     "AnnotationFilter",
     "AnnotationDbi",
     "rhdf5filters",
@@ -7067,7 +6927,6 @@
   "chipseq": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "chromDraw": [],
@@ -7077,7 +6936,6 @@
     "KEGGREST"
   ],
   "chromVAR": [
-    "pwalign",
     "TFBSTools",
     "SummarizedExperiment",
     "BSgenome",
@@ -7164,7 +7022,6 @@
     "scater",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "ScaledMatrix",
     "scuttle"
   ],
   "clusterExperiment": [
@@ -7174,7 +7031,6 @@
     "HDF5Array",
     "zinbwave",
     "mbkmeans",
-    "ScaledMatrix",
     "h5mread",
     "rhdf5",
     "genefilter",
@@ -7246,7 +7102,6 @@
     "AnnotationFilter"
   ],
   "combi": [
-    "phyloseq",
     "SummarizedExperiment"
   ],
   "compEpiTools": [
@@ -7280,8 +7135,7 @@
     "distinct",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "consICA": [
     "SummarizedExperiment",
@@ -7427,7 +7281,6 @@
     "crisprDesign",
     "crisprScore",
     "crisprViz",
-    "pwalign",
     "rtracklayer",
     "AnnotationDbi",
     "crisprBowtie",
@@ -7576,8 +7429,7 @@
     "scater",
     "cytolib",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "cytolib": [],
   "cytomapper": [
@@ -7606,7 +7458,6 @@
   "dada2": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "dagLogo": [
@@ -7616,7 +7467,6 @@
     "AnnotationDbi",
     "TFBSTools",
     "KEGGREST",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -7645,12 +7495,10 @@
     "miloR",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "dar": [
     "mia",
-    "phyloseq",
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -7659,8 +7507,7 @@
     "DelayedMatrixStats",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "dbSequence": [
     "rtracklayer",
@@ -7715,7 +7562,6 @@
     "cigarillo"
   ],
   "decontX": [
-    "scrapper",
     "SingleCellExperiment",
     "SummarizedExperiment"
   ],
@@ -7851,8 +7697,7 @@
     "SingleCellExperiment",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "dittoSeq": [
     "SummarizedExperiment",
@@ -7938,7 +7783,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -7976,7 +7820,6 @@
     "ShortRead",
     "AnnotationDbi",
     "cigarillo",
-    "pwalign",
     "KEGGREST"
   ],
   "easylift": [
@@ -7997,7 +7840,6 @@
   "enhancerHomologSearch": [
     "BSgenome",
     "motifmatchr",
-    "pwalign",
     "rtracklayer",
     "TFBSTools",
     "SummarizedExperiment",
@@ -8119,13 +7961,11 @@
     "ExperimentHub",
     "SummarizedExperiment",
     "motifmatchr",
-    "scrapper",
     "AnnotationDbi",
     "BSgenome",
     "TFBSTools",
     "KEGGREST",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -8141,16 +7981,13 @@
     "AnnotationHub",
     "ExperimentHub",
     "motifmatchr",
-    "scrapper",
     "scuttle",
     "BiocSingular",
     "KEGGREST",
-    "ScaledMatrix",
     "BSgenome",
     "DOSE",
     "TFBSTools",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -8232,7 +8069,6 @@
     "GOSemSim",
     "cigarillo",
     "SummarizedExperiment",
-    "pwalign",
     "DOSE"
   ],
   "escape": [
@@ -8638,7 +8474,6 @@
     "cigarillo"
   ],
   "geneClusterPattern": [
-    "pwalign",
     "biomaRt",
     "trackViewer",
     "AnnotationDbi",
@@ -8744,9 +8579,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment"
   ],
-  "ggseqalign": [
-    "pwalign"
-  ],
+  "ggseqalign": [],
   "ggspavis": [
     "SpatialExperiment",
     "SingleCellExperiment",
@@ -9070,8 +8903,7 @@
     "DelayedMatrixStats",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "iSEEu": [
     "iSEE",
@@ -9093,7 +8925,6 @@
     "DESeq2",
     "cigarillo",
     "AnnotationDbi",
-    "pwalign",
     "BSgenome",
     "KEGGREST"
   ],
@@ -9173,7 +9004,6 @@
   "imcRtools": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "scrapper",
     "cytomapper",
     "SingleCellExperiment",
     "HDF5Array",
@@ -9361,8 +9191,7 @@
     "DelayedMatrixStats",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "lemur": [
     "SingleCellExperiment",
@@ -9587,7 +9416,6 @@
   "metabinR": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "metabolomicsWorkbenchR": [
@@ -9622,7 +9450,6 @@
     "BSgenome",
     "HDF5Array",
     "rhdf5",
-    "pwalign",
     "h5mread",
     "rhdf5filters"
   ],
@@ -9772,7 +9599,6 @@
     "KEGGREST"
   ],
   "methylscaper": [
-    "pwalign",
     "SummarizedExperiment"
   ],
   "methylumi": [
@@ -9859,8 +9685,7 @@
     "DelayedMatrixStats",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaDash": [
     "iSEE",
@@ -9875,8 +9700,7 @@
     "MultiAssayExperiment",
     "DECIPHER",
     "DelayedMatrixStats",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaSim": [
     "TreeSummarizedExperiment",
@@ -9893,8 +9717,7 @@
     "DelayedMatrixStats",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaViz": [
     "mia",
@@ -9906,15 +9729,10 @@
     "DECIPHER",
     "DelayedMatrixStats",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
-  "microbiome": [
-    "phyloseq"
-  ],
-  "microbiomeDASim": [
-    "phyloseq"
-  ],
+  "microbiome": [],
+  "microbiomeDASim": [],
   "microbiomeExplorer": [
     "DESeq2",
     "SummarizedExperiment"
@@ -9926,8 +9744,7 @@
   "miloR": [
     "SingleCellExperiment",
     "BiocSingular",
-    "SummarizedExperiment",
-    "ScaledMatrix"
+    "SummarizedExperiment"
   ],
   "mimager": [
     "affyPLM",
@@ -10033,7 +9850,6 @@
     "SummarizedExperiment",
     "TFBSTools",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -10065,7 +9881,6 @@
   ],
   "motifStack": [
     "TFBSTools",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -10082,7 +9897,6 @@
     "motifStack",
     "Gviz",
     "SummarizedExperiment",
-    "pwalign",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -10099,7 +9913,6 @@
     "BSgenome",
     "SummarizedExperiment",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -10111,8 +9924,7 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "msPurity": [
     "MsExperiment",
@@ -10141,8 +9953,7 @@
     "ensembldb",
     "AnnotationFilter",
     "KEGGREST",
-    "RBGL",
-    "pwalign"
+    "RBGL"
   ],
   "mslp": [
     "AnnotationDbi",
@@ -10236,20 +10047,16 @@
     "DelayedMatrixStats",
     "SummarizedExperiment",
     "BiocSingular",
-    "ScaledMatrix",
     "scuttle",
     "scran",
-    "batchelor",
-    "ResidualMatrix"
+    "batchelor"
   ],
   "muscat": [
     "scater",
     "scuttle",
-    "scrapper",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "musicatk": [
     "SummarizedExperiment",
@@ -10321,7 +10128,6 @@
     "h5mread",
     "rhdf5",
     "scuttle",
-    "ScaledMatrix",
     "rhdf5filters",
     "genefilter",
     "AnnotationDbi",
@@ -10363,7 +10169,6 @@
   "nucleR": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "nullranges": [
@@ -10398,7 +10203,6 @@
     "rtracklayer",
     "h5mread",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "odseq": [
@@ -10445,7 +10249,6 @@
     "SummarizedExperiment",
     "BiocSingular",
     "QFeatures",
-    "ScaledMatrix",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -10478,7 +10281,6 @@
     "cytolib"
   ],
   "openPrimeR": [
-    "pwalign",
     "DECIPHER"
   ],
   "oposSOM": [
@@ -10511,7 +10313,6 @@
     "biomaRt",
     "geneClusterPattern",
     "KEGGREST",
-    "pwalign",
     "trackViewer",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -10574,7 +10375,6 @@
     "BSgenome",
     "SummarizedExperiment",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -10673,8 +10473,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "pepStat": [],
   "pepVet": [
@@ -10716,15 +10515,13 @@
   "phenopath": [
     "SummarizedExperiment"
   ],
-  "phyloseq": [],
   "pipeComp": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scran",
     "scater",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "pipeFrame": [
     "BSgenome",
@@ -10807,7 +10604,6 @@
   "posDemux": [
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "postNet": [
@@ -10837,8 +10633,7 @@
   "prebs": [
     "GenomicAlignments",
     "RPA",
-    "cigarillo",
-    "phyloseq"
+    "cigarillo"
   ],
   "preciseTAD": [
     "rCGH",
@@ -10865,7 +10660,6 @@
     "biovizBase",
     "GenomicAlignments",
     "cigarillo",
-    "pwalign",
     "KEGGREST",
     "SummarizedExperiment",
     "VariantAnnotation",
@@ -10976,7 +10770,6 @@
     "KEGGREST"
   ],
   "pvca": [],
-  "pwalign": [],
   "qPLEXanalyzer": [
     "MSnbase",
     "PSMatch",
@@ -11041,13 +10834,11 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "queeems": [],
   "r3Cseq": [
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
   ],
-  "rBLAST": [],
   "rCGH": [
     "GenomicFeatures",
     "AnnotationDbi",
@@ -11105,9 +10896,7 @@
     "cigarillo",
     "KEGGREST"
   ],
-  "reconsi": [
-    "phyloseq"
-  ],
+  "reconsi": [],
   "recount": [
     "SummarizedExperiment",
     "derfinder",
@@ -11177,8 +10966,7 @@
   "regionalpcs": [
     "PCAtools",
     "DelayedMatrixStats",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "regioneR": [
     "BSgenome",
@@ -11235,8 +11023,7 @@
   ],
   "rhdf5filters": [],
   "rhinotypeR": [
-    "MSA2dist",
-    "pwalign"
+    "MSA2dist"
   ],
   "riboSeqR": [
     "baySeq"
@@ -11259,8 +11046,7 @@
     "KEGGREST",
     "ShortRead",
     "biomaRt",
-    "TFBSTools",
-    "pwalign"
+    "TFBSTools"
   ],
   "rifi": [
     "SummarizedExperiment",
@@ -11341,12 +11127,9 @@
   ],
   "sangeranalyseR": [
     "DECIPHER",
-    "sangerseqR",
-    "pwalign"
+    "sangerseqR"
   ],
-  "sangerseqR": [
-    "pwalign"
-  ],
+  "sangerseqR": [],
   "sarks": [],
   "saseR": [
     "ASpli",
@@ -11395,8 +11178,7 @@
   ],
   "scBatchQC": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "scrapper"
+    "SummarizedExperiment"
   ],
   "scCB2": [
     "SingleCellExperiment",
@@ -11440,8 +11222,7 @@
     "SummarizedExperiment",
     "scran",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "scDDboost": [
     "SingleCellExperiment",
@@ -11458,9 +11239,7 @@
     "BiocSingular",
     "SummarizedExperiment",
     "scater",
-    "scrapper",
     "rtracklayer",
-    "ScaledMatrix",
     "GenomicAlignments",
     "scuttle",
     "cigarillo"
@@ -11478,8 +11257,7 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "scECODA": [
     "DESeq2",
@@ -11549,9 +11327,7 @@
     "scran",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "scuttle",
-    "ResidualMatrix",
-    "ScaledMatrix"
+    "scuttle"
   ],
   "scMitoMut": [
     "rhdf5",
@@ -11564,9 +11340,7 @@
     "SummarizedExperiment",
     "SingleCellExperiment"
   ],
-  "scPCA": [
-    "ScaledMatrix"
-  ],
+  "scPCA": [],
   "scPipe": [
     "SingleCellExperiment",
     "AnnotationDbi",
@@ -11662,7 +11436,6 @@
     "ensembldb",
     "scuttle",
     "BiocSingular",
-    "ScaledMatrix",
     "AnnotationDbi",
     "AnnotationFilter",
     "rtracklayer",
@@ -11677,8 +11450,7 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "scafari": [
     "ggbio",
@@ -11702,9 +11474,7 @@
     "cigarillo",
     "RBGL"
   ],
-  "scanMiR": [
-    "pwalign"
-  ],
+  "scanMiR": [],
   "scanMiRApp": [
     "scanMiR",
     "AnnotationDbi",
@@ -11716,7 +11486,6 @@
     "txdbmaker",
     "KEGGREST",
     "GenomicAlignments",
-    "pwalign",
     "biomaRt",
     "cigarillo"
   ],
@@ -11724,8 +11493,7 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "sccomp": [
     "SingleCellExperiment",
@@ -11755,7 +11523,6 @@
     "DECIPHER",
     "sangerseqR",
     "flowCore",
-    "pwalign",
     "cytolib"
   ],
   "scmap": [
@@ -11796,7 +11563,6 @@
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "scoreInvHap": [
@@ -11822,10 +11588,8 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
-  "scrapper": [],
   "screenCounter": [
     "SummarizedExperiment"
   ],
@@ -11847,15 +11611,13 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationFilter",
-    "pwalign",
     "biomaRt",
     "RBGL"
   ],
   "scry": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "scuttle": [
     "SingleCellExperiment",
@@ -11868,7 +11630,6 @@
     "baySeq",
     "ShortRead",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "segmenter": [
@@ -11957,14 +11718,12 @@
     "SpatialExperiment",
     "RUVSeq",
     "KEGGREST",
-    "ScaledMatrix",
     "EDASeq",
     "ShortRead",
     "biomaRt",
     "GenomicFeatures",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "shinyMethyl": [
@@ -12100,8 +11859,7 @@
     "ExperimentHub",
     "AnnotationHub",
     "BiocSingular",
-    "KEGGREST",
-    "ScaledMatrix"
+    "KEGGREST"
   ],
   "singleCellTK": [
     "SummarizedExperiment",
@@ -12116,7 +11874,6 @@
     "MAST",
     "scater",
     "scran",
-    "scrapper",
     "BiocSingular",
     "SingleR",
     "sva",
@@ -12132,8 +11889,6 @@
     "zellkonverter",
     "AnnotationDbi",
     "scuttle",
-    "ResidualMatrix",
-    "ScaledMatrix",
     "alabaster.base",
     "alabaster.matrix",
     "alabaster.se",
@@ -12306,12 +12061,10 @@
     "scater",
     "cytolib",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "splatter": [
     "SingleCellExperiment",
-    "scrapper",
     "scuttle",
     "SummarizedExperiment"
   ],
@@ -12413,7 +12166,6 @@
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "strainspy": [
@@ -12457,7 +12209,6 @@
     "VariantAnnotation",
     "StructuralVariantAnnotation",
     "GenomicFeatures",
-    "pwalign",
     "AnnotationDbi",
     "GenomicAlignments",
     "SummarizedExperiment",
@@ -12473,7 +12224,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "GenomicAlignments",
-    "pwalign",
     "SummarizedExperiment",
     "BSgenome",
     "cigarillo"
@@ -12488,7 +12238,6 @@
     "ShortRead",
     "SummarizedExperiment",
     "GenomicAlignments",
-    "pwalign",
     "cigarillo"
   ],
   "systemPipeTools": [
@@ -12690,8 +12439,7 @@
     "ShortRead",
     "cigarillo",
     "AnnotationDbi",
-    "KEGGREST",
-    "pwalign"
+    "KEGGREST"
   ],
   "transcriptogramer": [
     "biomaRt",
@@ -12754,8 +12502,7 @@
     "SummarizedExperiment",
     "KEGGREST",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "triplex": [],
   "txcutr": [
@@ -12820,8 +12567,7 @@
     "zellkonverter",
     "scuttle",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "vidger": [
     "DESeq2",
@@ -12840,14 +12586,12 @@
     "scater",
     "ExperimentHub",
     "rtracklayer",
-    "scrapper",
     "AnnotationDbi",
     "h5mread",
     "rhdf5filters",
     "GenomicAlignments",
     "BiocSingular",
     "KEGGREST",
-    "ScaledMatrix",
     "cigarillo"
   ],
   "vissE": [
@@ -12902,7 +12646,6 @@
     "DESeq2",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "pwalign",
     "GenomicAlignments",
     "GenomicFeatures",
     "RBGL",
@@ -13069,7 +12812,6 @@
     "KEGGREST"
   ],
   "zitools": [
-    "phyloseq",
     "SummarizedExperiment",
     "DESeq2"
   ]
