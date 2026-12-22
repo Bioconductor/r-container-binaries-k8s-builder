@@ -1,0 +1,87 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'VISTA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'VISTA'
+also installing the dependencies ‘singscore’, ‘ggrain’, ‘xCell2’
+
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/singscore_1.34.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggrain_0.1.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/xCell2_1.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/VISTA_1.2.0.tar.gz'
+* installing *source* package ‘singscore’ ...
+** this is package ‘singscore’ version ‘1.34.0’
+** using staged installation
+Warning in person1(given = given[[i]], family = family[[i]], middle = middle[[i]],  :
+  It is recommended to use ‘given’ instead of ‘middle’.
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘singscore’ as ‘singscore_1.34.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (singscore)
+* installing *binary* package ‘ggrain’ ...
+* package ‘ggrain’ successfully unpacked and SHA256 sums checked
+* ‘ggrain’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggrain’ as ‘ggrain_0.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggrain)
+* installing *source* package ‘VISTA’ ...
+** this is package ‘VISTA’ version ‘1.2.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘VISTA’ as ‘VISTA_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (VISTA)
+* installing *source* package ‘xCell2’ ...
+** this is package ‘xCell2’ version ‘1.6.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘xCell2’ as ‘xCell2_1.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (xCell2)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpdebo3i/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	2m5.652s
+user	1m51.298s
+sys	0m9.938s

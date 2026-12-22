@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1596 (64%)
+- **Successfully Built:** 1602 (64%)
 - **Failed:** 18 (0%)
-- **In Progress:** 115
+- **In Progress:** 109
 - **Not Started:** 771
 
-**Progress:** 64%
+**Progress:** 65%
 ```
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1596)
+## Successfully Built Packages (1602)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.24/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Aerith) |
 
-*... and 1546 more ...*
+*... and 1552 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (115)
+## In Progress (109)
 - ⏳ `ADAMgui`
 - ⏳ `ASSIGN`
 - ⏳ `Anaquin`
@@ -151,7 +151,7 @@
 - ⏳ `PACE`
 - ⏳ `POMA`
 
-... and 65 more ...
+... and 59 more ...
 
 ## Not Yet Started (771)
 - ⏸️ `AGDEX`
@@ -208,5 +208,5 @@
 ... and 721 more ...
 
 ---
-*Last updated: 2026-12-22 23:33:31 UTC*
+*Last updated: 2026-12-22 23:35:30 UTC*
 *Packages with verified BBS status: 245*
