@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 974 (39%)
+- **Successfully Built:** 1015 (40%)
 - **Failed:** 11 (0%)
-- **In Progress:** 78
-- **Not Started:** 1426
+- **In Progress:** 219
+- **Not Started:** 1244
 
-**Progress:** 39%
+**Progress:** 41%
 ```
-███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (974)
+## Successfully Built Packages (1015)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,8 +24,10 @@
 | [ABarray](https://bioconductor.org/packages/3.24/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ABarray) |
 | [ACE](https://bioconductor.org/packages/3.24/bioc/html/ACE.html) | [log](logs/ACE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ACE) |
 | [ACME](https://bioconductor.org/packages/3.24/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ACME) |
+| [ADAM](https://bioconductor.org/packages/3.24/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAM) |
 | [ADAPT](https://bioconductor.org/packages/3.24/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAPT) |
 | [AIMS](https://bioconductor.org/packages/3.24/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AIMS) |
+| [ALDEx2](https://bioconductor.org/packages/3.24/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ALDEx2) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.24/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AMOUNTAIN) |
 | [ANCOMBC](https://bioconductor.org/packages/3.24/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ANCOMBC) |
 | [ANF](https://bioconductor.org/packages/3.24/bioc/html/ANF.html) | [log](logs/ANF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ANF) |
@@ -43,10 +45,8 @@
 | [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
-| [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
-| [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 924 more ...*
+*... and 965 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,68 +92,66 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (78)
+## In Progress (219)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
-- ⏳ `ExperimentHub`
+- ⏳ `BreastSubtypeR`
+- ⏳ `BreedingExperiment`
+- ⏳ `CAEN`
+- ⏳ `CPSM`
+- ⏳ `CSOA`
+- ⏳ `CaDrA`
+- ⏳ `CalibraCurve`
+- ⏳ `CanvasXpressBio`
+- ⏳ `DESeq2`
+- ⏳ `DOSE`
+- ⏳ `DiscoRhythm`
+- ⏳ `Dune`
+- ⏳ `ExpoRiskR`
+- ⏳ `FeatSeekR`
+- ⏳ `FuseSOM`
+- ⏳ `GEOquery`
+- ⏳ `GRmetrics`
+- ⏳ `GWENA`
 - ⏳ `GenomicScores`
+- ⏳ `GenomicSuperSignature`
+- ⏳ `GeoTcgaData`
+- ⏳ `HERON`
+- ⏳ `IFAA`
+- ⏳ `ISLET`
+- ⏳ `IgGeneUsage`
+- ⏳ `InteractionSet`
+- ⏳ `IntrinsicScan`
+- ⏳ `IsoBayes`
 - ⏳ `KEGGemUP`
+- ⏳ `LRDE`
+- ⏳ `LimROTS`
+- ⏳ `LipidTrend`
+- ⏳ `MPRAnalyze`
+- ⏳ `MRCCC`
+- ⏳ `MWASTools`
+- ⏳ `Macarron`
+- ⏳ `MetNet`
+- ⏳ `MetaboDynamics`
+- ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
-- ⏳ `ROntoTools`
-- ⏳ `ReUseData`
-- ⏳ `SeqVarTools`
-- ⏳ `SubCellBarCode`
-- ⏳ `SynExtend`
-- ⏳ `TDbasedUFE`
-- ⏳ `TargetDecoy`
-- ⏳ `TnT`
-- ⏳ `UniProt.ws`
-- ⏳ `adSplit`
-- ⏳ `affylmGUI`
-- ⏳ `annaffy`
-- ⏳ `annotate`
-- ⏳ `artMS`
-- ⏳ `bamsignals`
-- ⏳ `baySeq`
-- ⏳ `beadarray`
-- ⏳ `biomaRt`
-- ⏳ `cTRAP`
-- ⏳ `chromDraw`
-- ⏳ `cigarillo`
-- ⏳ `cnvGSA`
-- ⏳ `crisprBase`
-- ⏳ `customCMPdb`
-- ⏳ `epialleleR`
-- ⏳ `fastRanges`
-- ⏳ `fastseg`
-- ⏳ `funOmics`
-- ⏳ `gage`
-- ⏳ `geneRxCluster`
-- ⏳ `genomeIntervals`
-- ⏳ `goProfiles`
-- ⏳ `goTools`
-- ⏳ `graphite`
-- ⏳ `gtrellis`
-- ⏳ `heatmaps`
-- ⏳ `idr2d`
-- ⏳ `igvShiny`
-- ⏳ `ipdDb`
-- ⏳ `keggorthology`
-- ⏳ `loci2path`
-- ⏳ `maPredictDSC`
+- ⏳ `MsFeatures`
+- ⏳ `MultiAssayExperiment`
+- ⏳ `MultiDataSet`
+- ⏳ `NADIA`
+- ⏳ `NormalyzerDE`
+- ⏳ `OAtools`
 
-... and 28 more ...
+... and 169 more ...
 
-## Not Yet Started (1426)
-- ⏸️ `ADAM`
+## Not Yet Started (1244)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
-- ⏸️ `ALDEx2`
 - ⏸️ `AMARETTO`
 - ⏸️ `APL`
 - ⏸️ `ASICS`
@@ -178,8 +176,6 @@
 - ⏸️ `BOBaFIT`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
-- ⏸️ `BUMHMM`
-- ⏸️ `BUScorrect`
 - ⏸️ `BUSpaRse`
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
@@ -192,14 +188,18 @@
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BatchVaria`
-- ⏸️ `Battlefield`
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
+- ⏸️ `BicARE`
+- ⏸️ `BindingSiteFinder`
+- ⏸️ `BioCor`
+- ⏸️ `BioGA`
+- ⏸️ `BioNERO`
 
-... and 1376 more ...
+... and 1194 more ...
 
 ---
-*Last updated: 2026-12-22 20:09:19 UTC*
-*Packages with verified BBS status: 216*
+*Last updated: 2026-12-22 20:20:31 UTC*
+*Packages with verified BBS status: 218*
