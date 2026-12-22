@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1445 (58%)
+- **Successfully Built:** 1454 (58%)
 - **Failed:** 16 (0%)
-- **In Progress:** 138
+- **In Progress:** 129
 - **Not Started:** 901
 
-**Progress:** 58%
+**Progress:** 59%
 ```
 █████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1445)
+## Successfully Built Packages (1454)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1395 more ...*
+*... and 1404 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,14 +97,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (138)
+## In Progress (129)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
 - ⏳ `CDI`
-- ⏳ `COTAN`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
@@ -118,7 +117,6 @@
 - ⏳ `DESeq2`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
-- ⏳ `EGAD`
 - ⏳ `ExperimentSubset`
 - ⏳ `ExpoRiskR`
 - ⏳ `GSEABase`
@@ -148,8 +146,10 @@
 - ⏳ `ProteinBatcher`
 - ⏳ `RCSL`
 - ⏳ `RMassBank`
+- ⏳ `RPBC`
+- ⏳ `RUCova`
 
-... and 88 more ...
+... and 79 more ...
 
 ## Not Yet Started (901)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 851 more ...
 
 ---
-*Last updated: 2026-12-22 22:49:17 UTC*
+*Last updated: 2026-12-22 22:50:36 UTC*
 *Packages with verified BBS status: 238*
