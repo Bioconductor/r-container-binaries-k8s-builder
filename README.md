@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 572 (22%)
+- **Successfully Built:** 576 (23%)
 - **Failed:** 6 (0%)
-- **In Progress:** 89
-- **Not Started:** 1821
+- **In Progress:** 87
+- **Not Started:** 1819
 
 **Progress:** 23%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (572)
+## Successfully Built Packages (576)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
 
-*... and 522 more ...*
+*... and 526 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,9 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (89)
+## In Progress (87)
+- ⏳ `AnVILPublish`
+- ⏳ `AnVILWorkflow`
 - ⏳ `AnnotationGx`
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
@@ -102,7 +104,6 @@
 - ⏳ `GraphAT`
 - ⏳ `HELP`
 - ⏳ `HEM`
-- ⏳ `HVP`
 - ⏳ `Harman`
 - ⏳ `HybridMTest`
 - ⏳ `IRanges`
@@ -137,11 +138,10 @@
 - ⏳ `biocroxytest`
 - ⏳ `cancerclass`
 - ⏳ `cellmigRation`
-- ⏳ `cellscape`
 
-... and 39 more ...
+... and 37 more ...
 
-## Not Yet Started (1821)
+## Not Yet Started (1819)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -165,8 +165,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AnVILPublish`
-- ⏸️ `AnVILWorkflow`
 - ⏸️ `Anaquin`
 - ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationFilter`
@@ -192,9 +190,11 @@
 - ⏸️ `BUSpaRse`
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
+- ⏸️ `BadRegionFinder`
+- ⏸️ `BamScale`
 
-... and 1771 more ...
+... and 1769 more ...
 
 ---
-*Last updated: 2026-12-22 18:25:53 UTC*
+*Last updated: 2026-12-22 18:27:12 UTC*
 *Packages with verified BBS status: 196*
