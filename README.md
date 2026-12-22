@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 453 (18%)
+- **Successfully Built:** 471 (18%)
 - **Failed:** 5 (0%)
-- **In Progress:** 144
-- **Not Started:** 1886
+- **In Progress:** 128
+- **Not Started:** 1884
 
-**Progress:** 18%
+**Progress:** 19%
 ```
 █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (453)
+## Successfully Built Packages (471)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -37,6 +37,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
+| [AnVILGCP](https://bioconductor.org/packages/3.24/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILGCP) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BUS](https://bioconductor.org/packages/3.24/bioc/html/BUS.html) | [log](logs/BUS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BUS) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.24/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BaseSpaceR) |
@@ -44,13 +45,11 @@
 | [BeadDataPackR](https://bioconductor.org/packages/3.24/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BeadDataPackR) |
 | [BenchHub](https://bioconductor.org/packages/3.24/bioc/html/BenchHub.html) | [log](logs/BenchHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BenchHub) |
 | [BioCartaImage](https://bioconductor.org/packages/3.24/bioc/html/BioCartaImage.html) | [log](logs/BioCartaImage/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BioCartaImage) |
-| [Biobase](https://bioconductor.org/packages/3.24/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Biobase) |
 
-*... and 403 more ...*
+*... and 421 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [splots](https://bioconductor.org/packages/3.24/bioc/html/splots.html) | [log](logs/splots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/splots) |
 | [ssize](https://bioconductor.org/packages/3.24/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssize) |
 | [ssrch](https://bioconductor.org/packages/3.24/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssrch) |
 | [statTarget](https://bioconductor.org/packages/3.24/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/statTarget) |
@@ -71,6 +70,7 @@
 | [twilight](https://bioconductor.org/packages/3.24/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twilight) |
 | [variancePartition](https://bioconductor.org/packages/3.24/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/variancePartition) |
 | [veloviz](https://bioconductor.org/packages/3.24/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/veloviz) |
+| [viper](https://bioconductor.org/packages/3.24/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/viper) |
 | [wavFeatExt](https://bioconductor.org/packages/3.24/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.24/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/weaver) |
 | [widgetTools](https://bioconductor.org/packages/3.24/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/widgetTools) |
@@ -86,11 +86,10 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (144)
+## In Progress (128)
 - ⏳ `ABarray`
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
-- ⏳ `AnVILGCP`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
@@ -98,16 +97,10 @@
 - ⏳ `BioQC`
 - ⏳ `BiocBook`
 - ⏳ `CARNIVAL`
-- ⏳ `CGHbase`
-- ⏳ `CMA`
 - ⏳ `CausalR`
-- ⏳ `ConsensusClusterPlus`
 - ⏳ `CytoGLMM`
-- ⏳ `DFP`
-- ⏳ `EBarrays`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
-- ⏳ `FISHalyseR`
 - ⏳ `GGPA`
 - ⏳ `GRENITS`
 - ⏳ `GeneExpressionSignature`
@@ -123,10 +116,10 @@
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
 - ⏳ `KinSwingR`
+- ⏳ `MSstats`
 - ⏳ `MSstatsResponse`
 - ⏳ `Maaslin2`
 - ⏳ `MetID`
-- ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MsStash`
 - ⏳ `NPARC`
@@ -135,12 +128,19 @@
 - ⏳ `PCAN`
 - ⏳ `QRscore`
 - ⏳ `RImmPort`
-- ⏳ `RNASeqPower`
-- ⏳ `RUVcorr`
+- ⏳ `Rbwa`
+- ⏳ `RedisParam`
+- ⏳ `Rhtslib`
+- ⏳ `Rmagpie`
+- ⏳ `Rtpca`
+- ⏳ `S4Vectors`
+- ⏳ `SANTA`
+- ⏳ `SCFA`
+- ⏳ `SIMLR`
 
-... and 94 more ...
+... and 78 more ...
 
-## Not Yet Started (1886)
+## Not Yet Started (1884)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +192,8 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSpaRse`
 
-... and 1836 more ...
+... and 1834 more ...
 
 ---
-*Last updated: 2026-12-22 18:00:16 UTC*
-*Packages with verified BBS status: 177*
+*Last updated: 2026-12-22 18:01:52 UTC*
+*Packages with verified BBS status: 179*
