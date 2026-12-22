@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 752 (30%)
+- **Successfully Built:** 758 (30%)
 - **Failed:** 10 (0%)
-- **In Progress:** 56
-- **Not Started:** 1671
+- **In Progress:** 67
+- **Not Started:** 1654
 
 **Progress:** 30%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (752)
+## Successfully Built Packages (758)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 702 more ...*
+*... and 708 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,14 +91,18 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (56)
+## In Progress (67)
 - ⏳ `BiocHail`
 - ⏳ `CGRphylo2`
 - ⏳ `Chromatograms`
 - ⏳ `DECIPHER`
+- ⏳ `DelayedDataFrame`
+- ⏳ `DelayedMatrixStats`
+- ⏳ `DelayedRandomArray`
+- ⏳ `DuckDBDataFrame`
 - ⏳ `GeneRegionScan`
-- ⏳ `GenomeInfoDb`
 - ⏳ `GenomicRanges`
+- ⏳ `GeomxTools`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `MEDME`
@@ -117,13 +121,17 @@
 - ⏳ `PhyloProfile`
 - ⏳ `R4RNA`
 - ⏳ `Rcwl`
+- ⏳ `ResidualMatrix`
 - ⏳ `SELEX`
+- ⏳ `ScaledMatrix`
 - ⏳ `SpectraQL`
 - ⏳ `SpectriPy`
 - ⏳ `Structstrings`
 - ⏳ `SynMut`
+- ⏳ `adverSCarial`
 - ⏳ `altcdfenvs`
 - ⏳ `bcSeq`
+- ⏳ `beachmat`
 - ⏳ `cigarillo`
 - ⏳ `cleaver`
 - ⏳ `coRdon`
@@ -133,19 +141,11 @@
 - ⏳ `gcrma`
 - ⏳ `idpr`
 - ⏳ `kebabs`
-- ⏳ `microRNA`
-- ⏳ `muscle`
-- ⏳ `mzR`
-- ⏳ `ngsReports`
-- ⏳ `phyloseq`
-- ⏳ `pvca`
-- ⏳ `pwalign`
-- ⏳ `queeems`
-- ⏳ `rBLAST`
+- ⏳ `msa`
 
-... and 6 more ...
+... and 17 more ...
 
-## Not Yet Started (1671)
+## Not Yet Started (1654)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
 
-... and 1621 more ...
+... and 1604 more ...
 
 ---
-*Last updated: 2026-12-22 19:12:47 UTC*
+*Last updated: 2026-12-22 19:14:20 UTC*
 *Packages with verified BBS status: 209*
