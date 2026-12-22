@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 758 (30%)
+- **Successfully Built:** 759 (30%)
 - **Failed:** 10 (0%)
 - **In Progress:** 67
-- **Not Started:** 1654
+- **Not Started:** 1653
 
 **Progress:** 30%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (758)
+## Successfully Built Packages (759)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 708 more ...*
+*... and 709 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,6 @@
 - ⏳ `DelayedRandomArray`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `GeneRegionScan`
-- ⏳ `GenomicRanges`
 - ⏳ `GeomxTools`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
@@ -140,12 +139,13 @@
 - ⏳ `fraq`
 - ⏳ `gcrma`
 - ⏳ `idpr`
+- ⏳ `igblastr`
 - ⏳ `kebabs`
 - ⏳ `msa`
 
 ... and 17 more ...
 
-## Not Yet Started (1654)
+## Not Yet Started (1653)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
 
-... and 1604 more ...
+... and 1603 more ...
 
 ---
-*Last updated: 2026-12-22 19:14:20 UTC*
+*Last updated: 2026-12-22 19:15:17 UTC*
 *Packages with verified BBS status: 209*

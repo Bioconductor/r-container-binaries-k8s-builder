@@ -1,29 +1,25 @@
 {
   "ACE": [
     "QDNAseq",
-    "GenomicRanges",
     "Rsamtools"
   ],
   "ADAM": [
     "KEGGREST",
     "SummarizedExperiment",
-    "AnnotationDbi",
-    "GenomicRanges"
+    "AnnotationDbi"
   ],
   "ADAMgui": [
     "ADAM",
     "KEGGREST",
     "SummarizedExperiment",
-    "AnnotationDbi",
-    "GenomicRanges"
+    "AnnotationDbi"
   ],
   "ADAPT": [
     "phyloseq"
   ],
   "ADImpute": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ADaCGH2": [
     "tilingArray",
@@ -40,7 +36,6 @@
   ],
   "AHMassBank": [
     "AnnotationHubData",
-    "GenomicRanges",
     "AnnotationHub",
     "GenomicFeatures",
     "Rsamtools",
@@ -56,7 +51,6 @@
     "cigarillo"
   ],
   "ALDEx2": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "AMARETTO": [
@@ -65,7 +59,6 @@
     "ExperimentHub",
     "HDF5Array",
     "SummarizedExperiment",
-    "GenomicRanges",
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
@@ -77,15 +70,13 @@
     "SummarizedExperiment",
     "topGO",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "ASICS": [
     "ropls",
     "SummarizedExperiment",
     "MultiAssayExperiment",
-    "MultiDataSet",
-    "GenomicRanges"
+    "MultiDataSet"
   ],
   "ASSIGN": [
     "sva",
@@ -96,12 +87,10 @@
   ],
   "ASURAT": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ASpli": [
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "GenomicAlignments",
     "Gviz",
@@ -121,7 +110,6 @@
     "BSgenome",
     "cigarillo",
     "ChIPpeakAnno",
-    "GenomicRanges",
     "GenomicAlignments",
     "GenomicScores",
     "Rsamtools",
@@ -148,7 +136,6 @@
   ],
   "ATACseqTFEA": [
     "cigarillo",
-    "GenomicRanges",
     "GenomicAlignments",
     "SummarizedExperiment",
     "Rsamtools",
@@ -164,7 +151,6 @@
     "SummarizedExperiment",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "Aerith": [
@@ -172,8 +158,7 @@
   ],
   "AffiXcan": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "AgiMicroRna": [
     "affycoretools",
@@ -190,7 +175,6 @@
     "RBGL",
     "annotate",
     "AnnotationForge",
-    "GenomicRanges",
     "GSEABase",
     "ggbio",
     "genefilter",
@@ -207,7 +191,6 @@
     "cigarillo"
   ],
   "AllelicImbalance": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -226,15 +209,12 @@
   ],
   "Anaquin": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "AnnotationDbi": [
     "KEGGREST"
   ],
-  "AnnotationFilter": [
-    "GenomicRanges"
-  ],
+  "AnnotationFilter": [],
   "AnnotationForge": [
     "AnnotationDbi",
     "KEGGREST"
@@ -244,7 +224,6 @@
     "KEGGREST"
   ],
   "AnnotationHubData": [
-    "GenomicRanges",
     "AnnotationHub",
     "GenomicFeatures",
     "Rsamtools",
@@ -262,12 +241,10 @@
   "ArrayExpress": [
     "oligo",
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "AssessORF": [
-    "DECIPHER",
-    "GenomicRanges"
+    "DECIPHER"
   ],
   "BASiCS": [
     "SingleCellExperiment",
@@ -277,7 +254,6 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "ScaledMatrix",
     "BiocNeighbors"
   ],
@@ -293,7 +269,6 @@
     "HDF5Array",
     "BiocSingular",
     "bluster",
-    "GenomicRanges",
     "ScaledMatrix",
     "BiocNeighbors",
     "h5mread",
@@ -304,7 +279,6 @@
     "SummarizedExperiment",
     "VariantAnnotation",
     "Rsamtools",
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -314,7 +288,6 @@
     "cigarillo"
   ],
   "BEAT": [
-    "GenomicRanges",
     "ShortRead",
     "BSgenome",
     "rtracklayer",
@@ -326,7 +299,6 @@
   "BERT": [
     "sva",
     "SummarizedExperiment",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -340,7 +312,6 @@
   ],
   "BOBaFIT": [
     "ggbio",
-    "GenomicRanges",
     "plyranges",
     "biovizBase",
     "SummarizedExperiment",
@@ -358,11 +329,8 @@
     "cigarillo",
     "RBGL"
   ],
-  "BREW3R.r": [
-    "GenomicRanges"
-  ],
+  "BREW3R.r": [],
   "BSgenome": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -370,19 +338,16 @@
   ],
   "BSgenomeForge": [
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "BUMHMM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BUScorrect": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BUSpaRse": [
     "AnnotationDbi",
@@ -392,7 +357,6 @@
     "BSgenome",
     "ensembldb",
     "GenomicFeatures",
-    "GenomicRanges",
     "plyranges",
     "KEGGREST",
     "rtracklayer",
@@ -402,11 +366,9 @@
   ],
   "BUSseq": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BaalChIP": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -415,7 +377,6 @@
     "VariantAnnotation",
     "Rsamtools",
     "biomaRt",
-    "GenomicRanges",
     "AnnotationDbi",
     "SummarizedExperiment",
     "rtracklayer",
@@ -427,26 +388,22 @@
   ],
   "BamScale": [
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo"
   ],
   "Banksy": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Basic4Cseq": [
     "GenomicAlignments",
-    "GenomicRanges",
     "BSgenome",
     "Rsamtools",
     "cigarillo",
     "rtracklayer"
   ],
   "BasicSTARRseq": [
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
@@ -456,7 +413,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
-    "GenomicRanges",
     "beachmat"
   ],
   "BatchQC": [
@@ -464,7 +420,6 @@
     "scran",
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "SingleCellExperiment",
     "scuttle",
     "BiocSingular",
@@ -482,22 +437,19 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix",
     "beachmat"
   ],
   "BatchVaria": [
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "Battlefield": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BayesSpace": [
     "SingleCellExperiment",
@@ -511,8 +463,7 @@
     "rhdf5filters",
     "scuttle",
     "BiocNeighbors",
-    "bluster",
-    "GenomicRanges"
+    "bluster"
   ],
   "BgeeCall": [
     "AnnotationDbi",
@@ -521,7 +472,6 @@
     "rhdf5",
     "txdbmaker",
     "KEGGREST",
-    "GenomicRanges",
     "rhdf5filters",
     "Rsamtools",
     "GenomicAlignments",
@@ -538,14 +488,10 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "KEGGREST",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
-  "BiFET": [
-    "GenomicRanges"
-  ],
+  "BiFET": [],
   "BiSeq": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "rtracklayer",
     "globaltest",
@@ -563,7 +509,6 @@
     "KEGGREST"
   ],
   "BindingSiteFinder": [
-    "GenomicRanges",
     "rtracklayer",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -581,8 +526,7 @@
   "BioGA": [
     "SummarizedExperiment",
     "biocViews",
-    "RBGL",
-    "GenomicRanges"
+    "RBGL"
   ],
   "BioNAR": [
     "AnnotationDbi",
@@ -591,7 +535,6 @@
   "BioNERO": [
     "sva",
     "SummarizedExperiment",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -603,7 +546,6 @@
     "KEGGREST"
   ],
   "BioTIP": [
-    "GenomicRanges",
     "scran",
     "SingleCellExperiment",
     "scuttle",
@@ -615,7 +557,6 @@
     "BiocNeighbors"
   ],
   "Bioc.gff": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "BiocCheck": [
@@ -626,7 +567,6 @@
     "DuckDBDataFrame",
     "DuckDBArray",
     "DuckDBGRanges",
-    "GenomicRanges",
     "SummarizedExperiment",
     "SingleCellExperiment",
     "MultiAssayExperiment",
@@ -668,39 +608,32 @@
     "beachmat"
   ],
   "BiocSklearn": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BloodGen3Module": [
     "SummarizedExperiment",
     "ExperimentHub",
     "AnnotationHub",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "BreastSubtypeR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BreedingExperiment": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "BulkSignalR": [
     "orthogene",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "CAEN": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CAFE": [
     "biovizBase",
-    "GenomicRanges",
     "ggbio",
     "annotate",
     "AnnotationDbi",
@@ -719,7 +652,6 @@
     "RBGL"
   ],
   "CAGEfightR": [
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "GenomicFeatures",
@@ -745,7 +677,6 @@
     "CAGEfightR",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "SummarizedExperiment",
@@ -773,15 +704,13 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "CARDspa": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "SpatialExperiment",
-    "GenomicRanges"
+    "SpatialExperiment"
   ],
   "CATALYST": [
     "SingleCellExperiment",
@@ -794,13 +723,11 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "CBN2Path": [
     "TCGAbiolinks",
     "biomaRt",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST"
@@ -815,12 +742,10 @@
     "AnnotationHub",
     "DOSE",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CCAFE": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -840,8 +765,7 @@
   ],
   "CDI": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CEMiTool": [
     "clusterProfiler",
@@ -850,14 +774,12 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "CGRphylo2": [],
   "CHETAH": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CHRONOS": [
     "RBGL",
@@ -871,7 +793,6 @@
     "bsseq",
     "DelayedDataFrame",
     "GenomicFeatures",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "rtracklayer",
@@ -889,7 +810,6 @@
   ],
   "CNEr": [
     "pwalign",
-    "GenomicRanges",
     "rtracklayer",
     "cigarillo",
     "GenomicAlignments",
@@ -920,22 +840,17 @@
     "annotate",
     "KEGGREST"
   ],
-  "CNVMetrics": [
-    "GenomicRanges"
-  ],
+  "CNVMetrics": [],
   "CNVPanelizer": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "CNVRanger": [
-    "GenomicRanges",
     "RaggedExperiment",
     "GDSArray",
     "SummarizedExperiment",
     "SeqArray"
   ],
   "CNVfilteR": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "regioneR",
     "karyoploteR",
@@ -957,13 +872,10 @@
     "rhdf5filters",
     "cigarillo"
   ],
-  "CNViz": [
-    "GenomicRanges"
-  ],
+  "CNViz": [],
   "CNVrd2": [
     "VariantAnnotation",
     "Rsamtools",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "rtracklayer",
@@ -974,7 +886,6 @@
     "cigarillo"
   ],
   "COCOA": [
-    "GenomicRanges",
     "MIRA",
     "bsseq",
     "SummarizedExperiment",
@@ -993,7 +904,6 @@
   "CODEX": [
     "Rsamtools",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
@@ -1015,12 +925,10 @@
     "SingleCellExperiment",
     "GEOquery",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "CPSM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CRISPRball": [
     "dittoSeq",
@@ -1030,14 +938,12 @@
     "DelayedMatrixStats",
     "beachmat",
     "BiocSingular",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
     "BSgenome",
     "rhdf5",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "AnnotationDbi",
@@ -1046,16 +952,12 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "CSAR": [
-    "GenomicRanges"
-  ],
+  "CSAR": [],
   "CSOA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CSSQ": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -1067,8 +969,7 @@
   "CTSV": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "CTdata": [
     "ExperimentHub",
@@ -1079,7 +980,6 @@
   "CTexploreR": [
     "CTdata",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment",
     "ExperimentHub",
     "AnnotationHub",
@@ -1087,8 +987,7 @@
     "KEGGREST"
   ],
   "CaDrA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CaMutQC": [
     "clusterProfiler",
@@ -1098,16 +997,13 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "CalibraCurve": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CanvasXpressBio": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Category": [
     "AnnotationDbi",
@@ -1120,8 +1016,7 @@
   "CatsCradle": [
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CeTF": [
     "clusterProfiler",
@@ -1130,28 +1025,24 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "KEGGREST",
     "DOSE"
   ],
   "CellBarcode": [
     "ShortRead",
     "Rsamtools",
-    "GenomicRanges",
     "GenomicAlignments",
     "pwalign",
     "cigarillo"
   ],
   "CellBench": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "CellMentor": [
     "SingleR",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "CellMixS": [
@@ -1162,7 +1053,6 @@
     "beachmat",
     "scuttle",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "CellNOptR": [
@@ -1170,8 +1060,7 @@
   ],
   "CellTrails": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Cepo": [
     "GSEABase",
@@ -1183,13 +1072,11 @@
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "KEGGREST",
     "rhdf5filters"
   ],
   "CexoR": [
     "Rsamtools",
-    "GenomicRanges",
     "rtracklayer",
     "genomation",
     "BSgenome",
@@ -1205,7 +1092,6 @@
     "wateRmelon",
     "goseq",
     "missMethyl",
-    "GenomicRanges",
     "bumphunter",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -1240,7 +1126,6 @@
   ],
   "ChIPQC": [
     "DiffBind",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "chipseq",
@@ -1263,11 +1148,9 @@
     "frma",
     "oligo",
     "oligoClasses",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ChIPanalyser": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -1276,7 +1159,6 @@
   ],
   "ChIPexoQual": [
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "biovizBase",
     "SummarizedExperiment",
@@ -1291,7 +1173,6 @@
     "BSgenome"
   ],
   "ChIPpeakAnno": [
-    "GenomicRanges",
     "AnnotationDbi",
     "pwalign",
     "GenomicAlignments",
@@ -1313,7 +1194,6 @@
   "ChIPseeker": [
     "AnnotationDbi",
     "enrichplot",
-    "GenomicRanges",
     "GenomicFeatures",
     "rtracklayer",
     "KEGGREST",
@@ -1325,7 +1205,6 @@
     "cigarillo"
   ],
   "ChIPseqR": [
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
@@ -1336,7 +1215,6 @@
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
@@ -1344,7 +1222,6 @@
     "annotate",
     "AnnotationDbi",
     "rtracklayer",
-    "GenomicRanges",
     "KEGGREST",
     "Rsamtools",
     "GenomicAlignments",
@@ -1356,7 +1233,6 @@
     "Rsamtools",
     "scran",
     "scater",
-    "GenomicRanges",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
@@ -1378,7 +1254,6 @@
     "Rhisat2",
     "txdbmaker",
     "SGSeq",
-    "GenomicRanges",
     "GenomicAlignments",
     "pwalign",
     "cigarillo",
@@ -1399,7 +1274,6 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "ScaledMatrix",
     "BiocNeighbors"
   ],
@@ -1409,7 +1283,6 @@
     "AnnotationDbi",
     "annotate",
     "SummarizedExperiment",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "CleanUpRNAseq": [
@@ -1417,7 +1290,6 @@
     "BSgenome",
     "DESeq2",
     "ensembldb",
-    "GenomicRanges",
     "qsmooth",
     "Rsamtools",
     "SummarizedExperiment",
@@ -1432,7 +1304,6 @@
     "cigarillo"
   ],
   "ClonalSim": [
-    "GenomicRanges",
     "VariantAnnotation",
     "SummarizedExperiment",
     "Rsamtools",
@@ -1451,8 +1322,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "ClustIRR": [
     "msa",
@@ -1460,14 +1330,12 @@
   ],
   "ClusterFoldSimilarity": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ClusterGVis": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "GenomicRanges",
     "beachmat"
   ],
   "CoCiteStats": [
@@ -1478,8 +1346,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "rhdf5",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "CoSIA": [
     "ExperimentHub",
@@ -1489,7 +1356,6 @@
     "AnnotationHub"
   ],
   "Cogito": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST",
@@ -1509,8 +1375,7 @@
     "RBGL"
   ],
   "CompoundDb": [
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "CopyNumberPlots": [
     "karyoploteR",
@@ -1518,7 +1383,6 @@
     "Rsamtools",
     "SummarizedExperiment",
     "VariantAnnotation",
-    "GenomicRanges",
     "cn.mops",
     "rhdf5",
     "rtracklayer",
@@ -1536,8 +1400,7 @@
   ],
   "CorNetto": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Coralysis": [
     "SingleCellExperiment",
@@ -1547,32 +1410,27 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "ScaledMatrix",
     "BiocNeighbors"
   ],
   "CoreGx": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "CoverageView": [
     "Rsamtools",
     "rtracklayer",
-    "GenomicRanges",
     "GenomicAlignments",
     "cigarillo"
   ],
   "CrcBiomeScreen": [
     "TreeSummarizedExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "CrispRVariants": [
     "AnnotationDbi",
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "KEGGREST",
     "cigarillo"
@@ -1591,7 +1449,6 @@
     "FlowSOM",
     "flowCore",
     "scater",
-    "GenomicRanges",
     "cytolib",
     "scuttle",
     "beachmat",
@@ -1604,7 +1461,6 @@
     "SummarizedExperiment",
     "flowCore",
     "FlowSOM",
-    "GenomicRanges",
     "cytolib"
   ],
   "CytoDx": [
@@ -1655,7 +1511,6 @@
     "RBGL"
   ],
   "DAMEfinder": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "VariantAnnotation",
@@ -1675,18 +1530,15 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "DAssemble": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DECIPHER": [],
   "DEFormats": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "DEGraph": [
@@ -1695,26 +1547,22 @@
   ],
   "DEGreport": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DELocal": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DEP": [
     "SummarizedExperiment",
     "MSnbase",
     "mzR",
     "PSMatch",
-    "GenomicRanges",
     "QFeatures",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "DEScan2": [
-    "GenomicRanges",
     "ChIPpeakAnno",
     "GenomicAlignments",
     "rtracklayer",
@@ -1735,7 +1583,6 @@
     "BSgenome"
   ],
   "DESeq2": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "DESpace": [
@@ -1743,17 +1590,14 @@
     "SummarizedExperiment",
     "scuttle",
     "SingleCellExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "DEWSeq": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "DEXSeq": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "DESeq2",
     "AnnotationDbi",
     "biomaRt",
@@ -1766,7 +1610,6 @@
   "DEsubs": [
     "RBGL",
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "DExMA": [
@@ -1776,12 +1619,10 @@
     "genefilter",
     "AnnotationDbi",
     "annotate",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "DMCFB": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -1789,17 +1630,13 @@
   ],
   "DMCHMM": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
-  "DMRScan": [
-    "GenomicRanges"
-  ],
+  "DMRScan": [],
   "DMRcaller": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
@@ -1814,7 +1651,6 @@
     "bsseq",
     "minfi",
     "missMethyl",
-    "GenomicRanges",
     "Gviz",
     "SummarizedExperiment",
     "biomaRt",
@@ -1843,7 +1679,6 @@
     "rhdf5filters"
   ],
   "DNAfusion": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -1852,15 +1687,12 @@
     "rtracklayer",
     "KEGGREST"
   ],
-  "DNAshapeR": [
-    "GenomicRanges"
-  ],
+  "DNAshapeR": [],
   "DNEA": [
     "SummarizedExperiment",
     "AnnotationDbi",
     "genefilter",
     "graphite",
-    "GenomicRanges",
     "KEGGREST",
     "annotate"
   ],
@@ -1868,8 +1700,7 @@
     "AnnotationDbi",
     "GOSemSim",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DOTSeq": [
     "AnnotationDbi",
@@ -1878,7 +1709,6 @@
     "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "SummarizedExperiment",
@@ -1893,7 +1723,6 @@
     "DESeq2",
     "glmGamPoi",
     "SingleCellExperiment",
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "HDF5Array",
@@ -1913,12 +1742,9 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "DRIMSeq": [
-    "GenomicRanges"
-  ],
+  "DRIMSeq": [],
   "DSS": [
     "bsseq",
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "BSgenome",
@@ -1937,7 +1763,6 @@
     "DESeq2",
     "EDASeq",
     "sva",
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "biomaRt",
@@ -1954,7 +1779,6 @@
   "Damsel": [
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicRanges",
     "ggbio",
     "goseq",
     "plyranges",
@@ -1978,13 +1802,11 @@
     "SummarizedExperiment",
     "QFeatures",
     "AnnotationFilter",
-    "GenomicRanges",
     "MultiAssayExperiment"
   ],
   "DeMixT": [
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -1998,7 +1820,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "beachmat",
     "SpatialExperiment",
     "scater",
@@ -2015,8 +1836,7 @@
   "DeeDeeExperiment": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "DESeq2",
-    "GenomicRanges"
+    "DESeq2"
   ],
   "DeepTarget": [
     "ExperimentHub",
@@ -2025,7 +1845,6 @@
     "KEGGREST"
   ],
   "DegCre": [
-    "GenomicRanges",
     "InteractionSet",
     "plotgardener",
     "SummarizedExperiment",
@@ -2045,7 +1864,6 @@
     "txdbmaker",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "cigarillo",
     "AnnotationDbi",
     "rtracklayer",
@@ -2068,17 +1886,14 @@
   "DenoIST": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "DiPPER": [
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "DiffBind": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "systemPipeR",
@@ -2094,8 +1909,7 @@
   ],
   "DifferentialRegulation": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Dino": [
     "BiocSingular",
@@ -2106,12 +1920,10 @@
     "beachmat",
     "scuttle",
     "bluster",
-    "GenomicRanges",
     "BiocNeighbors"
   ],
   "DiscoRhythm": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DominoEffect": [
     "biomaRt",
@@ -2119,7 +1931,6 @@
     "SummarizedExperiment",
     "VariantAnnotation",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST",
     "Rsamtools",
     "rtracklayer",
@@ -2130,7 +1941,6 @@
   ],
   "DropletUtils": [
     "SingleCellExperiment",
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "HDF5Array",
@@ -2149,8 +1959,7 @@
     "oligo",
     "SummarizedExperiment",
     "KEGGREST",
-    "oligoClasses",
-    "GenomicRanges"
+    "oligoClasses"
   ],
   "DspikeIn": [
     "DECIPHER",
@@ -2159,7 +1968,6 @@
     "phyloseq",
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "DuckDBArray": [
@@ -2167,22 +1975,19 @@
   ],
   "DuckDBDataFrame": [],
   "DuckDBGRanges": [
-    "DuckDBDataFrame",
-    "GenomicRanges"
+    "DuckDBDataFrame"
   ],
   "DuckDBSpatial": [
     "DuckDBDataFrame"
   ],
   "Dune": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "DuplexDiscovereR": [
     "InteractionSet",
     "Gviz",
     "rtracklayer",
     "cigarillo",
-    "GenomicRanges",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -2198,7 +2003,6 @@
   ],
   "EBSEA": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "ECLIPSE": [
@@ -2206,8 +2010,7 @@
     "VDJdive",
     "immApex",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "EDASeq": [
     "ShortRead",
@@ -2215,7 +2018,6 @@
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicRanges",
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
@@ -2224,13 +2026,11 @@
   ],
   "EDIRquery": [
     "InteractionSet",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "EGAD": [
     "GEOquery",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "EGSEA": [
     "gage",
@@ -2251,11 +2051,9 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "ELMER": [
-    "GenomicRanges",
     "GenomicFeatures",
     "TCGAbiolinks",
     "Gviz",
@@ -2276,7 +2074,6 @@
   ],
   "ELViS": [
     "GenomicFeatures",
-    "GenomicRanges",
     "txdbmaker",
     "AnnotationDbi",
     "rtracklayer",
@@ -2304,8 +2101,7 @@
     "SpatialExperiment",
     "KEGGREST",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "ENmix": [
     "SummarizedExperiment",
@@ -2316,7 +2112,6 @@
     "genefilter",
     "AnnotationDbi",
     "annotate",
-    "GenomicRanges",
     "bumphunter",
     "DelayedMatrixStats",
     "GEOquery",
@@ -2334,22 +2129,18 @@
   "ERSSA": [
     "DESeq2",
     "apeglm",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "EWCE": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "orthogene",
     "ExperimentHub",
-    "GenomicRanges",
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "EnrichedHeatmap": [
-    "GenomicRanges"
-  ],
+  "EnrichedHeatmap": [],
   "EnrichmentBrowser": [
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -2358,14 +2149,12 @@
     "graphite",
     "pathview",
     "safe",
-    "annotate",
-    "GenomicRanges"
+    "annotate"
   ],
   "EpiCompare": [
     "AnnotationHub",
     "ChIPseeker",
     "genomation",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
     "enrichplot",
@@ -2392,7 +2181,6 @@
     "biomaRt",
     "ExperimentHub",
     "GenomicFeatures",
-    "GenomicRanges",
     "SummarizedExperiment",
     "KEGGREST",
     "MultiAssayExperiment",
@@ -2406,7 +2194,6 @@
     "Modstrings",
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "tRNAdbImport",
     "KEGGREST",
     "rtracklayer",
@@ -2428,7 +2215,6 @@
     "SummarizedExperiment",
     "txdbmaker",
     "RBGL",
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "rhdf5",
@@ -2442,7 +2228,6 @@
     "KEGGREST"
   ],
   "ExCluster": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -2456,7 +2241,6 @@
   "ExperimentHubData": [
     "AnnotationHubData",
     "ExperimentHub",
-    "GenomicRanges",
     "AnnotationHub",
     "GenomicFeatures",
     "Rsamtools",
@@ -2475,12 +2259,10 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "TreeSummarizedExperiment",
-    "GenomicRanges"
+    "TreeSummarizedExperiment"
   ],
   "ExpoRiskR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ExpressionAtlas": [
     "SummarizedExperiment",
@@ -2492,7 +2274,6 @@
     "annotate",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "KEGGREST",
     "rhdf5filters"
   ],
@@ -2501,7 +2282,6 @@
     "SingleCellExperiment",
     "TSCAN",
     "SC3",
-    "GenomicRanges",
     "TrajectoryUtils"
   ],
   "FELLA": [
@@ -2509,7 +2289,6 @@
   ],
   "FLAMES": [
     "bambu",
-    "GenomicRanges",
     "GenomicFeatures",
     "GenomicAlignments",
     "Rsamtools",
@@ -2542,7 +2321,6 @@
     "DelayedMatrixStats",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "HDF5Array",
     "OUTRIDER",
     "rhdf5",
@@ -2558,20 +2336,16 @@
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
   "FeatSeekR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "FilterFFPE": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "FindIT2": [
-    "GenomicRanges",
     "rtracklayer",
     "GenomicFeatures",
     "SummarizedExperiment",
@@ -2590,11 +2364,9 @@
     "cytolib"
   ],
   "FuseSOM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "G4SNVHunter": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "VariantAnnotation",
     "Rsamtools",
@@ -2607,7 +2379,6 @@
     "cigarillo"
   ],
   "GA4GHclient": [
-    "GenomicRanges",
     "VariantAnnotation",
     "SummarizedExperiment",
     "Rsamtools",
@@ -2624,7 +2395,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "KEGGREST",
-    "GenomicRanges",
     "VariantAnnotation",
     "rtracklayer",
     "Rsamtools",
@@ -2640,7 +2410,6 @@
     "DESeq2",
     "EDASeq",
     "sva",
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "biomaRt",
@@ -2655,8 +2424,7 @@
     "cigarillo"
   ],
   "GBScleanR": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "GDCRNATools": [
     "DESeq2",
@@ -2668,26 +2436,21 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "SummarizedExperiment",
     "KEGGREST"
   ],
   "GDSAnnotator": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "GDSArray": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "GENESIS": [
-    "GenomicRanges",
     "SeqArray",
     "SeqVarTools"
   ],
   "GEOquery": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GExPipe": [
     "AnnotationDbi",
@@ -2701,19 +2464,15 @@
     "sva",
     "KEGGREST",
     "GOSemSim",
-    "GenomicRanges",
     "DOSE",
     "oligoClasses",
     "genefilter",
     "annotate"
   ],
-  "GMRP": [
-    "GenomicRanges"
-  ],
+  "GMRP": [],
   "GNOSIS": [
     "cBioPortalData",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "RTCGAToolbox",
     "SummarizedExperiment",
@@ -2732,7 +2491,6 @@
     "KEGGREST"
   ],
   "GOTHiC": [
-    "GenomicRanges",
     "BSgenome",
     "Rsamtools",
     "ShortRead",
@@ -2745,7 +2503,6 @@
     "AnnotationDbi",
     "clusterProfiler",
     "DOSE",
-    "GenomicRanges",
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
@@ -2761,7 +2518,6 @@
     "KEGGREST"
   ],
   "GOfuncR": [
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -2769,8 +2525,7 @@
     "AnnotationDbi",
     "MultiAssayExperiment",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GOstats": [
     "Category",
@@ -2783,7 +2538,6 @@
     "genefilter"
   ],
   "GPlinksR": [
-    "GenomicRanges",
     "MultiAssayExperiment",
     "ensembldb",
     "biomaRt",
@@ -2799,7 +2553,6 @@
     "cigarillo"
   ],
   "GRaNIE": [
-    "GenomicRanges",
     "DESeq2",
     "SummarizedExperiment",
     "biomaRt",
@@ -2816,8 +2569,7 @@
     "cigarillo"
   ],
   "GRmetrics": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GSCA": [
     "rhdf5",
@@ -2839,7 +2591,6 @@
     "graphite",
     "pathview",
     "safe",
-    "GenomicRanges",
     "annotate"
   ],
   "GSEAlens": [
@@ -2849,7 +2600,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "GOSemSim",
-    "GenomicRanges",
     "DOSE",
     "KEGGREST"
   ],
@@ -2864,7 +2614,6 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST",
-    "GenomicRanges",
     "rtracklayer",
     "OrganismDbi",
     "RBGL",
@@ -2884,11 +2633,9 @@
     "annotate",
     "KEGGREST",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "GUIDEseq": [
-    "GenomicRanges",
     "pwalign",
     "CRISPRseek",
     "ChIPpeakAnno",
@@ -2912,8 +2659,7 @@
     "rhdf5filters"
   ],
   "GWENA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GateFinder": [
     "flowCore",
@@ -2929,7 +2675,6 @@
     "AnnotationDbi",
     "biomaRt",
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "BSgenome",
     "VariantAnnotation",
@@ -2941,7 +2686,6 @@
   ],
   "GeneBreak": [
     "QDNAseq",
-    "GenomicRanges",
     "Rsamtools"
   ],
   "GeneMeta": [
@@ -2952,7 +2696,6 @@
   ],
   "GeneRegionScan": [],
   "GeneStructureTools": [
-    "GenomicRanges",
     "Gviz",
     "rtracklayer",
     "BSgenome",
@@ -2975,7 +2718,6 @@
     "mosdef",
     "SummarizedExperiment",
     "KEGGREST",
-    "GenomicRanges",
     "topGO",
     "clusterProfiler",
     "goseq",
@@ -2990,16 +2732,12 @@
     "cigarillo",
     "biomaRt"
   ],
-  "GenomAutomorphism": [
-    "GenomicRanges"
-  ],
+  "GenomAutomorphism": [],
   "GenomicAlignments": [
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo"
   ],
   "GenomicCoordinates": [
-    "GenomicRanges",
     "InteractionSet",
     "plyranges",
     "plyinteractions",
@@ -3009,14 +2747,9 @@
     "Rsamtools",
     "cigarillo"
   ],
-  "GenomicDataCommons": [
-    "GenomicRanges"
-  ],
-  "GenomicDistributions": [
-    "GenomicRanges"
-  ],
+  "GenomicDataCommons": [],
+  "GenomicDistributions": [],
   "GenomicFeatures": [
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
@@ -3025,7 +2758,6 @@
     "cigarillo"
   ],
   "GenomicFiles": [
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "SummarizedExperiment",
@@ -3039,7 +2771,6 @@
   ],
   "GenomicInteractionNodes": [
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "RBGL",
     "KEGGREST",
@@ -3052,7 +2783,6 @@
     "InteractionSet",
     "Rsamtools",
     "rtracklayer",
-    "GenomicRanges",
     "Gviz",
     "biomaRt",
     "AnnotationDbi",
@@ -3068,7 +2798,6 @@
     "AnnotationFilter"
   ],
   "GenomicOZone": [
-    "GenomicRanges",
     "biomaRt",
     "ggbio",
     "AnnotationDbi",
@@ -3088,7 +2817,6 @@
     "RBGL"
   ],
   "GenomicPlot": [
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "plyranges",
@@ -3104,9 +2832,7 @@
     "biomaRt",
     "KEGGREST"
   ],
-  "GenomicRanges": [],
   "GenomicScores": [
-    "GenomicRanges",
     "AnnotationHub",
     "rhdf5",
     "HDF5Array",
@@ -3116,29 +2842,23 @@
     "KEGGREST"
   ],
   "GenomicSuperSignature": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
-  "GenomicTuples": [
-    "GenomicRanges"
-  ],
+  "GenomicTuples": [],
   "GeoDiff": [
     "GeomxTools"
   ],
   "GeoTcgaData": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GeomxTools": [],
   "Glimma": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GloScope": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GlobalAncova": [
     "globaltest",
@@ -3158,16 +2878,12 @@
     "annotate",
     "AnnotationForge"
   ],
-  "GrafGen": [
-    "GenomicRanges"
-  ],
+  "GrafGen": [],
   "GraphExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "GreyListChIP": [
-    "GenomicRanges",
     "GenomicAlignments",
     "BSgenome",
     "Rsamtools",
@@ -3179,14 +2895,12 @@
     "GenomicFeatures",
     "rtracklayer",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "Gviz": [
-    "GenomicRanges",
     "rtracklayer",
     "biomaRt",
     "AnnotationDbi",
@@ -3208,37 +2922,31 @@
     "rhdf5filters"
   ],
   "HERON": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "HIPPO": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "HTAN": [
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "HTSFilter": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "HarmonizR": [
     "sva",
     "SummarizedExperiment",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "HelloRanges": [
-    "GenomicRanges",
     "BSgenome",
     "GenomicFeatures",
     "VariantAnnotation",
@@ -3252,14 +2960,12 @@
   ],
   "HiCBricks": [
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "HiCDCPlus": [
     "InteractionSet",
     "GenomicInteractions",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "Gviz",
@@ -3277,7 +2983,6 @@
   ],
   "HiCDOC": [
     "InteractionSet",
-    "GenomicRanges",
     "SummarizedExperiment",
     "multiHiCcompare",
     "HiCParser",
@@ -3287,18 +2992,15 @@
   ],
   "HiCExperiment": [
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
   ],
   "HiCParser": [
     "InteractionSet",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "HiCPotts": [
-    "GenomicRanges",
     "rhdf5",
     "rtracklayer",
     "rhdf5filters",
@@ -3309,7 +3011,6 @@
   "HiCaptuRe": [
     "BSgenome",
     "GenomicInteractions",
-    "GenomicRanges",
     "InteractionSet",
     "rtracklayer",
     "Rsamtools",
@@ -3328,7 +3029,6 @@
   ],
   "HiCcompare": [
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
@@ -3337,20 +3037,17 @@
     "HiCExperiment",
     "InteractionSet",
     "SummarizedExperiment",
-    "GenomicRanges",
     "rhdf5",
     "rhdf5filters"
   ],
   "HiCool": [
     "HiCExperiment",
-    "GenomicRanges",
     "InteractionSet",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
   ],
   "HiLDA": [
-    "GenomicRanges",
     "GenomicFeatures",
     "BSgenome",
     "AnnotationDbi",
@@ -3363,13 +3060,11 @@
   "HiSpaR": [
     "HiCExperiment",
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
   ],
   "HiTC": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -3377,7 +3072,6 @@
   ],
   "HicAggR": [
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "rtracklayer",
     "SummarizedExperiment",
@@ -3386,9 +3080,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "HilbertCurve": [
-    "GenomicRanges"
-  ],
+  "HilbertCurve": [],
   "HistoImagePlot": [
     "imageFeatureTCGA",
     "SpatialExperiment",
@@ -3396,7 +3088,6 @@
     "SingleCellExperiment",
     "TCGAutils",
     "TENxIO",
-    "GenomicRanges",
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
@@ -3416,29 +3107,24 @@
     "MultiAssayExperiment",
     "TreeSummarizedExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "HybridExpress": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "IFAA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ILoReg": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "IMMAN": [
     "pwalign"
   ],
   "INSPEcT": [
     "GenomicFeatures",
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "DESeq2",
@@ -3460,23 +3146,19 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "ISLET": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ITALICS": [
     "oligo",
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "IVAS": [
     "GenomicFeatures",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST",
     "rtracklayer",
@@ -3484,26 +3166,21 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "IWTomics": [
-    "GenomicRanges"
-  ],
+  "IWTomics": [],
   "Ibex": [
     "immApex",
     "scRepertoire",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "IdeoViz": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "IgGeneUsage": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ImageArray": [
     "rhdf5",
@@ -3515,7 +3192,6 @@
     "AnnotationDbi",
     "BSgenome",
     "cleanUpdTSeq",
-    "GenomicRanges",
     "GenomicFeatures",
     "plyranges",
     "KEGGREST",
@@ -3525,7 +3201,6 @@
     "cigarillo"
   ],
   "InTAD": [
-    "GenomicRanges",
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "rtracklayer",
@@ -3534,7 +3209,6 @@
     "cigarillo"
   ],
   "IntEREst": [
-    "GenomicRanges",
     "Rsamtools",
     "SummarizedExperiment",
     "GenomicFiles",
@@ -3556,8 +3230,7 @@
   ],
   "IntegratedLearner": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "InterCellar": [
     "biomaRt",
@@ -3565,22 +3238,18 @@
     "KEGGREST"
   ],
   "InteractionSet": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "IntrinsicScan": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "IsoBayes": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "IsoNetAnalyzeR": [
     "AnnotationHub",
     "ensembldb",
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
     "rtracklayer",
@@ -3594,7 +3263,6 @@
     "satuRn",
     "sva",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "tximeta",
     "SummarizedExperiment",
@@ -3627,7 +3295,6 @@
     "SummarizedExperiment",
     "biomaRt",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "LACHESIS": [],
@@ -3643,20 +3310,16 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
-  "LOLA": [
-    "GenomicRanges"
-  ],
+  "LOLA": [],
   "LRBaseDbi": [
     "AnnotationDbi",
     "KEGGREST"
   ],
   "LRDE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "LRcell": [
     "ExperimentHub",
@@ -3666,21 +3329,17 @@
   ],
   "Lheuristic": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "LimROTS": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "LinkHD": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "LipidTrend": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "LiquidAssociation": [
     "AnnotationDbi",
@@ -3690,7 +3349,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "rhdf5",
-    "GenomicRanges",
     "HDF5Array",
     "h5mread",
     "rhdf5filters"
@@ -3706,8 +3364,7 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "MACSr": [
     "ExperimentHub",
@@ -3722,7 +3379,6 @@
     "oligoClasses",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "methylumi",
     "rhdf5filters",
     "minfi",
@@ -3741,8 +3397,7 @@
     "cigarillo"
   ],
   "MAI": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MAIT": [
     "CAMERA",
@@ -3756,7 +3411,6 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -3766,11 +3420,9 @@
   ],
   "MAST": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MBASED": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "MBECS": [
@@ -3782,8 +3434,7 @@
     "KEGGREST"
   ],
   "MBQN": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MCbiclust": [
     "AnnotationDbi",
@@ -3803,13 +3454,11 @@
   ],
   "MDTS": [
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo"
   ],
   "MEAL": [
     "MultiDataSet",
-    "GenomicRanges",
     "minfi",
     "Gviz",
     "missMethyl",
@@ -3843,7 +3492,6 @@
     "minfi",
     "SummarizedExperiment",
     "wateRmelon",
-    "GenomicRanges",
     "bumphunter",
     "DelayedMatrixStats",
     "genefilter",
@@ -3871,13 +3519,11 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "MEDIPS": [
     "BSgenome",
     "Rsamtools",
-    "GenomicRanges",
     "biomaRt",
     "rtracklayer",
     "AnnotationDbi",
@@ -3906,13 +3552,11 @@
     "TreeSummarizedExperiment",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "MICSQTL": [
     "SummarizedExperiment",
     "TOAST",
-    "GenomicRanges",
     "EpiDISH",
     "genefilter",
     "AnnotationDbi",
@@ -3920,7 +3564,6 @@
     "KEGGREST"
   ],
   "MIRA": [
-    "GenomicRanges",
     "bsseq",
     "SummarizedExperiment",
     "DelayedMatrixStats",
@@ -3941,7 +3584,6 @@
     "DESeq2",
     "graphite",
     "KEGGREST",
-    "GenomicRanges",
     "SummarizedExperiment",
     "clusterProfiler",
     "enrichplot",
@@ -3953,7 +3595,6 @@
     "genefilter",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "MLP": [
@@ -3962,12 +3603,10 @@
   ],
   "MLSeq": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MMDiff2": [
     "Rsamtools",
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -3981,8 +3620,7 @@
   ],
   "MOMA": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MOSClip": [
     "MultiAssayExperiment",
@@ -3991,7 +3629,6 @@
     "qpgraph",
     "KEGGREST",
     "SummarizedExperiment",
-    "GenomicRanges",
     "annotate",
     "GenomicFeatures",
     "rtracklayer",
@@ -4007,7 +3644,6 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "Rsamtools",
     "ScaledMatrix",
     "BiocNeighbors"
@@ -4021,24 +3657,19 @@
     "ScaledMatrix",
     "beachmat",
     "BiocNeighbors",
-    "scuttle",
-    "GenomicRanges"
+    "scuttle"
   ],
   "MPRAnalyze": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MRCCC": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MRManalyzeR": [
     "struct",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MSA2dist": [
-    "GenomicRanges",
     "pwalign"
   ],
   "MSnID": [
@@ -4053,8 +3684,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "MSnbase": [
     "mzR",
@@ -4062,8 +3692,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "MSstatsLiP": [
     "MSstatsPTM"
@@ -4076,8 +3705,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "MSstatsQCgui": [
     "MSstatsQC",
@@ -4087,25 +3715,21 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "MSstatsShiny": [
     "MSstatsPTM"
   ],
   "MWASTools": [
     "SummarizedExperiment",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "Macarron": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MagellanNTK": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MatrixQCvis": [
     "SummarizedExperiment",
@@ -4113,7 +3737,6 @@
     "proDA",
     "sva",
     "AnnotationHub",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -4123,7 +3746,6 @@
     "TFBSTools",
     "pwalign",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -4140,12 +3762,10 @@
   "MetCirc": [],
   "MetMashR": [
     "struct",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MetNet": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MetaCyto": [
     "flowCore",
@@ -4157,7 +3777,6 @@
     "mygene",
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "biomaRt",
@@ -4172,8 +3791,7 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "MetaboAnnotation": [
     "SummarizedExperiment",
@@ -4183,7 +3801,6 @@
     "AnnotationDbi",
     "AnnotationFilter",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "MetaboAnnotatoR": [
@@ -4196,14 +3813,12 @@
     "MsExperiment",
     "Chromatograms",
     "QFeatures",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "MetaboDynamics": [
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MetaboSignal": [
     "hpar",
@@ -4217,7 +3832,6 @@
     "SummarizedExperiment",
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "AnnotationFilter",
     "rtracklayer",
     "Rsamtools",
@@ -4231,7 +3845,6 @@
   "MethylAid": [
     "minfi",
     "SummarizedExperiment",
-    "GenomicRanges",
     "bumphunter",
     "DelayedMatrixStats",
     "genefilter",
@@ -4253,7 +3866,6 @@
   "MethylSeekR": [
     "rtracklayer",
     "BSgenome",
-    "GenomicRanges",
     "geneplotter",
     "Rsamtools",
     "annotate",
@@ -4273,16 +3885,13 @@
     "GOSemSim",
     "SummarizedExperiment",
     "DOSE",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "MicrobiotaProcess": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MinimumDistance": [
     "VanillaICE",
-    "GenomicRanges",
     "SummarizedExperiment",
     "oligoClasses",
     "crlmm",
@@ -4292,22 +3901,18 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "Modstrings": [
-    "GenomicRanges"
-  ],
+  "Modstrings": [],
   "MoleculeExperiment": [
     "SpatialExperiment",
     "rhdf5",
     "rhdf5filters",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Moonlight2R": [
     "clusterProfiler",
     "DOSE",
     "GEOquery",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationHub",
     "EpiMix",
@@ -4333,20 +3938,17 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "biomaRt",
     "KEGGREST"
   ],
   "Motif2Site": [
     "BSgenome",
-    "GenomicRanges",
     "GenomicAlignments",
     "rtracklayer",
     "Rsamtools",
     "cigarillo"
   ],
   "MotifDb": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -4354,7 +3956,6 @@
   ],
   "MotifPeeker": [
     "universalmotif",
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "Rsamtools",
@@ -4364,7 +3965,6 @@
     "cigarillo"
   ],
   "MouseFM": [
-    "GenomicRanges",
     "biomaRt",
     "AnnotationDbi",
     "KEGGREST"
@@ -4388,12 +3988,10 @@
     "SummarizedExperiment",
     "QFeatures",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "MsFeatures": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MsQuality": [
     "Chromatograms",
@@ -4405,7 +4003,6 @@
     "AnnotationHub",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -4414,48 +4011,39 @@
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "MultiAssayExperiment": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MultiAssaySpatialExperiment": [
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "SpatialExperiment",
-    "GenomicRanges"
+    "SpatialExperiment"
   ],
   "MultiBaC": [
     "MultiAssayExperiment",
     "ropls",
     "SummarizedExperiment",
-    "GenomicRanges",
     "MultiDataSet"
   ],
   "MultiDataSet": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "MultiOmicsBridge": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "MultiRNAflow": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MultimodalExperiment": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "MungeSumstats": [
-    "GenomicRanges",
     "BSgenome",
     "VariantAnnotation",
     "rtracklayer",
@@ -4469,7 +4057,6 @@
   ],
   "MutSeqR": [
     "BSgenome",
-    "GenomicRanges",
     "plyranges",
     "SummarizedExperiment",
     "VariantAnnotation",
@@ -4482,7 +4069,6 @@
     "cigarillo"
   ],
   "MutationalPatterns": [
-    "GenomicRanges",
     "BSgenome",
     "VariantAnnotation",
     "rtracklayer",
@@ -4495,11 +4081,9 @@
     "cigarillo"
   ],
   "NADIA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "NADfinder": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "rtracklayer",
@@ -4535,7 +4119,6 @@
     "SummarizedExperiment",
     "DESeq2",
     "genefilter",
-    "GenomicRanges",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -4548,7 +4131,6 @@
     "BiocSingular",
     "bsseq",
     "AnnotationDbi",
-    "GenomicRanges",
     "Rsamtools",
     "KEGGREST",
     "ScaledMatrix",
@@ -4565,14 +4147,12 @@
   ],
   "Nebulosa": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "NetActivity": [
     "DelayedMatrixStats",
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "NetSAM": [
     "biomaRt",
@@ -4584,15 +4164,13 @@
     "SingleCellExperiment",
     "BiocSingular",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "NoRCE": [
     "KEGGREST",
     "SummarizedExperiment",
     "biomaRt",
     "rtracklayer",
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "Rsamtools",
@@ -4600,15 +4178,12 @@
     "cigarillo"
   ],
   "NormalyzerDE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "OAtools": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "OGRE": [
-    "GenomicRanges",
     "Gviz",
     "AnnotationHub",
     "rtracklayer",
@@ -4630,7 +4205,6 @@
     "HelloRanges",
     "MultiAssayExperiment",
     "rtracklayer",
-    "GenomicRanges",
     "BSgenome",
     "GenomicFeatures",
     "VariantAnnotation",
@@ -4644,13 +4218,11 @@
   "ORFhunteR": [
     "rtracklayer",
     "BSgenome",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "ORFik": [
-    "GenomicRanges",
     "GenomicAlignments",
     "AnnotationDbi",
     "biomaRt",
@@ -4668,7 +4240,6 @@
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
@@ -4676,7 +4247,6 @@
     "GenomicFeatures",
     "SummarizedExperiment",
     "DESeq2",
-    "GenomicRanges",
     "txdbmaker",
     "AnnotationDbi",
     "rtracklayer",
@@ -4687,21 +4257,16 @@
     "cigarillo"
   ],
   "OVESEG": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "OmaDB": [
-    "GenomicRanges",
     "topGO",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "OmicCircos": [
-    "GenomicRanges"
-  ],
+  "OmicCircos": [],
   "OmniCorr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "OncoScore": [
     "biomaRt",
@@ -4712,7 +4277,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "RBGL",
-    "GenomicRanges",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -4721,7 +4285,6 @@
   ],
   "OutSplice": [
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
@@ -4739,20 +4302,17 @@
   "PACE": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "PADOG": [
     "AnnotationDbi",
     "KEGGREST"
   ],
   "PAIRADISE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PAST": [
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -4769,7 +4329,6 @@
     "CoreGx",
     "genefu",
     "biomaRt",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -4780,21 +4339,16 @@
     "KEGGREST"
   ],
   "PICB": [
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
   ],
-  "PIPETS": [
-    "GenomicRanges"
-  ],
+  "PIPETS": [],
   "PIUMA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PMScanR": [
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -4803,7 +4357,6 @@
     "DESeq2",
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -4812,8 +4365,7 @@
   "POWSC": [
     "SingleCellExperiment",
     "MAST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PPInfer": [
     "biomaRt",
@@ -4840,7 +4392,6 @@
     "PSMatch",
     "DESeq2",
     "sva",
-    "GenomicRanges",
     "QFeatures",
     "genefilter",
     "AnnotationDbi",
@@ -4860,8 +4411,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "PWMEnrich": [],
   "PanomiR": [
@@ -4873,13 +4423,11 @@
     "annotate",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "PathoStat": [
     "phyloseq",
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "PeacoQC": [
@@ -4890,22 +4438,18 @@
     "ncdfFlow"
   ],
   "PepSetTest": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PhIPData": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PharmacoGx": [
     "CoreGx",
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "PhosR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PhyloProfile": [],
   "Pigengene": [
@@ -4917,27 +4461,22 @@
     "GOSemSim",
     "graphite",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PinPath": [
     "AnnotationDbi",
     "KEGGREST"
   ],
   "Pirat": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PlinkMatrix": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PolySTest": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "PostChicago": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -4950,8 +4489,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "Prostar": [
     "DAPAR",
@@ -4961,17 +4499,14 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "ProteinBatcher": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ProteoDisco": [
     "cleaver",
     "GenomicFeatures",
-    "GenomicRanges",
     "VariantAnnotation",
     "AnnotationDbi",
     "rtracklayer",
@@ -4993,7 +4528,6 @@
     "AnnotationHub",
     "pwalign",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
     "Rsamtools",
@@ -5003,7 +4537,6 @@
   ],
   "PureCN": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicFeatures",
     "Rsamtools",
@@ -5019,7 +4552,6 @@
   "Pviz": [
     "Gviz",
     "biovizBase",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "GenomicAlignments",
@@ -5035,35 +4567,28 @@
     "KEGGREST"
   ],
   "QDNAseq": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "QFeatures": [
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "QFeaturesGUI": [
     "QFeatures",
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "SingleCellExperiment",
-    "GenomicRanges",
     "AnnotationFilter"
   ],
   "QSutils": [
     "pwalign"
   ],
   "QTLExperiment": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
-  "Qtlizer": [
-    "GenomicRanges"
-  ],
+  "Qtlizer": [],
   "QuasR": [
-    "GenomicRanges",
     "BSgenome",
     "Rsamtools",
     "GenomicFeatures",
@@ -5081,7 +4606,6 @@
     "cigarillo"
   ],
   "R3CPET": [
-    "GenomicRanges",
     "ggbio",
     "biovizBase",
     "SummarizedExperiment",
@@ -5102,7 +4626,6 @@
   "R453Plus1Toolbox": [
     "VariantAnnotation",
     "pwalign",
-    "GenomicRanges",
     "SummarizedExperiment",
     "biomaRt",
     "BSgenome",
@@ -5119,7 +4642,6 @@
   "RAIDS": [
     "GENESIS",
     "Rsamtools",
-    "GenomicRanges",
     "ensembldb",
     "BSgenome",
     "AnnotationDbi",
@@ -5135,7 +4657,6 @@
     "cigarillo"
   ],
   "RAMEN": [
-    "GenomicRanges",
     "minfi",
     "SummarizedExperiment",
     "bumphunter",
@@ -5157,7 +4678,6 @@
   ],
   "RBGL": [],
   "RBPEqBind": [
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "Rsamtools",
@@ -5166,7 +4686,6 @@
   ],
   "RBPSpecificity": [
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -5178,7 +4697,6 @@
     "DelayedMatrixStats",
     "SummarizedExperiment",
     "bsseq",
-    "GenomicRanges",
     "BSgenome",
     "beachmat",
     "h5mread",
@@ -5190,7 +4708,6 @@
   ],
   "RBioFormats": [],
   "RCAS": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "GenomicFeatures",
@@ -5209,15 +4726,13 @@
   ],
   "RCSL": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "REDseq": [
     "BSgenome",
     "ChIPpeakAnno",
     "AnnotationDbi",
     "KEGGREST",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "pwalign",
@@ -5237,7 +4752,6 @@
     "SummarizedExperiment",
     "minfi",
     "rtracklayer",
-    "GenomicRanges",
     "BSgenome",
     "AnnotationHub",
     "AnnotationDbi",
@@ -5258,7 +4772,6 @@
   ],
   "RESOLVE": [
     "BSgenome",
-    "GenomicRanges",
     "MutationalPatterns",
     "rtracklayer",
     "Rsamtools",
@@ -5275,7 +4788,6 @@
     "sva",
     "AnnotationDbi",
     "KEGGREST",
-    "GenomicRanges",
     "genefilter",
     "annotate"
   ],
@@ -5293,7 +4805,6 @@
     "HTSFilter",
     "rhdf5",
     "HDF5Array",
-    "GenomicRanges",
     "DOSE",
     "h5mread",
     "rhdf5filters"
@@ -5303,7 +4814,6 @@
     "GenomicFeatures",
     "ensembldb",
     "AnnotationFilter",
-    "GenomicRanges",
     "topGO",
     "zellkonverter",
     "HDF5Array",
@@ -5320,7 +4830,6 @@
     "rhdf5filters"
   ],
   "RJMCMCNucleosomes": [
-    "GenomicRanges",
     "consensusSeekeR",
     "rtracklayer",
     "Rsamtools",
@@ -5334,8 +4843,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "RNAAgeCalc": [
     "recount",
@@ -5344,7 +4852,6 @@
     "KEGGREST",
     "derfinder",
     "GEOquery",
-    "GenomicRanges",
     "rtracklayer",
     "bumphunter",
     "GenomicAlignments",
@@ -5356,7 +4863,6 @@
     "BSgenome"
   ],
   "RNAmodR": [
-    "GenomicRanges",
     "Modstrings",
     "txdbmaker",
     "GenomicFeatures",
@@ -5377,7 +4883,6 @@
   ],
   "RNAmodR.AlkAnilineSeq": [
     "RNAmodR",
-    "GenomicRanges",
     "Gviz",
     "rtracklayer",
     "biomaRt",
@@ -5398,7 +4903,6 @@
   ],
   "RNAmodR.ML": [
     "RNAmodR",
-    "GenomicRanges",
     "Modstrings",
     "txdbmaker",
     "GenomicFeatures",
@@ -5419,7 +4923,6 @@
   ],
   "RNAmodR.RiboMethSeq": [
     "RNAmodR",
-    "GenomicRanges",
     "Gviz",
     "rtracklayer",
     "biomaRt",
@@ -5439,17 +4942,14 @@
     "AnnotationFilter"
   ],
   "RNAsense": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RNAshapeQC": [
-    "GenomicRanges",
     "Rsamtools",
     "SummarizedExperiment"
   ],
   "ROCpAI": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ROntoTools": [
     "KEGGREST"
@@ -5460,11 +4960,9 @@
   "RPBC": [
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RSVSim": [
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
@@ -5472,7 +4970,6 @@
     "cigarillo"
   ],
   "RTCGAToolbox": [
-    "GenomicRanges",
     "RaggedExperiment",
     "SummarizedExperiment",
     "TCGAutils",
@@ -5487,24 +4984,20 @@
     "cigarillo"
   ],
   "RTN": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RTNduals": [
     "RTN",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RTNsurvival": [
     "RTN",
     "RTNduals",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RUCova": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RUVSeq": [
     "EDASeq",
@@ -5513,7 +5006,6 @@
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicRanges",
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments",
@@ -5523,21 +5015,17 @@
   "RadioGx": [
     "CoreGx",
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "RaggedExperiment": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "RankMap": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RareVariantVis": [
     "VariantAnnotation",
     "GenomicFeatures",
-    "GenomicRanges",
     "BSgenome",
     "SummarizedExperiment",
     "GenomicScores",
@@ -5558,18 +5046,15 @@
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
   "Rbowtie2": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
   "RbowtieCuda": [],
   "RcisTarget": [
     "AUCell",
-    "GenomicRanges",
     "GSEABase",
     "SummarizedExperiment",
     "DelayedMatrixStats",
@@ -5594,8 +5079,7 @@
     "BiocSingular",
     "SummarizedExperiment",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "ReactomePA": [
     "AnnotationDbi",
@@ -5604,8 +5088,7 @@
     "KEGGREST",
     "SummarizedExperiment",
     "DOSE",
-    "GOSemSim",
-    "GenomicRanges"
+    "GOSemSim"
   ],
   "ReducedExperiment": [
     "SummarizedExperiment",
@@ -5614,7 +5097,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "KEGGREST",
     "DOSE"
   ],
@@ -5625,7 +5107,6 @@
     "DESeq2",
     "AnnotationDbi",
     "KEGGREST",
-    "GenomicRanges",
     "GOSemSim"
   ],
   "RegionalST": [
@@ -5640,7 +5121,6 @@
     "scuttle",
     "beachmat",
     "BiocNeighbors",
-    "GenomicRanges",
     "EpiDISH",
     "ScaledMatrix",
     "genefilter",
@@ -5651,7 +5131,6 @@
     "KEGGREST"
   ],
   "RepViz": [
-    "GenomicRanges",
     "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
@@ -5668,7 +5147,6 @@
     "KEGGREST",
     "RBGL",
     "genefilter",
-    "GenomicRanges",
     "SummarizedExperiment",
     "biovizBase",
     "Rsamtools",
@@ -5687,7 +5165,6 @@
   "Rhisat2": [
     "txdbmaker",
     "SGSeq",
-    "GenomicRanges",
     "Rsamtools",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -5699,13 +5176,11 @@
     "cigarillo"
   ],
   "RhyME": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RiboCrypt": [
     "ORFik",
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
     "GenomicAlignments",
@@ -5722,7 +5197,6 @@
     "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
-    "GenomicRanges",
     "DESeq2",
     "txdbmaker",
     "SummarizedExperiment",
@@ -5733,7 +5207,6 @@
     "KEGGREST"
   ],
   "Rmmquant": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "DESeq2",
     "apeglm",
@@ -5746,11 +5219,9 @@
     "cigarillo"
   ],
   "RmzTabM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "RnBeads": [
-    "GenomicRanges",
     "methylumi",
     "minfi",
     "SummarizedExperiment",
@@ -5779,7 +5250,6 @@
     "AnnotationDbi",
     "derfinder",
     "GEOquery",
-    "GenomicRanges",
     "rtracklayer",
     "bumphunter",
     "GenomicAlignments",
@@ -5791,8 +5261,7 @@
     "BSgenome"
   ],
   "RolDE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Rqc": [
     "ShortRead",
@@ -5800,7 +5269,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "GenomicFiles",
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -5813,24 +5281,19 @@
     "KEGGREST",
     "BSgenome"
   ],
-  "Rsamtools": [
-    "GenomicRanges"
-  ],
+  "Rsamtools": [],
   "SAIGEgds": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "SBGNview": [
     "pathview",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "SC3": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SCAN.UPC": [
     "oligo",
@@ -5841,12 +5304,10 @@
     "genefilter",
     "AnnotationDbi",
     "annotate",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "SCANVIS": [
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -5857,8 +5318,7 @@
     "SingleCellExperiment",
     "BiocSingular",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "SCArray.sat": [
     "SCArray",
@@ -5867,11 +5327,9 @@
     "ScaledMatrix",
     "beachmat",
     "DelayedMatrixStats",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SCOPE": [
-    "GenomicRanges",
     "Rsamtools",
     "BSgenome",
     "rtracklayer",
@@ -5880,18 +5338,15 @@
   ],
   "SCnorm": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SDAMS": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SELEX": [],
   "SEMPLR": [
     "AnnotationDbi",
     "VariantAnnotation",
-    "GenomicRanges",
     "GenomicFeatures",
     "universalmotif",
     "KEGGREST",
@@ -5904,28 +5359,24 @@
   ],
   "SETA": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SEraster": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SEtools": [
     "SummarizedExperiment",
     "sechm",
     "DESeq2",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "SGSeq": [
-    "GenomicRanges",
     "Rsamtools",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -5939,8 +5390,7 @@
     "phyloseq"
   ],
   "SICtools": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
   "SIM": [
     "globaltest",
@@ -5952,7 +5402,6 @@
     "mzR"
   ],
   "SMITE": [
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST",
     "BioNet",
@@ -5967,14 +5416,12 @@
     "cigarillo"
   ],
   "SMTrackR": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "SOMNiBUS": [
-    "GenomicRanges",
     "rtracklayer",
     "annotatr",
     "bsseq",
@@ -5999,11 +5446,9 @@
     "SpatialExperiment",
     "dittoSeq",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SPICEY": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST",
@@ -6016,7 +5461,6 @@
     "pwalign",
     "biomaRt",
     "GenomicAlignments",
-    "GenomicRanges",
     "GenomicFeatures",
     "Gviz",
     "AnnotationDbi",
@@ -6038,17 +5482,14 @@
   ],
   "SPOTlight": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SPsimSeq": [
     "SingleCellExperiment",
     "phyloseq",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "STADyUM": [
-    "GenomicRanges",
     "rtracklayer",
     "plyranges",
     "GenomicAlignments",
@@ -6061,8 +5502,7 @@
     "SpatialExperiment",
     "DelayedMatrixStats",
     "BiocNeighbors",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "SWATH2stats": [
     "biomaRt",
@@ -6073,11 +5513,9 @@
     "scuttle",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "Scale4C": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "ScaledMatrix": [],
@@ -6090,31 +5528,25 @@
     "annotate",
     "KEGGREST"
   ],
-  "SeqArray": [
-    "GenomicRanges"
-  ],
+  "SeqArray": [],
   "SeqGSEA": [
     "DESeq2",
     "biomaRt",
     "AnnotationDbi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "KEGGREST"
   ],
   "SeqGate": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SeqSQC": [
     "ExperimentHub",
-    "GenomicRanges",
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "SeqVarTools": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "Seqtometry": [
     "BiocSingular",
@@ -6125,14 +5557,12 @@
   "ShortRead": [
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
   "SiPSiC": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SigCheck": [
     "MLInterfaces",
@@ -6140,13 +5570,11 @@
     "genefilter",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "SigsPack": [
     "BSgenome",
     "VariantAnnotation",
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "Rsamtools",
@@ -6158,45 +5586,35 @@
   ],
   "SimBu": [
     "phyloseq",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SimFFPE": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "SimiCviz": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SingleCellAlleleExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SingleCellExperiment": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SingleCellSignalR": [
     "BulkSignalR",
     "orthogene",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SingleR": [
     "SummarizedExperiment",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
-  "Site2Target": [
-    "GenomicRanges"
-  ],
+  "Site2Target": [],
   "SomaticSignatures": [
     "VariantAnnotation",
-    "GenomicRanges",
     "ggbio",
     "biovizBase",
     "SummarizedExperiment",
@@ -6216,8 +5634,7 @@
   "SpNeigh": [
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpaNorm": [
     "scran",
@@ -6229,14 +5646,12 @@
     "beachmat",
     "scuttle",
     "bluster",
-    "GenomicRanges",
     "BiocNeighbors"
   ],
   "SpaceMarkers": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpaceTrooper": [
     "SpatialExperiment",
@@ -6247,7 +5662,6 @@
     "rhdf5",
     "SpatialExperimentIO",
     "SingleCellExperiment",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "beachmat",
@@ -6263,7 +5677,6 @@
     "scater",
     "scran",
     "DropletUtils",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
@@ -6277,7 +5690,6 @@
     "rhdf5filters"
   ],
   "SparseSignatures": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -6289,40 +5701,34 @@
     "SummarizedExperiment",
     "scuttle",
     "SingleCellExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "SpatialCPie": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpatialData.data": [
     "spatialdataR",
     "RBGL",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpatialData.plot": [
     "spatialdataR",
     "RBGL",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpatialDecon": [
     "GeomxTools"
   ],
   "SpatialExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SpatialExperimentIO": [
     "DropletUtils",
     "SpatialExperiment",
     "SingleCellExperiment",
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "HDF5Array",
@@ -6339,7 +5745,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "beachmat",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
@@ -6359,7 +5764,6 @@
   ],
   "SpectralTAD": [
     "HiCcompare",
-    "GenomicRanges",
     "InteractionSet",
     "rhdf5",
     "SummarizedExperiment",
@@ -6370,7 +5774,6 @@
     "phyloseq"
   ],
   "SpliceImpactR": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "biomaRt",
     "pwalign",
@@ -6386,7 +5789,6 @@
     "BSgenome",
     "DelayedMatrixStats",
     "genefilter",
-    "GenomicRanges",
     "HDF5Array",
     "h5mread",
     "rhdf5",
@@ -6402,13 +5804,11 @@
     "cigarillo"
   ],
   "SplicingFactory": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SplicingGraphs": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo",
     "AnnotationDbi",
@@ -6419,7 +5819,6 @@
     "scuttle",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "SpotClean": [
@@ -6427,8 +5826,7 @@
     "SpatialExperiment",
     "rhdf5",
     "rhdf5filters",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "SpotSweeper": [
     "SpatialExperiment",
@@ -6436,34 +5834,29 @@
     "BiocNeighbors",
     "SingleCellExperiment",
     "escheR",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "StabMap": [
     "BiocNeighbors",
     "SummarizedExperiment",
     "BiocSingular",
     "beachmat",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "StatescopeR": [
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scrapper",
     "beachmat",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "Statial": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "SpatialExperiment",
-    "GenomicRanges"
+    "SpatialExperiment"
   ],
   "Structstrings": [],
   "StructuralVariantAnnotation": [
-    "GenomicRanges",
     "rtracklayer",
     "VariantAnnotation",
     "pwalign",
@@ -6480,12 +5873,9 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "SummarizedExperiment": [
-    "GenomicRanges"
-  ],
+  "SummarizedExperiment": [],
   "SummarizedHeatmap": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SurfR": [
     "SPsimSeq",
@@ -6495,7 +5885,6 @@
     "biomaRt",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "rhdf5filters",
     "SingleCellExperiment",
     "phyloseq",
@@ -6503,8 +5892,7 @@
   ],
   "SwarnSeq": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "SynExtend": [
     "DECIPHER"
@@ -6513,14 +5901,12 @@
   "TADCompare": [
     "HiCcompare",
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
   ],
   "TAPseq": [
     "GenomicAlignments",
-    "GenomicRanges",
     "BSgenome",
     "GenomicFeatures",
     "rtracklayer",
@@ -6536,7 +5922,6 @@
     "singscore",
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "GSEABase",
@@ -6552,12 +5937,10 @@
   ],
   "TCC": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "TCGAbiolinks": [
     "biomaRt",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST"
@@ -6565,7 +5948,6 @@
   "TCGAutils": [
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicRanges",
     "GenomicDataCommons",
     "MultiAssayExperiment",
     "RaggedExperiment",
@@ -6577,18 +5959,14 @@
     "cigarillo"
   ],
   "TCseq": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
   ],
-  "TDbasedUFE": [
-    "GenomicRanges"
-  ],
+  "TDbasedUFE": [],
   "TDbasedUFEadv": [
-    "TDbasedUFE",
-    "GenomicRanges"
+    "TDbasedUFE"
   ],
   "TEKRABber": [
     "AnnotationHub",
@@ -6598,14 +5976,12 @@
     "rtracklayer",
     "AnnotationDbi",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "cigarillo"
   ],
   "TENET": [
-    "GenomicRanges",
     "TCGAbiolinks",
     "MultiAssayExperiment",
     "SummarizedExperiment",
@@ -6625,30 +6001,24 @@
   "TENxIO": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "h5mread",
     "rhdf5filters"
   ],
   "TEQC": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
-  "TFARM": [
-    "GenomicRanges"
-  ],
+  "TFARM": [],
   "TFBSTools": [
     "pwalign",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "TFEA.ChIP": [
-    "GenomicRanges",
     "biomaRt",
     "GenomicFeatures",
     "ExperimentHub",
@@ -6661,7 +6031,6 @@
     "cigarillo"
   ],
   "TFHAZ": [
-    "GenomicRanges",
     "ORFik",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -6683,7 +6052,6 @@
     "GenomicFiles",
     "SummarizedExperiment",
     "KEGGREST",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "VariantAnnotation",
@@ -6702,7 +6070,6 @@
     "EpiDISH",
     "SummarizedExperiment",
     "genefilter",
-    "GenomicRanges",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -6714,16 +6081,13 @@
     "AnnotationDbi",
     "annotate",
     "SummarizedExperiment",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "TREG": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "TRESS": [
     "rtracklayer",
-    "GenomicRanges",
     "GenomicFeatures",
     "Rsamtools",
     "AnnotationDbi",
@@ -6734,16 +6098,13 @@
   "TSCAN": [
     "SingleCellExperiment",
     "TrajectoryUtils",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "TSENAT": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "TSSr": [
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo",
     "rtracklayer",
@@ -6754,13 +6115,11 @@
     "KEGGREST"
   ],
   "TTMap": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "TVTB": [
     "AnnotationFilter",
     "ensembldb",
-    "GenomicRanges",
     "Gviz",
     "Rsamtools",
     "SummarizedExperiment",
@@ -6790,7 +6149,6 @@
     "DelayedMatrixStats",
     "beachmat",
     "BiocSingular",
-    "GenomicRanges",
     "KEGGREST",
     "ScaledMatrix"
   ],
@@ -6799,17 +6157,13 @@
     "GSEABase",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
-  "TnT": [
-    "GenomicRanges"
-  ],
+  "TnT": [],
   "ToxicoGx": [
     "CoreGx",
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "TraianProt": [
     "DOSE",
@@ -6818,33 +6172,27 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "GOSemSim",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "TrajectoryUtils": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "TreeSummarizedExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "Trendy": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "UCell": [
     "BiocNeighbors",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "UMI4Cats": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "ShortRead",
     "regioneR",
     "BSgenome",
@@ -6862,7 +6210,6 @@
   ],
   "UPDhmm": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -6879,7 +6226,6 @@
     "BSgenome",
     "GenomicFeatures",
     "GenomicAlignments",
-    "GenomicRanges",
     "plotgardener",
     "KEGGREST",
     "rtracklayer",
@@ -6894,7 +6240,6 @@
     "KEGGREST"
   ],
   "Uniquorn": [
-    "GenomicRanges",
     "VariantAnnotation",
     "SummarizedExperiment",
     "Rsamtools",
@@ -6914,11 +6259,9 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "VCFArray": [
-    "GenomicRanges",
     "VariantAnnotation",
     "GenomicFiles",
     "Rsamtools",
@@ -6933,8 +6276,7 @@
   ],
   "VDJdive": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "VISTA": [
     "AnnotationDbi",
@@ -6944,12 +6286,10 @@
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "DOSE"
   ],
   "VaSP": [
     "ballgown",
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "sva",
@@ -6961,7 +6301,6 @@
     "KEGGREST"
   ],
   "VanillaICE": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "oligoClasses",
     "crlmm",
@@ -6973,14 +6312,12 @@
   ],
   "VarCon": [
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "VariantAnnotation": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -6993,7 +6330,6 @@
   ],
   "VariantExperiment": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "GDSArray",
     "DelayedDataFrame",
     "SeqArray"
@@ -7002,7 +6338,6 @@
     "VariantAnnotation",
     "RBGL",
     "AnnotationDbi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicFeatures",
     "Rsamtools",
@@ -7024,7 +6359,6 @@
     "rhdf5filters"
   ],
   "VariantTools": [
-    "GenomicRanges",
     "VariantAnnotation",
     "Rsamtools",
     "GenomicFeatures",
@@ -7054,7 +6388,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -7067,7 +6400,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
-    "GenomicRanges",
     "DropletUtils",
     "beachmat",
     "DelayedMatrixStats",
@@ -7078,13 +6410,11 @@
     "rhdf5filters"
   ],
   "VplotR": [
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
   ],
   "WithinHostExperiment": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicFeatures",
     "VariantAnnotation",
@@ -7097,8 +6427,7 @@
     "cigarillo"
   ],
   "XAItest": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "XDE": [
     "genefilter",
@@ -7113,7 +6442,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "VisiumIO",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "h5mread",
@@ -7123,11 +6451,9 @@
     "PharmacoGx",
     "CoreGx",
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "YAPSA": [
-    "GenomicRanges",
     "SomaticSignatures",
     "VariantAnnotation",
     "gtrellis",
@@ -7149,7 +6475,6 @@
   ],
   "ZygosityPredictor": [
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "VariantAnnotation",
     "cigarillo",
@@ -7200,7 +6525,6 @@
     "RBGL",
     "annotate",
     "AnnotationForge",
-    "GenomicRanges",
     "GSEABase",
     "ggbio",
     "genefilter",
@@ -7224,15 +6548,13 @@
   ],
   "aggregateBioVar": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "airpart": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scater",
     "apeglm",
-    "GenomicRanges",
     "scuttle",
     "beachmat",
     "BiocNeighbors",
@@ -7253,7 +6575,6 @@
     "rhdf5",
     "MultiAssayExperiment",
     "HDF5Array",
-    "GenomicRanges",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "SpatialExperiment",
@@ -7282,7 +6603,6 @@
     "alabaster.base",
     "Rsamtools",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "alabaster.mae": [
@@ -7293,7 +6613,6 @@
     "SummarizedExperiment",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5filters",
     "HDF5Array",
     "h5mread"
@@ -7306,7 +6625,6 @@
     "rhdf5filters"
   ],
   "alabaster.ranges": [
-    "GenomicRanges",
     "alabaster.base",
     "rhdf5",
     "rhdf5filters"
@@ -7319,7 +6637,6 @@
     "SummarizedExperiment",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5filters",
     "h5mread"
@@ -7329,7 +6646,6 @@
     "alabaster.base",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5",
     "HDF5Array",
     "h5mread",
@@ -7346,7 +6662,6 @@
     "rhdf5",
     "alabaster.se",
     "SpatialExperiment",
-    "GenomicRanges",
     "BiocNeighbors",
     "DropletUtils",
     "alabaster.ranges",
@@ -7369,7 +6684,6 @@
     "SummarizedExperiment",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "HDF5Array",
     "h5mread"
   ],
@@ -7389,7 +6703,6 @@
     "SummarizedExperiment",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5filters",
     "HDF5Array",
     "h5mread"
@@ -7404,7 +6717,6 @@
     "SummarizedExperiment",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -7420,7 +6732,6 @@
   "amplican": [
     "pwalign",
     "ShortRead",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -7429,26 +6740,22 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "SingleCellExperiment",
-    "TreeSummarizedExperiment",
-    "GenomicRanges"
+    "TreeSummarizedExperiment"
   ],
   "anglemania": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "animalcules": [
     "DESeq2",
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "annaffy": [
     "AnnotationDbi",
     "KEGGREST"
   ],
   "annmap": [
-    "GenomicRanges",
     "Rsamtools",
     "genefilter",
     "AnnotationDbi",
@@ -7457,7 +6764,6 @@
   ],
   "annoLinker": [
     "AnnotationDbi",
-    "GenomicRanges",
     "InteractionSet",
     "trackViewer",
     "KEGGREST",
@@ -7480,7 +6786,6 @@
     "AnnotationDbi",
     "AnnotationHub",
     "GenomicFeatures",
-    "GenomicRanges",
     "regioneR",
     "rtracklayer",
     "KEGGREST",
@@ -7491,8 +6796,7 @@
   ],
   "anota2seq": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "apComplex": [
     "RBGL",
@@ -7500,14 +6804,12 @@
     "KEGGREST"
   ],
   "apeglm": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "appreci8R": [
     "VariantAnnotation",
     "BSgenome",
     "Rsamtools",
-    "GenomicRanges",
     "GenomicFeatures",
     "GenomicScores",
     "SummarizedExperiment",
@@ -7528,7 +6830,6 @@
     "lumi",
     "methylumi",
     "GenomicFeatures",
-    "GenomicRanges",
     "annotate",
     "AnnotationDbi",
     "KEGGREST",
@@ -7553,7 +6854,6 @@
     "genefilter",
     "gcrma",
     "AnnotationDbi",
-    "GenomicRanges",
     "annotate",
     "KEGGREST"
   ],
@@ -7562,13 +6862,11 @@
     "KEGGREST"
   ],
   "asuri": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "atSNP": [
     "BSgenome",
     "motifStack",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "TFBSTools",
@@ -7578,7 +6876,6 @@
   ],
   "atacInferCnv": [
     "infercnv",
-    "GenomicRanges",
     "SummarizedExperiment",
     "SingleCellExperiment",
     "Rsamtools"
@@ -7586,7 +6883,6 @@
   "atena": [
     "SummarizedExperiment",
     "GenomicFeatures",
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "AnnotationHub",
@@ -7612,7 +6908,6 @@
     "alabaster.base",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5",
     "HDF5Array",
     "h5mread",
@@ -7625,7 +6920,6 @@
     "alabaster.base",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5",
     "HDF5Array",
     "h5mread",
@@ -7638,7 +6932,6 @@
     "alabaster.base",
     "alabaster.ranges",
     "alabaster.matrix",
-    "GenomicRanges",
     "rhdf5",
     "HDF5Array",
     "h5mread",
@@ -7653,28 +6946,23 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "autonomics": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "awst": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "bHIVE": [
     "bluster",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
-    "GenomicRanges",
     "beachmat"
   ],
   "ballgown": [
-    "GenomicRanges",
     "sva",
     "rtracklayer",
     "Rsamtools",
@@ -7690,16 +6978,13 @@
     "BSgenome",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "cigarillo",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "bamsignals": [
-    "GenomicRanges"
-  ],
+  "bamsignals": [],
   "bandle": [
     "MSnbase",
     "pRoloc",
@@ -7714,16 +6999,13 @@
     "QFeatures",
     "KEGGREST",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "barbieQ": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "batchCorr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "batchelor": [
     "SingleCellExperiment",
@@ -7734,17 +7016,13 @@
     "scuttle",
     "ResidualMatrix",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "bayNorm": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
-  "baySeq": [
-    "GenomicRanges"
-  ],
+  "baySeq": [],
   "bcSeq": [],
   "beachmat": [],
   "beachmat.hdf5": [
@@ -7759,11 +7037,9 @@
   ],
   "beadarray": [
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "bedbaser": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -7778,7 +7054,6 @@
     "SummarizedExperiment",
     "MAST",
     "microbiome",
-    "GenomicRanges",
     "SingleCellExperiment",
     "genefilter",
     "AnnotationDbi",
@@ -7786,19 +7061,16 @@
     "KEGGREST"
   ],
   "betaHMM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "betterChromVAR": [
     "SummarizedExperiment",
     "BiocNeighbors",
     "DelayedMatrixStats",
-    "GenomicRanges",
     "beachmat"
   ],
   "bettr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "bigmelon": [
     "wateRmelon",
@@ -7806,7 +7078,6 @@
     "methylumi",
     "GEOquery",
     "SummarizedExperiment",
-    "GenomicRanges",
     "annotate",
     "genefilter",
     "AnnotationDbi",
@@ -7832,7 +7103,6 @@
     "ReactomePA",
     "KEGGREST",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "RTCGAToolbox",
     "SummarizedExperiment",
@@ -7861,7 +7131,6 @@
     "KEGGREST"
   ],
   "biomvRCNS": [
-    "GenomicRanges",
     "Gviz",
     "rtracklayer",
     "biomaRt",
@@ -7882,15 +7151,12 @@
     "MultiAssayExperiment",
     "MultiDataSet",
     "ropls",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "biotmle": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "biovizBase": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "GenomicAlignments",
@@ -7908,7 +7174,6 @@
     "bsseq",
     "HDF5Array",
     "Rsamtools",
-    "GenomicRanges",
     "VariantAnnotation",
     "DelayedMatrixStats",
     "SummarizedExperiment",
@@ -7936,7 +7201,6 @@
   "blacksheepr": [
     "SummarizedExperiment",
     "DEXSeq",
-    "GenomicRanges",
     "DESeq2",
     "AnnotationDbi",
     "biomaRt",
@@ -7954,13 +7218,11 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "blima": [
     "beadarray",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "bluster": [
@@ -7969,7 +7231,6 @@
   ],
   "bnbc": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rhdf5",
     "sva",
     "rhdf5filters",
@@ -7991,7 +7252,6 @@
   "borealis": [
     "bsseq",
     "DSS",
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "BSgenome",
@@ -8008,7 +7268,6 @@
   "branchpointer": [
     "biomaRt",
     "rtracklayer",
-    "GenomicRanges",
     "AnnotationDbi",
     "BSgenome",
     "Rsamtools",
@@ -8017,7 +7276,6 @@
     "cigarillo"
   ],
   "breakpointR": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -8032,13 +7290,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "annotate",
     "KEGGREST",
     "DOSE"
   ],
   "bsseq": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "BSgenome",
@@ -8053,7 +7309,6 @@
     "cigarillo"
   ],
   "bumphunter": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST",
@@ -8064,7 +7319,6 @@
   ],
   "cBioPortalData": [
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "RTCGAToolbox",
     "SummarizedExperiment",
@@ -8087,7 +7341,6 @@
   ],
   "cageminer": [
     "ggbio",
-    "GenomicRanges",
     "BioNERO",
     "sva",
     "SummarizedExperiment",
@@ -8113,7 +7366,6 @@
     "GSEABase",
     "phenoTest",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "RTCGAToolbox",
     "SummarizedExperiment",
@@ -8133,7 +7385,6 @@
     "cigarillo"
   ],
   "cardelino": [
-    "GenomicRanges",
     "VariantAnnotation",
     "SummarizedExperiment",
     "Rsamtools",
@@ -8150,7 +7401,6 @@
     "enrichplot",
     "GeneTonic",
     "SummarizedExperiment",
-    "GenomicRanges",
     "DOSE",
     "GOSemSim",
     "AnnotationDbi",
@@ -8168,7 +7418,6 @@
     "biomaRt"
   ],
   "casper": [
-    "GenomicRanges",
     "GenomicFeatures",
     "Rsamtools",
     "rtracklayer",
@@ -8191,14 +7440,12 @@
     "AnnotationForge"
   ],
   "causalASCEND": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cbaf": [
     "cBioPortalData",
     "genefilter",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "RTCGAToolbox",
     "SummarizedExperiment",
@@ -8215,24 +7462,20 @@
   ],
   "ccImpute": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ccfindR": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "celaref": [
     "SummarizedExperiment",
     "MAST",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "celda": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cellNexus": [
     "SummarizedExperiment",
@@ -8241,16 +7484,13 @@
     "zellkonverter",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "cellbaseR": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
   "cellchatr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cellity": [
     "AnnotationDbi",
@@ -8262,27 +7502,23 @@
     "SummarizedExperiment",
     "flowCore",
     "FlowSOM",
-    "GenomicRanges",
     "cytolib"
   ],
   "cfDNAPro": [
     "GenomicAlignments",
     "plyranges",
-    "GenomicRanges",
     "Rsamtools",
     "BSgenome",
     "cigarillo",
     "rtracklayer"
   ],
   "cfTools": [
-    "GenomicRanges",
     "ExperimentHub",
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "cfdnakit": [
-    "GenomicRanges",
     "QDNAseq",
     "Rsamtools"
   ],
@@ -8309,7 +7545,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "rtracklayer",
     "DelayedMatrixStats",
     "ResidualMatrix",
@@ -8338,7 +7573,6 @@
     "ResidualMatrix",
     "ScaledMatrix",
     "beachmat",
-    "GenomicRanges",
     "AnnotationFilter",
     "AnnotationDbi",
     "rtracklayer",
@@ -8363,7 +7597,6 @@
     "GenomicFeatures",
     "megadepth",
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "BiocNeighbors",
     "BiocSingular",
@@ -8386,7 +7619,6 @@
     "rhdf5filters"
   ],
   "chimeraviz": [
-    "GenomicRanges",
     "Gviz",
     "ensembldb",
     "AnnotationFilter",
@@ -8405,7 +7637,6 @@
   ],
   "chipenrich": [
     "AnnotationDbi",
-    "GenomicRanges",
     "rtracklayer",
     "KEGGREST",
     "Rsamtools",
@@ -8413,24 +7644,19 @@
     "cigarillo"
   ],
   "chipseq": [
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
     "pwalign",
     "cigarillo"
   ],
-  "chromDraw": [
-    "GenomicRanges"
-  ],
+  "chromDraw": [],
   "chromPlot": [
     "biomaRt",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "chromVAR": [
-    "GenomicRanges",
     "pwalign",
     "TFBSTools",
     "Rsamtools",
@@ -8443,7 +7669,6 @@
   "cicero": [
     "monocle",
     "Gviz",
-    "GenomicRanges",
     "rtracklayer",
     "biomaRt",
     "AnnotationDbi",
@@ -8465,7 +7690,6 @@
   "circRNAprofiler": [
     "rtracklayer",
     "DESeq2",
-    "GenomicRanges",
     "universalmotif",
     "AnnotationHub",
     "gwascat",
@@ -8480,12 +7704,10 @@
     "cigarillo"
   ],
   "circaTime": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cleanUpdTSeq": [
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -8494,7 +7716,6 @@
   "cleaver": [],
   "cliProfiler": [
     "rtracklayer",
-    "GenomicRanges",
     "BSgenome",
     "Rsamtools",
     "GenomicAlignments",
@@ -8504,7 +7725,6 @@
     "qpgraph",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
@@ -8522,7 +7742,6 @@
     "MsExperiment",
     "Chromatograms",
     "QFeatures",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -8536,8 +7755,7 @@
     "SummarizedExperiment",
     "beachmat",
     "ScaledMatrix",
-    "scuttle",
-    "GenomicRanges"
+    "scuttle"
   ],
   "clusterExperiment": [
     "SingleCellExperiment",
@@ -8550,7 +7768,6 @@
     "beachmat",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -8563,44 +7780,35 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "clusterSeq": [
-    "baySeq",
-    "GenomicRanges"
+    "baySeq"
   ],
   "clustifyr": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cmapR": [
     "rhdf5",
     "flowCore",
     "SummarizedExperiment",
     "cytolib",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "cn.farms": [
     "oligoClasses",
     "oligo",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "cn.mops": [
-    "GenomicRanges",
     "Rsamtools"
   ],
-  "cnvGSA": [
-    "GenomicRanges"
-  ],
+  "cnvGSA": [],
   "coMethDMR": [
     "AnnotationHub",
     "bumphunter",
     "ExperimentHub",
-    "GenomicRanges",
     "AnnotationDbi",
     "GenomicFeatures",
     "KEGGREST",
@@ -8617,7 +7825,6 @@
   ],
   "cogeqc": [],
   "comapr": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Gviz",
     "rtracklayer",
@@ -8636,12 +7843,10 @@
   ],
   "combi": [
     "phyloseq",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "compEpiTools": [
     "topGO",
-    "GenomicRanges",
     "AnnotationDbi",
     "Rsamtools",
     "GenomicFeatures",
@@ -8665,8 +7870,7 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "condiments": [
     "slingshot",
@@ -8675,7 +7879,6 @@
     "TrajectoryUtils",
     "distinct",
     "scater",
-    "GenomicRanges",
     "scuttle",
     "beachmat",
     "BiocNeighbors",
@@ -8686,7 +7889,6 @@
     "SummarizedExperiment",
     "topGO",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "consensusOV": [
@@ -8704,11 +7906,9 @@
     "annotate",
     "KEGGREST",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "consensusRegions": [
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "SummarizedExperiment",
@@ -8716,7 +7916,6 @@
     "cigarillo"
   ],
   "consensusSeekeR": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -8725,7 +7924,6 @@
   "conumee": [
     "minfi",
     "rtracklayer",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -8746,14 +7944,12 @@
   "corral": [
     "MultiAssayExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "coseq": [
     "SummarizedExperiment",
     "DESeq2",
-    "HTSFilter",
-    "GenomicRanges"
+    "HTSFilter"
   ],
   "cosmiq": [
     "xcms",
@@ -8765,7 +7961,6 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -8773,7 +7968,6 @@
     "DESeq2",
     "SummarizedExperiment",
     "genefilter",
-    "GenomicRanges",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
@@ -8787,7 +7981,6 @@
   "cpvSNP": [
     "GenomicFeatures",
     "GSEABase",
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "annotate",
@@ -8796,13 +7989,10 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "crisprBase": [
-    "GenomicRanges"
-  ],
+  "crisprBase": [],
   "crisprBowtie": [
     "BSgenome",
     "crisprBase",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -8811,7 +8001,6 @@
   "crisprBwa": [
     "BSgenome",
     "crisprBase",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -8824,7 +8013,6 @@
     "crisprBowtie",
     "crisprScore",
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "txdbmaker",
     "VariantAnnotation",
@@ -8850,7 +8038,6 @@
     "crisprScore",
     "crisprViz",
     "pwalign",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "AnnotationDbi",
@@ -8876,7 +8063,6 @@
     "crisprScore",
     "crisprDesign",
     "crisprViz",
-    "GenomicRanges",
     "BSgenome",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -8901,7 +8087,6 @@
     "crisprDesign",
     "BSgenome",
     "GenomicFeatures",
-    "GenomicRanges",
     "Gviz",
     "txdbmaker",
     "rtracklayer",
@@ -8923,22 +8108,18 @@
   ],
   "crlmm": [
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "crossarrayEWAS": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "crumblr": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "crupR": [
     "bamsignals",
     "Rsamtools",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -8948,7 +8129,6 @@
     "KEGGREST"
   ],
   "csaw": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools"
   ],
@@ -8964,7 +8144,6 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
-    "GenomicRanges",
     "h5mread",
     "rhdf5filters"
   ],
@@ -8986,14 +8165,12 @@
     "flowCore",
     "BiocNeighbors",
     "beachmat",
-    "cytolib",
-    "GenomicRanges"
+    "cytolib"
   ],
   "cypress": [
     "TOAST",
     "SummarizedExperiment",
     "DESeq2",
-    "GenomicRanges",
     "EpiDISH",
     "genefilter",
     "AnnotationDbi",
@@ -9001,8 +8178,7 @@
     "KEGGREST"
   ],
   "cytoKernel": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "cytoMEM": [
     "flowCore",
@@ -9016,7 +8192,6 @@
     "FlowSOM",
     "scater",
     "cytolib",
-    "GenomicRanges",
     "scuttle",
     "beachmat",
     "BiocNeighbors",
@@ -9031,8 +8206,7 @@
     "SummarizedExperiment",
     "rhdf5",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "cytoviewer": [
     "cytomapper",
@@ -9041,20 +8215,17 @@
     "SummarizedExperiment",
     "HDF5Array",
     "rhdf5",
-    "GenomicRanges",
     "h5mread",
     "rhdf5filters"
   ],
   "daVis": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "dada2": [
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
@@ -9067,7 +8238,6 @@
     "KEGGREST",
     "pwalign",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -9076,7 +8246,6 @@
   "damidBind": [
     "AnnotationHub",
     "ensembldb",
-    "GenomicRanges",
     "rtracklayer",
     "clusterProfiler",
     "enrichplot",
@@ -9101,7 +8270,6 @@
     "SummarizedExperiment",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "beachmat",
     "ScaledMatrix"
   ],
@@ -9117,7 +8285,6 @@
     "DelayedMatrixStats",
     "scater",
     "BiocNeighbors",
-    "GenomicRanges",
     "scuttle",
     "beachmat",
     "BiocSingular",
@@ -9127,7 +8294,6 @@
     "rtracklayer",
     "Rsamtools",
     "VariantAnnotation",
-    "GenomicRanges",
     "GenomicAlignments",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -9146,7 +8312,6 @@
     "annotate",
     "AnnotationDbi",
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment",
     "clusterProfiler",
     "sva",
@@ -9157,7 +8322,6 @@
     "DOSE"
   ],
   "decemedip": [
-    "GenomicRanges",
     "MEDIPS",
     "SummarizedExperiment",
     "BSgenome",
@@ -9170,7 +8334,6 @@
     "cigarillo"
   ],
   "decompTumor2Sig": [
-    "GenomicRanges",
     "GenomicFeatures",
     "VariantAnnotation",
     "SummarizedExperiment",
@@ -9187,12 +8350,10 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "beachmat",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "deconvR": [
     "methylKit",
-    "GenomicRanges",
     "minfi",
     "Rsamtools",
     "fastseg",
@@ -9214,7 +8375,6 @@
     "rhdf5filters"
   ],
   "deepSNV": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "VariantAnnotation",
     "Rsamtools",
@@ -9227,7 +8387,6 @@
     "cigarillo"
   ],
   "deltaCaptureC": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "DESeq2"
   ],
@@ -9236,7 +8395,6 @@
     "VariantAnnotation",
     "ensembldb",
     "SummarizedExperiment",
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
     "AnnotationDbi",
@@ -9253,7 +8411,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "KEGGREST",
@@ -9265,7 +8422,6 @@
   "derfinderPlot": [
     "derfinder",
     "GenomicFeatures",
-    "GenomicRanges",
     "ggbio",
     "AnnotationDbi",
     "bumphunter",
@@ -9286,11 +8442,9 @@
   ],
   "destiny": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "diffHic": [
-    "GenomicRanges",
     "InteractionSet",
     "SummarizedExperiment",
     "Rsamtools",
@@ -9305,7 +8459,6 @@
   "diffUTR": [
     "SummarizedExperiment",
     "DEXSeq",
-    "GenomicRanges",
     "rtracklayer",
     "ensembldb",
     "DESeq2",
@@ -9322,19 +8475,16 @@
     "cigarillo"
   ],
   "diffcoexp": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "diffcyt": [
     "flowCore",
     "FlowSOM",
     "SummarizedExperiment",
-    "cytolib",
-    "GenomicRanges"
+    "cytolib"
   ],
   "dinoR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "distinct": [
     "SummarizedExperiment",
@@ -9344,27 +8494,22 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "dittoSeq": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "divergence": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "dmGsea": [
     "SummarizedExperiment",
     "AnnotationDbi",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "dmrseq": [
     "bsseq",
-    "GenomicRanges",
     "bumphunter",
     "DelayedMatrixStats",
     "annotatr",
@@ -9390,7 +8535,6 @@
     "minfi",
     "wateRmelon",
     "ENmix",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "geneplotter",
@@ -9414,8 +8558,7 @@
     "cigarillo"
   ],
   "dominatR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "dominoSignal": [
     "biomaRt",
@@ -9425,19 +8568,16 @@
   "doppelgangR": [
     "sva",
     "SummarizedExperiment",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "doseR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "doubletrouble": [
     "syntenet",
-    "GenomicRanges",
     "MSA2dist",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -9457,7 +8597,6 @@
     "beachmat",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "EnrichmentBrowser",
     "KEGGREST",
     "graphite",
@@ -9469,7 +8608,6 @@
     "biomaRt",
     "ensembldb",
     "AnnotationFilter",
-    "GenomicRanges",
     "AnnotationDbi",
     "GenomicFeatures",
     "rtracklayer",
@@ -9482,7 +8620,6 @@
     "biomaRt",
     "genomeIntervals",
     "GenomicAlignments",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "ShortRead",
@@ -9492,7 +8629,6 @@
     "KEGGREST"
   ],
   "easylift": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -9506,12 +8642,10 @@
     "KEGGREST"
   ],
   "eisaR": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "enhancerHomologSearch": [
     "BSgenome",
-    "GenomicRanges",
     "motifmatchr",
     "pwalign",
     "rtracklayer",
@@ -9527,23 +8661,19 @@
     "GOSemSim",
     "AnnotationDbi",
     "SummarizedExperiment",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "enrichmet": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "enrichplot": [
     "DOSE",
     "GOSemSim",
     "AnnotationDbi",
     "SummarizedExperiment",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "ensembldb": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
     "AnnotationDbi",
@@ -9561,7 +8691,6 @@
     "annotatr",
     "ChIPseeker",
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "KEGGREST",
     "AnnotationHub",
@@ -9579,7 +8708,6 @@
     "AnnotationDbi",
     "bsseq",
     "enrichplot",
-    "GenomicRanges",
     "GenomicFeatures",
     "rtracklayer",
     "SummarizedExperiment",
@@ -9597,18 +8725,14 @@
     "h5mread",
     "rhdf5filters"
   ],
-  "epialleleR": [
-    "GenomicRanges"
-  ],
+  "epialleleR": [],
   "epidecodeR": [
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "epigenomix": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "beadarray",
@@ -9617,7 +8741,6 @@
   ],
   "epigraHMM": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "csaw",
@@ -9631,7 +8754,6 @@
   "epimutacions": [
     "minfi",
     "bumphunter",
-    "GenomicRanges",
     "GenomicFeatures",
     "SummarizedExperiment",
     "biomaRt",
@@ -9655,7 +8777,6 @@
     "AnnotationHub",
     "ExperimentHub",
     "SummarizedExperiment",
-    "GenomicRanges",
     "motifmatchr",
     "scrapper",
     "AnnotationDbi",
@@ -9681,7 +8802,6 @@
     "GOSemSim",
     "AnnotationHub",
     "ExperimentHub",
-    "GenomicRanges",
     "motifmatchr",
     "scrapper",
     "scuttle",
@@ -9700,12 +8820,10 @@
     "cigarillo"
   ],
   "epistack": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "epivizr": [
     "epivizrData",
-    "GenomicRanges",
     "bumphunter",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -9722,7 +8840,6 @@
   ],
   "epivizrChart": [
     "epivizrData",
-    "GenomicRanges",
     "SummarizedExperiment",
     "OrganismDbi",
     "GenomicFeatures",
@@ -9737,7 +8854,6 @@
     "cigarillo"
   ],
   "epivizrData": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "OrganismDbi",
     "GenomicFeatures",
@@ -9755,7 +8871,6 @@
     "epivizr",
     "GenomicFeatures",
     "epivizrData",
-    "GenomicRanges",
     "bumphunter",
     "AnnotationDbi",
     "rtracklayer",
@@ -9771,7 +8886,6 @@
   ],
   "esATAC": [
     "Rsamtools",
-    "GenomicRanges",
     "ShortRead",
     "pipeFrame",
     "Rbowtie2",
@@ -9793,14 +8907,12 @@
     "DOSE"
   ],
   "escape": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "escheR": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "esetVis": [
     "MLP",
@@ -9808,13 +8920,11 @@
     "KEGGREST"
   ],
   "eudysbiome": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
   "evaluomeR": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "exploreSE": [
     "clusterProfiler",
@@ -9825,12 +8935,10 @@
     "enrichplot",
     "GOSemSim",
     "SingleCellExperiment",
-    "GenomicRanges",
     "KEGGREST",
     "DOSE"
   ],
   "extraChIPs": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "csaw",
     "InteractionSet",
@@ -9840,7 +8948,6 @@
     "cigarillo"
   ],
   "fCCAC": [
-    "GenomicRanges",
     "genomation",
     "BSgenome",
     "GenomicAlignments",
@@ -9850,7 +8957,6 @@
     "cigarillo"
   ],
   "fRagmentomics": [
-    "GenomicRanges",
     "Rsamtools",
     "VariantAnnotation",
     "SummarizedExperiment",
@@ -9864,7 +8970,6 @@
   ],
   "factR": [
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "wiggleplotr",
     "AnnotationDbi",
@@ -9882,25 +8987,19 @@
     "GOSemSim",
     "DOSE",
     "graphite",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "fastLiquidAssociation": [
     "LiquidAssociation",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "fastRanges": [
-    "GenomicRanges"
-  ],
-  "fastseg": [
-    "GenomicRanges"
-  ],
+  "fastRanges": [],
+  "fastseg": [],
   "fcScan": [
     "VariantAnnotation",
     "SummarizedExperiment",
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -9913,7 +9012,6 @@
     "lumi",
     "methylumi",
     "GenomicFeatures",
-    "GenomicRanges",
     "annotate",
     "AnnotationDbi",
     "minfi",
@@ -9936,17 +9034,14 @@
     "RBGL"
   ],
   "findIPs": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "fishash": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "fishpond": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "flagme": [
@@ -9961,7 +9056,6 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -10080,7 +9174,6 @@
     "ncdfFlow"
   ],
   "fourSynergy": [
-    "GenomicRanges",
     "karyoploteR",
     "bamsignals",
     "DESeq2",
@@ -10103,7 +9196,6 @@
   "frma": [
     "oligo",
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "funOmics": [
@@ -10112,7 +9204,6 @@
   ],
   "funtooNorm": [
     "minfi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -10132,11 +9223,9 @@
     "cigarillo"
   ],
   "gCrisprTools": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gDNAx": [
-    "GenomicRanges",
     "GenomicFiles",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -10155,26 +9244,22 @@
     "gDRimport",
     "gDRutils",
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gDRcore": [
     "gDRutils",
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gDRimport": [
     "gDRutils",
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gDRplots": [
     "gDRutils",
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gDRstyle": [
     "BiocCheck",
@@ -10183,8 +9268,7 @@
   ],
   "gDRutils": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gINTomics": [
     "biomaRt",
@@ -10194,7 +9278,6 @@
     "ReactomePA",
     "clusterProfiler",
     "AnnotationDbi",
-    "GenomicRanges",
     "MethylMix",
     "KEGGREST",
     "enrichplot",
@@ -10207,7 +9290,6 @@
     "cigarillo"
   ],
   "gVenn": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -10225,7 +9307,6 @@
   ],
   "gcapc": [
     "BSgenome",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "rtracklayer",
@@ -10233,11 +9314,9 @@
   ],
   "gcrma": [],
   "gemma.R": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "geneAttribution": [
-    "GenomicRanges",
     "GenomicFeatures",
     "rtracklayer",
     "AnnotationDbi",
@@ -10248,7 +9327,6 @@
   ],
   "geneClusterPattern": [
     "pwalign",
-    "GenomicRanges",
     "biomaRt",
     "trackViewer",
     "AnnotationDbi",
@@ -10264,9 +9342,7 @@
     "SummarizedExperiment",
     "rhdf5filters"
   ],
-  "geneRxCluster": [
-    "GenomicRanges"
-  ],
+  "geneRxCluster": [],
   "genefilter": [
     "AnnotationDbi",
     "annotate",
@@ -10284,22 +9360,17 @@
   ],
   "genomation": [
     "BSgenome",
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "seqPattern",
     "rtracklayer",
     "cigarillo"
   ],
-  "genomeIntervals": [
-    "GenomicRanges"
-  ],
+  "genomeIntervals": [],
   "genomicInstability": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "geomeTriD": [
-    "GenomicRanges",
     "InteractionSet",
     "trackViewer",
     "SummarizedExperiment",
@@ -10324,21 +9395,17 @@
     "KEGGREST"
   ],
   "getDEE2": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "geyser": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gg4way": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "ggbio": [
     "biovizBase",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "GenomicAlignments",
@@ -10362,16 +9429,14 @@
     "RBGL"
   ],
   "ggmanh": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "ggmsa": [
     "R4RNA"
   ],
   "ggsc": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ggseqalign": [
     "pwalign"
@@ -10379,8 +9444,7 @@
   "ggspavis": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "ginmappeR": [
     "KEGGREST",
@@ -10395,7 +9459,6 @@
     "SingleCellExperiment",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "glmSparseNet": [
@@ -10404,7 +9467,6 @@
     "SummarizedExperiment",
     "TCGAutils",
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "GenomicDataCommons",
     "RaggedExperiment",
@@ -10420,11 +9482,9 @@
     "KEGGREST"
   ],
   "glycoTraitR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gmapR": [
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "GenomicFeatures",
@@ -10437,7 +9497,6 @@
     "KEGGREST"
   ],
   "gmoviz": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -10463,8 +9522,7 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "goTools": [
     "AnnotationDbi",
@@ -10477,8 +9535,7 @@
     "clusterProfiler",
     "KEGGREST",
     "GOSemSim",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "goseq": [
     "AnnotationDbi",
@@ -10486,7 +9543,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "txdbmaker",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo",
@@ -10497,7 +9553,6 @@
     "KEGGREST"
   ],
   "groHMM": [
-    "GenomicRanges",
     "GenomicAlignments",
     "rtracklayer",
     "Rsamtools",
@@ -10506,13 +9561,11 @@
   "growkar": [
     "SummarizedExperiment",
     "tidySummarizedExperiment",
-    "GenomicRanges",
     "tidyprint",
     "plyxp"
   ],
   "gscreend": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "gsean": [
     "PPInfer",
@@ -10520,11 +9573,8 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "gtrellis": [
-    "GenomicRanges"
-  ],
+  "gtrellis": [],
   "gwascat": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "VariantAnnotation",
@@ -10540,7 +9590,6 @@
   "gwasurvivr": [
     "VariantAnnotation",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
@@ -10557,36 +9606,29 @@
   "h5vc": [
     "rhdf5",
     "Rsamtools",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "hammers": [
     "scLang",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "hdxmsqc": [
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
-  "heatmaps": [
-    "GenomicRanges"
-  ],
+  "heatmaps": [],
   "hermes": [
     "SummarizedExperiment",
     "biomaRt",
     "DESeq2",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "hicVennDiagram": [
-    "GenomicRanges",
     "InteractionSet",
     "rtracklayer",
     "SummarizedExperiment",
@@ -10596,14 +9638,12 @@
   ],
   "hipathia": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "hoodscanR": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "hpar": [
     "ExperimentHub",
@@ -10612,14 +9652,12 @@
     "KEGGREST"
   ],
   "hummingbird": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "iCNV": [
     "CODEX",
     "Rsamtools",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
@@ -10628,7 +9666,6 @@
     "lumi",
     "methylumi",
     "GenomicFeatures",
-    "GenomicRanges",
     "annotate",
     "AnnotationDbi",
     "KEGGREST",
@@ -10651,13 +9688,11 @@
     "SummarizedExperiment",
     "ExperimentHub",
     "AnnotationHub",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "iNETgrate": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "Pigengene",
     "minfi",
     "AnnotationDbi",
@@ -10687,14 +9722,12 @@
   ],
   "iSEE": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "iSEEde": [
     "iSEE",
     "DESeq2",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "iSEEfier": [
@@ -10702,14 +9735,12 @@
     "iSEEu",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "iSEEhex",
-    "GenomicRanges"
+    "iSEEhex"
   ],
   "iSEEhex": [
     "SummarizedExperiment",
     "iSEE",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "iSEEhub": [
     "SummarizedExperiment",
@@ -10718,26 +9749,22 @@
     "AnnotationHub",
     "iSEE",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "iSEEid": [
     "iSEE",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "iSEEindex": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "iSEE",
-    "GenomicRanges"
+    "iSEE"
   ],
   "iSEEpathways": [
     "iSEE",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "iSEEtree": [
     "iSEE",
@@ -10751,7 +9778,6 @@
     "DECIPHER",
     "DelayedMatrixStats",
     "scater",
-    "GenomicRanges",
     "BiocNeighbors",
     "scuttle",
     "beachmat",
@@ -10762,19 +9788,16 @@
     "iSEE",
     "iSEEhex",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "iasva": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "icetea": [
     "GenomicFeatures",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "VariantAnnotation",
@@ -10787,7 +9810,6 @@
     "KEGGREST"
   ],
   "iconic": [
-    "GenomicRanges",
     "MultiAssayExperiment",
     "SummarizedExperiment"
   ],
@@ -10796,7 +9818,6 @@
     "DESeq2",
     "SummarizedExperiment",
     "mosdef",
-    "GenomicRanges",
     "goseq",
     "GOstats",
     "AnnotationDbi",
@@ -10825,12 +9846,9 @@
     "KEGGREST"
   ],
   "idpr": [],
-  "idr2d": [
-    "GenomicRanges"
-  ],
+  "idr2d": [],
   "igblastr": [],
   "igvR": [
-    "GenomicRanges",
     "GenomicAlignments",
     "rtracklayer",
     "VariantAnnotation",
@@ -10842,16 +9860,13 @@
     "GenomicFeatures",
     "KEGGREST"
   ],
-  "igvShiny": [
-    "GenomicRanges"
-  ],
+  "igvShiny": [],
   "imageFeatureTCGA": [
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
     "TCGAutils",
     "TENxIO",
-    "GenomicRanges",
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
@@ -10870,8 +9885,7 @@
   "imageTCGAutils": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "imcRtools": [
     "SpatialExperiment",
@@ -10883,27 +9897,23 @@
     "beachmat",
     "HDF5Array",
     "rhdf5",
-    "GenomicRanges",
     "h5mread",
     "rhdf5filters"
   ],
   "immApex": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "immGLIPH": [
     "immApex",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "immLynx": [
     "immApex",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "zellkonverter",
-    "GenomicRanges"
+    "zellkonverter"
   ],
   "immunoClust": [
     "flowCore",
@@ -10917,7 +9927,6 @@
   "immunotation": [],
   "inferRecom": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -10930,8 +9939,7 @@
   ],
   "infercnv": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "infinityFlow": [
     "flowCore",
@@ -10939,7 +9947,6 @@
   ],
   "intansv": [
     "ggbio",
-    "GenomicRanges",
     "biovizBase",
     "SummarizedExperiment",
     "Rsamtools",
@@ -10959,7 +9966,6 @@
   "ipdDb": [
     "AnnotationDbi",
     "AnnotationHub",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "islify": [
@@ -10975,18 +9981,15 @@
     "AnnotationDbi",
     "DEGreport",
     "DESeq2",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "ivygapSE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "jazzPanda": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "jvecfor": [
     "BiocNeighbors",
@@ -10996,12 +9999,10 @@
   "karioCaS": [
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "karyoploteR": [
     "regioneR",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "biovizBase",
@@ -11019,7 +10020,6 @@
   ],
   "katdetectr": [
     "BSgenome",
-    "GenomicRanges",
     "plyranges",
     "VariantAnnotation",
     "rtracklayer",
@@ -11039,7 +10039,6 @@
   "kissDE": [
     "DESeq2",
     "DSS",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bsseq",
     "DelayedMatrixStats",
@@ -11055,20 +10054,17 @@
     "cigarillo"
   ],
   "kmcut": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "knowYourCG": [
     "ExperimentHub",
     "AnnotationHub",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "lantern": [
     "SeqArray",
-    "SeqVarTools",
-    "GenomicRanges"
+    "SeqVarTools"
   ],
   "lcmsPlot": [
     "MSnbase",
@@ -11082,12 +10078,10 @@
     "PSMatch",
     "MsFeatures",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "leapR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "lefser": [
     "SummarizedExperiment",
@@ -11099,7 +10093,6 @@
     "DECIPHER",
     "DelayedMatrixStats",
     "scater",
-    "GenomicRanges",
     "BiocNeighbors",
     "scuttle",
     "beachmat",
@@ -11116,21 +10109,17 @@
     "beachmat",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "levi": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "limpca": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "lineagespot": [
     "VariantAnnotation",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
@@ -11141,37 +10130,28 @@
     "cigarillo"
   ],
   "lionessR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "lipidr": [
     "SummarizedExperiment",
     "ropls",
     "MultiAssayExperiment",
-    "MultiDataSet",
-    "GenomicRanges"
+    "MultiDataSet"
   ],
   "lisaClust": [
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
-  "lncRna": [
-    "GenomicRanges"
-  ],
-  "loci2path": [
-    "GenomicRanges"
-  ],
+  "lncRna": [],
+  "loci2path": [],
   "looking4clusters": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "lumi": [
     "methylumi",
     "GenomicFeatures",
-    "GenomicRanges",
     "annotate",
     "AnnotationDbi",
     "KEGGREST",
@@ -11191,7 +10171,6 @@
     "rhdf5filters"
   ],
   "m6Aboost": [
-    "GenomicRanges",
     "rtracklayer",
     "BSgenome",
     "ExperimentHub",
@@ -11204,13 +10183,11 @@
   ],
   "mBPCR": [
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "mCSEA": [
     "biomaRt",
     "GenomicFeatures",
-    "GenomicRanges",
     "Gviz",
     "SummarizedExperiment",
     "AnnotationDbi",
@@ -11233,12 +10210,10 @@
     "KEGGREST"
   ],
   "made4": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "magpie": [
     "rtracklayer",
-    "GenomicRanges",
     "GenomicFeatures",
     "Rsamtools",
     "AnnotationDbi",
@@ -11250,7 +10225,6 @@
     "cigarillo"
   ],
   "mariner": [
-    "GenomicRanges",
     "InteractionSet",
     "HDF5Array",
     "SummarizedExperiment",
@@ -11265,12 +10239,10 @@
     "cigarillo"
   ],
   "marr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "martini": [],
   "maser": [
-    "GenomicRanges",
     "rtracklayer",
     "Gviz",
     "biomaRt",
@@ -11298,27 +10270,21 @@
     "KEGGREST",
     "annotate",
     "ExperimentHub",
-    "AnnotationHub",
-    "GenomicRanges"
+    "AnnotationHub"
   ],
   "mbkmeans": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
-  "megadepth": [
-    "GenomicRanges"
-  ],
+  "megadepth": [],
   "memes": [
-    "GenomicRanges",
     "universalmotif"
   ],
   "mesa": [
     "qsea",
     "plyranges",
     "ChIPseeker",
-    "GenomicRanges",
     "SummarizedExperiment",
     "BSgenome",
     "cigarillo",
@@ -11339,8 +10305,7 @@
     "AnnotationHub",
     "MeSHDbi",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "meshr": [
     "MeSHDbi",
@@ -11364,7 +10329,6 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -11372,18 +10336,15 @@
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
   "metabolomicsWorkbenchR": [
     "MultiAssayExperiment",
     "struct",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "metagene2": [
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "Rsamtools",
@@ -11398,7 +10359,6 @@
     "genefilter",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "SummarizedExperiment",
@@ -11420,18 +10380,14 @@
   ],
   "methInheritSim": [
     "methylKit",
-    "GenomicRanges",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
   ],
-  "methimpute": [
-    "GenomicRanges"
-  ],
+  "methimpute": [],
   "methodical": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationHub",
     "BiocCheck",
@@ -11459,7 +10415,6 @@
     "HDF5Array",
     "BSgenome",
     "DelayedMatrixStats",
-    "GenomicRanges",
     "Rsamtools",
     "h5mread",
     "rhdf5",
@@ -11468,11 +10423,9 @@
     "rhdf5filters"
   ],
   "methyLImp2": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "methylCC": [
-    "GenomicRanges",
     "minfi",
     "bsseq",
     "bumphunter",
@@ -11503,7 +10456,6 @@
     "enrichplot",
     "GOSemSim",
     "minfi",
-    "GenomicRanges",
     "methylumi",
     "SummarizedExperiment",
     "DOSE",
@@ -11524,7 +10476,6 @@
   ],
   "methylInheritance": [
     "methylKit",
-    "GenomicRanges",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -11532,7 +10483,6 @@
     "cigarillo"
   ],
   "methylKit": [
-    "GenomicRanges",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -11540,7 +10490,6 @@
     "cigarillo"
   ],
   "methylPipe": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "Gviz",
@@ -11561,7 +10510,6 @@
     "bsseq",
     "DelayedMatrixStats",
     "DSS",
-    "GenomicRanges",
     "SummarizedExperiment",
     "BSgenome",
     "HDF5Array",
@@ -11576,7 +10524,6 @@
   ],
   "methylTFR": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "HDF5Array",
     "h5mread",
     "rhdf5",
@@ -11590,12 +10537,10 @@
   ],
   "methylscaper": [
     "pwalign",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "methylumi": [
     "minfi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "annotate",
     "genefilter",
@@ -11615,13 +10560,11 @@
     "rhdf5filters"
   ],
   "mgcca": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "miQC": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "miRLAB": [
     "TCGAbiolinks",
@@ -11634,7 +10577,6 @@
     "genefilter",
     "annotate",
     "AnnotationForge",
-    "GenomicRanges",
     "biomaRt",
     "KEGGREST"
   ],
@@ -11658,7 +10600,6 @@
     "GOSemSim",
     "annotate",
     "graphite",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "miRspongeR": [
@@ -11672,8 +10613,7 @@
     "graphite",
     "biomaRt",
     "KEGGREST",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "mia": [
     "MultiAssayExperiment",
@@ -11685,7 +10625,6 @@
     "DelayedMatrixStats",
     "scater",
     "BiocNeighbors",
-    "GenomicRanges",
     "scuttle",
     "beachmat",
     "BiocSingular",
@@ -11708,13 +10647,11 @@
     "DelayedMatrixStats",
     "beachmat",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "miaSim": [
     "TreeSummarizedExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "miaTime": [
@@ -11727,7 +10664,6 @@
     "DECIPHER",
     "DelayedMatrixStats",
     "scater",
-    "GenomicRanges",
     "BiocNeighbors",
     "scuttle",
     "beachmat",
@@ -11748,7 +10684,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "microbiome": [
@@ -11759,13 +10694,11 @@
   ],
   "microbiomeExplorer": [
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "midasHLA": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "miloR": [
     "BiocNeighbors",
@@ -11773,19 +10706,16 @@
     "BiocSingular",
     "SummarizedExperiment",
     "beachmat",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "mimager": [
     "affyPLM",
     "oligo",
     "oligoClasses",
     "gcrma",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "minfi": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -11811,7 +10741,6 @@
   ],
   "missMethyl": [
     "AnnotationDbi",
-    "GenomicRanges",
     "methylumi",
     "minfi",
     "SummarizedExperiment",
@@ -11833,20 +10762,17 @@
   ],
   "missRows": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "mist": [
     "rtracklayer",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "mitoClone2": [
-    "GenomicRanges",
     "deepSNV",
     "SummarizedExperiment",
     "VariantAnnotation",
@@ -11868,12 +10794,10 @@
     "GOSemSim",
     "graphite",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "mobileRNA": [
     "DESeq2",
-    "GenomicRanges",
     "rtracklayer",
     "SummarizedExperiment",
     "Rsamtools",
@@ -11890,7 +10814,6 @@
   ],
   "monaLisa": [
     "BSgenome",
-    "GenomicRanges",
     "SummarizedExperiment",
     "TFBSTools",
     "rtracklayer",
@@ -11904,7 +10827,6 @@
     "RBGL"
   ],
   "mosaics": [
-    "GenomicRanges",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
@@ -11919,7 +10841,6 @@
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicFeatures",
     "DOSE",
@@ -11933,19 +10854,16 @@
     "TFBSTools",
     "pwalign",
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "motifTestR": [
-    "GenomicRanges",
     "universalmotif"
   ],
   "motifbreakR": [
     "MotifDb",
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "VariantAnnotation",
@@ -11969,7 +10887,6 @@
     "TFBSTools",
     "BSgenome",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "pwalign",
@@ -11977,8 +10894,7 @@
     "cigarillo"
   ],
   "mpra": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "msImpute": [
     "scran",
@@ -11989,8 +10905,7 @@
     "bluster",
     "beachmat",
     "ScaledMatrix",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "msPurity": [
     "mzR",
@@ -11999,12 +10914,10 @@
     "SummarizedExperiment",
     "QFeatures",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "msa": [],
   "msgbsR": [
-    "GenomicRanges",
     "BSgenome",
     "easyRNASeq",
     "GenomicAlignments",
@@ -12038,8 +10951,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "msmsTests": [
     "MSnbase",
@@ -12049,21 +10961,18 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "mspms": [
     "QFeatures",
     "SummarizedExperiment",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "msqrob2": [
     "QFeatures",
     "SummarizedExperiment",
     "MultiAssayExperiment",
-    "GenomicRanges",
     "AnnotationFilter"
   ],
   "multiGSEA": [
@@ -12074,7 +10983,6 @@
   ],
   "multiHiCcompare": [
     "HiCcompare",
-    "GenomicRanges",
     "InteractionSet",
     "rhdf5",
     "SummarizedExperiment",
@@ -12085,14 +10993,12 @@
     "KEGGREST"
   ],
   "multiWGCNA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "multicrispr": [
     "BSgenome",
     "CRISPRseek",
     "GenomicFeatures",
-    "GenomicRanges",
     "karyoploteR",
     "plyranges",
     "rtracklayer",
@@ -12113,19 +11019,16 @@
   ],
   "multipletR": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "multipointR": [
     "SummarizedExperiment",
     "SpatialExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "multistateQTL": [
     "QTLExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "mumosa": [
     "SingleCellExperiment",
@@ -12139,8 +11042,7 @@
     "scran",
     "batchelor",
     "ResidualMatrix",
-    "bluster",
-    "GenomicRanges"
+    "bluster"
   ],
   "muscat": [
     "scater",
@@ -12151,7 +11053,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "musicatk": [
@@ -12159,7 +11060,6 @@
     "VariantAnnotation",
     "BSgenome",
     "GenomicFeatures",
-    "GenomicRanges",
     "decompTumor2Sig",
     "rtracklayer",
     "Rsamtools",
@@ -12171,13 +11071,11 @@
   "mutscan": [
     "SummarizedExperiment",
     "csaw",
-    "GenomicRanges",
     "Rsamtools"
   ],
   "mygene": [
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "AnnotationDbi",
     "rtracklayer",
     "biomaRt",
@@ -12188,7 +11086,6 @@
   ],
   "myvariant": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -12210,13 +11107,10 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
-  "ncRNAtools": [
-    "GenomicRanges"
-  ],
+  "ncRNAtools": [],
   "ncdfFlow": [
     "flowCore",
     "cytolib"
@@ -12239,7 +11133,6 @@
     "scuttle",
     "beachmat",
     "BiocNeighbors",
-    "GenomicRanges",
     "ScaledMatrix",
     "rhdf5filters",
     "genefilter",
@@ -12249,17 +11142,14 @@
   ],
   "nipalsMCIA": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "nnSVG": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "normr": [
-    "GenomicRanges",
     "bamsignals",
     "rtracklayer",
     "Rsamtools",
@@ -12267,18 +11157,15 @@
     "cigarillo"
   ],
   "notame": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "notameStats": [
     "SummarizedExperiment",
-    "notame",
-    "GenomicRanges"
+    "notame"
   ],
   "notameViz": [
     "SummarizedExperiment",
-    "notame",
-    "GenomicRanges"
+    "notame"
   ],
   "npGSEA": [
     "GSEABase",
@@ -12287,7 +11174,6 @@
     "KEGGREST"
   ],
   "nucleR": [
-    "GenomicRanges",
     "Rsamtools",
     "ShortRead",
     "GenomicAlignments",
@@ -12295,7 +11181,6 @@
     "cigarillo"
   ],
   "nullranges": [
-    "GenomicRanges",
     "InteractionSet",
     "plyranges",
     "SummarizedExperiment",
@@ -12313,7 +11198,6 @@
     "EDASeq",
     "GSVA",
     "AnnotationDbi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "ShortRead",
     "Rsamtools",
@@ -12339,11 +11223,9 @@
   ],
   "oligo": [
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "oligoClasses": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "omXplore": [
@@ -12352,7 +11234,6 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "mzR",
-    "GenomicRanges",
     "QFeatures",
     "AnnotationFilter"
   ],
@@ -12361,7 +11242,6 @@
     "omicade4",
     "MultiDataSet",
     "SummarizedExperiment",
-    "GenomicRanges",
     "made4",
     "genefilter",
     "AnnotationDbi",
@@ -12370,12 +11250,10 @@
   ],
   "omicade4": [
     "made4",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "omicplotR": [
     "ALDEx2",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "omicsGMF": [
@@ -12389,32 +11267,25 @@
     "ScaledMatrix",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "omicsPrint": [
     "SummarizedExperiment",
     "MultiAssayExperiment",
-    "RaggedExperiment",
-    "GenomicRanges"
+    "RaggedExperiment"
   ],
   "omicsViewer": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "oncomix": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
-  "oncoscanR": [
-    "GenomicRanges"
-  ],
+  "oncoscanR": [],
   "ontoProc": [
     "AnnotationHub",
     "SummarizedExperiment",
     "RBGL",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "openCyto": [
@@ -12428,7 +11299,6 @@
   ],
   "openPrimeR": [
     "pwalign",
-    "GenomicRanges",
     "DECIPHER"
   ],
   "oposSOM": [
@@ -12449,8 +11319,7 @@
     "SpatialExperiment",
     "KEGGREST",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "optimalFlow": [
     "flowMeans",
@@ -12461,7 +11330,6 @@
     "AnnotationDbi",
     "biomaRt",
     "geneClusterPattern",
-    "GenomicRanges",
     "KEGGREST",
     "pwalign",
     "trackViewer",
@@ -12485,7 +11353,6 @@
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "KEGGREST",
     "rhdf5filters"
   ],
@@ -12501,7 +11368,6 @@
     "PSMatch",
     "KEGGREST",
     "QFeatures",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -12519,19 +11385,14 @@
     "QFeatures",
     "KEGGREST",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
-  "packFinder": [
-    "GenomicRanges"
-  ],
+  "packFinder": [],
   "padma": [
     "SummarizedExperiment",
-    "MultiAssayExperiment",
-    "GenomicRanges"
+    "MultiAssayExperiment"
   ],
   "pageRank": [
-    "GenomicRanges",
     "motifmatchr",
     "TFBSTools",
     "BSgenome",
@@ -12547,7 +11408,6 @@
     "DEXSeq",
     "sva",
     "SummarizedExperiment",
-    "GenomicRanges",
     "AnnotationDbi",
     "biomaRt",
     "Rsamtools",
@@ -12558,24 +11418,20 @@
   ],
   "pairkat": [
     "SummarizedExperiment",
-    "KEGGREST",
-    "GenomicRanges"
+    "KEGGREST"
   ],
   "panelcn.mops": [
     "cn.mops",
-    "GenomicRanges",
     "Rsamtools"
   ],
   "panoramic": [
     "SummarizedExperiment",
     "SpatialExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "parati": [
     "VariantAnnotation",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
@@ -12596,8 +11452,7 @@
     "GOSemSim",
     "KEGGREST",
     "SummarizedExperiment",
-    "DOSE",
-    "GenomicRanges"
+    "DOSE"
   ],
   "pathview": [
     "AnnotationDbi",
@@ -12607,7 +11462,6 @@
     "DESeq2",
     "SummarizedExperiment",
     "mosdef",
-    "GenomicRanges",
     "genefilter",
     "topGO",
     "GOstats",
@@ -12634,12 +11488,9 @@
   "pdInfoBuilder": [
     "oligo",
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
-  "peakCombiner": [
-    "GenomicRanges"
-  ],
+  "peakCombiner": [],
   "peakPantheR": [
     "MSnbase",
     "mzR",
@@ -12647,8 +11498,7 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "peco": [
     "scater",
@@ -12658,17 +11508,13 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
-  "pepStat": [
-    "GenomicRanges"
-  ],
+  "pepStat": [],
   "pepVet": [
     "cleaver"
   ],
   "periodicDNA": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -12676,8 +11522,7 @@
     "cigarillo"
   ],
   "pgen2gds": [
-    "SeqArray",
-    "GenomicRanges"
+    "SeqArray"
   ],
   "phantasus": [
     "GEOquery",
@@ -12689,7 +11534,6 @@
     "phantasusLite",
     "KEGGREST",
     "SummarizedExperiment",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "phantasusLite": [
@@ -12709,12 +11553,10 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "ropls",
-    "GenomicRanges",
     "MultiDataSet"
   ],
   "phenopath": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "phyloseq": [],
   "pipeComp": [
@@ -12727,12 +11569,10 @@
     "BiocNeighbors",
     "BiocSingular",
     "bluster",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "pipeFrame": [
     "BSgenome",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -12751,16 +11591,13 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
-    "GenomicRanges",
     "h5mread",
     "rhdf5filters"
   ],
   "planttfhunter": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "plotgardener": [
-    "GenomicRanges",
     "plyranges",
     "rhdf5",
     "rtracklayer",
@@ -12772,7 +11609,6 @@
   "plyinteractions": [
     "InteractionSet",
     "plyranges",
-    "GenomicRanges",
     "SummarizedExperiment",
     "rtracklayer",
     "GenomicAlignments",
@@ -12780,23 +11616,19 @@
     "cigarillo"
   ],
   "plyranges": [
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "Rsamtools",
     "cigarillo"
   ],
   "plyxp": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "pmp": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "podkat": [
     "Rsamtools",
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments",
@@ -12813,7 +11645,6 @@
     "SummarizedExperiment",
     "RBGL",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "polyICSFlow": [
@@ -12826,21 +11657,18 @@
     "RBGL",
     "ncdfFlow",
     "flowViz",
-    "flowClust",
-    "GenomicRanges"
+    "flowClust"
   ],
   "posDemux": [
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "pwalign",
     "cigarillo"
   ],
   "postNet": [
     "anota2seq",
     "memes",
-    "GenomicRanges",
     "ExperimentHub",
     "AnnotationHub",
     "GSEABase",
@@ -12856,26 +11684,21 @@
     "universalmotif",
     "DOSE"
   ],
-  "pqsfinder": [
-    "GenomicRanges"
-  ],
+  "pqsfinder": [],
   "pram": [
     "GenomicAlignments",
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo"
   ],
   "prebs": [
     "GenomicAlignments",
     "RPA",
-    "GenomicRanges",
     "Rsamtools",
     "cigarillo",
     "phyloseq"
   ],
   "preciseTAD": [
-    "GenomicRanges",
     "rCGH",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -12886,7 +11709,6 @@
     "cigarillo"
   ],
   "primirTSS": [
-    "GenomicRanges",
     "rtracklayer",
     "GenomicScores",
     "Gviz",
@@ -12914,7 +11736,6 @@
   "proActiv": [
     "AnnotationDbi",
     "DESeq2",
-    "GenomicRanges",
     "GenomicFeatures",
     "GenomicAlignments",
     "SummarizedExperiment",
@@ -12927,7 +11748,6 @@
   ],
   "proBAMr": [
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "txdbmaker",
     "rtracklayer",
@@ -12944,22 +11764,19 @@
     "sva",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "proDA": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "procoil": [
     "kebabs"
   ],
   "profileplyr": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "ChIPseeker",
     "GenomicFeatures",
     "rGREAT",
@@ -12979,8 +11796,7 @@
   ],
   "projectR": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "protGear": [
     "genefilter",
@@ -12996,7 +11812,6 @@
     "KEGGREST",
     "derfinder",
     "GEOquery",
-    "GenomicRanges",
     "rtracklayer",
     "bumphunter",
     "GenomicAlignments",
@@ -13016,13 +11831,11 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "puma": [
     "oligo",
     "oligoClasses",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "punKEGGer": [
@@ -13037,17 +11850,14 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "qmtools": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "qpgraph": [
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
@@ -13058,7 +11868,6 @@
   "qsea": [
     "rtracklayer",
     "BSgenome",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -13066,7 +11875,6 @@
   "qsmooth": [
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -13075,19 +11883,16 @@
   "qsvaR": [
     "SummarizedExperiment",
     "sva",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
   "quantiseqr": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "quantro": [
     "minfi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -13108,7 +11913,6 @@
   ],
   "queeems": [],
   "r3Cseq": [
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "GenomicAlignments",
@@ -13117,7 +11921,6 @@
   "rBLAST": [],
   "rCGH": [
     "GenomicFeatures",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST",
     "rtracklayer",
@@ -13126,7 +11929,6 @@
     "cigarillo"
   ],
   "rGREAT": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST",
@@ -13142,8 +11944,7 @@
   ],
   "rSWeeP": [],
   "rScudo": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "rTRM": [
     "AnnotationDbi",
@@ -13152,7 +11953,6 @@
   "rTRMui": [
     "rTRM",
     "MotifDb",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
     "KEGGREST",
@@ -13161,7 +11961,6 @@
     "cigarillo"
   ],
   "raer": [
-    "GenomicRanges",
     "Rsamtools",
     "BSgenome",
     "SummarizedExperiment",
@@ -13173,15 +11972,12 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "ramr": [
-    "GenomicRanges"
-  ],
+  "ramr": [],
   "ramwas": [
     "GenomicAlignments",
     "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
-    "GenomicRanges",
     "cigarillo",
     "KEGGREST"
   ],
@@ -13192,7 +11988,6 @@
     "SummarizedExperiment",
     "derfinder",
     "GEOquery",
-    "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
     "bumphunter",
@@ -13207,7 +12002,6 @@
   ],
   "recount3": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -13219,7 +12013,6 @@
     "rhdf5",
     "DelayedMatrixStats",
     "h5mread",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "genefilter",
@@ -13235,7 +12028,6 @@
     "cigarillo"
   ],
   "recoup": [
-    "GenomicRanges",
     "GenomicAlignments",
     "biomaRt",
     "GenomicFeatures",
@@ -13250,7 +12042,6 @@
     "derfinder",
     "DEFormats",
     "DESeq2",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "bumphunter",
@@ -13266,14 +12057,12 @@
   ],
   "regionalpcs": [
     "PCAtools",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "beachmat",
     "BiocSingular",
     "ScaledMatrix"
   ],
   "regioneR": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -13282,7 +12071,6 @@
   ],
   "regioneReloaded": [
     "regioneR",
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -13291,17 +12079,14 @@
   ],
   "reglScatterplotR": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "regsplice": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "regutools": [
     "AnnotationDbi",
     "AnnotationHub",
-    "GenomicRanges",
     "Gviz",
     "KEGGREST",
     "rtracklayer",
@@ -13318,7 +12103,6 @@
     "AnnotationFilter"
   ],
   "rfPred": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "rfaRm": [],
@@ -13329,7 +12113,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicFeatures",
     "txdbmaker",
@@ -13345,11 +12128,9 @@
   "rhinotypeR": [
     "MSA2dist",
     "msa",
-    "GenomicRanges",
     "pwalign"
   ],
   "riboSeqR": [
-    "GenomicRanges",
     "Rsamtools",
     "baySeq"
   ],
@@ -13358,7 +12139,6 @@
     "rhdf5filters"
   ],
   "ribosomeProfilingQC": [
-    "GenomicRanges",
     "AnnotationDbi",
     "BSgenome",
     "cigarillo",
@@ -13379,7 +12159,6 @@
   "rifi": [
     "SummarizedExperiment",
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
@@ -13387,23 +12166,18 @@
   "rifiComparative": [
     "rtracklayer",
     "SummarizedExperiment",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
-  "rigvf": [
-    "GenomicRanges"
-  ],
+  "rigvf": [],
   "rmspc": [
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "rnaEditr": [
-    "GenomicRanges",
     "bumphunter",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -13414,11 +12188,9 @@
     "cigarillo"
   ],
   "rnaSentry": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "roar": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "rtracklayer",
@@ -13428,16 +12200,14 @@
   "ropls": [
     "MultiAssayExperiment",
     "MultiDataSet",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "rprimer": [],
   "rqt": [
     "SummarizedExperiment",
     "ropls",
     "MultiAssayExperiment",
-    "MultiDataSet",
-    "GenomicRanges"
+    "MultiDataSet"
   ],
   "rrvgo": [
     "GOSemSim",
@@ -13445,20 +12215,17 @@
     "KEGGREST"
   ],
   "rtracklayer": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "sRACIPE": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "sSNAPPY": [
     "graphite",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "safe": [
@@ -13487,7 +12254,6 @@
     "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "Gviz",
@@ -13503,15 +12269,13 @@
     "AnnotationFilter"
   ],
   "satuRn": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "sbivar": [
     "MultiAssayExperiment",
     "smoppix",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "SingleCellExperiment"
   ],
   "scAnnotatR": [
@@ -13519,7 +12283,6 @@
     "SummarizedExperiment",
     "AnnotationHub",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "scBFA": [
@@ -13527,7 +12290,6 @@
     "SummarizedExperiment",
     "zinbwave",
     "DESeq2",
-    "GenomicRanges",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -13538,15 +12300,13 @@
     "SummarizedExperiment",
     "scrapper",
     "beachmat",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "scCB2": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "rhdf5",
     "DropletUtils",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "beachmat",
@@ -13558,7 +12318,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "UCell",
-    "GenomicRanges",
     "BiocNeighbors",
     "beachmat"
   ],
@@ -13573,18 +12332,15 @@
     "AnnotationDbi",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "KEGGREST",
     "rhdf5filters"
   ],
   "scCompoundDE": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scConform": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scDD": [
     "SingleCellExperiment",
@@ -13594,21 +12350,18 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "ScaledMatrix",
     "BiocNeighbors"
   ],
   "scDDboost": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scDataviz": [
     "SingleCellExperiment",
     "flowCore",
     "cytolib",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scDblFinder": [
     "SingleCellExperiment",
@@ -13618,7 +12371,6 @@
     "scater",
     "scrapper",
     "bluster",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "beachmat",
@@ -13629,15 +12381,13 @@
   ],
   "scDesign3": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "scDiagnostics": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "bluster",
     "BiocNeighbors",
-    "GenomicRanges",
     "beachmat"
   ],
   "scDotPlot": [
@@ -13648,18 +12398,15 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "ScaledMatrix"
   ],
   "scECODA": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scFastDE": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scFeatures": [
     "DelayedMatrixStats",
@@ -13668,7 +12415,6 @@
     "AUCell",
     "GSEABase",
     "SummarizedExperiment",
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
     "AnnotationDbi",
@@ -13688,37 +12434,31 @@
   "scGPS": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "DESeq2",
-    "GenomicRanges"
+    "DESeq2"
   ],
   "scGraphVerse": [
     "MultiAssayExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scHOT": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scHiCcompare": [
     "HiCcompare",
     "InteractionSet",
-    "GenomicRanges",
     "rhdf5",
     "SummarizedExperiment",
     "rhdf5filters"
   ],
   "scLang": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scMET": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "scMerge": [
     "BiocSingular",
@@ -13734,21 +12474,18 @@
     "ResidualMatrix",
     "ScaledMatrix",
     "beachmat",
-    "bluster",
-    "GenomicRanges"
+    "bluster"
   ],
   "scMitoMut": [
     "rhdf5",
     "rhdf5filters"
   ],
   "scMultiSim": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scOverlay": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "scPCA": [
     "ScaledMatrix"
@@ -13758,7 +12495,6 @@
     "AnnotationDbi",
     "biomaRt",
     "DropletUtils",
-    "GenomicRanges",
     "GenomicAlignments",
     "MultiAssayExperiment",
     "Rsamtools",
@@ -13779,7 +12515,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
-    "GenomicRanges",
     "beachmat"
   ],
   "scQTLtools": [
@@ -13788,11 +12523,9 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "scRNAseqApp": [
-    "GenomicRanges",
     "rhdf5",
     "Rsamtools",
     "rtracklayer",
@@ -13806,15 +12539,13 @@
   ],
   "scReClassify": [
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "scRecover": [],
   "scRepertoire": [
     "immApex",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scTGIF": [
     "GSEABase",
@@ -13823,7 +12554,6 @@
     "schex",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "scTensor": [
@@ -13846,8 +12576,7 @@
     "GOSemSim",
     "AnnotationForge",
     "enrichplot",
-    "graphite",
-    "GenomicRanges"
+    "graphite"
   ],
   "scTreeViz": [
     "epivizr",
@@ -13856,7 +12585,6 @@
     "epivizrData",
     "scater",
     "SingleCellExperiment",
-    "GenomicRanges",
     "bumphunter",
     "OrganismDbi",
     "GenomicFeatures",
@@ -13886,12 +12614,10 @@
     "SummarizedExperiment",
     "BiocSingular",
     "beachmat",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "scafari": [
     "ggbio",
-    "GenomicRanges",
     "rhdf5",
     "biomaRt",
     "SummarizedExperiment",
@@ -13914,8 +12640,7 @@
     "RBGL"
   ],
   "scanMiR": [
-    "pwalign",
-    "GenomicRanges"
+    "pwalign"
   ],
   "scanMiRApp": [
     "scanMiR",
@@ -13924,7 +12649,6 @@
     "AnnotationHub",
     "ensembldb",
     "GenomicFeatures",
-    "GenomicRanges",
     "rtracklayer",
     "txdbmaker",
     "KEGGREST",
@@ -13941,23 +12665,19 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "ScaledMatrix",
-    "GenomicRanges"
+    "ScaledMatrix"
   ],
   "sccomp": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scds": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "schex": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scider": [
     "SpatialExperiment",
@@ -13966,7 +12686,6 @@
     "BiocNeighbors",
     "DropletUtils",
     "beachmat",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
@@ -13983,13 +12702,11 @@
   ],
   "scmap": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scmeth": [
     "bsseq",
     "AnnotationHub",
-    "GenomicRanges",
     "BSgenome",
     "annotatr",
     "SummarizedExperiment",
@@ -14016,7 +12733,6 @@
     "DelayedMatrixStats",
     "rhdf5filters",
     "EDASeq",
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "biomaRt",
@@ -14030,7 +12746,6 @@
   ],
   "scoreInvHap": [
     "VariantAnnotation",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "AnnotationDbi",
@@ -14047,7 +12762,6 @@
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "AnnotationFilter"
   ],
   "scran": [
@@ -14058,22 +12772,19 @@
     "bluster",
     "beachmat",
     "ScaledMatrix",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "scrapper": [
     "beachmat",
     "BiocNeighbors"
   ],
   "screenCounter": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "scruff": [
     "GenomicAlignments",
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "Rsamtools",
     "ShortRead",
     "AnnotationDbi",
@@ -14098,22 +12809,18 @@
     "SummarizedExperiment",
     "BiocSingular",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "scuttle": [
     "SingleCellExperiment",
-    "GenomicRanges",
     "SummarizedExperiment",
     "beachmat"
   ],
   "sechm": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "segmentSeq": [
     "baySeq",
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments",
@@ -14122,7 +12829,6 @@
   ],
   "segmenter": [
     "ChIPseeker",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bamsignals",
     "AnnotationDbi",
@@ -14138,7 +12844,6 @@
   ],
   "selectKSigs": [
     "HiLDA",
-    "GenomicRanges",
     "GenomicFeatures",
     "BSgenome",
     "AnnotationDbi",
@@ -14149,17 +12854,14 @@
     "cigarillo"
   ],
   "selexprepR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "seq2pathway": [
     "biomaRt",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "seqCAT": [
-    "GenomicRanges",
     "VariantAnnotation",
     "rtracklayer",
     "SummarizedExperiment",
@@ -14171,12 +12873,9 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "seqPattern": [
-    "GenomicRanges"
-  ],
+  "seqPattern": [],
   "seqRdna": [
     "methylKit",
-    "GenomicRanges",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -14185,13 +12884,11 @@
   ],
   "seqsetvis": [
     "GenomicAlignments",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "cigarillo"
   ],
   "sesame": [
-    "GenomicRanges",
     "SummarizedExperiment",
     "ExperimentHub",
     "AnnotationHub",
@@ -14201,15 +12898,13 @@
   "sevenC": [
     "InteractionSet",
     "rtracklayer",
-    "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo"
   ],
   "sfi": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "shinyDSP": [
     "AnnotationHub",
@@ -14223,7 +12918,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "GenomicRanges",
     "SpatialExperiment",
     "RUVSeq",
     "KEGGREST",
@@ -14240,7 +12934,6 @@
   ],
   "shinyMethyl": [
     "minfi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -14260,7 +12953,6 @@
     "cigarillo"
   ],
   "shinyepico": [
-    "GenomicRanges",
     "minfi",
     "rtracklayer",
     "SummarizedExperiment",
@@ -14283,8 +12975,7 @@
   "sigFeature": [
     "biocViews",
     "SummarizedExperiment",
-    "RBGL",
-    "GenomicRanges"
+    "RBGL"
   ],
   "signatureSearch": [
     "SummarizedExperiment",
@@ -14299,11 +12990,9 @@
     "GOSemSim",
     "annotate",
     "h5mread",
-    "rhdf5filters",
-    "GenomicRanges"
+    "rhdf5filters"
   ],
   "signeR": [
-    "GenomicRanges",
     "rtracklayer",
     "BSgenome",
     "VariantAnnotation",
@@ -14324,7 +13013,6 @@
     "SummarizedExperiment",
     "KEGGREST",
     "genefu",
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
     "rtracklayer",
@@ -14345,7 +13033,6 @@
     "GenomicFeatures",
     "BSgenome",
     "rtracklayer",
-    "GenomicRanges",
     "Rsamtools",
     "AnnotationDbi",
     "GenomicAlignments",
@@ -14356,7 +13043,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "GenomicRanges",
     "beachmat"
   ],
   "simpleSeg": [
@@ -14366,7 +13052,6 @@
     "SpatialExperiment",
     "HDF5Array",
     "rhdf5",
-    "GenomicRanges",
     "h5mread",
     "rhdf5filters"
   ],
@@ -14388,7 +13073,6 @@
     "BiocSingular",
     "bluster",
     "beachmat",
-    "GenomicRanges",
     "KEGGREST",
     "ScaledMatrix",
     "BiocNeighbors"
@@ -14430,7 +13114,6 @@
     "alabaster.base",
     "alabaster.matrix",
     "alabaster.se",
-    "GenomicRanges",
     "HDF5Array",
     "rhdf5",
     "GenomicFeatures",
@@ -14453,13 +13136,11 @@
     "SummarizedExperiment",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "sitadela": [
     "biomaRt",
     "GenomicFeatures",
-    "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
     "txdbmaker",
@@ -14473,7 +13154,6 @@
     "methylumi",
     "wateRmelon",
     "minfi",
-    "GenomicRanges",
     "SummarizedExperiment",
     "annotate",
     "genefilter",
@@ -14499,67 +13179,56 @@
     "SummarizedExperiment",
     "annotate",
     "AnnotationDbi",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "slingshot": [
     "TrajectoryUtils",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "smartid": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "smoothclust": [
     "SpatialExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
     "beachmat",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "smoppix": [
     "SummarizedExperiment",
     "SpatialExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "snapcount": [
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "sosta": [
     "SpatialExperiment",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "spARI": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "spaSim": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "spacexr": [
     "SummarizedExperiment",
     "SpatialExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "spammR": [
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "leapR",
-    "GenomicRanges"
+    "leapR"
   ],
   "sparrow": [
     "BiocSet",
@@ -14572,8 +13241,7 @@
   "spatialDE": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "spatialFDA": [
     "SpatialExperiment",
@@ -14581,7 +13249,6 @@
     "ExperimentHub",
     "AnnotationHub",
     "SingleCellExperiment",
-    "GenomicRanges",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -14591,29 +13258,24 @@
     "SingleCellExperiment",
     "AnnotationDbi",
     "annotate",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "spatialSimGP": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "spatialdataR": [
     "RBGL",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "speckle": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "spiky": [
     "Rsamtools",
-    "GenomicRanges",
     "GenomicAlignments",
     "BSgenome",
     "rtracklayer",
@@ -14626,7 +13288,6 @@
     "flowCore",
     "FlowSOM",
     "scater",
-    "GenomicRanges",
     "cytolib",
     "scuttle",
     "beachmat",
@@ -14640,12 +13301,10 @@
     "scuttle",
     "SummarizedExperiment",
     "beachmat",
-    "BiocNeighbors",
-    "GenomicRanges"
+    "BiocNeighbors"
   ],
   "splicelogic": [
     "plyranges",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "Rsamtools",
@@ -14663,12 +13322,10 @@
     "SummarizedExperiment",
     "scuttle",
     "SingleCellExperiment",
-    "GenomicRanges",
     "beachmat"
   ],
   "spqn": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "squallms": [
     "xcms",
@@ -14681,13 +13338,11 @@
     "MsFeatures",
     "Chromatograms",
     "MultiAssayExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "srnadiff": [
     "rtracklayer",
     "SummarizedExperiment",
-    "GenomicRanges",
     "DESeq2",
     "Rsamtools",
     "GenomicFeatures",
@@ -14704,13 +13359,11 @@
     "AnnotationFilter"
   ],
   "ssPATHS": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "sscu": [],
   "ssviz": [
-    "Rsamtools",
-    "GenomicRanges"
+    "Rsamtools"
   ],
   "stPipe": [
     "DropletUtils",
@@ -14718,7 +13371,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
@@ -14743,8 +13395,7 @@
     "ncdfFlow"
   ],
   "stageR": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "standR": [
     "SpatialExperiment",
@@ -14752,7 +13403,6 @@
     "SingleCellExperiment",
     "RUVSeq",
     "EDASeq",
-    "GenomicRanges",
     "ShortRead",
     "Rsamtools",
     "biomaRt",
@@ -14765,13 +13415,11 @@
     "cigarillo"
   ],
   "strainspy": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "strandCheckR": [
     "Rsamtools",
     "GenomicAlignments",
-    "GenomicRanges",
     "cigarillo",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -14779,13 +13427,11 @@
     "rtracklayer"
   ],
   "struct": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "structToolbox": [
     "struct",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "surfaltr": [
     "biomaRt",
@@ -14795,12 +13441,10 @@
   ],
   "survClust": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "survtype": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "sva": [
     "genefilter",
@@ -14809,7 +13453,6 @@
     "KEGGREST"
   ],
   "svaNUMT": [
-    "GenomicRanges",
     "rtracklayer",
     "VariantAnnotation",
     "StructuralVariantAnnotation",
@@ -14824,7 +13467,6 @@
     "cigarillo"
   ],
   "svaRetro": [
-    "GenomicRanges",
     "rtracklayer",
     "StructuralVariantAnnotation",
     "VariantAnnotation",
@@ -14840,17 +13482,13 @@
   ],
   "switchde": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "synergyfinder": [],
-  "syntenet": [
-    "GenomicRanges"
-  ],
+  "syntenet": [],
   "systemPipeR": [
     "Rsamtools",
     "ShortRead",
-    "GenomicRanges",
     "SummarizedExperiment",
     "GenomicAlignments",
     "pwalign",
@@ -14858,22 +13496,18 @@
   ],
   "systemPipeTools": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "tRNA": [
-    "GenomicRanges",
     "Structstrings",
     "Modstrings"
   ],
   "tRNAdbImport": [
-    "GenomicRanges",
     "Modstrings",
     "Structstrings",
     "tRNA"
   ],
   "tRNAscanImport": [
-    "GenomicRanges",
     "tRNA",
     "Structstrings",
     "rtracklayer",
@@ -14887,7 +13521,6 @@
     "DESeq2",
     "topGO",
     "GOSemSim",
-    "GenomicRanges",
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST"
@@ -14897,7 +13530,6 @@
     "MultiAssayExperiment",
     "DESeq2",
     "tRNAscanImport",
-    "GenomicRanges",
     "biomaRt",
     "AnnotationDbi",
     "Rsamtools",
@@ -14911,7 +13543,6 @@
     "cigarillo"
   ],
   "tadar": [
-    "GenomicRanges",
     "Gviz",
     "Rsamtools",
     "VariantAnnotation",
@@ -14928,17 +13559,14 @@
     "KEGGREST",
     "AnnotationFilter"
   ],
-  "target": [
-    "GenomicRanges"
-  ],
+  "target": [],
   "tenXplore": [
     "ontoProc",
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST",
     "AnnotationHub",
-    "RBGL",
-    "GenomicRanges"
+    "RBGL"
   ],
   "terapadog": [
     "DESeq2",
@@ -14946,12 +13574,10 @@
     "biomaRt",
     "pathview",
     "AnnotationDbi",
-    "GenomicRanges",
     "SummarizedExperiment"
   ],
   "terraTCGAdata": [
     "MultiAssayExperiment",
-    "GenomicRanges",
     "RaggedExperiment",
     "TCGAutils",
     "SummarizedExperiment",
@@ -14965,12 +13591,10 @@
     "cigarillo"
   ],
   "thyroidBRS": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "tidyCoverage": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -14982,38 +13606,32 @@
   ],
   "tidySingleCellExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "tidySpatialExperiment": [
     "SpatialExperiment",
     "tidySingleCellExperiment",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "GenomicRanges"
+    "SingleCellExperiment"
   ],
   "tidySummarizedExperiment": [
     "SummarizedExperiment",
     "tidyprint",
-    "plyxp",
-    "GenomicRanges"
+    "plyxp"
   ],
   "tidybulk": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "tidyexposomics": [
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "tidybulk",
-    "GenomicRanges"
+    "tidybulk"
   ],
   "tidyomics": [
     "tidySummarizedExperiment",
     "tidySingleCellExperiment",
     "tidySpatialExperiment",
     "plyranges",
-    "GenomicRanges",
     "rtracklayer",
     "GenomicAlignments",
     "Rsamtools",
@@ -15025,8 +13643,7 @@
     "cigarillo"
   ],
   "tidyprint": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "tigre": [
     "AnnotationDbi",
@@ -15040,8 +13657,7 @@
     "KEGGREST"
   ],
   "tomoda": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "topGO": [
     "AnnotationDbi",
@@ -15054,17 +13670,14 @@
     "QFeatures",
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "AnnotationFilter",
-    "GenomicRanges"
+    "AnnotationFilter"
   ],
   "tpSVG": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "SpatialExperiment",
-    "GenomicRanges"
+    "SpatialExperiment"
   ],
   "trackViewer": [
-    "GenomicRanges",
     "GenomicAlignments",
     "GenomicFeatures",
     "Rsamtools",
@@ -15080,20 +13693,17 @@
     "biomaRt"
   ],
   "tracktables": [
-    "GenomicRanges",
     "Rsamtools"
   ],
   "tradeSeq": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "slingshot",
-    "TrajectoryUtils",
-    "GenomicRanges"
+    "TrajectoryUtils"
   ],
   "transcriptR": [
     "chipseq",
     "GenomicAlignments",
-    "GenomicRanges",
     "GenomicFeatures",
     "Rsamtools",
     "rtracklayer",
@@ -15118,14 +13728,10 @@
     "SingleCellExperiment",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
-  "transite": [
-    "GenomicRanges"
-  ],
+  "transite": [],
   "transmogR": [
-    "GenomicRanges",
     "BSgenome",
     "GenomicFeatures",
     "SummarizedExperiment",
@@ -15141,7 +13747,6 @@
     "KEGGREST"
   ],
   "traseR": [
-    "GenomicRanges",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -15154,7 +13759,6 @@
     "diffcyt",
     "flowCore",
     "FlowSOM",
-    "GenomicRanges",
     "SingleCellExperiment",
     "cytolib"
   ],
@@ -15164,14 +13768,12 @@
     "flowCore",
     "FlowSOM",
     "SummarizedExperiment",
-    "GenomicRanges",
     "cytolib"
   ],
   "tricycle": [
     "SingleCellExperiment",
     "AnnotationDbi",
     "scater",
-    "GenomicRanges",
     "SummarizedExperiment",
     "KEGGREST",
     "scuttle",
@@ -15180,14 +13782,11 @@
     "BiocSingular",
     "ScaledMatrix"
   ],
-  "triplex": [
-    "GenomicRanges"
-  ],
+  "triplex": [],
   "txcutr": [
     "AnnotationDbi",
     "GenomicFeatures",
     "txdbmaker",
-    "GenomicRanges",
     "rtracklayer",
     "KEGGREST",
     "Rsamtools",
@@ -15196,7 +13795,6 @@
     "cigarillo"
   ],
   "txdbmaker": [
-    "GenomicRanges",
     "GenomicFeatures",
     "AnnotationDbi",
     "rtracklayer",
@@ -15208,7 +13806,6 @@
   ],
   "tximeta": [
     "SummarizedExperiment",
-    "GenomicRanges",
     "AnnotationDbi",
     "GenomicFeatures",
     "txdbmaker",
@@ -15231,7 +13828,6 @@
     "Gviz",
     "OrganismDbi",
     "Rsamtools",
-    "GenomicRanges",
     "ensembldb",
     "rtracklayer",
     "biomaRt",
@@ -15255,20 +13851,17 @@
     "SingleCellExperiment",
     "BiocSingular",
     "ScaledMatrix",
-    "beachmat",
-    "GenomicRanges"
+    "beachmat"
   ],
   "vidger": [
     "DESeq2",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "visiumStitched": [
     "SpatialExperiment",
     "DropletUtils",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "GenomicRanges",
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
@@ -15300,7 +13893,6 @@
   ],
   "vmrseq": [
     "bumphunter",
-    "GenomicRanges",
     "HDF5Array",
     "SummarizedExperiment",
     "GenomicFeatures",
@@ -15322,11 +13914,9 @@
     "enrichplot",
     "GOSemSim",
     "SummarizedExperiment",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "vtpnet": [
-    "GenomicRanges",
     "gwascat",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -15342,7 +13932,6 @@
   ],
   "vulcan": [
     "ChIPpeakAnno",
-    "GenomicRanges",
     "DiffBind",
     "csaw",
     "DESeq2",
@@ -15371,20 +13960,17 @@
   "wSIR": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "SpatialExperiment",
-    "GenomicRanges"
+    "SpatialExperiment"
   ],
   "waddR": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "wateRmelon": [
     "methylumi",
     "lumi",
     "minfi",
     "GenomicFeatures",
-    "GenomicRanges",
     "annotate",
     "AnnotationDbi",
     "SummarizedExperiment",
@@ -15403,7 +13989,6 @@
     "rhdf5filters"
   ],
   "wavClusteR": [
-    "GenomicRanges",
     "Rsamtools",
     "GenomicFeatures",
     "rtracklayer",
@@ -15422,11 +14007,9 @@
   ],
   "weitrix": [
     "SummarizedExperiment",
-    "DelayedMatrixStats",
-    "GenomicRanges"
+    "DelayedMatrixStats"
   ],
   "wiggleplotr": [
-    "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -15434,12 +14017,10 @@
   ],
   "woven": [
     "MultiAssayExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "wpm": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "xCell2": [
     "SummarizedExperiment",
@@ -15447,7 +14028,6 @@
     "singscore",
     "AnnotationHub",
     "AnnotationDbi",
-    "GenomicRanges",
     "GSEABase",
     "KEGGREST",
     "annotate"
@@ -15461,12 +14041,10 @@
     "Chromatograms",
     "QFeatures",
     "PSMatch",
-    "GenomicRanges",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "xcore": [
-    "GenomicRanges",
     "MultiAssayExperiment",
     "SummarizedExperiment"
   ],
@@ -15478,13 +14056,11 @@
     "TENxIO",
     "h5mread",
     "rhdf5",
-    "GenomicRanges",
     "rhdf5filters"
   ],
   "yamss": [
     "SummarizedExperiment",
-    "mzR",
-    "GenomicRanges"
+    "mzR"
   ],
   "yarn": [
     "biomaRt",
@@ -15492,7 +14068,6 @@
     "AnnotationDbi",
     "minfi",
     "KEGGREST",
-    "GenomicRanges",
     "SummarizedExperiment",
     "bumphunter",
     "DelayedMatrixStats",
@@ -15510,13 +14085,11 @@
     "cigarillo"
   ],
   "zFPKM": [
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "zellkonverter": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "GenomicRanges"
+    "SummarizedExperiment"
   ],
   "zenith": [
     "EnrichmentBrowser",
@@ -15527,8 +14100,7 @@
     "graphite",
     "pathview",
     "safe",
-    "annotate",
-    "GenomicRanges"
+    "annotate"
   ],
   "zinbwave": [
     "SummarizedExperiment",
@@ -15536,13 +14108,11 @@
     "genefilter",
     "AnnotationDbi",
     "annotate",
-    "GenomicRanges",
     "KEGGREST"
   ],
   "zitools": [
     "phyloseq",
     "SummarizedExperiment",
-    "DESeq2",
-    "GenomicRanges"
+    "DESeq2"
   ]
 }
