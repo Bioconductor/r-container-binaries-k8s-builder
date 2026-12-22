@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1439 (57%)
+- **Successfully Built:** 1442 (57%)
 - **Failed:** 16 (0%)
-- **In Progress:** 139
-- **Not Started:** 906
+- **In Progress:** 141
+- **Not Started:** 901
 
 **Progress:** 58%
 ```
 █████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1439)
+## Successfully Built Packages (1442)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1389 more ...*
+*... and 1392 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [twilight](https://bioconductor.org/packages/3.24/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twilight) |
 | [twoddpcr](https://bioconductor.org/packages/3.24/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.24/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tximport) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.24/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/unifiedWMWqPCR) |
@@ -72,6 +71,7 @@
 | [wpm](https://bioconductor.org/packages/3.24/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wpm) |
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
 | [xcore](https://bioconductor.org/packages/3.24/bioc/html/xcore.html) | [log](logs/xcore/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xcore) |
+| [xenLite](https://bioconductor.org/packages/3.24/bioc/html/xenLite.html) | [log](logs/xenLite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xenLite) |
 | [xmapbridge](https://bioconductor.org/packages/3.24/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xmapbridge) |
 | [yamss](https://bioconductor.org/packages/3.24/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.24/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zFPKM) |
@@ -97,17 +97,18 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (139)
+## In Progress (141)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
 - ⏳ `CDI`
+- ⏳ `COTAN`
 - ⏳ `CanvasXpressBio`
-- ⏳ `CatsCradle`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
+- ⏳ `ChIPXpress`
 - ⏳ `CluMSID`
 - ⏳ `CompoundDb`
 - ⏳ `CoreGx`
@@ -117,6 +118,7 @@
 - ⏳ `DESeq2`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
+- ⏳ `EGAD`
 - ⏳ `ExperimentSubset`
 - ⏳ `ExpoRiskR`
 - ⏳ `GSEABase`
@@ -146,12 +148,10 @@
 - ⏳ `ProteinBatcher`
 - ⏳ `RCSL`
 - ⏳ `RMassBank`
-- ⏳ `RPBC`
-- ⏳ `RUCova`
 
-... and 89 more ...
+... and 91 more ...
 
-## Not Yet Started (906)
+## Not Yet Started (901)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
 
-... and 856 more ...
+... and 851 more ...
 
 ---
-*Last updated: 2026-12-22 22:45:48 UTC*
-*Packages with verified BBS status: 237*
+*Last updated: 2026-12-22 22:47:24 UTC*
+*Packages with verified BBS status: 238*
