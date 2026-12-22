@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1632 (65%)
+- **Successfully Built:** 1638 (65%)
 - **Failed:** 18 (0%)
-- **In Progress:** 83
-- **Not Started:** 767
+- **In Progress:** 80
+- **Not Started:** 765
 
 **Progress:** 66%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1632)
+## Successfully Built Packages (1638)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -25,6 +25,7 @@
 | [ACE](https://bioconductor.org/packages/3.24/bioc/html/ACE.html) | [log](logs/ACE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ACE) |
 | [ACME](https://bioconductor.org/packages/3.24/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ACME) |
 | [ADAM](https://bioconductor.org/packages/3.24/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAM) |
+| [ADAMgui](https://bioconductor.org/packages/3.24/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAMgui) |
 | [ADAPT](https://bioconductor.org/packages/3.24/bioc/html/ADAPT.html) | [log](logs/ADAPT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADAPT) |
 | [ADImpute](https://bioconductor.org/packages/3.24/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADImpute) |
 | [ADaCGH2](https://bioconductor.org/packages/3.24/bioc/html/ADaCGH2.html) | [log](logs/ADaCGH2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ADaCGH2) |
@@ -44,9 +45,8 @@
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 | [AWAggregator](https://bioconductor.org/packages/3.24/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
-| [Aerith](https://bioconductor.org/packages/3.24/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Aerith) |
 
-*... and 1582 more ...*
+*... and 1588 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,15 +99,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (83)
-- ⏳ `ADAMgui`
+## In Progress (80)
 - ⏳ `ASSIGN`
 - ⏳ `BERT`
 - ⏳ `BatchVaria`
 - ⏳ `BioNERO`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
-- ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CluMSID`
 - ⏳ `CompoundDb`
@@ -129,14 +127,14 @@
 - ⏳ `OmaDB`
 - ⏳ `PACE`
 - ⏳ `PREDA`
+- ⏳ `PRONE`
 - ⏳ `ProteinBatcher`
 - ⏳ `ProteoMM`
+- ⏳ `RFLOMICS`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
-- ⏳ `RolDE`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
-- ⏳ `SeqVarTools`
 - ⏳ `SingleCellAlleleExperiment`
 - ⏳ `SpNeigh`
 - ⏳ `SpaceMarkers`
@@ -150,10 +148,12 @@
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `epigenomix`
+- ⏳ `exploreSE`
+- ⏳ `geneplotter`
 
-... and 33 more ...
+... and 30 more ...
 
-## Not Yet Started (767)
+## Not Yet Started (765)
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
@@ -205,8 +205,8 @@
 - ⏸️ `CNEr`
 - ⏸️ `CNORdt`
 
-... and 717 more ...
+... and 715 more ...
 
 ---
-*Last updated: 2026-12-22 23:41:22 UTC*
-*Packages with verified BBS status: 245*
+*Last updated: 2026-12-22 23:42:23 UTC*
+*Packages with verified BBS status: 246*
