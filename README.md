@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1620 (65%)
+- **Successfully Built:** 1625 (65%)
 - **Failed:** 18 (0%)
-- **In Progress:** 93
-- **Not Started:** 769
+- **In Progress:** 90
+- **Not Started:** 767
 
-**Progress:** 65%
+**Progress:** 66%
 ```
-████████████████████████████████░░░░░░░░░░░░░░░░░░
+█████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1620)
+## Successfully Built Packages (1625)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.24/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Aerith) |
 
-*... and 1570 more ...*
+*... and 1575 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (93)
+## In Progress (90)
 - ⏳ `ADAMgui`
 - ⏳ `ASSIGN`
 - ⏳ `BERT`
@@ -119,11 +119,8 @@
 - ⏳ `DeMixT`
 - ⏳ `GSEABase`
 - ⏳ `HiCDOC`
-- ⏳ `HybridExpress`
 - ⏳ `LRcell`
 - ⏳ `MGFM`
-- ⏳ `MIRit`
-- ⏳ `MLSeq`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MsQuality`
 - ⏳ `MultiAssaySpatialExperiment`
@@ -150,10 +147,13 @@
 - ⏳ `SpotClean`
 - ⏳ `SpotSweeper`
 - ⏳ `Statial`
+- ⏳ `SynExtend`
+- ⏳ `TSENAT`
+- ⏳ `TTMap`
 
-... and 43 more ...
+... and 40 more ...
 
-## Not Yet Started (769)
+## Not Yet Started (767)
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
@@ -205,8 +205,8 @@
 - ⏸️ `CNEr`
 - ⏸️ `CNORdt`
 
-... and 719 more ...
+... and 717 more ...
 
 ---
-*Last updated: 2026-12-22 23:38:31 UTC*
+*Last updated: 2026-12-22 23:39:58 UTC*
 *Packages with verified BBS status: 245*
