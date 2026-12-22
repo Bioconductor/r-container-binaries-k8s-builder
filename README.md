@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1442 (57%)
+- **Successfully Built:** 1445 (58%)
 - **Failed:** 16 (0%)
-- **In Progress:** 141
+- **In Progress:** 138
 - **Not Started:** 901
 
 **Progress:** 58%
@@ -16,7 +16,7 @@
 █████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1442)
+## Successfully Built Packages (1445)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1392 more ...*
+*... and 1395 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (141)
+## In Progress (138)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
@@ -149,7 +149,7 @@
 - ⏳ `RCSL`
 - ⏳ `RMassBank`
 
-... and 91 more ...
+... and 88 more ...
 
 ## Not Yet Started (901)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 851 more ...
 
 ---
-*Last updated: 2026-12-22 22:47:24 UTC*
+*Last updated: 2026-12-22 22:49:17 UTC*
 *Packages with verified BBS status: 238*
