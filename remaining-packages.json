@@ -101,7 +101,6 @@
     "genefilter",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -259,7 +258,6 @@
     "sva",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -290,7 +288,6 @@
     "XVector"
   ],
   "ASpli": [
-    "edgeR",
     "AnnotationDbi",
     "GenomicRanges",
     "GenomicFeatures",
@@ -342,7 +339,6 @@
     "Rsamtools",
     "rtracklayer",
     "motifStack",
-    "edgeR",
     "BiocParallel",
     "XVector",
     "Seqinfo",
@@ -435,9 +431,7 @@
     "XVector",
     "Biostrings"
   ],
-  "AWFisher": [
-    "edgeR"
-  ],
+  "AWFisher": [],
   "Aerith": [
     "mzR",
     "Biobase",
@@ -468,13 +462,11 @@
     "affy",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "AgiMicroRna": [
     "Biobase",
     "affy",
-    "preprocessCore",
     "affycoretools",
     "BiocGenerics",
     "affyio",
@@ -484,7 +476,6 @@
     "oligoClasses",
     "ReportingTools",
     "S4Vectors",
-    "edgeR",
     "Glimma",
     "IRanges",
     "KEGGREST",
@@ -701,7 +692,6 @@
     "Biostrings",
     "affyio",
     "affxparser",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "XVector",
@@ -735,7 +725,6 @@
     "scuttle",
     "SummarizedExperiment",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -769,7 +758,6 @@
     "DelayedArray",
     "HDF5Array",
     "assorthead",
-    "edgeR",
     "S4Arrays",
     "BiocSingular",
     "bluster",
@@ -858,7 +846,6 @@
     "S4Arrays",
     "DelayedArray",
     "genefilter",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -1194,7 +1181,6 @@
   "BatchQC": [
     "DESeq2",
     "EBSeq",
-    "edgeR",
     "Harman",
     "scran",
     "SummarizedExperiment",
@@ -1262,7 +1248,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -1309,7 +1294,6 @@
     "MatrixGenerics",
     "SparseArray",
     "BiocNeighbors",
-    "edgeR",
     "S4Arrays",
     "bluster",
     "GenomicRanges",
@@ -1510,7 +1494,6 @@
     "BiocBaseUtils",
     "BiocParallel",
     "graph",
-    "preprocessCore",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1532,8 +1515,6 @@
     "S4Arrays",
     "DelayedArray",
     "genefilter",
-    "edgeR",
-    "preprocessCore",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -1558,7 +1539,6 @@
   ],
   "BioQC": [
     "Biobase",
-    "edgeR",
     "BiocGenerics"
   ],
   "BioTIP": [
@@ -1572,7 +1552,6 @@
     "scuttle",
     "SummarizedExperiment",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -1650,7 +1629,6 @@
     "S4Arrays",
     "Biobase",
     "SpatialExperiment",
-    "edgeR",
     "bluster",
     "XVector",
     "BiocNeighbors"
@@ -1777,7 +1755,6 @@
     "SummarizedExperiment",
     "ExperimentHub",
     "ComplexHeatmap",
-    "preprocessCore",
     "IRanges",
     "BiocGenerics",
     "AnnotationHub",
@@ -1798,7 +1775,6 @@
   ],
   "BreastSubtypeR": [
     "Biobase",
-    "edgeR",
     "ComplexHeatmap",
     "SummarizedExperiment",
     "BiocGenerics",
@@ -1884,7 +1860,6 @@
     "Biobase",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "S4Vectors",
     "Seqinfo",
@@ -2030,7 +2005,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -2215,7 +2189,6 @@
     "GOSemSim",
     "qvalue",
     "BiocParallel",
-    "preprocessCore",
     "BiocGenerics",
     "Biobase",
     "IRanges",
@@ -2464,7 +2437,6 @@
     "S4Vectors",
     "SNPRelate",
     "SummarizedExperiment",
-    "edgeR",
     "gdsfmt",
     "DelayedArray",
     "SeqArray",
@@ -2669,7 +2641,6 @@
   ],
   "CPSM": [
     "SummarizedExperiment",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -3168,7 +3139,6 @@
     "globaltest",
     "sva",
     "DNAcopy",
-    "preprocessCore",
     "wateRmelon",
     "goseq",
     "missMethyl",
@@ -3184,7 +3154,6 @@
     "AnnotationHub",
     "ExperimentHub",
     "bsseq",
-    "edgeR",
     "Gviz",
     "SummarizedExperiment",
     "biomaRt",
@@ -3278,7 +3247,6 @@
     "affy",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "oligo",
     "oligoClasses",
     "SummarizedExperiment",
@@ -3494,7 +3462,6 @@
     "ConsensusClusterPlus",
     "GenomicRanges",
     "IRanges",
-    "edgeR",
     "S4Vectors",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -3579,7 +3546,6 @@
     "BiocGenerics",
     "scuttle",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -3627,7 +3593,6 @@
     "Biostrings",
     "BSgenome",
     "DESeq2",
-    "edgeR",
     "ensembldb",
     "Seqinfo",
     "GenomicRanges",
@@ -3708,7 +3673,6 @@
     "mzID",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "Spectra",
     "QFeatures",
     "biocmake",
@@ -3968,7 +3932,6 @@
     "BiocParallel",
     "BiocGenerics",
     "scuttle",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -4009,8 +3972,7 @@
     "affy",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "CoverageView": [
     "Rsamtools",
@@ -4131,7 +4093,6 @@
     "flowCore",
     "FlowSOM",
     "S4Vectors",
-    "edgeR",
     "ComplexHeatmap",
     "MatrixGenerics",
     "GenomicRanges",
@@ -4319,7 +4280,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -4364,7 +4324,6 @@
   ],
   "DEFormats": [
     "DESeq2",
-    "edgeR",
     "GenomicRanges",
     "S4Vectors",
     "SummarizedExperiment",
@@ -4394,7 +4353,6 @@
     "ComplexHeatmap",
     "ConsensusClusterPlus",
     "DESeq2",
-    "edgeR",
     "S4Vectors",
     "SummarizedExperiment",
     "IRanges",
@@ -4450,7 +4408,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "Rhdf5lib",
     "Spectra",
@@ -4520,7 +4477,6 @@
     "XVector"
   ],
   "DESpace": [
-    "edgeR",
     "SpatialExperiment",
     "SummarizedExperiment",
     "S4Vectors",
@@ -4588,7 +4544,6 @@
   "DEsubs": [
     "graph",
     "RBGL",
-    "edgeR",
     "EBSeq",
     "DESeq2",
     "S4Vectors",
@@ -4616,7 +4571,6 @@
     "S4Vectors",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -4724,7 +4678,6 @@
     "ExperimentHub",
     "bsseq",
     "Seqinfo",
-    "edgeR",
     "minfi",
     "missMethyl",
     "GenomicRanges",
@@ -4758,7 +4711,6 @@
     "GenomeInfoDb",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "genefilter",
     "GEOquery",
     "methylumi",
@@ -4915,7 +4867,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -4951,7 +4902,6 @@
     "S4Vectors",
     "BiocGenerics",
     "BiocParallel",
-    "edgeR",
     "Seqinfo"
   ],
   "DSS": [
@@ -4996,7 +4946,6 @@
     "DESeq2",
     "EDASeq",
     "sva",
-    "edgeR",
     "Seqinfo",
     "S4Vectors",
     "IRanges",
@@ -5031,7 +4980,6 @@
     "AnnotationDbi",
     "Biostrings",
     "ComplexHeatmap",
-    "edgeR",
     "GenomeInfoDb",
     "GenomicFeatures",
     "GenomicRanges",
@@ -5080,7 +5028,6 @@
     "MsCoreUtils",
     "AnnotationFilter",
     "graph",
-    "preprocessCore",
     "GenomicRanges",
     "multtest",
     "qvalue",
@@ -5111,7 +5058,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -5145,7 +5091,6 @@
     "SpatialExperiment",
     "scater",
     "rtracklayer",
-    "edgeR",
     "ComplexHeatmap",
     "scrapper",
     "Biobase",
@@ -5170,7 +5115,6 @@
     "SummarizedExperiment",
     "S4Vectors",
     "DESeq2",
-    "edgeR",
     "IRanges",
     "GenomicRanges",
     "BiocGenerics",
@@ -5433,7 +5377,6 @@
     "beachmat",
     "assorthead",
     "scuttle",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "bluster",
@@ -5500,8 +5443,7 @@
     "affy",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "DriverNet": [],
   "DropletUtils": [
@@ -5517,7 +5459,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -5543,7 +5484,6 @@
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "oligo",
     "SummarizedExperiment",
@@ -5566,7 +5506,6 @@
     "Biostrings",
     "DECIPHER",
     "DESeq2",
-    "edgeR",
     "ggtree",
     "ggtreeExtra",
     "microbiome",
@@ -5803,7 +5742,6 @@
     "PADOG",
     "GSVA",
     "globaltest",
-    "edgeR",
     "safe",
     "BiocGenerics",
     "IRanges",
@@ -5904,8 +5842,7 @@
     "Rhtslib"
   ],
   "EMDomics": [
-    "BiocParallel",
-    "preprocessCore"
+    "BiocParallel"
   ],
   "EMMA": [
     "AnnotationDbi",
@@ -5976,7 +5913,6 @@
     "bumphunter",
     "Seqinfo",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -6003,7 +5939,6 @@
     "Rhtslib"
   ],
   "ERSSA": [
-    "edgeR",
     "DESeq2",
     "BiocParallel",
     "apeglm",
@@ -6073,7 +6008,6 @@
     "Rgraphviz",
     "S4Vectors",
     "SPIA",
-    "edgeR",
     "graphite",
     "pathview",
     "safe",
@@ -6287,7 +6221,6 @@
     "Biobase",
     "affy",
     "affyio",
-    "preprocessCore",
     "BiocGenerics"
   ],
   "ExperimentHub": [
@@ -6384,7 +6317,6 @@
     "BiocStyle",
     "zellkonverter",
     "genefilter",
-    "edgeR",
     "ComplexHeatmap",
     "BiocGenerics",
     "IRanges",
@@ -6479,7 +6411,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "edgeR",
     "bluster",
     "assorthead",
     "Rigraphlib",
@@ -6746,10 +6677,8 @@
     "DESeq2",
     "EDASeq",
     "sva",
-    "edgeR",
     "Seqinfo",
     "Biobase",
-    "sSeq",
     "MatrixGenerics",
     "GenomicRanges",
     "BiocGenerics",
@@ -6794,7 +6723,6 @@
     "BiocBaseUtils"
   ],
   "GDCRNATools": [
-    "edgeR",
     "DESeq2",
     "clusterProfiler",
     "DOSE",
@@ -6894,8 +6822,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "GEWIST": [],
   "GExPipe": [
@@ -6906,7 +6833,6 @@
     "biomaRt",
     "clusterProfiler",
     "DESeq2",
-    "edgeR",
     "enrichplot",
     "GEOquery",
     "oligo",
@@ -6914,7 +6840,6 @@
     "SummarizedExperiment",
     "sva",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
@@ -7242,7 +7167,6 @@
     "AnnotationDbi",
     "AnnotationHub",
     "BiocParallel",
-    "edgeR",
     "EnrichmentBrowser",
     "ExperimentHub",
     "S4Vectors",
@@ -7274,7 +7198,6 @@
     "enrichplot",
     "ComplexHeatmap",
     "clusterProfiler",
-    "edgeR",
     "DESeq2",
     "SummarizedExperiment",
     "S4Vectors",
@@ -7444,7 +7367,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -7883,7 +7805,6 @@
     "ComplexHeatmap",
     "RCAS",
     "GenomicAlignments",
-    "edgeR",
     "GenomicFeatures",
     "genomation",
     "txdbmaker",
@@ -8001,7 +7922,6 @@
   ],
   "GladiaTOX": [],
   "Glimma": [
-    "edgeR",
     "DESeq2",
     "SummarizedExperiment",
     "S4Vectors",
@@ -8066,7 +7986,6 @@
     "annotate",
     "AnnotationForge",
     "Rgraphviz",
-    "preprocessCore",
     "MatrixGenerics",
     "Biostrings",
     "XVector",
@@ -8260,7 +8179,6 @@
     "XVector"
   ],
   "HTSFilter": [
-    "edgeR",
     "DESeq2",
     "BiocParallel",
     "Biobase",
@@ -8280,8 +8198,7 @@
     "Biobase",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "HVP": [],
   "Harman": [],
@@ -8299,7 +8216,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -8401,7 +8317,6 @@
     "HiCParser",
     "IRanges",
     "HiCcompare",
-    "edgeR",
     "GenomeInfoDb",
     "MatrixGenerics",
     "Biobase",
@@ -8890,7 +8805,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -8929,7 +8843,6 @@
     "Biobase",
     "Biostrings",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -9057,7 +8970,6 @@
     "GenomicFeatures",
     "IRanges",
     "plyranges",
-    "preprocessCore",
     "Seqinfo",
     "S4Vectors",
     "BiocGenerics",
@@ -9103,7 +9015,6 @@
     "GenomicRanges",
     "Rsamtools",
     "SummarizedExperiment",
-    "edgeR",
     "S4Vectors",
     "GenomicFiles",
     "seqLogo",
@@ -9266,7 +9177,6 @@
     "Seqinfo",
     "tximport",
     "tximeta",
-    "edgeR",
     "XVector",
     "BiocGenerics",
     "Biobase",
@@ -9378,7 +9288,6 @@
   "LBE": [],
   "LEA": [],
   "LIPIDIFy": [
-    "edgeR",
     "fgsea",
     "BiocParallel"
   ],
@@ -9417,7 +9326,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -9612,7 +9520,6 @@
     "Biobase",
     "Seqinfo"
   ],
-  "MACSQuantifyR": [],
   "MACSr": [
     "S4Vectors",
     "basilisk",
@@ -9636,7 +9543,6 @@
     "snpStats",
     "crlmm",
     "oligoClasses",
-    "preprocessCore",
     "Biobase",
     "BiocGenerics",
     "affyio",
@@ -9732,7 +9638,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -9788,9 +9693,7 @@
     "XVector"
   ],
   "MBAmethyl": [],
-  "MBCB": [
-    "preprocessCore"
-  ],
+  "MBCB": [],
   "MBECS": [
     "phyloseq",
     "sva",
@@ -9801,7 +9704,6 @@
     "multtest",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "S4Vectors",
     "IRanges",
     "XVector",
@@ -9814,7 +9716,6 @@
   ],
   "MBQN": [
     "SummarizedExperiment",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -9837,7 +9738,6 @@
     "S4Vectors",
     "KEGGREST",
     "BiocBaseUtils",
-    "preprocessCore",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -9914,7 +9814,6 @@
     "qvalue",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -9939,7 +9838,6 @@
     "rhdf5",
     "Rhtslib",
     "multtest",
-    "edgeR",
     "rhdf5filters",
     "Rhdf5lib",
     "biocmake",
@@ -9958,7 +9856,6 @@
     "Biobase",
     "IRanges",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -9997,7 +9894,6 @@
     "Rhtslib"
   ],
   "MEB": [
-    "edgeR",
     "scater",
     "SummarizedExperiment",
     "SingleCellExperiment",
@@ -10026,11 +9922,9 @@
     "GenomicRanges",
     "Biostrings",
     "IRanges",
-    "edgeR",
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "AnnotationDbi",
     "BiocGenerics",
     "S4Vectors",
@@ -10173,7 +10067,6 @@
     "AnnotationDbi",
     "BiocParallel",
     "DESeq2",
-    "edgeR",
     "fgsea",
     "graph",
     "graphite",
@@ -10236,10 +10129,8 @@
   ],
   "MLSeq": [
     "DESeq2",
-    "edgeR",
     "Biobase",
     "SummarizedExperiment",
-    "sSeq",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -10275,9 +10166,7 @@
     "maaslin3",
     "BiocGenerics"
   ],
-  "MODA": [
-    "preprocessCore"
-  ],
+  "MODA": [],
   "MOFA2": [
     "rhdf5",
     "HDF5Array",
@@ -10358,7 +10247,6 @@
     "IRanges",
     "S4Vectors",
     "scran",
-    "edgeR",
     "BiocGenerics",
     "SingleCellExperiment",
     "scuttle",
@@ -10403,7 +10291,6 @@
     "BiocNeighbors",
     "IRanges",
     "scuttle",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "GenomicRanges",
@@ -10492,7 +10379,6 @@
     "XVector",
     "Seqinfo",
     "msmsEDA",
-    "edgeR",
     "qvalue",
     "MsCoreUtils",
     "PSMatch",
@@ -10503,7 +10389,6 @@
     "pcaMethods",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "Spectra",
     "QFeatures",
     "biocmake",
@@ -10534,7 +10419,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -10555,7 +10439,6 @@
   ],
   "MSstats": [
     "MSstatsConvert",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "BiocGenerics",
@@ -10564,7 +10447,6 @@
   "MSstatsBig": [
     "MSstats",
     "MSstatsConvert",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "BiocGenerics",
@@ -10573,7 +10455,6 @@
   "MSstatsBioNet": [
     "MSstats",
     "MSstatsConvert",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "BiocGenerics",
@@ -10591,7 +10472,6 @@
     "IRanges",
     "XVector",
     "Seqinfo",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "MSstatsTMT",
@@ -10607,7 +10487,6 @@
     "IRanges",
     "XVector",
     "Seqinfo",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "ProtGenerics"
@@ -10630,7 +10509,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -10668,7 +10546,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -10698,7 +10575,6 @@
     "MSstatsConvert",
     "MSstatsBioNet",
     "MSstatsResponse",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "Biostrings",
@@ -10712,7 +10588,6 @@
   "MSstatsTMT": [
     "MSstats",
     "MSstatsConvert",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "BiocGenerics",
@@ -10741,7 +10616,6 @@
     "SparseArray"
   ],
   "Maaslin2": [
-    "edgeR",
     "metagenomeSeq",
     "Biobase",
     "BiocGenerics"
@@ -10757,12 +10631,10 @@
     "IRanges",
     "S4Arrays",
     "SparseArray",
-    "edgeR",
     "metagenomeSeq",
     "GenomicRanges",
     "Biobase",
     "Seqinfo",
-    "preprocessCore",
     "XVector"
   ],
   "MagellanNTK": [
@@ -10805,10 +10677,8 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "affy",
     "affyio",
-    "preprocessCore",
     "BiocVersion",
     "AnnotationDbi",
     "BiocBaseUtils",
@@ -10927,9 +10797,7 @@
     "biocmake",
     "dir.expiry"
   ],
-  "MetaDICT": [
-    "edgeR"
-  ],
+  "MetaDICT": [],
   "MetaPathNet": [
     "RCy3",
     "KEGGREST",
@@ -11042,7 +10910,6 @@
     "MetaboCoreUtils",
     "Chromatograms",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "Rhdf5lib",
     "MatrixGenerics",
@@ -11152,7 +11019,6 @@
     "Seqinfo",
     "IRanges",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -11299,7 +11165,6 @@
     "crlmm",
     "XVector",
     "BSgenome",
-    "preprocessCore",
     "SparseArray",
     "UCSC.utils",
     "BiocIO",
@@ -11423,7 +11288,6 @@
     "GenomicRanges",
     "Biostrings",
     "GenomicAlignments",
-    "edgeR",
     "XVector",
     "Seqinfo",
     "BiocIO",
@@ -11775,7 +11639,6 @@
     "MultiAssayExperiment",
     "S4Vectors",
     "BiocParallel",
-    "edgeR",
     "mixOmics",
     "Biobase",
     "BiocBaseUtils",
@@ -11958,7 +11821,6 @@
     "ChIPpeakAnno",
     "GenomicScores",
     "motifStack",
-    "edgeR",
     "BiocParallel",
     "Seqinfo",
     "Rhtslib",
@@ -12139,7 +12001,6 @@
     "S4Vectors",
     "KEGGREST",
     "BiocBaseUtils",
-    "preprocessCore",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -12170,7 +12031,6 @@
     "Seqinfo",
     "S4Vectors",
     "SummarizedExperiment",
-    "rWikiPathways",
     "biomaRt",
     "rtracklayer",
     "IRanges",
@@ -12195,7 +12055,6 @@
   ],
   "NormalyzerDE": [
     "vsn",
-    "preprocessCore",
     "SummarizedExperiment",
     "MatrixGenerics",
     "GenomicRanges",
@@ -12475,7 +12334,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -12556,7 +12414,6 @@
     "sva",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -12689,7 +12546,6 @@
     "ROTS",
     "affy",
     "genefilter",
-    "preprocessCore",
     "BiocGenerics",
     "Biobase",
     "affyio",
@@ -12787,7 +12643,6 @@
     "S4Arrays",
     "DelayedArray",
     "genefilter",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -12863,8 +12718,6 @@
     "S4Vectors",
     "ComplexHeatmap",
     "NormalyzerDE",
-    "edgeR",
-    "preprocessCore",
     "ROTS",
     "MSnbase",
     "vsn",
@@ -12909,16 +12762,13 @@
     "dir.expiry",
     "Biostrings"
   ],
-  "PROPER": [
-    "edgeR"
-  ],
+  "PROPER": [],
   "PROPS": [
     "sva",
     "Biobase",
     "BiocGenerics",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -12970,7 +12820,6 @@
   "PanomiR": [
     "clusterProfiler",
     "GSEABase",
-    "preprocessCore",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
@@ -13002,7 +12851,6 @@
   "PathoStat": [
     "phyloseq",
     "BiocStyle",
-    "edgeR",
     "DESeq2",
     "ComplexHeatmap",
     "IRanges",
@@ -13070,7 +12918,6 @@
     "GenomicRanges",
     "IRanges",
     "S4Vectors",
-    "edgeR",
     "Seqinfo",
     "MatrixGenerics",
     "Biobase",
@@ -13103,7 +12950,6 @@
   "PhenoGeneRanker": [],
   "PhosR": [
     "pcaMethods",
-    "preprocessCore",
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
@@ -13132,7 +12978,6 @@
     "graph",
     "BiocStyle",
     "Rgraphviz",
-    "preprocessCore",
     "clusterProfiler",
     "ReactomePA",
     "DOSE",
@@ -13256,7 +13101,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -13293,7 +13137,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -13729,7 +13572,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -13881,7 +13723,6 @@
   ],
   "RCASPAR": [],
   "RCM": [
-    "edgeR",
     "phyloseq",
     "Biobase",
     "BiocGenerics",
@@ -13982,7 +13823,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -14054,7 +13894,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "annotate",
     "Biostrings",
@@ -14067,7 +13906,6 @@
     "AnnotationDbi",
     "clusterProfiler",
     "ComplexHeatmap",
-    "edgeR",
     "mixOmics",
     "MOFA2",
     "S4Vectors",
@@ -14198,7 +14036,6 @@
     "mzID",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "Spectra",
     "QFeatures",
     "biocmake",
@@ -14428,8 +14265,7 @@
   "RNAseqCovarImpute": [
     "Biobase",
     "BiocGenerics",
-    "BiocParallel",
-    "edgeR"
+    "BiocParallel"
   ],
   "RNAshapeQC": [
     "GenomicRanges",
@@ -14465,9 +14301,7 @@
     "SparseArray",
     "XVector"
   ],
-  "ROSeq": [
-    "edgeR"
-  ],
+  "ROSeq": [],
   "ROTS": [
     "Biobase",
     "BiocParallel",
@@ -14492,7 +14326,6 @@
     "phyloseq",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "biomformat",
     "Biostrings",
     "multtest",
@@ -14651,7 +14484,6 @@
   "RUVSeq": [
     "Biobase",
     "EDASeq",
-    "edgeR",
     "BiocGenerics",
     "ShortRead",
     "IRanges",
@@ -14954,7 +14786,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "SparseArray",
@@ -14986,7 +14817,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
@@ -15024,7 +14854,6 @@
     "genefilter",
     "rhdf5filters",
     "Rhdf5lib",
-    "edgeR",
     "bluster",
     "XVector",
     "AnnotationDbi",
@@ -15057,7 +14886,6 @@
     "Category",
     "GOstats",
     "AnnotationDbi",
-    "edgeR",
     "annotate",
     "GSEABase",
     "BiocGenerics",
@@ -15310,7 +15138,6 @@
     "rtracklayer",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -15333,7 +15160,6 @@
   ],
   "RnaSeqSampleSize": [
     "biomaRt",
-    "edgeR",
     "KEGGREST",
     "recount",
     "SummarizedExperiment",
@@ -15375,8 +15201,7 @@
     "affy",
     "qvalue",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "RolDE": [
     "ROTS",
@@ -15449,9 +15274,7 @@
     "Biobase",
     "BiocGenerics"
   ],
-  "Rvisdiff": [
-    "edgeR"
-  ],
+  "Rvisdiff": [],
   "S4Arrays": [
     "BiocGenerics",
     "S4Vectors",
@@ -15523,7 +15346,6 @@
     "sva",
     "IRanges",
     "BiocGenerics",
-    "preprocessCore",
     "S4Vectors",
     "XVector",
     "Seqinfo",
@@ -15532,7 +15354,6 @@
     "affxparser",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -15742,7 +15563,6 @@
     "BiocParallel",
     "DESeq2",
     "S4Vectors",
-    "edgeR",
     "sva",
     "IRanges",
     "GenomicRanges",
@@ -15839,7 +15659,6 @@
     "dir.expiry"
   ],
   "SIMD": [
-    "edgeR",
     "methylMnM"
   ],
   "SIMLR": [],
@@ -16061,7 +15880,6 @@
   ],
   "SPsimSeq": [
     "SingleCellExperiment",
-    "edgeR",
     "phyloseq",
     "Biobase",
     "BiocGenerics",
@@ -16072,7 +15890,6 @@
     "S4Vectors",
     "GenomicRanges",
     "DelayedArray",
-    "preprocessCore",
     "IRanges",
     "XVector",
     "Seqinfo",
@@ -16106,11 +15923,9 @@
   ],
   "STATegRa": [
     "Biobase",
-    "edgeR",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "STRINGdb": [],
   "STRprofilerR": [
@@ -16213,9 +16028,7 @@
     "biocmake",
     "dir.expiry"
   ],
-  "ScreenR": [
-    "edgeR"
-  ],
+  "ScreenR": [],
   "SemDist": [
     "AnnotationDbi",
     "annotate",
@@ -16594,7 +16407,6 @@
     "XVector"
   ],
   "SpaNorm": [
-    "edgeR",
     "scran",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -16654,7 +16466,6 @@
     "DelayedArray",
     "DelayedMatrixStats",
     "HDF5Array",
-    "edgeR",
     "beachmat",
     "assorthead",
     "Rhdf5lib",
@@ -16688,7 +16499,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -16854,7 +16664,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -16890,7 +16699,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "scuttle",
     "Rhdf5lib",
     "MatrixGenerics",
@@ -17219,7 +17027,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "SpatialExperiment",
-    "edgeR",
     "spicyR",
     "S4Vectors",
     "BiocGenerics",
@@ -17318,7 +17125,6 @@
   "SurfR": [
     "SPsimSeq",
     "DESeq2",
-    "edgeR",
     "rhdf5",
     "TCGAbiolinks",
     "biomaRt",
@@ -17345,12 +17151,10 @@
     "Biostrings",
     "multtest",
     "biocmake",
-    "preprocessCore",
     "dir.expiry",
     "XVector"
   ],
   "SwarnSeq": [
-    "edgeR",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "S4Vectors",
@@ -17434,7 +17238,6 @@
     "BiocParallel",
     "ComplexHeatmap",
     "DESeq2",
-    "edgeR",
     "GSVA",
     "S4Vectors",
     "singscore",
@@ -17472,7 +17275,6 @@
   ],
   "TCC": [
     "DESeq2",
-    "edgeR",
     "ROC",
     "S4Vectors",
     "IRanges",
@@ -17539,7 +17341,6 @@
     "Rhtslib"
   ],
   "TCseq": [
-    "edgeR",
     "BiocGenerics",
     "GenomicRanges",
     "IRanges",
@@ -17635,7 +17436,6 @@
     "GenomicAlignments",
     "BiocIO",
     "BiocParallel",
-    "preprocessCore",
     "S4Arrays",
     "biomaRt",
     "KEGGREST",
@@ -17803,7 +17603,6 @@
     "GenomicFeatures"
   ],
   "TIN": [
-    "preprocessCore",
     "aroma.light",
     "DNAcopy"
   ],
@@ -18067,7 +17866,6 @@
     "S4Vectors",
     "Seqinfo",
     "S4Arrays",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "SparseArray",
@@ -18226,8 +18024,7 @@
     "affy",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "UCSC.utils": [
     "S4Vectors",
@@ -18472,7 +18269,6 @@
     "BiocGenerics",
     "clusterProfiler",
     "DESeq2",
-    "edgeR",
     "S4Vectors",
     "SummarizedExperiment",
     "Biobase",
@@ -18516,7 +18312,6 @@
     "Rhtslib",
     "BiocIO",
     "genefilter",
-    "edgeR",
     "BiocBaseUtils",
     "MatrixGenerics",
     "AnnotationDbi",
@@ -18535,7 +18330,6 @@
     "GenomeInfoDb",
     "crlmm",
     "BSgenome",
-    "preprocessCore",
     "affyio",
     "Seqinfo",
     "UCSC.utils",
@@ -18781,7 +18575,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "scuttle",
     "Rhdf5lib",
     "XVector",
@@ -19101,15 +18894,13 @@
   "affy": [
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyContam": [
     "Biobase",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyILM": [
     "gcrma",
@@ -19118,7 +18909,6 @@
     "Biobase",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "XVector",
     "Biostrings",
     "S4Vectors",
@@ -19130,7 +18920,6 @@
     "affy",
     "Biobase",
     "gcrma",
-    "preprocessCore",
     "affyio",
     "XVector",
     "Biostrings",
@@ -19151,11 +18940,9 @@
     "oligoClasses",
     "ReportingTools",
     "S4Vectors",
-    "edgeR",
     "BiocGenerics",
     "Glimma",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "KEGGREST",
     "BiocBaseUtils",
@@ -19205,7 +18992,6 @@
     "BiocGenerics",
     "AnnotationDbi",
     "Biobase",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
@@ -19503,7 +19289,6 @@
     "SparseArray",
     "DelayedMatrixStats",
     "HDF5Array",
-    "edgeR",
     "scuttle",
     "rhdf5filters",
     "biocmake",
@@ -19646,7 +19431,6 @@
     "Biostrings",
     "hypergraph",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "XVector",
     "Seqinfo",
@@ -19845,7 +19629,6 @@
     "multtest",
     "qvalue",
     "DESeq2",
-    "edgeR",
     "SummarizedExperiment",
     "S4Vectors",
     "IRanges",
@@ -19945,7 +19728,6 @@
     "lumi",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "methylumi",
     "GenomicFeatures",
     "GenomicRanges",
@@ -19998,7 +19780,6 @@
     "vsn",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "gcrma",
     "AnnotationDbi",
     "GenomicRanges",
@@ -20023,7 +19804,6 @@
     "KEGGREST",
     "BiocBaseUtils",
     "MSstatsConvert",
-    "preprocessCore",
     "matter",
     "BiocParallel",
     "Biostrings",
@@ -20084,7 +19864,6 @@
     "IRanges",
     "Seqinfo",
     "UCSC.utils",
-    "edgeR",
     "Rsamtools",
     "sparseMatrixStats",
     "DelayedArray",
@@ -20152,7 +19931,6 @@
   ],
   "augere.core": [],
   "augere.de": [
-    "edgeR",
     "S4Vectors",
     "augere.core",
     "alabaster.se",
@@ -20185,7 +19963,6 @@
     "IRanges",
     "augere.core",
     "augere.de",
-    "edgeR",
     "alabaster.se",
     "BiocGenerics",
     "SummarizedExperiment",
@@ -20211,7 +19988,6 @@
     "dir.expiry"
   ],
   "augere.screen": [
-    "edgeR",
     "S4Vectors",
     "augere.core",
     "augere.de",
@@ -20270,7 +20046,6 @@
   ],
   "autonomics": [
     "BiocGenerics",
-    "edgeR",
     "MultiAssayExperiment",
     "S4Vectors",
     "SummarizedExperiment",
@@ -20285,7 +20060,6 @@
     "S4Arrays",
     "affy",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -20342,7 +20116,6 @@
     "BiocIO",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "BiocBaseUtils",
     "MatrixGenerics",
     "AnnotationDbi",
@@ -20409,7 +20182,6 @@
     "MLInterfaces",
     "biomaRt",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "genefilter",
@@ -20515,7 +20287,6 @@
     "XVector"
   ],
   "baySeq": [
-    "edgeR",
     "GenomicRanges",
     "BiocGenerics",
     "S4Vectors",
@@ -20613,7 +20384,6 @@
     "TreeSummarizedExperiment",
     "BiocParallel",
     "zinbwave",
-    "edgeR",
     "DESeq2",
     "ALDEx2",
     "SummarizedExperiment",
@@ -20719,7 +20489,6 @@
     "bumphunter",
     "Seqinfo",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "DelayedArray",
     "HDF5Array",
@@ -21095,7 +20864,6 @@
     "rhdf5",
     "Seqinfo",
     "S4Vectors",
-    "preprocessCore",
     "sva",
     "EBImage",
     "rhdf5filters",
@@ -21106,7 +20874,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -21129,12 +20896,10 @@
     "vsn",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "RBGL",
     "minet",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -21236,7 +21001,6 @@
     "genefilter",
     "clusterProfiler",
     "sechm",
-    "edgeR",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
@@ -21417,8 +21181,6 @@
     "S4Arrays",
     "DelayedArray",
     "genefilter",
-    "edgeR",
-    "preprocessCore",
     "SparseArray",
     "annotate"
   ],
@@ -21799,7 +21561,6 @@
   "censcyt": [
     "diffcyt",
     "BiocParallel",
-    "edgeR",
     "S4Vectors",
     "SummarizedExperiment",
     "flowCore",
@@ -21922,7 +21683,6 @@
     "BiocNeighbors",
     "BiocSingular",
     "BiocParallel",
-    "edgeR",
     "S4Arrays",
     "GenomicRanges",
     "assorthead",
@@ -21984,7 +21744,6 @@
     "Biostrings",
     "XVector",
     "MatrixGenerics",
-    "edgeR",
     "S4Arrays",
     "KEGGREST",
     "BiocBaseUtils",
@@ -22046,7 +21805,6 @@
     "biocmake",
     "GenomicAlignments",
     "BiocIO",
-    "edgeR",
     "KEGGREST",
     "BiocBaseUtils",
     "dir.expiry",
@@ -22250,7 +22008,6 @@
   "circRNAprofiler": [
     "rtracklayer",
     "DESeq2",
-    "edgeR",
     "GenomicRanges",
     "IRanges",
     "S4Vectors",
@@ -22398,7 +22155,6 @@
     "MetaboCoreUtils",
     "Chromatograms",
     "affyio",
-    "preprocessCore",
     "QFeatures",
     "Rhdf5lib",
     "MatrixGenerics",
@@ -22456,7 +22212,6 @@
     "S4Vectors",
     "DelayedArray",
     "HDF5Array",
-    "edgeR",
     "zinbwave",
     "mbkmeans",
     "BiocParallel",
@@ -22511,7 +22266,6 @@
     "BiocParallel",
     "baySeq",
     "BiocGenerics",
-    "edgeR",
     "GenomicRanges",
     "S4Vectors",
     "IRanges",
@@ -22566,7 +22320,6 @@
     "affxparser",
     "oligo",
     "DNAcopy",
-    "preprocessCore",
     "BiocGenerics",
     "Biostrings",
     "affyio",
@@ -22763,9 +22516,7 @@
     "UCSC.utils"
   ],
   "compSPOT": [],
-  "compcodeR": [
-    "edgeR"
-  ],
+  "compcodeR": [],
   "concordexR": [
     "BiocGenerics",
     "BiocNeighbors",
@@ -22930,7 +22681,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -22988,7 +22738,6 @@
   "coseq": [
     "SummarizedExperiment",
     "S4Vectors",
-    "edgeR",
     "DESeq2",
     "BiocParallel",
     "HTSFilter",
@@ -23035,7 +22784,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -23045,7 +22793,6 @@
     "XVector"
   ],
   "countsimQC": [
-    "edgeR",
     "DESeq2",
     "SummarizedExperiment",
     "genefilter",
@@ -23354,7 +23101,6 @@
   ],
   "crlmm": [
     "oligoClasses",
-    "preprocessCore",
     "Biobase",
     "BiocGenerics",
     "affyio",
@@ -23407,7 +23153,6 @@
     "bamsignals",
     "Rsamtools",
     "GenomicRanges",
-    "preprocessCore",
     "rtracklayer",
     "Seqinfo",
     "S4Vectors",
@@ -23436,7 +23181,6 @@
     "SummarizedExperiment",
     "BiocGenerics",
     "Rsamtools",
-    "edgeR",
     "S4Vectors",
     "IRanges",
     "Seqinfo",
@@ -23450,9 +23194,7 @@
     "DelayedArray",
     "SparseArray"
   ],
-  "csdR": [
-    "preprocessCore"
-  ],
+  "csdR": [],
   "ctc": [],
   "ctdR": [
     "fgsea",
@@ -23555,10 +23297,8 @@
   ],
   "cypress": [
     "TOAST",
-    "preprocessCore",
     "SummarizedExperiment",
     "PROPER",
-    "edgeR",
     "BiocParallel",
     "DESeq2",
     "S4Vectors",
@@ -23705,7 +23445,6 @@
   ],
   "daMA": [],
   "daVis": [
-    "edgeR",
     "DESeq2",
     "S4Vectors",
     "IRanges",
@@ -23823,7 +23562,6 @@
     "assorthead",
     "pcaMethods",
     "Biobase",
-    "edgeR",
     "MatrixGenerics",
     "BiocSingular",
     "GenomicRanges",
@@ -23934,7 +23672,6 @@
     "IRanges",
     "S4Vectors",
     "SummarizedExperiment",
-    "edgeR",
     "clusterProfiler",
     "sva",
     "Biobase",
@@ -23968,11 +23705,9 @@
     "BSgenome",
     "Rsamtools",
     "Biostrings",
-    "edgeR",
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "MatrixGenerics",
     "Biobase",
     "S4Arrays",
@@ -24059,7 +23794,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -24280,7 +24014,6 @@
     "Biostrings",
     "BSgenome",
     "rhdf5",
-    "edgeR",
     "csaw",
     "IRanges",
     "S4Vectors",
@@ -24308,7 +24041,6 @@
   "diffUTR": [
     "S4Vectors",
     "SummarizedExperiment",
-    "edgeR",
     "DEXSeq",
     "GenomicRanges",
     "Rsubread",
@@ -24358,7 +24090,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -24367,7 +24098,6 @@
     "FlowSOM",
     "SummarizedExperiment",
     "S4Vectors",
-    "edgeR",
     "ComplexHeatmap",
     "IRanges",
     "Biobase",
@@ -24396,7 +24126,6 @@
     "SummarizedExperiment",
     "BiocGenerics",
     "ComplexHeatmap",
-    "edgeR",
     "GenomicRanges",
     "IRanges",
     "S4Vectors",
@@ -24555,7 +24284,6 @@
     "Biostrings",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -24630,7 +24358,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -24640,7 +24367,6 @@
     "Biostrings"
   ],
   "doseR": [
-    "edgeR",
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
@@ -24683,7 +24409,6 @@
   "dreamlet": [
     "variancePartition",
     "SingleCellExperiment",
-    "edgeR",
     "SummarizedExperiment",
     "DelayedMatrixStats",
     "sparseMatrixStats",
@@ -24764,7 +24489,6 @@
     "BiocParallel",
     "biomaRt",
     "Biostrings",
-    "edgeR",
     "Seqinfo",
     "genomeIntervals",
     "GenomicAlignments",
@@ -24817,7 +24541,6 @@
     "BiocGenerics",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -24829,7 +24552,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "edgeR": [],
   "eds": [],
   "eiR": [
     "ChemmineR",
@@ -24839,7 +24561,6 @@
     "GenomicRanges",
     "S4Vectors",
     "IRanges",
-    "edgeR",
     "SummarizedExperiment",
     "BiocGenerics",
     "Seqinfo",
@@ -25126,7 +24847,6 @@
     "rhdf5",
     "GreyListChIP",
     "BiocGenerics",
-    "edgeR",
     "BiocParallel",
     "Rhtslib",
     "GenomicAlignments",
@@ -25167,7 +24887,6 @@
     "Biostrings",
     "rtracklayer",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -25457,7 +25176,6 @@
     "SparseArray"
   ],
   "erccdashboard": [
-    "edgeR",
     "qvalue"
   ],
   "esATAC": [
@@ -25588,7 +25306,6 @@
     "GOSemSim",
     "qvalue",
     "SingleCellExperiment",
-    "edgeR",
     "IRanges",
     "GenomicRanges",
     "Biobase",
@@ -25612,7 +25329,6 @@
     "Seqinfo",
     "SummarizedExperiment",
     "csaw",
-    "edgeR",
     "GenomeInfoDb",
     "InteractionSet",
     "IRanges",
@@ -25723,7 +25439,6 @@
   ],
   "famat": [
     "KEGGREST",
-    "rWikiPathways",
     "clusterProfiler",
     "ReactomePA",
     "enrichplot",
@@ -25753,7 +25468,6 @@
   ],
   "fastLiquidAssociation": [
     "LiquidAssociation",
-    "preprocessCore",
     "Biobase",
     "BiocGenerics",
     "AnnotationDbi",
@@ -25820,7 +25534,6 @@
     "lumi",
     "methylumi",
     "affyio",
-    "preprocessCore",
     "GenomicFeatures",
     "GenomicRanges",
     "annotate",
@@ -25952,7 +25665,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -26337,7 +26049,6 @@
     "affy",
     "oligo",
     "oligoClasses",
-    "preprocessCore",
     "BiocGenerics",
     "affyio",
     "Biostrings",
@@ -26356,7 +26067,6 @@
   "frmaTools": [
     "affy",
     "Biobase",
-    "preprocessCore",
     "BiocGenerics",
     "affyio"
   ],
@@ -26386,7 +26096,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -26531,7 +26240,6 @@
     "MultiAssayExperiment",
     "S4Vectors",
     "SummarizedExperiment",
-    "preprocessCore",
     "IRanges",
     "Biobase",
     "BiocBaseUtils",
@@ -26575,7 +26283,6 @@
     "BiocParallel",
     "biomaRt",
     "OmnipathR",
-    "edgeR",
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "BiocGenerics",
@@ -26696,7 +26403,6 @@
     "XVector",
     "Biostrings",
     "BiocGenerics",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "Seqinfo"
@@ -26711,7 +26417,6 @@
     "minet",
     "BiocGenerics"
   ],
-  "gemini": [],
   "gemma.R": [
     "SummarizedExperiment",
     "Biobase",
@@ -26977,7 +26682,6 @@
   ],
   "gg4way": [
     "DESeq2",
-    "edgeR",
     "S4Vectors",
     "IRanges",
     "GenomicRanges",
@@ -27653,7 +27357,6 @@
     "biomaRt",
     "ComplexHeatmap",
     "DESeq2",
-    "edgeR",
     "GenomicRanges",
     "IRanges",
     "MultiAssayExperiment",
@@ -27697,7 +27400,6 @@
   "hipathia": [
     "MultiAssayExperiment",
     "SummarizedExperiment",
-    "preprocessCore",
     "DelayedArray",
     "S4Vectors",
     "BiocGenerics",
@@ -27802,7 +27504,6 @@
   "iCheck": [
     "Biobase",
     "lumi",
-    "preprocessCore",
     "affy",
     "GeneSelectMMD",
     "BiocGenerics",
@@ -27863,7 +27564,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "BiocVersion",
     "AnnotationDbi",
     "BiocBaseUtils",
@@ -27889,7 +27589,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -27952,7 +27651,6 @@
   "iSEEde": [
     "iSEE",
     "DESeq2",
-    "edgeR",
     "S4Vectors",
     "SummarizedExperiment",
     "IRanges",
@@ -28167,7 +27865,6 @@
     "rtracklayer",
     "SummarizedExperiment",
     "VariantAnnotation",
-    "edgeR",
     "csaw",
     "DESeq2",
     "XVector",
@@ -28542,7 +28239,6 @@
     "cigarillo"
   ],
   "infercnv": [
-    "edgeR",
     "BiocGenerics",
     "SummarizedExperiment",
     "SingleCellExperiment",
@@ -28657,7 +28353,6 @@
     "BiocBaseUtils",
     "ComplexHeatmap",
     "ConsensusClusterPlus",
-    "edgeR",
     "BiocParallel",
     "MatrixGenerics",
     "Seqinfo",
@@ -28936,7 +28631,6 @@
     "MassSpecWavelet",
     "MsFeatures",
     "affyio",
-    "preprocessCore",
     "MultiAssayExperiment",
     "AnnotationFilter",
     "biocmake",
@@ -29037,7 +28731,6 @@
   ],
   "levi": [
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "SummarizedExperiment",
     "GenomicRanges",
@@ -29189,7 +28882,6 @@
     "GenomicFeatures",
     "GenomicRanges",
     "annotate",
-    "preprocessCore",
     "AnnotationDbi",
     "BiocGenerics",
     "affyio",
@@ -29323,7 +29015,6 @@
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
@@ -29392,8 +29083,7 @@
     "affyio",
     "Biobase",
     "affy",
-    "BiocGenerics",
-    "preprocessCore"
+    "BiocGenerics"
   ],
   "mariner": [
     "S4Vectors",
@@ -29431,7 +29121,6 @@
     "BiocBaseUtils"
   ],
   "markeR": [
-    "edgeR",
     "ComplexHeatmap",
     "fgsea",
     "IRanges",
@@ -29499,7 +29188,6 @@
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "XVector",
     "Biostrings",
     "S4Vectors",
@@ -29513,7 +29201,6 @@
   "mastR": [
     "AnnotationDbi",
     "Biobase",
-    "edgeR",
     "GSEABase",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -29703,7 +29390,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -29803,7 +29489,6 @@
     "Biostrings",
     "DSS",
     "EDASeq",
-    "edgeR",
     "genefilter",
     "Seqinfo",
     "GenomeInfoDb",
@@ -29833,7 +29518,6 @@
     "DelayedArray",
     "affy",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "DelayedMatrixStats",
@@ -30005,7 +29689,6 @@
     "MatrixGenerics",
     "annotate",
     "siggenes",
-    "preprocessCore",
     "GEOquery",
     "KEGGREST",
     "BiocBaseUtils",
@@ -30055,7 +29738,6 @@
     "GenomicFeatures",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -30121,9 +29803,7 @@
     "BiocBaseUtils",
     "cigarillo"
   ],
-  "methylMnM": [
-    "edgeR"
-  ],
+  "methylMnM": [],
   "methylPipe": [
     "GenomicRanges",
     "SummarizedExperiment",
@@ -30220,7 +29900,6 @@
     "dir.expiry"
   ],
   "methylclock": [
-    "preprocessCore",
     "ExperimentHub",
     "Rhdf5lib",
     "BiocGenerics",
@@ -30279,7 +29958,6 @@
     "rtracklayer",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -30412,7 +30090,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "SparseArray",
@@ -30690,7 +30367,6 @@
     "XVector"
   ],
   "miloR": [
-    "edgeR",
     "BiocNeighbors",
     "BiocGenerics",
     "SingleCellExperiment",
@@ -30715,7 +30391,6 @@
     "Biobase",
     "BiocGenerics",
     "S4Vectors",
-    "preprocessCore",
     "affy",
     "affyPLM",
     "oligo",
@@ -30746,7 +30421,6 @@
     "Biobase",
     "IRanges",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -30815,7 +30489,6 @@
     "Biostrings",
     "bumphunter",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -30879,7 +30552,6 @@
     "cigarillo",
     "Rhtslib"
   ],
-  "mitch": [],
   "mitoClone2": [
     "GenomicRanges",
     "deepSNV",
@@ -30950,7 +30622,6 @@
   "mobileRNA": [
     "BiocGenerics",
     "DESeq2",
-    "edgeR",
     "GenomicRanges",
     "rtracklayer",
     "IRanges",
@@ -31210,7 +30881,6 @@
     "S4Vectors",
     "BiocGenerics",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -31269,7 +30939,6 @@
     "GenomicRanges",
     "BSgenome",
     "easyRNASeq",
-    "edgeR",
     "GenomicAlignments",
     "GenomicFeatures",
     "Seqinfo",
@@ -31339,7 +31008,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -31361,7 +31029,6 @@
   "msmsTests": [
     "MSnbase",
     "msmsEDA",
-    "edgeR",
     "qvalue",
     "mzR",
     "Biobase",
@@ -31378,7 +31045,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "Spectra",
     "QFeatures",
@@ -31464,7 +31130,6 @@
   ],
   "multiHiCcompare": [
     "HiCcompare",
-    "edgeR",
     "BiocParallel",
     "GenomicRanges",
     "GenomeInfoDb",
@@ -31512,7 +31177,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -31638,7 +31302,6 @@
     "MatrixGenerics",
     "S4Arrays",
     "sparseMatrixStats",
-    "edgeR",
     "bluster",
     "GenomicRanges",
     "Biobase",
@@ -31648,7 +31311,6 @@
   "muscat": [
     "BiocParallel",
     "ComplexHeatmap",
-    "edgeR",
     "MatrixGenerics",
     "S4Vectors",
     "scater",
@@ -31721,7 +31383,6 @@
     "BiocGenerics",
     "S4Vectors",
     "SummarizedExperiment",
-    "edgeR",
     "csaw",
     "IRanges",
     "DelayedArray",
@@ -31835,7 +31496,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -31885,7 +31545,6 @@
     "Biobase",
     "BiocSingular",
     "S4Vectors",
-    "edgeR",
     "zinbwave",
     "mbkmeans",
     "MatrixGenerics",
@@ -31914,9 +31573,7 @@
     "dir.expiry",
     "Biostrings"
   ],
-  "netboost": [
-    "preprocessCore"
-  ],
+  "netboost": [],
   "nethet": [
     "multtest",
     "graph",
@@ -31981,8 +31638,7 @@
     "HTqPCR",
     "BiocGenerics",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "normalize450K": [
     "Biobase",
@@ -32120,7 +31776,6 @@
     "SparseArray"
   ],
   "octad": [
-    "edgeR",
     "RUVSeq",
     "DESeq2",
     "rhdf5",
@@ -32189,7 +31844,6 @@
     "Biostrings",
     "affyio",
     "affxparser",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "XVector",
@@ -32244,7 +31898,6 @@
     "Seqinfo",
     "S4Arrays",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "Rhdf5lib",
     "AnnotationFilter",
@@ -32272,7 +31925,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -32626,7 +32278,6 @@
     "pcaMethods",
     "mzID",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "MatrixGenerics",
@@ -32666,7 +32317,6 @@
     "MLInterfaces",
     "biomaRt",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "annotate",
     "genefilter",
@@ -32770,7 +32420,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "edgeR",
     "KEGGREST",
     "BiocBaseUtils",
     "SparseArray",
@@ -32834,8 +32483,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "panpathAudit": [
     "S4Vectors",
@@ -33002,7 +32650,6 @@
     "XVector",
     "Seqinfo",
     "affyio",
-    "preprocessCore",
     "GenomicRanges",
     "SummarizedExperiment",
     "MatrixGenerics",
@@ -33035,7 +32682,6 @@
     "mzID",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "Spectra",
     "QFeatures",
     "biocmake",
@@ -33129,7 +32775,6 @@
   "phantasus": [
     "Biobase",
     "GEOquery",
-    "edgeR",
     "rhdf5",
     "fgsea",
     "AnnotationDbi",
@@ -33262,7 +32907,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "edgeR",
     "S4Arrays",
     "bluster",
     "GenomicRanges",
@@ -33343,7 +32987,6 @@
     "DelayedArray",
     "SparseArray"
   ],
-  "plasmut": [],
   "plgem": [
     "Biobase",
     "BiocGenerics"
@@ -33352,8 +32995,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "plotGrouper": [],
   "plotgardener": [
@@ -33437,7 +33079,6 @@
     "SparseArray",
     "XVector"
   ],
-  "pmm": [],
   "pmp": [
     "pcaMethods",
     "SummarizedExperiment",
@@ -33581,7 +33222,6 @@
     "multtest",
     "qvalue",
     "DESeq2",
-    "edgeR",
     "SummarizedExperiment",
     "XVector",
     "Seqinfo",
@@ -33601,10 +33241,7 @@
     "SparseArray",
     "treeio"
   ],
-  "powerTCR": [],
-  "ppcseq": [
-    "edgeR"
-  ],
+  "ppcseq": [],
   "pqsfinder": [
     "Biostrings",
     "GenomicRanges",
@@ -33642,7 +33279,6 @@
     "S4Vectors",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "Biostrings",
     "Rsamtools",
     "BiocParallel",
@@ -33669,7 +33305,6 @@
     "multtest",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "KEGGREST",
     "BiocBaseUtils",
     "XVector",
@@ -33682,7 +33317,6 @@
     "cigarillo",
     "Rhtslib"
   ],
-  "preprocessCore": [],
   "primirTSS": [
     "GenomicRanges",
     "S4Vectors",
@@ -33794,7 +33428,6 @@
     "QFeatures",
     "SummarizedExperiment",
     "S4Vectors",
-    "preprocessCore",
     "pvca",
     "sva",
     "BiocGenerics",
@@ -33811,7 +33444,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -33915,7 +33547,6 @@
     "annotate",
     "affy",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
@@ -33924,11 +33555,9 @@
     "XVector",
     "Seqinfo"
   ],
-  "proteinProfiles": [],
   "psichomics": [
     "AnnotationDbi",
     "AnnotationHub",
-    "edgeR",
     "recount",
     "SummarizedExperiment",
     "BiocGenerics",
@@ -33985,7 +33614,6 @@
     "rhdf5filters",
     "Rhdf5lib",
     "affyio",
-    "preprocessCore",
     "Spectra",
     "QFeatures",
     "biocmake",
@@ -34010,7 +33638,6 @@
     "affy",
     "affyio",
     "BiocGenerics",
-    "preprocessCore",
     "Biostrings",
     "affxparser",
     "IRanges",
@@ -34037,16 +33664,14 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pvca": [
     "Biobase",
     "vsn",
     "BiocGenerics",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pwalign": [
     "BiocGenerics",
@@ -34062,7 +33687,6 @@
     "BiocGenerics",
     "Biostrings",
     "IRanges",
-    "preprocessCore",
     "S4Vectors",
     "XVector",
     "Seqinfo",
@@ -34117,8 +33741,7 @@
     "Biobase",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "qpgraph": [
     "annotate",
@@ -34177,7 +33800,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -34200,7 +33822,6 @@
     "DelayedArray",
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -34223,7 +33844,6 @@
   ],
   "quantiseqr": [
     "Biobase",
-    "preprocessCore",
     "SummarizedExperiment",
     "BiocGenerics",
     "MatrixGenerics",
@@ -34248,7 +33868,6 @@
     "Seqinfo",
     "IRanges",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -34333,7 +33952,6 @@
     "Biobase",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "S4Vectors",
     "KEGGREST",
     "BiocBaseUtils",
@@ -34440,7 +34058,6 @@
     "cigarillo",
     "Rhtslib"
   ],
-  "rWikiPathways": [],
   "raer": [
     "GenomicRanges",
     "IRanges",
@@ -34619,7 +34236,6 @@
     "Seqinfo",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "genefilter",
     "GEOquery",
     "BiocParallel",
@@ -34676,7 +34292,6 @@
     "GenomicRanges",
     "S4Vectors",
     "SummarizedExperiment",
-    "edgeR",
     "BiocGenerics",
     "AnnotationDbi",
     "BiocParallel",
@@ -34784,7 +34399,6 @@
   "regsplice": [
     "SummarizedExperiment",
     "S4Vectors",
-    "edgeR",
     "BiocGenerics",
     "MatrixGenerics",
     "GenomicRanges",
@@ -34939,7 +34553,6 @@
     "baySeq",
     "Seqinfo",
     "seqLogo",
-    "edgeR",
     "BiocGenerics",
     "Biostrings",
     "XVector",
@@ -34987,7 +34600,6 @@
     "BiocParallel",
     "TFBSTools",
     "Rhtslib",
-    "edgeR",
     "pwalign",
     "DirichletMultinomial",
     "seqLogo"
@@ -35046,7 +34658,6 @@
     "BiocGenerics",
     "S4Vectors"
   ],
-  "rmelting": [],
   "rmspc": [
     "rtracklayer",
     "GenomicRanges",
@@ -35100,7 +34711,6 @@
     "SparseArray",
     "XVector"
   ],
-  "rnaseqcomp": [],
   "roar": [
     "BiocGenerics",
     "S4Vectors",
@@ -35197,7 +34807,6 @@
     "BiocGenerics",
     "graph"
   ],
-  "rsemmed": [],
   "rtracklayer": [
     "GenomicRanges",
     "BiocGenerics",
@@ -35231,7 +34840,6 @@
   "sSNAPPY": [
     "graphite",
     "SummarizedExperiment",
-    "edgeR",
     "AnnotationDbi",
     "graph",
     "dir.expiry",
@@ -35250,7 +34858,6 @@
     "Biostrings",
     "XVector"
   ],
-  "sSeq": [],
   "safe": [
     "AnnotationDbi",
     "Biobase",
@@ -35314,7 +34921,6 @@
     "BiocGenerics",
     "BiocParallel",
     "DESeq2",
-    "edgeR",
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicRanges",
@@ -35421,7 +35027,6 @@
     "Seqinfo",
     "S4Arrays",
     "genefilter",
-    "edgeR",
     "SparseArray",
     "AnnotationDbi",
     "annotate",
@@ -35461,7 +35066,6 @@
   "scCB2": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "edgeR",
     "rhdf5",
     "DropletUtils",
     "BiocGenerics",
@@ -35584,7 +35188,6 @@
     "scran",
     "BiocGenerics",
     "scuttle",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -35950,7 +35553,6 @@
     "IRanges",
     "S4Arrays",
     "sparseMatrixStats",
-    "edgeR",
     "bluster",
     "GenomicRanges",
     "Biobase",
@@ -36040,7 +35642,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -36056,7 +35657,6 @@
   ],
   "scProkaR": [
     "bluster",
-    "edgeR",
     "S4Vectors",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -36268,7 +35868,6 @@
     "BiocNeighbors",
     "BiocSingular",
     "BiocParallel",
-    "edgeR",
     "S4Arrays",
     "bluster",
     "assorthead",
@@ -36302,7 +35901,6 @@
     "scuttle",
     "SummarizedExperiment",
     "BiocGenerics",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -36447,7 +36045,6 @@
     "XVector"
   ],
   "scde": [
-    "edgeR",
     "pcaMethods",
     "BiocParallel",
     "Biobase",
@@ -36501,7 +36098,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "scuttle",
     "Rhdf5lib",
     "MatrixGenerics",
@@ -36599,7 +36195,6 @@
     "SummarizedExperiment",
     "aroma.light",
     "BiocParallel",
-    "edgeR",
     "rhdf5",
     "RUVSeq",
     "MatrixGenerics",
@@ -36702,7 +36297,6 @@
     "S4Vectors",
     "BiocGenerics",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -36856,7 +36450,6 @@
     "Rsamtools",
     "IRanges",
     "Seqinfo",
-    "edgeR",
     "BiocGenerics",
     "Biostrings",
     "XVector",
@@ -36951,7 +36544,6 @@
     "S4Vectors",
     "IRanges",
     "Seqinfo",
-    "preprocessCore",
     "Biobase",
     "KEGGREST",
     "BiocBaseUtils",
@@ -37043,7 +36635,6 @@
     "BiocParallel",
     "GenomicRanges",
     "IRanges",
-    "preprocessCore",
     "S4Vectors",
     "Seqinfo",
     "SummarizedExperiment",
@@ -37110,7 +36701,6 @@
     "AnnotationHub",
     "BiocGenerics",
     "ComplexHeatmap",
-    "edgeR",
     "ExperimentHub",
     "S4Vectors",
     "scater",
@@ -37166,7 +36756,6 @@
     "Seqinfo",
     "IRanges",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -37210,7 +36799,6 @@
     "bumphunter",
     "Biobase",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "genefilter",
     "GEOquery",
@@ -37419,7 +37007,6 @@
     "S4Vectors",
     "GenomeInfoDb",
     "scuttle",
-    "edgeR",
     "IRanges",
     "Seqinfo",
     "UCSC.utils",
@@ -37498,7 +37085,6 @@
     "graph",
     "ExperimentHub",
     "AnnotationHub",
-    "edgeR",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -37576,7 +37162,6 @@
     "GenomicRanges",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "Rhdf5lib",
     "GenomicFeatures",
     "AnnotationFilter",
@@ -37610,7 +37195,6 @@
   ],
   "singscore": [
     "GSEABase",
-    "edgeR",
     "Biobase",
     "BiocParallel",
     "SummarizedExperiment",
@@ -37694,7 +37278,6 @@
     "bumphunter",
     "Seqinfo",
     "siggenes",
-    "preprocessCore",
     "DelayedMatrixStats",
     "GEOquery",
     "DelayedArray",
@@ -37927,7 +37510,6 @@
     "BiocSet",
     "ComplexHeatmap",
     "DelayedMatrixStats",
-    "edgeR",
     "GSEABase",
     "S4Vectors",
     "BiocIO",
@@ -37993,7 +37575,6 @@
     "Biostrings"
   ],
   "spatialHeatmap": [
-    "edgeR",
     "genefilter",
     "SummarizedExperiment",
     "SingleCellExperiment",
@@ -38052,7 +37633,6 @@
   ],
   "specL": [],
   "speckle": [
-    "edgeR",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "S4Vectors",
@@ -38134,7 +37714,6 @@
     "SingleCellExperiment",
     "BiocGenerics",
     "BiocParallel",
-    "edgeR",
     "S4Vectors",
     "scrapper",
     "scuttle",
@@ -38250,7 +37829,6 @@
     "MetaboCoreUtils",
     "Chromatograms",
     "affyio",
-    "preprocessCore",
     "Rhdf5lib",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -38273,7 +37851,6 @@
     "IRanges",
     "GenomicRanges",
     "DESeq2",
-    "edgeR",
     "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -38361,7 +37938,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -38426,7 +38002,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "edgeR",
     "S4Vectors",
     "Biobase",
     "BiocGenerics",
@@ -38582,7 +38157,6 @@
   "sva": [
     "genefilter",
     "BiocParallel",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -38783,7 +38357,6 @@
   "tRanslatome": [
     "anota",
     "DESeq2",
-    "edgeR",
     "RankProd",
     "topGO",
     "GOSemSim",
@@ -39178,7 +38751,6 @@
     "genefilter",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
@@ -39255,7 +38827,6 @@
     "Spectra",
     "QFeatures",
     "affyio",
-    "preprocessCore",
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "AnnotationFilter",
@@ -39340,7 +38911,6 @@
     "Rhtslib"
   ],
   "tradeSeq": [
-    "edgeR",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "slingshot",
@@ -39495,7 +39065,6 @@
   ],
   "treeclimbR": [
     "TreeSummarizedExperiment",
-    "edgeR",
     "SummarizedExperiment",
     "S4Vectors",
     "diffcyt",
@@ -39530,7 +39099,6 @@
     "ggtree",
     "SingleCellExperiment",
     "diffcyt",
-    "edgeR",
     "flowCore",
     "FlowSOM",
     "SummarizedExperiment",
@@ -39599,7 +39167,6 @@
   "tripr": [],
   "ttgsea": [],
   "tweeDEseq": [
-    "edgeR",
     "cqn"
   ],
   "twilight": [
@@ -39793,7 +39360,6 @@
   "vidger": [
     "Biobase",
     "DESeq2",
-    "edgeR",
     "SummarizedExperiment",
     "BiocGenerics",
     "S4Vectors",
@@ -39827,7 +39393,6 @@
     "DelayedMatrixStats",
     "HDF5Array",
     "rhdf5",
-    "edgeR",
     "beachmat",
     "scuttle",
     "assorthead",
@@ -39944,8 +39509,7 @@
     "Biobase",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "vtpnet": [
     "graph",
@@ -40011,7 +39575,6 @@
     "rtracklayer",
     "universalmotif",
     "ensembldb",
-    "edgeR",
     "Seqinfo",
     "BiocParallel",
     "Rhtslib",
@@ -40076,7 +39639,6 @@
     "GenomicFeatures",
     "GenomicRanges",
     "annotate",
-    "preprocessCore",
     "AnnotationDbi",
     "S4Vectors",
     "IRanges",
@@ -40154,7 +39716,6 @@
     "qvalue",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "XVector",
     "Biostrings",
@@ -40249,7 +39810,6 @@
     "GenomicRanges",
     "DelayedArray",
     "GSEABase",
-    "edgeR",
     "Biobase",
     "MatrixGenerics",
     "IRanges",
@@ -40293,7 +39853,6 @@
     "S4Arrays",
     "DelayedArray",
     "affyio",
-    "preprocessCore",
     "SparseArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
@@ -40304,7 +39863,6 @@
   ],
   "xcore": [
     "DelayedArray",
-    "edgeR",
     "GenomicRanges",
     "IRanges",
     "MultiAssayExperiment",
@@ -40370,8 +39928,6 @@
   "yarn": [
     "Biobase",
     "biomaRt",
-    "edgeR",
-    "preprocessCore",
     "quantro",
     "BiocGenerics",
     "AnnotationDbi",
@@ -40456,7 +40012,6 @@
     "Rgraphviz",
     "S4Vectors",
     "SPIA",
-    "edgeR",
     "graphite",
     "pathview",
     "safe",
@@ -40481,7 +40036,6 @@
     "SingleCellExperiment",
     "BiocParallel",
     "genefilter",
-    "edgeR",
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
