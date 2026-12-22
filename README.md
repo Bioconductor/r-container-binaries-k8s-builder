@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1274 (51%)
+- **Successfully Built:** 1286 (51%)
 - **Failed:** 16 (0%)
-- **In Progress:** 192
+- **In Progress:** 180
 - **Not Started:** 1012
 
-**Progress:** 51%
+**Progress:** 52%
 ```
-█████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1274)
+## Successfully Built Packages (1286)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1224 more ...*
+*... and 1236 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (192)
+## In Progress (180)
 - ⏳ `ADAMgui`
 - ⏳ `ASICS`
 - ⏳ `ASURAT`
@@ -122,12 +122,9 @@
 - ⏳ `CoGAPS`
 - ⏳ `CompoundDb`
 - ⏳ `CoreGx`
-- ⏳ `CrcBiomeScreen`
 - ⏳ `DAssemble`
 - ⏳ `DESeq2`
-- ⏳ `DaparToolshed`
 - ⏳ `DeepTarget`
-- ⏳ `DiPPER`
 - ⏳ `DiscoRhythm`
 - ⏳ `Dune`
 - ⏳ `EDIRquery`
@@ -148,8 +145,11 @@
 - ⏳ `LRcell`
 - ⏳ `LimROTS`
 - ⏳ `LoomExperiment`
+- ⏳ `MACSr`
+- ⏳ `MGFM`
+- ⏳ `MPRAnalyze`
 
-... and 142 more ...
+... and 130 more ...
 
 ## Not Yet Started (1012)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 962 more ...
 
 ---
-*Last updated: 2026-12-22 21:53:01 UTC*
+*Last updated: 2026-12-22 21:55:15 UTC*
 *Packages with verified BBS status: 233*
