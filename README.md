@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 338 (13%)
+- **Successfully Built:** 346 (13%)
 - **Failed:** 5 (0%)
-- **In Progress:** 123
-- **Not Started:** 2022
+- **In Progress:** 117
+- **Not Started:** 2020
 
-**Progress:** 13%
+**Progress:** 14%
 ```
-██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (338)
+## Successfully Built Packages (346)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 288 more ...*
+*... and 296 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (123)
+## In Progress (117)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnVILGCP`
@@ -113,6 +113,7 @@
 - ⏳ `HVP`
 - ⏳ `Harman`
 - ⏳ `HilbertVisGUI`
+- ⏳ `HubPub`
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
 - ⏳ `KinSwingR`
@@ -136,11 +137,10 @@
 - ⏳ `SUITOR`
 - ⏳ `Summix`
 - ⏳ `SuperCellCyto`
-- ⏳ `SwathXtend`
 
-... and 73 more ...
+... and 67 more ...
 
-## Not Yet Started (2022)
+## Not Yet Started (2020)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -192,8 +192,8 @@
 - ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 
-... and 1972 more ...
+... and 1970 more ...
 
 ---
-*Last updated: 2026-12-22 17:40:53 UTC*
+*Last updated: 2026-12-22 17:42:35 UTC*
 *Packages with verified BBS status: 161*
