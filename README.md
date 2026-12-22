@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1330 (53%)
+- **Successfully Built:** 1333 (53%)
 - **Failed:** 16 (0%)
-- **In Progress:** 179
+- **In Progress:** 176
 - **Not Started:** 969
 
 **Progress:** 54%
@@ -16,7 +16,7 @@
 ███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1330)
+## Successfully Built Packages (1333)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1280 more ...*
+*... and 1283 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (179)
+## In Progress (176)
 - ⏳ `ADAMgui`
 - ⏳ `ASICS`
 - ⏳ `ASURAT`
@@ -149,7 +149,7 @@
 - ⏳ `MWASTools`
 - ⏳ `MetMashR`
 
-... and 129 more ...
+... and 126 more ...
 
 ## Not Yet Started (969)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 919 more ...
 
 ---
-*Last updated: 2026-12-22 22:20:15 UTC*
+*Last updated: 2026-12-22 22:21:34 UTC*
 *Packages with verified BBS status: 234*
