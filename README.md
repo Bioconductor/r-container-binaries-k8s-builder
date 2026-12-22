@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 538 (21%)
+- **Successfully Built:** 547 (21%)
 - **Failed:** 6 (0%)
-- **In Progress:** 116
+- **In Progress:** 107
 - **Not Started:** 1828
 
-**Progress:** 21%
+**Progress:** 22%
 ```
-██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (538)
+## Successfully Built Packages (547)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -43,10 +43,10 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
+| [BG2](https://bioconductor.org/packages/3.24/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BG2) |
 | [BUS](https://bioconductor.org/packages/3.24/bioc/html/BUS.html) | [log](logs/BUS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BUS) |
-| [BaseSpaceR](https://bioconductor.org/packages/3.24/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BaseSpaceR) |
 
-*... and 488 more ...*
+*... and 497 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,17 +87,15 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (107)
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
 - ⏳ `BEclear`
-- ⏳ `BG2`
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
 - ⏳ `CTDquerier`
 - ⏳ `CardinalIO`
-- ⏳ `CausalR`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `EmpiricalBrownsMethod`
@@ -135,11 +133,13 @@
 - ⏳ `Rgraphviz`
 - ⏳ `Rhtslib`
 - ⏳ `Rmagpie`
-- ⏳ `Rtpca`
-- ⏳ `SNPediaR`
 - ⏳ `SPEM`
+- ⏳ `SRAdb`
+- ⏳ `Summix`
+- ⏳ `SuperCellCyto`
+- ⏳ `SwathXtend`
 
-... and 66 more ...
+... and 57 more ...
 
 ## Not Yet Started (1828)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1778 more ...
 
 ---
-*Last updated: 2026-12-22 18:19:23 UTC*
-*Packages with verified BBS status: 191*
+*Last updated: 2026-12-22 18:20:33 UTC*
+*Packages with verified BBS status: 192*
