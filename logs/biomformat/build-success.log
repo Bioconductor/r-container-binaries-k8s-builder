@@ -1,0 +1,41 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'biomformat\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'biomformat'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/biomformat_1.42.0.tar.gz'
+Content type 'application/gzip' length 378480 bytes (369 KB)
+==================================================
+downloaded 369 KB
+
+* installing *source* package ‘biomformat’ ...
+** this is package ‘biomformat’ version ‘1.42.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Creating a generic function for ‘nrow’ from package ‘base’ in package ‘biomformat’
+Creating a generic function for ‘ncol’ from package ‘base’ in package ‘biomformat’
+Creating a generic function for ‘rownames’ from package ‘base’ in package ‘biomformat’
+Creating a generic function for ‘colnames’ from package ‘base’ in package ‘biomformat’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘biomformat’ as ‘biomformat_1.42.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (biomformat)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp3lJbGE/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m28.803s
+user	0m25.288s
+sys	0m2.076s

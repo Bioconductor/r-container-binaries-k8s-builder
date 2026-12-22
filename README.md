@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 557 (22%)
+- **Successfully Built:** 565 (22%)
 - **Failed:** 6 (0%)
-- **In Progress:** 101
+- **In Progress:** 93
 - **Not Started:** 1824
 
 **Progress:** 22%
@@ -16,7 +16,7 @@
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (557)
+## Successfully Built Packages (565)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -44,9 +44,9 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [BADER](https://bioconductor.org/packages/3.24/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.24/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BANDITS) |
-| [BG2](https://bioconductor.org/packages/3.24/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BG2) |
+| [BEclear](https://bioconductor.org/packages/3.24/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BEclear) |
 
-*... and 507 more ...*
+*... and 515 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,10 +87,9 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (101)
+## In Progress (93)
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
-- ⏳ `BEclear`
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -98,7 +97,6 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
-- ⏳ `EmpiricalBrownsMethod`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
@@ -109,8 +107,6 @@
 - ⏳ `Harman`
 - ⏳ `HilbertVisGUI`
 - ⏳ `HybridMTest`
-- ⏳ `IMPCdata`
-- ⏳ `INPower`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBig`
@@ -129,17 +125,21 @@
 - ⏳ `RbcBook1`
 - ⏳ `Rbwa`
 - ⏳ `Rgraphviz`
-- ⏳ `Rhtslib`
 - ⏳ `Rmagpie`
 - ⏳ `SPEM`
 - ⏳ `SRAdb`
-- ⏳ `Summix`
 - ⏳ `TrIdent`
 - ⏳ `UCSC.utils`
 - ⏳ `a4Core`
 - ⏳ `a4Preproc`
+- ⏳ `affy`
+- ⏳ `affycomp`
+- ⏳ `annotationTools`
+- ⏳ `antiProfiles`
+- ⏳ `bioDist`
+- ⏳ `biocroxytest`
 
-... and 51 more ...
+... and 43 more ...
 
 ## Not Yet Started (1824)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1774 more ...
 
 ---
-*Last updated: 2026-12-22 18:23:27 UTC*
-*Packages with verified BBS status: 194*
+*Last updated: 2026-12-22 18:24:51 UTC*
+*Packages with verified BBS status: 195*
