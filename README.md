@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 642 (25%)
+- **Successfully Built:** 655 (26%)
 - **Failed:** 7 (0%)
-- **In Progress:** 34
-- **Not Started:** 1805
+- **In Progress:** 38
+- **Not Started:** 1788
 
 **Progress:** 26%
 ```
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (642)
+## Successfully Built Packages (655)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -34,6 +34,7 @@
 | [ASSET](https://bioconductor.org/packages/3.24/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSET) |
 | [AWAggregator](https://bioconductor.org/packages/3.24/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.24/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AWFisher) |
+| [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 | [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
@@ -44,9 +45,8 @@
 | [AnVILGCP](https://bioconductor.org/packages/3.24/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILGCP) |
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
-| [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 592 more ...*
+*... and 605 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (34)
+## In Progress (38)
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -97,34 +97,38 @@
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `ExploreModelMatrix`
+- ⏳ `HTqPCR`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
 - ⏳ `MsCoreUtils`
-- ⏳ `OmicsMLRepoR`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
 - ⏳ `RCy3`
 - ⏳ `RCyjs`
 - ⏳ `RbcBook1`
 - ⏳ `Rgraphviz`
+- ⏳ `Rnits`
 - ⏳ `SRAdb`
+- ⏳ `STATegRa`
 - ⏳ `TrIdent`
+- ⏳ `TurboNorm`
 - ⏳ `UCSC.utils`
-- ⏳ `annotationTools`
+- ⏳ `a4Classif`
 - ⏳ `basilisk`
 - ⏳ `basilisk.utils`
-- ⏳ `bioDist`
 - ⏳ `biocmake`
-- ⏳ `cancerclass`
-- ⏳ `fgsea`
+- ⏳ `frmaTools`
 - ⏳ `gdscloud`
 - ⏳ `hypergraph`
+- ⏳ `plier`
+- ⏳ `pvac`
 - ⏳ `rawDiag`
 - ⏳ `rebook`
+- ⏳ `vsn`
 
-## Not Yet Started (1805)
+## Not Yet Started (1788)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -145,7 +149,6 @@
 - ⏸️ `AUCell`
 - ⏸️ `Aerith`
 - ⏸️ `AffiXcan`
-- ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
 - ⏸️ `Anaquin`
@@ -175,9 +178,10 @@
 - ⏸️ `BaalChIP`
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
+- ⏸️ `Banksy`
 
-... and 1755 more ...
+... and 1738 more ...
 
 ---
-*Last updated: 2026-12-22 18:40:18 UTC*
-*Packages with verified BBS status: 203*
+*Last updated: 2026-12-22 18:41:44 UTC*
+*Packages with verified BBS status: 204*
