@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 77 (3%)
+- **Successfully Built:** 82 (3%)
 - **Failed:** 3 (0%)
-- **In Progress:** 300
+- **In Progress:** 295
 - **Not Started:** 2108
 
 **Progress:** 3%
@@ -16,7 +16,7 @@
 █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (77)
+## Successfully Built Packages (82)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,15 +46,10 @@
 | [Wrench](https://bioconductor.org/packages/3.24/bioc/html/Wrench.html) | [log](logs/Wrench/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Wrench) |
 | [ctsGE](https://bioconductor.org/packages/3.24/bioc/html/ctsGE.html) | [log](logs/ctsGE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ctsGE) |
 
-*... and 27 more ...*
+*... and 32 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [lmdme](https://bioconductor.org/packages/3.24/bioc/html/lmdme.html) | [log](logs/lmdme/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/lmdme) |
-| [logicFS](https://bioconductor.org/packages/3.24/bioc/html/logicFS.html) | [log](logs/logicFS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/logicFS) |
-| [lpsymphony](https://bioconductor.org/packages/3.24/bioc/html/lpsymphony.html) | [log](logs/lpsymphony/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/lpsymphony) |
-| [maCorrPlot](https://bioconductor.org/packages/3.24/bioc/html/maCorrPlot.html) | [log](logs/maCorrPlot/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/maCorrPlot) |
-| [mapscape](https://bioconductor.org/packages/3.24/bioc/html/mapscape.html) | [log](logs/mapscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/mapscape) |
 | [marray](https://bioconductor.org/packages/3.24/bioc/html/marray.html) | [log](logs/marray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/marray) |
 | [matchBox](https://bioconductor.org/packages/3.24/bioc/html/matchBox.html) | [log](logs/matchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/matchBox) |
 | [mdp](https://bioconductor.org/packages/3.24/bioc/html/mdp.html) | [log](logs/mdp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/mdp) |
@@ -74,6 +69,11 @@
 | [ompBAM](https://bioconductor.org/packages/3.24/bioc/html/ompBAM.html) | [log](logs/ompBAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ompBAM) |
 | [onlineFDR](https://bioconductor.org/packages/3.24/bioc/html/onlineFDR.html) | [log](logs/onlineFDR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/onlineFDR) |
 | [pathifier](https://bioconductor.org/packages/3.24/bioc/html/pathifier.html) | [log](logs/pathifier/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/pathifier) |
+| [pathwayPCA](https://bioconductor.org/packages/3.24/bioc/html/pathwayPCA.html) | [log](logs/pathwayPCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/pathwayPCA) |
+| [pepXMLTab](https://bioconductor.org/packages/3.24/bioc/html/pepXMLTab.html) | [log](logs/pepXMLTab/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/pepXMLTab) |
+| [pgca](https://bioconductor.org/packages/3.24/bioc/html/pgca.html) | [log](logs/pgca/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/pgca) |
+| [phosphonormalizer](https://bioconductor.org/packages/3.24/bioc/html/phosphonormalizer.html) | [log](logs/phosphonormalizer/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/phosphonormalizer) |
+| [pickgene](https://bioconductor.org/packages/3.24/bioc/html/pickgene.html) | [log](logs/pickgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/pickgene) |
 | [prolfqua](https://bioconductor.org/packages/3.24/bioc/html/prolfqua.html) | [log](logs/prolfqua/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/prolfqua) |
 
 ## Failed Packages (3)
@@ -84,7 +84,7 @@
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 
-## In Progress (300)
+## In Progress (295)
 - ⏳ `AnnotationGx`
 - ⏳ `BG2`
 - ⏳ `BaseSpaceR`
@@ -136,7 +136,7 @@
 - ⏳ `GSALightning`
 - ⏳ `GSAR`
 
-... and 250 more ...
+... and 245 more ...
 
 ## Not Yet Started (2108)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 2058 more ...
 
 ---
-*Last updated: 2026-12-22 16:33:49 UTC*
-*Packages with verified BBS status: 77*
+*Last updated: 2026-12-22 16:37:25 UTC*
+*Packages with verified BBS status: 82*
