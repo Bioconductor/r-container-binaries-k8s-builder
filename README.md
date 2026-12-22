@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1030 (41%)
+- **Successfully Built:** 1037 (41%)
 - **Failed:** 12 (0%)
-- **In Progress:** 229
-- **Not Started:** 1218
+- **In Progress:** 223
+- **Not Started:** 1217
 
-**Progress:** 41%
+**Progress:** 42%
 ```
-████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1030)
+## Successfully Built Packages (1037)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 
-*... and 980 more ...*
+*... and 987 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,7 +93,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (229)
+## In Progress (223)
 - ⏳ `ADAMgui`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
@@ -145,9 +145,9 @@
 - ⏳ `MetMashR`
 - ⏳ `MetNet`
 
-... and 179 more ...
+... and 173 more ...
 
-## Not Yet Started (1218)
+## Not Yet Started (1217)
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -199,8 +199,8 @@
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 
-... and 1168 more ...
+... and 1167 more ...
 
 ---
-*Last updated: 2026-12-22 20:29:45 UTC*
+*Last updated: 2026-12-22 20:31:35 UTC*
 *Packages with verified BBS status: 223*
