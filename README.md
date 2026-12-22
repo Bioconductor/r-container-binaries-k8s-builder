@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 906 (36%)
+- **Successfully Built:** 912 (36%)
 - **Failed:** 10 (0%)
-- **In Progress:** 71
-- **Not Started:** 1502
+- **In Progress:** 66
+- **Not Started:** 1501
 
-**Progress:** 36%
+**Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (906)
+## Successfully Built Packages (912)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 856 more ...*
+*... and 862 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (71)
+## In Progress (66)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
@@ -102,7 +102,6 @@
 - ⏳ `DelayedRandomArray`
 - ⏳ `GeneRegionScan`
 - ⏳ `KEGGREST`
-- ⏳ `LACHESIS`
 - ⏳ `MEDME`
 - ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
@@ -123,16 +122,11 @@
 - ⏳ `TFARM`
 - ⏳ `TargetDecoy`
 - ⏳ `TnT`
-- ⏳ `altcdfenvs`
 - ⏳ `bamsignals`
 - ⏳ `baySeq`
-- ⏳ `bcSeq`
 - ⏳ `chromDraw`
 - ⏳ `cigarillo`
-- ⏳ `cleaver`
 - ⏳ `cnvGSA`
-- ⏳ `coRdon`
-- ⏳ `cogeqc`
 - ⏳ `crisprBase`
 - ⏳ `cytolib`
 - ⏳ `epialleleR`
@@ -142,10 +136,16 @@
 - ⏳ `geneRxCluster`
 - ⏳ `genomeIntervals`
 - ⏳ `ggmanh`
+- ⏳ `gtrellis`
+- ⏳ `heatmaps`
+- ⏳ `idr2d`
+- ⏳ `igvShiny`
+- ⏳ `loci2path`
+- ⏳ `megadepth`
 
-... and 21 more ...
+... and 16 more ...
 
-## Not Yet Started (1502)
+## Not Yet Started (1501)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -197,8 +197,8 @@
 - ⏸️ `BatchVaria`
 - ⏸️ `Battlefield`
 
-... and 1452 more ...
+... and 1451 more ...
 
 ---
-*Last updated: 2026-12-22 19:51:56 UTC*
+*Last updated: 2026-12-22 19:52:48 UTC*
 *Packages with verified BBS status: 214*
