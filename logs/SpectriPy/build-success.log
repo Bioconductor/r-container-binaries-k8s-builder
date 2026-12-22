@@ -1,0 +1,92 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'SpectriPy\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'SpectriPy'
+also installing the dependency ‘MsBackendMgf’
+
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/MsBackendMgf_1.22.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/SpectriPy_1.4.1.tar.gz'
+* installing *source* package ‘MsBackendMgf’ ...
+** this is package ‘MsBackendMgf’ version ‘1.22.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MsBackendMgf’ as ‘MsBackendMgf_1.22.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MsBackendMgf)
+* installing *source* package ‘SpectriPy’ ...
+** this is package ‘SpectriPy’ version ‘1.4.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Downloading uv...Done!
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+Downloading numba (3.7MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading lxml (5.0MiB)
+Downloading networkx (2.0MiB)
+Downloading matplotlib (9.4MiB)
+Downloading scipy (33.7MiB)
+Downloading scikit-learn (9.1MiB)
+Downloading fonttools (6.4MiB)
+Downloading llvmlite (56.9MiB)
+Downloading numpy (15.0MiB)
+Downloading pyarrow (59.8MiB)
+Downloading pandas (11.4MiB)
+Downloading pillow (6.8MiB)
+Downloading sqlalchemy (4.5MiB)
+Downloading fastobo (2.0MiB)
+Downloading psims (22.8MiB)
+Downloading rdkit (28.3MiB)
+ Downloaded kiwisolver
+ Downloaded fastobo
+ Downloaded networkx
+ Downloaded numba
+ Downloaded sqlalchemy
+ Downloaded lxml
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded scikit-learn
+ Downloaded matplotlib
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded psims
+ Downloaded rdkit
+ Downloaded scipy
+ Downloaded llvmlite
+ Downloaded pyarrow
+Installed 46 packages in 235ms
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SpectriPy’ as ‘SpectriPy_1.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SpectriPy)
+
+The downloaded source packages are in
+	‘/tmp/RtmphgI1HP/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m51.062s
+user	0m42.709s
+sys	0m9.553s

@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 763 (30%)
+- **Successfully Built:** 771 (30%)
 - **Failed:** 10 (0%)
-- **In Progress:** 124
-- **Not Started:** 1592
+- **In Progress:** 117
+- **Not Started:** 1591
 
 **Progress:** 31%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (763)
+## Successfully Built Packages (771)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 713 more ...*
+*... and 721 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (124)
+## In Progress (117)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
@@ -119,10 +119,8 @@
 - ⏳ `GeomxTools`
 - ⏳ `GrafGen`
 - ⏳ `HilbertCurve`
-- ⏳ `IWTomics`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
-- ⏳ `LOLA`
 - ⏳ `MEDME`
 - ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
@@ -142,10 +140,12 @@
 - ⏳ `PhyloProfile`
 - ⏳ `Qtlizer`
 - ⏳ `R4RNA`
+- ⏳ `Rcwl`
+- ⏳ `ResidualMatrix`
 
-... and 74 more ...
+... and 67 more ...
 
-## Not Yet Started (1592)
+## Not Yet Started (1591)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 
-... and 1542 more ...
+... and 1541 more ...
 
 ---
-*Last updated: 2026-12-22 19:18:31 UTC*
+*Last updated: 2026-12-22 19:20:27 UTC*
 *Packages with verified BBS status: 209*
