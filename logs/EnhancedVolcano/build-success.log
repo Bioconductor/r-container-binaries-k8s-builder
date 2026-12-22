@@ -1,0 +1,51 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'EnhancedVolcano\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'EnhancedVolcano'
+also installing the dependencies ‘Cairo’, ‘ggrastr’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/Cairo_1.7-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggrastr_1.0.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/EnhancedVolcano_1.32.0.tar.gz'
+* installing *binary* package ‘Cairo’ ...
+* package ‘Cairo’ successfully unpacked and SHA256 sums checked
+* ‘Cairo’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Cairo’ as ‘Cairo_1.7-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Cairo)
+* installing *source* package ‘EnhancedVolcano’ ...
+** this is package ‘EnhancedVolcano’ version ‘1.32.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EnhancedVolcano’ as ‘EnhancedVolcano_1.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EnhancedVolcano)
+* installing *binary* package ‘ggrastr’ ...
+* package ‘ggrastr’ successfully unpacked and SHA256 sums checked
+* ‘ggrastr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggrastr’ as ‘ggrastr_1.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggrastr)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp79ZJCs/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	4m47.321s
+user	0m11.741s
+sys	0m1.508s

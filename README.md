@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 231 (9%)
+- **Successfully Built:** 238 (9%)
 - **Failed:** 3 (0%)
-- **In Progress:** 208
+- **In Progress:** 201
 - **Not Started:** 2046
 
 **Progress:** 9%
@@ -16,7 +16,7 @@
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (231)
+## Successfully Built Packages (238)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -37,6 +37,7 @@
 | [BiocBuildReporter](https://bioconductor.org/packages/3.24/bioc/html/BiocBuildReporter.html) | [log](logs/BiocBuildReporter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBuildReporter) |
 | [BiocFileCache](https://bioconductor.org/packages/3.24/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocFileCache) |
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
+| [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 | [BridgeDbR](https://bioconductor.org/packages/3.24/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BridgeDbR) |
 | [Clomial](https://bioconductor.org/packages/3.24/bioc/html/Clomial.html) | [log](logs/Clomial/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Clomial) |
 | [ClusterJudge](https://bioconductor.org/packages/3.24/bioc/html/ClusterJudge.html) | [log](logs/ClusterJudge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ClusterJudge) |
@@ -44,9 +45,8 @@
 | [ComPrAn](https://bioconductor.org/packages/3.24/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.24/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DART) |
 | [DCATS](https://bioconductor.org/packages/3.24/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DCATS) |
-| [DEGseq](https://bioconductor.org/packages/3.24/bioc/html/DEGseq.html) | [log](logs/DEGseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DEGseq) |
 
-*... and 181 more ...*
+*... and 188 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 
-## In Progress (208)
+## In Progress (201)
 - ⏳ `AlphaBeta`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
@@ -96,7 +96,6 @@
 - ⏳ `BiocBaseUtils`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocMaintainerApp`
-- ⏳ `BiocStyle`
 - ⏳ `BiocVersion`
 - ⏳ `BufferedMatrix`
 - ⏳ `CARNIVAL`
@@ -116,15 +115,12 @@
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
-- ⏳ `EnhancedVolcano`
 - ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
-- ⏳ `FitHiC`
 - ⏳ `GENIE3`
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
-- ⏳ `GIGSEA`
 - ⏳ `GRENITS`
 - ⏳ `GSAR`
 - ⏳ `GSEAmining`
@@ -135,8 +131,12 @@
 - ⏳ `GraphAlignment`
 - ⏳ `HDTD`
 - ⏳ `HGC`
+- ⏳ `HIBAG`
+- ⏳ `HMMcopy`
+- ⏳ `HPAanalyze`
+- ⏳ `HPiP`
 
-... and 158 more ...
+... and 151 more ...
 
 ## Not Yet Started (2046)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1996 more ...
 
 ---
-*Last updated: 2026-12-22 17:12:02 UTC*
-*Packages with verified BBS status: 134*
+*Last updated: 2026-12-22 17:13:17 UTC*
+*Packages with verified BBS status: 135*
