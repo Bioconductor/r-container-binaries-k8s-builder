@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 920 (36%)
-- **Failed:** 10 (0%)
+- **Successfully Built:** 930 (37%)
+- **Failed:** 11 (0%)
 - **In Progress:** 61
-- **Not Started:** 1498
+- **Not Started:** 1487
 
 **Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (920)
+## Successfully Built Packages (930)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,14 +46,14 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 870 more ...*
+*... and 880 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tomoseqr](https://bioconductor.org/packages/3.24/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.24/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.24/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/toppgene) |
 | [tracktables](https://bioconductor.org/packages/3.24/bioc/html/tracktables.html) | [log](logs/tracktables/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tracktables) |
+| [transomics2cytoscape](https://bioconductor.org/packages/3.24/bioc/html/transomics2cytoscape.html) | [log](logs/transomics2cytoscape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/transomics2cytoscape) |
 | [treeio](https://bioconductor.org/packages/3.24/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.24/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/trio) |
 | [tripr](https://bioconductor.org/packages/3.24/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tripr) |
@@ -76,7 +76,7 @@
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.24/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (10)
+## Failed Packages (11)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -85,6 +85,7 @@
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
+| [cytolib](https://bioconductor.org/packages/3.24/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.24/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/martini) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
@@ -92,29 +93,28 @@
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
 ## In Progress (61)
+- ⏳ `AnnotationDbi`
 - ⏳ `AnnotationFilter`
+- ⏳ `AssessORF`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
-- ⏳ `Chromatograms`
 - ⏳ `DelayedMatrixStats`
 - ⏳ `DelayedRandomArray`
-- ⏳ `GeneRegionScan`
-- ⏳ `MSstatsLiP`
-- ⏳ `MSstatsShiny`
-- ⏳ `MetCirc`
+- ⏳ `FELLA`
+- ⏳ `KEGGemUP`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
-- ⏳ `MsBackendMetaboLights`
 - ⏳ `MsBackendMetabolomicsWorkbench`
 - ⏳ `MsBackendMgf`
 - ⏳ `MsBackendMsp`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsBackendRawFileReader`
 - ⏳ `MsBackendSql`
-- ⏳ `Rcwl`
+- ⏳ `ROntoTools`
 - ⏳ `SAIGEgds`
 - ⏳ `SeqVarTools`
 - ⏳ `SummarizedExperiment`
+- ⏳ `SynExtend`
 - ⏳ `TDbasedUFE`
 - ⏳ `TFARM`
 - ⏳ `TargetDecoy`
@@ -125,7 +125,6 @@
 - ⏳ `cigarillo`
 - ⏳ `cnvGSA`
 - ⏳ `crisprBase`
-- ⏳ `cytolib`
 - ⏳ `epialleleR`
 - ⏳ `fastRanges`
 - ⏳ `fastseg`
@@ -140,12 +139,14 @@
 - ⏳ `megadepth`
 - ⏳ `methimpute`
 - ⏳ `oncoscanR`
+- ⏳ `openPrimeR`
 - ⏳ `packFinder`
 - ⏳ `panelcn.mops`
+- ⏳ `peakCombiner`
 
 ... and 11 more ...
 
-## Not Yet Started (1498)
+## Not Yet Started (1487)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -166,12 +167,10 @@
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
 - ⏸️ `Anaquin`
-- ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
-- ⏸️ `AssessORF`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BBCAnalyzer`
@@ -196,9 +195,11 @@
 - ⏸️ `BatchSVG`
 - ⏸️ `BatchVaria`
 - ⏸️ `Battlefield`
+- ⏸️ `BayesSpace`
+- ⏸️ `BgeeCall`
 
-... and 1448 more ...
+... and 1437 more ...
 
 ---
-*Last updated: 2026-12-22 19:55:05 UTC*
-*Packages with verified BBS status: 214*
+*Last updated: 2026-12-22 19:56:43 UTC*
+*Packages with verified BBS status: 216*
