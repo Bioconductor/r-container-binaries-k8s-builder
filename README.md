@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 778 (31%)
+- **Successfully Built:** 782 (31%)
 - **Failed:** 10 (0%)
-- **In Progress:** 113
-- **Not Started:** 1588
+- **In Progress:** 116
+- **Not Started:** 1581
 
 **Progress:** 31%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (778)
+## Successfully Built Packages (782)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 728 more ...*
+*... and 732 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,12 +91,11 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (113)
+## In Progress (116)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
 - ⏳ `BiocHail`
-- ⏳ `BiocNeighbors`
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
@@ -111,6 +110,8 @@
 - ⏳ `DelayedRandomArray`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `EnrichedHeatmap`
+- ⏳ `GBScleanR`
+- ⏳ `GDSArray`
 - ⏳ `GMRP`
 - ⏳ `GeneRegionScan`
 - ⏳ `GenomAutomorphism`
@@ -140,12 +141,11 @@
 - ⏳ `R4RNA`
 - ⏳ `Rcwl`
 - ⏳ `ResidualMatrix`
-- ⏳ `Rsamtools`
-- ⏳ `SELEX`
+- ⏳ `SAIGEgds`
 
-... and 63 more ...
+... and 66 more ...
 
-## Not Yet Started (1588)
+## Not Yet Started (1581)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
 
-... and 1538 more ...
+... and 1531 more ...
 
 ---
-*Last updated: 2026-12-22 19:21:45 UTC*
+*Last updated: 2026-12-22 19:22:59 UTC*
 *Packages with verified BBS status: 209*
