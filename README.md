@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 323 (12%)
+- **Successfully Built:** 332 (13%)
 - **Failed:** 5 (0%)
-- **In Progress:** 135
+- **In Progress:** 126
 - **Not Started:** 2025
 
 **Progress:** 13%
@@ -16,7 +16,7 @@
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (323)
+## Successfully Built Packages (332)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 273 more ...*
+*... and 282 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [sights](https://bioconductor.org/packages/3.24/bioc/html/sights.html) | [log](logs/sights/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/sights) |
 | [similaRpeak](https://bioconductor.org/packages/3.24/bioc/html/similaRpeak.html) | [log](logs/similaRpeak/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/similaRpeak) |
 | [sincell](https://bioconductor.org/packages/3.24/bioc/html/sincell.html) | [log](logs/sincell/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/sincell) |
 | [sizepower](https://bioconductor.org/packages/3.24/bioc/html/sizepower.html) | [log](logs/sizepower/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/sizepower) |
@@ -68,6 +67,7 @@
 | [swfdr](https://bioconductor.org/packages/3.24/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.24/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/switchBox) |
 | [tidysbml](https://bioconductor.org/packages/3.24/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tidysbml) |
+| [timescape](https://bioconductor.org/packages/3.24/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.24/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.24/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tomoseqr) |
 | [treeio](https://bioconductor.org/packages/3.24/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/treeio) |
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (135)
+## In Progress (126)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnVILGCP`
@@ -97,7 +97,6 @@
 - ⏳ `BiocGenerics`
 - ⏳ `BiocVersion`
 - ⏳ `CARNIVAL`
-- ⏳ `CONSTANd`
 - ⏳ `CausalR`
 - ⏳ `CytoGLMM`
 - ⏳ `DEsingle`
@@ -116,7 +115,6 @@
 - ⏳ `HilbertVisGUI`
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
-- ⏳ `Icens`
 - ⏳ `IsoCorrectoR`
 - ⏳ `KinSwingR`
 - ⏳ `MSstatsResponse`
@@ -131,14 +129,16 @@
 - ⏳ `Rbwa`
 - ⏳ `RedisParam`
 - ⏳ `Rhtslib`
-- ⏳ `S4Cartographer`
 - ⏳ `SANTA`
 - ⏳ `SCFA`
 - ⏳ `SIMLR`
 - ⏳ `SNPediaR`
 - ⏳ `STRINGdb`
+- ⏳ `SUITOR`
+- ⏳ `Summix`
+- ⏳ `SuperCellCyto`
 
-... and 85 more ...
+... and 76 more ...
 
 ## Not Yet Started (2025)
 - ⏸️ `ABarray`
@@ -195,5 +195,5 @@
 ... and 1975 more ...
 
 ---
-*Last updated: 2026-12-22 17:37:27 UTC*
-*Packages with verified BBS status: 160*
+*Last updated: 2026-12-22 17:38:44 UTC*
+*Packages with verified BBS status: 161*
