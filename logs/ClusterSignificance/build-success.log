@@ -1,0 +1,133 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ClusterSignificance\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'ClusterSignificance'
+also installing the dependencies ‘dotCall64’, ‘spam’, ‘maps’, ‘fields’, ‘RhpcBLASctl’, ‘rex’, ‘pracma’, ‘princurve’, ‘scatterplot3d’, ‘plsgenomics’, ‘covr’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/dotCall64_1.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/spam_2.11-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/maps_3.4.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fields_18.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/RhpcBLASctl_0.23-42.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rex_1.2.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pracma_2.4.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/princurve_2.1.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/scatterplot3d_0.3-45.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/plsgenomics_1.5-3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/covr_4.1.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/ClusterSignificance_1.42.0.tar.gz'
+* installing *binary* package ‘dotCall64’ ...
+* package ‘dotCall64’ successfully unpacked and SHA256 sums checked
+* ‘dotCall64’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dotCall64’ as ‘dotCall64_1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dotCall64)
+* installing *binary* package ‘maps’ ...
+* package ‘maps’ successfully unpacked and SHA256 sums checked
+* ‘maps’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘maps’ as ‘maps_3.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (maps)
+* installing *binary* package ‘RhpcBLASctl’ ...
+* package ‘RhpcBLASctl’ successfully unpacked and SHA256 sums checked
+* ‘RhpcBLASctl’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RhpcBLASctl’ as ‘RhpcBLASctl_0.23-42_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RhpcBLASctl)
+* installing *binary* package ‘rex’ ...
+* package ‘rex’ successfully unpacked and SHA256 sums checked
+* ‘rex’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rex’ as ‘rex_1.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rex)
+* installing *binary* package ‘pracma’ ...
+* package ‘pracma’ successfully unpacked and SHA256 sums checked
+* ‘pracma’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pracma’ as ‘pracma_2.4.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pracma)
+* installing *binary* package ‘princurve’ ...
+* package ‘princurve’ successfully unpacked and SHA256 sums checked
+* ‘princurve’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘princurve’ as ‘princurve_2.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (princurve)
+* installing *binary* package ‘scatterplot3d’ ...
+* package ‘scatterplot3d’ successfully unpacked and SHA256 sums checked
+* ‘scatterplot3d’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scatterplot3d’ as ‘scatterplot3d_0.3-45_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scatterplot3d)
+* installing *binary* package ‘spam’ ...
+* package ‘spam’ successfully unpacked and SHA256 sums checked
+* ‘spam’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spam’ as ‘spam_2.11-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spam)
+* installing *binary* package ‘covr’ ...
+* package ‘covr’ successfully unpacked and SHA256 sums checked
+* ‘covr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘covr’ as ‘covr_4.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (covr)
+* installing *source* package ‘ClusterSignificance’ ...
+** this is package ‘ClusterSignificance’ version ‘1.42.0’
+** using staged installation
+Found the following possibly unsafe calls:
+  0 - 2 - 5778 - 7014
+  0 - 2 - 5778
+  0 - 2
+Please only use calls to ‘person’, ‘as.person’, ‘c’, ‘list’, ‘paste’, ‘paste0’.
+Warning in .canonicalize(comment) :
+  Arguments of person() should be character or NULL
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ClusterSignificance’ as ‘ClusterSignificance_1.42.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ClusterSignificance)
+* installing *binary* package ‘fields’ ...
+* package ‘fields’ successfully unpacked and SHA256 sums checked
+* ‘fields’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fields’ as ‘fields_18.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fields)
+* installing *binary* package ‘plsgenomics’ ...
+* package ‘plsgenomics’ successfully unpacked and SHA256 sums checked
+* ‘plsgenomics’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘plsgenomics’ as ‘plsgenomics_1.5-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (plsgenomics)
+
+The downloaded source packages are in
+	‘/tmp/RtmpbjcIYI/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m12.812s
+user	0m10.672s
+sys	0m2.161s
