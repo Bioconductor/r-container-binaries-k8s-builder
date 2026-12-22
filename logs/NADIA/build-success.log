@@ -1,0 +1,87 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'NADIA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'NADIA'
+also installing the dependencies ‘comprehenr’, ‘yyjsonr’, ‘rrcovNA’, ‘BERT’, ‘highcharter’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/comprehenr_0.6.10.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/yyjsonr_0.1.22.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rrcovNA_0.5-3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/BERT_1.10.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/highcharter_12.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/NADIA_1.0.1.tar.gz'
+* installing *binary* package ‘comprehenr’ ...
+* package ‘comprehenr’ successfully unpacked and SHA256 sums checked
+* ‘comprehenr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘comprehenr’ as ‘comprehenr_0.6.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (comprehenr)
+* installing *binary* package ‘yyjsonr’ ...
+* package ‘yyjsonr’ successfully unpacked and SHA256 sums checked
+* ‘yyjsonr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘yyjsonr’ as ‘yyjsonr_0.1.22_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (yyjsonr)
+* installing *binary* package ‘rrcovNA’ ...
+* package ‘rrcovNA’ successfully unpacked and SHA256 sums checked
+* ‘rrcovNA’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rrcovNA’ as ‘rrcovNA_0.5-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rrcovNA)
+* installing *source* package ‘BERT’ ...
+** this is package ‘BERT’ version ‘1.10.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BERT’ as ‘BERT_1.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BERT)
+* installing *binary* package ‘highcharter’ ...
+* package ‘highcharter’ successfully unpacked and SHA256 sums checked
+* ‘highcharter’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘highcharter’ as ‘highcharter_12.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (highcharter)
+* installing *source* package ‘NADIA’ ...
+** this is package ‘NADIA’ version ‘1.0.1’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘NADIA’ as ‘NADIA_1.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (NADIA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpdmQrcz/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m28.867s
+user	0m25.373s
+sys	0m3.294s
