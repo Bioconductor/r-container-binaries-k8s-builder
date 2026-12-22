@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 424 (17%)
+- **Successfully Built:** 440 (17%)
 - **Failed:** 5 (0%)
-- **In Progress:** 166
-- **Not Started:** 1893
+- **In Progress:** 154
+- **Not Started:** 1889
 
 **Progress:** 17%
 ```
 ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (424)
+## Successfully Built Packages (440)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BioCartaImage](https://bioconductor.org/packages/3.24/bioc/html/BioCartaImage.html) | [log](logs/BioCartaImage/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BioCartaImage) |
 | [Biobase](https://bioconductor.org/packages/3.24/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Biobase) |
 
-*... and 374 more ...*
+*... and 390 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [spkTools](https://bioconductor.org/packages/3.24/bioc/html/spkTools.html) | [log](logs/spkTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/spkTools) |
 | [splots](https://bioconductor.org/packages/3.24/bioc/html/splots.html) | [log](logs/splots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/splots) |
 | [ssize](https://bioconductor.org/packages/3.24/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssize) |
 | [ssrch](https://bioconductor.org/packages/3.24/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssrch) |
@@ -67,6 +66,7 @@
 | [tkWidgets](https://bioconductor.org/packages/3.24/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.24/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tomoseqr) |
 | [treeio](https://bioconductor.org/packages/3.24/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/treeio) |
+| [trio](https://bioconductor.org/packages/3.24/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/trio) |
 | [tripr](https://bioconductor.org/packages/3.24/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tripr) |
 | [twilight](https://bioconductor.org/packages/3.24/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twilight) |
 | [variancePartition](https://bioconductor.org/packages/3.24/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/variancePartition) |
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (166)
+## In Progress (154)
 - ⏳ `ABarray`
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
@@ -103,7 +103,6 @@
 - ⏳ `CausalR`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `CytoGLMM`
-- ⏳ `DEsingle`
 - ⏳ `DFP`
 - ⏳ `EBarrays`
 - ⏳ `EMDomics`
@@ -129,18 +128,19 @@
 - ⏳ `MetID`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
-- ⏳ `MiPP`
 - ⏳ `MsStash`
 - ⏳ `Mulcom`
 - ⏳ `NOISeq`
 - ⏳ `NPARC`
 - ⏳ `NanoStringDiff`
 - ⏳ `NormqPCR`
-- ⏳ `OrderedList`
+- ⏳ `OmicsMLRepoR`
+- ⏳ `PCAN`
+- ⏳ `PLPE`
 
-... and 116 more ...
+... and 104 more ...
 
-## Not Yet Started (1893)
+## Not Yet Started (1889)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +192,8 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSpaRse`
 
-... and 1843 more ...
+... and 1839 more ...
 
 ---
-*Last updated: 2026-12-22 17:55:48 UTC*
-*Packages with verified BBS status: 176*
+*Last updated: 2026-12-22 17:57:35 UTC*
+*Packages with verified BBS status: 177*
