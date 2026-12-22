@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 317 (12%)
-- **Failed:** 4 (0%)
-- **In Progress:** 142
+- **Successfully Built:** 319 (12%)
+- **Failed:** 5 (0%)
+- **In Progress:** 139
 - **Not Started:** 2025
 
-**Progress:** 12%
+**Progress:** 13%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (317)
+## Successfully Built Packages (319)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 267 more ...*
+*... and 269 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,16 +76,17 @@
 | [widgetTools](https://bioconductor.org/packages/3.24/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/widgetTools) |
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
 
-## Failed Packages (4)
+## Failed Packages (5)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.24/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (142)
+## In Progress (139)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnVILGCP`
@@ -127,7 +128,6 @@
 - ⏳ `RImmPort`
 - ⏳ `RNASeqPower`
 - ⏳ `RProtoBufLib`
-- ⏳ `RbowtieCuda`
 - ⏳ `Rbwa`
 - ⏳ `RedisParam`
 - ⏳ `Rhtslib`
@@ -135,9 +135,10 @@
 - ⏳ `SANTA`
 - ⏳ `SCFA`
 - ⏳ `SIMLR`
-- ⏳ `SNAGEE`
+- ⏳ `SNPediaR`
+- ⏳ `STRINGdb`
 
-... and 92 more ...
+... and 89 more ...
 
 ## Not Yet Started (2025)
 - ⏸️ `ABarray`
@@ -194,5 +195,5 @@
 ... and 1975 more ...
 
 ---
-*Last updated: 2026-12-22 17:35:23 UTC*
+*Last updated: 2026-12-22 17:36:16 UTC*
 *Packages with verified BBS status: 160*
