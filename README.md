@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 610 (24%)
+- **Successfully Built:** 619 (24%)
 - **Failed:** 7 (0%)
-- **In Progress:** 57
-- **Not Started:** 1814
+- **In Progress:** 49
+- **Not Started:** 1813
 
-**Progress:** 24%
+**Progress:** 25%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (610)
+## Successfully Built Packages (619)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 560 more ...*
+*... and 569 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (57)
+## In Progress (49)
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -97,11 +97,11 @@
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `ExploreModelMatrix`
+- ⏳ `GenProSeq`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
 - ⏳ `HELP`
 - ⏳ `HEM`
-- ⏳ `Harman`
 - ⏳ `HybridMTest`
 - ⏳ `IRanges`
 - ⏳ `MMUPHin`
@@ -131,18 +131,15 @@
 - ⏳ `cellxgenedp`
 - ⏳ `covEB`
 - ⏳ `ddCt`
-- ⏳ `diffuStats`
-- ⏳ `dir.expiry`
 - ⏳ `discordant`
 - ⏳ `dks`
 - ⏳ `dyebias`
 - ⏳ `ecolitk`
-- ⏳ `eds`
 - ⏳ `faers`
+- ⏳ `fgsea`
+- ⏳ `hypergraph`
 
-... and 7 more ...
-
-## Not Yet Started (1814)
+## Not Yet Started (1813)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +191,8 @@
 - ⏸️ `BadRegionFinder`
 - ⏸️ `BamScale`
 
-... and 1764 more ...
+... and 1763 more ...
 
 ---
-*Last updated: 2026-12-22 18:34:50 UTC*
+*Last updated: 2026-12-22 18:36:04 UTC*
 *Packages with verified BBS status: 203*
