@@ -56,7 +56,6 @@
     "GOstats",
     "ReportingTools",
     "Glimma",
-    "DESeq2",
     "Category",
     "RBGL",
     "GSEABase",
@@ -82,9 +81,7 @@
     "ensembldb",
     "biovizBase"
   ],
-  "Anaquin": [
-    "DESeq2"
-  ],
+  "Anaquin": [],
   "AnnotationHubData": [
     "GenomicFeatures",
     "rtracklayer",
@@ -179,7 +176,6 @@
     "cigarillo"
   ],
   "BatchQC": [
-    "DESeq2",
     "scuttle"
   ],
   "BatchVaria": [],
@@ -401,16 +397,13 @@
     "RBGL",
     "GSEABase"
   ],
-  "CeTF": [
-    "DESeq2"
-  ],
+  "CeTF": [],
   "CellBarcode": [
     "ShortRead",
     "GenomicAlignments",
     "cigarillo"
   ],
   "CellBench": [],
-  "CellMentor": [],
   "CellMixS": [
     "scuttle"
   ],
@@ -455,7 +448,6 @@
     "GenomicFeatures",
     "ShortRead",
     "systemPipeR",
-    "DESeq2",
     "GreyListChIP",
     "cigarillo",
     "rtracklayer",
@@ -530,7 +522,6 @@
   ],
   "CleanUpRNAseq": [
     "BSgenome",
-    "DESeq2",
     "ensembldb",
     "qsmooth",
     "rtracklayer",
@@ -667,19 +658,13 @@
   ],
   "DAPAR": [],
   "DAssemble": [],
-  "DEFormats": [
-    "DESeq2"
-  ],
+  "DEFormats": [],
   "DEGraph": [
     "RBGL",
     "NCIgraph"
   ],
-  "DEGreport": [
-    "DESeq2"
-  ],
-  "DELocal": [
-    "DESeq2"
-  ],
+  "DEGreport": [],
+  "DELocal": [],
   "DEP": [],
   "DEScan2": [
     "ChIPpeakAnno",
@@ -692,20 +677,15 @@
     "cigarillo",
     "BSgenome"
   ],
-  "DESeq2": [],
   "DESpace": [
     "scuttle"
   ],
-  "DEWSeq": [
-    "DESeq2"
-  ],
+  "DEWSeq": [],
   "DEXSeq": [
-    "DESeq2",
     "geneplotter"
   ],
   "DEsubs": [
-    "RBGL",
-    "DESeq2"
+    "RBGL"
   ],
   "DExMA": [],
   "DMCFB": [
@@ -749,7 +729,6 @@
   "DOTSeq": [
     "BSgenome",
     "txdbmaker",
-    "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
@@ -758,7 +737,6 @@
   "DOtools": [
     "zellkonverter",
     "scDblFinder",
-    "DESeq2",
     "scuttle",
     "rtracklayer",
     "GenomicAlignments",
@@ -772,7 +750,6 @@
     "cigarillo"
   ],
   "DaMiRseq": [
-    "DESeq2",
     "EDASeq",
     "ShortRead",
     "GenomicFeatures",
@@ -803,9 +780,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "DeeDeeExperiment": [
-    "DESeq2"
-  ],
+  "DeeDeeExperiment": [],
   "DegCre": [
     "plotgardener",
     "plyranges",
@@ -824,7 +799,6 @@
   "DiffBind": [
     "GenomicAlignments",
     "systemPipeR",
-    "DESeq2",
     "GreyListChIP",
     "cigarillo",
     "BSgenome",
@@ -842,9 +816,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "DspikeIn": [
-    "DESeq2"
-  ],
+  "DspikeIn": [],
   "DuplexDiscovereR": [
     "Gviz",
     "rtracklayer",
@@ -856,9 +828,7 @@
     "GenomicAlignments",
     "VariantAnnotation"
   ],
-  "EBSEA": [
-    "DESeq2"
-  ],
+  "EBSEA": [],
   "EDASeq": [
     "ShortRead",
     "GenomicFeatures",
@@ -904,9 +874,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "ERSSA": [
-    "DESeq2"
-  ],
+  "ERSSA": [],
   "EnrichmentBrowser": [
     "GSEABase",
     "pathview"
@@ -979,8 +947,7 @@
     "OUTRIDER",
     "txdbmaker",
     "rtracklayer",
-    "cigarillo",
-    "DESeq2"
+    "cigarillo"
   ],
   "FastqCleaner": [
     "ShortRead",
@@ -1025,7 +992,6 @@
   "GARS": [
     "DaMiRseq",
     "MLSeq",
-    "DESeq2",
     "EDASeq",
     "ShortRead",
     "GenomicFeatures",
@@ -1034,15 +1000,12 @@
     "cigarillo"
   ],
   "GDCRNATools": [
-    "DESeq2",
     "pathview"
   ],
   "GENESIS": [
     "SeqVarTools"
   ],
-  "GExPipe": [
-    "DESeq2"
-  ],
+  "GExPipe": [],
   "GNOSIS": [
     "cBioPortalData",
     "RTCGAToolbox",
@@ -1072,7 +1035,6 @@
     "cigarillo"
   ],
   "GRaNIE": [
-    "DESeq2",
     "ensembldb",
     "GenomicFeatures",
     "rtracklayer",
@@ -1085,9 +1047,7 @@
     "GSEABase",
     "pathview"
   ],
-  "GSEAlens": [
-    "DESeq2"
-  ],
+  "GSEAlens": [],
   "GSRI": [
     "GSEABase"
   ],
@@ -1140,7 +1100,6 @@
     "VariantAnnotation"
   ],
   "GeneTonic": [
-    "DESeq2",
     "mosdef",
     "goseq",
     "rtracklayer",
@@ -1215,9 +1174,7 @@
     "cigarillo"
   ],
   "GeoTcgaData": [],
-  "Glimma": [
-    "DESeq2"
-  ],
+  "Glimma": [],
   "GlobalAncova": [
     "GSEABase"
   ],
@@ -1249,9 +1206,7 @@
     "cigarillo",
     "VariantAnnotation"
   ],
-  "HTSFilter": [
-    "DESeq2"
-  ],
+  "HTSFilter": [],
   "HelloRanges": [
     "BSgenome",
     "GenomicFeatures",
@@ -1315,13 +1270,10 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "HybridExpress": [
-    "DESeq2"
-  ],
+  "HybridExpress": [],
   "INSPEcT": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "DESeq2",
     "rtracklayer",
     "cigarillo"
   ],
@@ -1361,7 +1313,6 @@
     "txdbmaker",
     "GenomicAlignments",
     "DEXSeq",
-    "DESeq2",
     "geneplotter",
     "cigarillo",
     "rtracklayer",
@@ -1380,7 +1331,6 @@
     "BSgenome",
     "rtracklayer",
     "tximeta",
-    "DESeq2",
     "geneplotter",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -1480,12 +1430,8 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "MIRit": [
-    "DESeq2"
-  ],
-  "MLSeq": [
-    "DESeq2"
-  ],
+  "MIRit": [],
+  "MLSeq": [],
   "MMDiff2": [
     "BSgenome",
     "rtracklayer",
@@ -1600,9 +1546,7 @@
   "MsQuality": [],
   "MultiAssaySpatialExperiment": [],
   "MultiBaC": [],
-  "MultiRNAflow": [
-    "DESeq2"
-  ],
+  "MultiRNAflow": [],
   "MungeSumstats": [
     "BSgenome",
     "VariantAnnotation",
@@ -1644,9 +1588,7 @@
     "ensembldb",
     "TFBSTools"
   ],
-  "NBAMSeq": [
-    "DESeq2"
-  ],
+  "NBAMSeq": [],
   "NCIgraph": [
     "RBGL"
   ],
@@ -1657,9 +1599,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "NetActivity": [
-    "DESeq2"
-  ],
+  "NetActivity": [],
   "NoRCE": [
     "rtracklayer",
     "GenomicFeatures",
@@ -1696,7 +1636,6 @@
   "ORFik": [
     "GenomicAlignments",
     "BSgenome",
-    "DESeq2",
     "GenomicFeatures",
     "rtracklayer",
     "txdbmaker",
@@ -1709,7 +1648,6 @@
   ],
   "OUTRIDER": [
     "GenomicFeatures",
-    "DESeq2",
     "txdbmaker",
     "rtracklayer",
     "GenomicAlignments",
@@ -1747,23 +1685,18 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "POMA": [
-    "DESeq2"
-  ],
+  "POMA": [],
   "PREDA": [],
   "PROMISE": [
     "GSEABase"
   ],
   "PRONE": [
-    "POMA",
-    "DESeq2"
+    "POMA"
   ],
   "PanomiR": [
     "GSEABase"
   ],
-  "PathoStat": [
-    "DESeq2"
-  ],
+  "PathoStat": [],
   "PeacoQC": [
     "flowCore",
     "flowWorkspace",
@@ -1931,7 +1864,6 @@
   ],
   "RFLOMICS": [
     "coseq",
-    "DESeq2",
     "HTSFilter"
   ],
   "RITAN": [
@@ -2056,9 +1988,7 @@
     "AUCell",
     "GSEABase"
   ],
-  "RegEnrich": [
-    "DESeq2"
-  ],
+  "RegEnrich": [],
   "RegionalST": [
     "BayesSpace",
     "scuttle"
@@ -2067,7 +1997,6 @@
     "Category",
     "GOstats",
     "GSEABase",
-    "DESeq2",
     "ggbio",
     "RBGL",
     "biovizBase",
@@ -2094,20 +2023,17 @@
     "rtracklayer",
     "GenomicAlignments",
     "BSgenome",
-    "DESeq2",
     "txdbmaker",
     "cigarillo"
   ],
   "RiboDiPA": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "DESeq2",
     "txdbmaker",
     "cigarillo",
     "rtracklayer"
   ],
   "Rmmquant": [
-    "DESeq2",
     "GenomicFeatures",
     "rtracklayer",
     "GenomicAlignments",
@@ -2169,9 +2095,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "SEtools": [
-    "DESeq2"
-  ],
+  "SEtools": [],
   "SGSeq": [
     "GenomicAlignments",
     "GenomicFeatures",
@@ -2232,9 +2156,7 @@
     "flowCore",
     "cytolib"
   ],
-  "SeqGSEA": [
-    "DESeq2"
-  ],
+  "SeqGSEA": [],
   "SeqVarTools": [],
   "ShortRead": [
     "GenomicAlignments",
@@ -2329,7 +2251,6 @@
     "cigarillo"
   ],
   "SurfR": [
-    "DESeq2",
     "TCGAbiolinks"
   ],
   "SynExtend": [],
@@ -2342,14 +2263,11 @@
   ],
   "TBSignatureProfiler": [
     "ASSIGN",
-    "DESeq2",
     "GSVA",
     "singscore",
     "GSEABase"
   ],
-  "TCC": [
-    "DESeq2"
-  ],
+  "TCC": [],
   "TCGAbiolinks": [],
   "TCGAutils": [
     "GenomicFeatures",
@@ -2362,7 +2280,6 @@
     "cigarillo"
   ],
   "TEKRABber": [
-    "DESeq2",
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
@@ -2391,7 +2308,6 @@
     "ORFik",
     "GenomicAlignments",
     "BSgenome",
-    "DESeq2",
     "GenomicFeatures",
     "rtracklayer",
     "txdbmaker",
@@ -2446,7 +2362,6 @@
     "ShortRead",
     "regioneR",
     "BSgenome",
-    "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
@@ -2489,9 +2404,7 @@
     "GenomicFeatures",
     "cigarillo"
   ],
-  "VISTA": [
-    "DESeq2"
-  ],
+  "VISTA": [],
   "VaSP": [
     "ballgown",
     "GenomicAlignments",
@@ -2587,7 +2500,6 @@
     "GOstats",
     "ReportingTools",
     "Glimma",
-    "DESeq2",
     "Category",
     "RBGL",
     "GSEABase",
@@ -2633,9 +2545,7 @@
     "cigarillo"
   ],
   "anansi": [],
-  "animalcules": [
-    "DESeq2"
-  ],
+  "animalcules": [],
   "annoLinker": [
     "trackViewer",
     "GenomicAlignments",
@@ -2652,9 +2562,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "anota2seq": [
-    "DESeq2"
-  ],
+  "anota2seq": [],
   "apComplex": [
     "RBGL"
   ],
@@ -2726,8 +2634,7 @@
     "cigarillo"
   ],
   "benchdamic": [
-    "zinbwave",
-    "DESeq2"
+    "zinbwave"
   ],
   "bigmelon": [
     "wateRmelon",
@@ -2792,7 +2699,6 @@
   ],
   "blacksheepr": [
     "DEXSeq",
-    "DESeq2",
     "geneplotter"
   ],
   "blase": [
@@ -2822,8 +2728,7 @@
     "cigarillo"
   ],
   "broadSeq": [
-    "DELocal",
-    "DESeq2"
+    "DELocal"
   ],
   "bsseq": [
     "BSgenome",
@@ -2882,7 +2787,6 @@
     "cigarillo"
   ],
   "carnation": [
-    "DESeq2",
     "GeneTonic",
     "mosdef",
     "goseq",
@@ -3007,7 +2911,6 @@
   "cigarillo": [],
   "circRNAprofiler": [
     "rtracklayer",
-    "DESeq2",
     "gwascat",
     "BSgenome",
     "GenomicFeatures",
@@ -3105,15 +3008,12 @@
     "cigarillo"
   ],
   "coseq": [
-    "DESeq2",
     "HTSFilter"
   ],
   "cosmiq": [
     "xcms"
   ],
-  "countsimQC": [
-    "DESeq2"
-  ],
+  "countsimQC": [],
   "cpvSNP": [
     "GenomicFeatures",
     "GSEABase",
@@ -3208,9 +3108,7 @@
     "flowCore",
     "cytolib"
   ],
-  "cypress": [
-    "DESeq2"
-  ],
+  "cypress": [],
   "cytoMEM": [
     "flowCore",
     "cytolib"
@@ -3224,9 +3122,7 @@
   ],
   "cytolib": [],
   "cytoviewer": [],
-  "daVis": [
-    "DESeq2"
-  ],
+  "daVis": [],
   "dada2": [
     "ShortRead",
     "GenomicAlignments",
@@ -3265,9 +3161,7 @@
     "cytolib",
     "flowViz"
   ],
-  "debrowser": [
-    "DESeq2"
-  ],
+  "debrowser": [],
   "decemedip": [
     "MEDIPS",
     "BSgenome",
@@ -3300,9 +3194,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "deltaCaptureC": [
-    "DESeq2"
-  ],
+  "deltaCaptureC": [],
   "demuxSNP": [
     "VariantAnnotation",
     "ensembldb",
@@ -3348,7 +3240,6 @@
     "DEXSeq",
     "rtracklayer",
     "ensembldb",
-    "DESeq2",
     "geneplotter",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -3544,8 +3435,7 @@
     "cigarillo"
   ],
   "exploreSE": [
-    "DeeDeeExperiment",
-    "DESeq2"
+    "DeeDeeExperiment"
   ],
   "extraChIPs": [
     "rtracklayer",
@@ -3716,7 +3606,6 @@
   ],
   "fourSynergy": [
     "karyoploteR",
-    "DESeq2",
     "regioneR",
     "rtracklayer",
     "biovizBase",
@@ -3803,9 +3692,7 @@
   "gep2pep": [
     "GSEABase"
   ],
-  "gg4way": [
-    "DESeq2"
-  ],
+  "gg4way": [],
   "ggbio": [
     "biovizBase",
     "GenomicAlignments",
@@ -3875,9 +3762,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "hermes": [
-    "DESeq2"
-  ],
+  "hermes": [],
   "hicVennDiagram": [
     "rtracklayer",
     "GenomicAlignments",
@@ -3911,9 +3796,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "iSEEde": [
-    "DESeq2"
-  ],
+  "iSEEde": [],
   "iSEEtree": [
     "miaViz",
     "mia",
@@ -3925,12 +3808,10 @@
     "GenomicAlignments",
     "rtracklayer",
     "VariantAnnotation",
-    "DESeq2",
     "cigarillo",
     "BSgenome"
   ],
   "ideal": [
-    "DESeq2",
     "mosdef",
     "goseq",
     "GOstats",
@@ -3998,8 +3879,7 @@
     "RBioFormats"
   ],
   "isomiRs": [
-    "DEGreport",
-    "DESeq2"
+    "DEGreport"
   ],
   "karyoploteR": [
     "regioneR",
@@ -4022,7 +3902,6 @@
     "cigarillo"
   ],
   "kissDE": [
-    "DESeq2",
     "DSS",
     "bsseq",
     "BSgenome",
@@ -4081,7 +3960,6 @@
   "magpie": [
     "rtracklayer",
     "GenomicFeatures",
-    "DESeq2",
     "TRESS",
     "GenomicAlignments",
     "cigarillo"
@@ -4140,7 +4018,6 @@
   ],
   "metahdep": [],
   "metaseqR2": [
-    "DESeq2",
     "DSS",
     "EDASeq",
     "GenomicAlignments",
@@ -4262,9 +4139,7 @@
     "mia",
     "scuttle"
   ],
-  "microbiomeExplorer": [
-    "DESeq2"
-  ],
+  "microbiomeExplorer": [],
   "minfi": [
     "bumphunter",
     "GenomicFeatures",
@@ -4296,7 +4171,6 @@
     "cigarillo"
   ],
   "mobileRNA": [
-    "DESeq2",
     "rtracklayer",
     "GenomicAlignments",
     "cigarillo"
@@ -4321,7 +4195,6 @@
   ],
   "mosdef": [
     "goseq",
-    "DESeq2",
     "rtracklayer",
     "GenomicFeatures",
     "txdbmaker",
@@ -4460,7 +4333,6 @@
   ],
   "octad": [
     "RUVSeq",
-    "DESeq2",
     "EDASeq",
     "GSVA",
     "ShortRead",
@@ -4513,7 +4385,6 @@
     "cigarillo"
   ],
   "pairedGSEA": [
-    "DESeq2",
     "DEXSeq",
     "geneplotter"
   ],
@@ -4528,7 +4399,6 @@
   "pathRender": [],
   "pathview": [],
   "pcaExplorer": [
-    "DESeq2",
     "mosdef",
     "GOstats",
     "Category",
@@ -4551,9 +4421,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "phantasus": [
-    "DESeq2"
-  ],
+  "phantasus": [],
   "phenoTest": [
     "Category",
     "GSEABase",
@@ -4617,8 +4485,7 @@
   ],
   "postNet": [
     "anota2seq",
-    "GSEABase",
-    "DESeq2"
+    "GSEABase"
   ],
   "pram": [
     "GenomicAlignments",
@@ -4649,7 +4516,6 @@
     "VariantAnnotation"
   ],
   "proActiv": [
-    "DESeq2",
     "GenomicFeatures",
     "GenomicAlignments",
     "txdbmaker",
@@ -4778,7 +4644,6 @@
   "regionReport": [
     "derfinder",
     "DEFormats",
-    "DESeq2",
     "bumphunter",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -4813,7 +4678,6 @@
     "VariantAnnotation"
   ],
   "rgsepd": [
-    "DESeq2",
     "goseq",
     "rtracklayer",
     "GenomicFeatures",
@@ -4870,7 +4734,6 @@
   ],
   "saseR": [
     "ASpli",
-    "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
     "Gviz",
@@ -4882,8 +4745,7 @@
     "VariantAnnotation"
   ],
   "scBFA": [
-    "zinbwave",
-    "DESeq2"
+    "zinbwave"
   ],
   "scCB2": [
     "scuttle"
@@ -4908,9 +4770,7 @@
   "scDotPlot": [
     "scuttle"
   ],
-  "scECODA": [
-    "DESeq2"
-  ],
+  "scECODA": [],
   "scFeatures": [
     "GSVA",
     "ensembldb",
@@ -4921,9 +4781,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "scGPS": [
-    "DESeq2"
-  ],
+  "scGPS": [],
   "scMET": [],
   "scMerge": [
     "M3Drop",
@@ -4936,9 +4794,7 @@
     "scuttle",
     "cigarillo"
   ],
-  "scQTLtools": [
-    "DESeq2"
-  ],
+  "scQTLtools": [],
   "scRNAseqApp": [
     "rtracklayer",
     "GenomicAlignments",
@@ -5160,7 +5016,6 @@
   ],
   "singleCellTK": [
     "batchelor",
-    "DESeq2",
     "ensembldb",
     "GSVA",
     "scds",
@@ -5235,7 +5090,6 @@
   ],
   "srnadiff": [
     "rtracklayer",
-    "DESeq2",
     "GenomicFeatures",
     "GenomicAlignments",
     "Gviz",
@@ -5300,20 +5154,15 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "systemPipeTools": [
-    "DESeq2"
-  ],
+  "systemPipeTools": [],
   "tRNAscanImport": [
     "rtracklayer",
     "BSgenome",
     "GenomicAlignments",
     "cigarillo"
   ],
-  "tRanslatome": [
-    "DESeq2"
-  ],
+  "tRanslatome": [],
   "tTEscanR": [
-    "DESeq2",
     "tRNAscanImport",
     "rtracklayer",
     "BSgenome",
@@ -5336,7 +5185,6 @@
     "RBGL"
   ],
   "terapadog": [
-    "DESeq2",
     "pathview"
   ],
   "terraTCGAdata": [
@@ -5446,9 +5294,7 @@
     "RBGL",
     "VariantAnnotation"
   ],
-  "vidger": [
-    "DESeq2"
-  ],
+  "vidger": [],
   "visiumStitched": [
     "scuttle",
     "rtracklayer",
@@ -5477,7 +5323,6 @@
   "vulcan": [
     "ChIPpeakAnno",
     "DiffBind",
-    "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
     "RBGL",
@@ -5534,7 +5379,5 @@
     "pathview"
   ],
   "zinbwave": [],
-  "zitools": [
-    "DESeq2"
-  ]
+  "zitools": []
 }
