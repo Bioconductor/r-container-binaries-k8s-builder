@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 639 (25%)
+- **Successfully Built:** 642 (25%)
 - **Failed:** 7 (0%)
-- **In Progress:** 37
+- **In Progress:** 34
 - **Not Started:** 1805
 
-**Progress:** 25%
+**Progress:** 26%
 ```
-████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (639)
+## Successfully Built Packages (642)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.24/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILWorkflow) |
 
-*... and 589 more ...*
+*... and 592 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (37)
+## In Progress (34)
 - ⏳ `BioQC`
 - ⏳ `BiocFHIR`
 - ⏳ `BiocIO`
@@ -112,9 +112,6 @@
 - ⏳ `SRAdb`
 - ⏳ `TrIdent`
 - ⏳ `UCSC.utils`
-- ⏳ `a4Core`
-- ⏳ `affy`
-- ⏳ `affycomp`
 - ⏳ `annotationTools`
 - ⏳ `basilisk`
 - ⏳ `basilisk.utils`
@@ -182,5 +179,5 @@
 ... and 1755 more ...
 
 ---
-*Last updated: 2026-12-22 18:39:44 UTC*
+*Last updated: 2026-12-22 18:40:18 UTC*
 *Packages with verified BBS status: 203*
