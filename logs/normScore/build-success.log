@@ -1,0 +1,206 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'normScore\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'normScore'
+also installing the dependencies ‘fracdiff’, ‘lmtest’, ‘urca’, ‘Deriv’, ‘forecast’, ‘doBy’, ‘corrplot’, ‘carData’, ‘pbkrtest’, ‘tweenr’, ‘polyclip’, ‘marquee’, ‘ggsci’, ‘ggsignif’, ‘polynom’, ‘rstatix’, ‘car’, ‘ggforce’, ‘ggpubr’, ‘NormalyzerDE’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fracdiff_1.5-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/lmtest_0.9-40.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/urca_1.3-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/Deriv_4.3.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/forecast_9.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/doBy_4.7.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/corrplot_0.95.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/carData_3.0-6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pbkrtest_0.5.5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/tweenr_2.0.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/polyclip_1.10-7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/marquee_1.4.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggsci_5.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggsignif_0.6.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/polynom_1.4-1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rstatix_1.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/car_3.1-5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggforce_0.6.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggpubr_1.0.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/NormalyzerDE_1.32.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/normScore_1.0.0.tar.gz'
+* installing *binary* package ‘fracdiff’ ...
+* package ‘fracdiff’ successfully unpacked and SHA256 sums checked
+* ‘fracdiff’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fracdiff’ as ‘fracdiff_1.5-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fracdiff)
+* installing *binary* package ‘lmtest’ ...
+* package ‘lmtest’ successfully unpacked and SHA256 sums checked
+* ‘lmtest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lmtest’ as ‘lmtest_0.9-40_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lmtest)
+* installing *binary* package ‘urca’ ...
+* package ‘urca’ successfully unpacked and SHA256 sums checked
+* ‘urca’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘urca’ as ‘urca_1.3-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (urca)
+* installing *binary* package ‘Deriv’ ...
+* package ‘Deriv’ successfully unpacked and SHA256 sums checked
+* ‘Deriv’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Deriv’ as ‘Deriv_4.3.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Deriv)
+* installing *binary* package ‘corrplot’ ...
+* package ‘corrplot’ successfully unpacked and SHA256 sums checked
+* ‘corrplot’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘corrplot’ as ‘corrplot_0.95_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (corrplot)
+* installing *binary* package ‘carData’ ...
+* package ‘carData’ successfully unpacked and SHA256 sums checked
+* ‘carData’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘carData’ as ‘carData_3.0-6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (carData)
+* installing *binary* package ‘tweenr’ ...
+* package ‘tweenr’ successfully unpacked and SHA256 sums checked
+* ‘tweenr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tweenr’ as ‘tweenr_2.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tweenr)
+* installing *binary* package ‘polyclip’ ...
+* package ‘polyclip’ successfully unpacked and SHA256 sums checked
+* ‘polyclip’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘polyclip’ as ‘polyclip_1.10-7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (polyclip)
+* installing *binary* package ‘marquee’ ...
+* package ‘marquee’ successfully unpacked and SHA256 sums checked
+* ‘marquee’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘marquee’ as ‘marquee_1.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (marquee)
+* installing *binary* package ‘ggsci’ ...
+* package ‘ggsci’ successfully unpacked and SHA256 sums checked
+* ‘ggsci’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggsci’ as ‘ggsci_5.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggsci)
+* installing *binary* package ‘ggsignif’ ...
+* package ‘ggsignif’ successfully unpacked and SHA256 sums checked
+* ‘ggsignif’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggsignif’ as ‘ggsignif_0.6.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggsignif)
+* installing *binary* package ‘polynom’ ...
+* package ‘polynom’ successfully unpacked and SHA256 sums checked
+* ‘polynom’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘polynom’ as ‘polynom_1.4-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (polynom)
+* installing *binary* package ‘forecast’ ...
+* package ‘forecast’ successfully unpacked and SHA256 sums checked
+* ‘forecast’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘forecast’ as ‘forecast_9.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (forecast)
+* installing *binary* package ‘ggforce’ ...
+* package ‘ggforce’ successfully unpacked and SHA256 sums checked
+* ‘ggforce’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggforce’ as ‘ggforce_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggforce)
+* installing *binary* package ‘doBy’ ...
+* package ‘doBy’ successfully unpacked and SHA256 sums checked
+* ‘doBy’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘doBy’ as ‘doBy_4.7.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (doBy)
+* installing *binary* package ‘pbkrtest’ ...
+* package ‘pbkrtest’ successfully unpacked and SHA256 sums checked
+* ‘pbkrtest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pbkrtest’ as ‘pbkrtest_0.5.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pbkrtest)
+* installing *binary* package ‘car’ ...
+* package ‘car’ successfully unpacked and SHA256 sums checked
+* ‘car’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘car’ as ‘car_3.1-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (car)
+* installing *binary* package ‘rstatix’ ...
+* package ‘rstatix’ successfully unpacked and SHA256 sums checked
+* ‘rstatix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rstatix’ as ‘rstatix_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rstatix)
+* installing *source* package ‘NormalyzerDE’ ...
+** this is package ‘NormalyzerDE’ version ‘1.32.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘NormalyzerDE’ as ‘NormalyzerDE_1.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (NormalyzerDE)
+* installing *binary* package ‘ggpubr’ ...
+* package ‘ggpubr’ successfully unpacked and SHA256 sums checked
+* ‘ggpubr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggpubr’ as ‘ggpubr_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggpubr)
+* installing *source* package ‘normScore’ ...
+** this is package ‘normScore’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘normScore’ as ‘normScore_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (normScore)
+
+The downloaded source packages are in
+	‘/tmp/RtmpWccSwj/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m36.286s
+user	0m32.038s
+sys	0m4.632s

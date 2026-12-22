@@ -1,0 +1,468 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'mirTarRnaSeq\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'mirTarRnaSeq'
+also installing the dependencies ‘fracdiff’, ‘lmtest’, ‘urca’, ‘SQUAREM’, ‘Deriv’, ‘forecast’, ‘diagram’, ‘lava’, ‘doBy’, ‘prodlim’, ‘carData’, ‘pbkrtest’, ‘gower’, ‘hardhat’, ‘ipred’, ‘sparsevctrs’, ‘timeDate’, ‘insight’, ‘bayestestR’, ‘datawizard’, ‘car’, ‘recipes’, ‘yardstick’, ‘groupdata2’, ‘MuMIn’, ‘parameters’, ‘pROC’, ‘rearrr’, ‘circlize’, ‘GetoptLong’, ‘clue’, ‘GlobalOptions’, ‘ggsci’, ‘ggsignif’, ‘polynom’, ‘rstatix’, ‘ppcor’, ‘logger’, ‘gRbase’, ‘caret’, ‘randomForest’, ‘cvms’, ‘ComplexHeatmap’, ‘MetBrewer’, ‘tnet’, ‘ggpubr’, ‘pscl’, ‘assertthat’, ‘corrplot’, ‘R.cache’, ‘SPONGE’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fracdiff_1.5-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/lmtest_0.9-40.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/urca_1.3-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/SQUAREM_2026.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/Deriv_4.3.6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/forecast_9.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/diagram_1.6.5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/lava_1.12.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/doBy_4.7.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/prodlim_2026.03.11.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/carData_3.0-6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pbkrtest_0.5.5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gower_1.0.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/hardhat_1.4.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ipred_0.9-16.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sparsevctrs_0.4.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/timeDate_4052.112.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/insight_1.8.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/bayestestR_0.20.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/datawizard_1.5.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/car_3.1-5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/recipes_1.4.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/yardstick_1.5.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/groupdata2_2.0.5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/MuMIn_1.48.19.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/parameters_0.32.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pROC_1.19.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rearrr_0.3.5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/circlize_0.4.18.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/GetoptLong_1.1.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/clue_0.3-68.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/GlobalOptions_0.1.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggsci_5.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggsignif_0.6.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/polynom_1.4-1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rstatix_1.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ppcor_1.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/logger_0.4.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gRbase_2.0.3.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/caret_7.1-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/randomForest_4.7-1.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/cvms_2.0.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/ComplexHeatmap_2.30.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/MetBrewer_0.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/tnet_3.0.16.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggpubr_1.0.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pscl_1.5.9.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/assertthat_0.2.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/corrplot_0.95.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/R.cache_0.17.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/SPONGE_1.36.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/mirTarRnaSeq_1.22.0.tar.gz'
+* installing *binary* package ‘fracdiff’ ...
+* package ‘fracdiff’ successfully unpacked and SHA256 sums checked
+* ‘fracdiff’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fracdiff’ as ‘fracdiff_1.5-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fracdiff)
+* installing *binary* package ‘lmtest’ ...
+* package ‘lmtest’ successfully unpacked and SHA256 sums checked
+* ‘lmtest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lmtest’ as ‘lmtest_0.9-40_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lmtest)
+* installing *binary* package ‘urca’ ...
+* package ‘urca’ successfully unpacked and SHA256 sums checked
+* ‘urca’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘urca’ as ‘urca_1.3-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (urca)
+* installing *binary* package ‘SQUAREM’ ...
+* package ‘SQUAREM’ successfully unpacked and SHA256 sums checked
+* ‘SQUAREM’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SQUAREM’ as ‘SQUAREM_2026.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SQUAREM)
+* installing *binary* package ‘Deriv’ ...
+* package ‘Deriv’ successfully unpacked and SHA256 sums checked
+* ‘Deriv’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Deriv’ as ‘Deriv_4.3.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Deriv)
+* installing *binary* package ‘diagram’ ...
+* package ‘diagram’ successfully unpacked and SHA256 sums checked
+* ‘diagram’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘diagram’ as ‘diagram_1.6.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (diagram)
+* installing *binary* package ‘carData’ ...
+* package ‘carData’ successfully unpacked and SHA256 sums checked
+* ‘carData’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘carData’ as ‘carData_3.0-6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (carData)
+* installing *binary* package ‘gower’ ...
+* package ‘gower’ successfully unpacked and SHA256 sums checked
+* ‘gower’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gower’ as ‘gower_1.0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gower)
+* installing *binary* package ‘sparsevctrs’ ...
+* package ‘sparsevctrs’ successfully unpacked and SHA256 sums checked
+* ‘sparsevctrs’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sparsevctrs’ as ‘sparsevctrs_0.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sparsevctrs)
+* installing *binary* package ‘timeDate’ ...
+* package ‘timeDate’ successfully unpacked and SHA256 sums checked
+* ‘timeDate’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘timeDate’ as ‘timeDate_4052.112_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (timeDate)
+* installing *binary* package ‘insight’ ...
+* package ‘insight’ successfully unpacked and SHA256 sums checked
+* ‘insight’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘insight’ as ‘insight_1.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (insight)
+* installing *binary* package ‘pROC’ ...
+* package ‘pROC’ successfully unpacked and SHA256 sums checked
+* ‘pROC’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pROC’ as ‘pROC_1.19.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pROC)
+* installing *binary* package ‘rearrr’ ...
+* package ‘rearrr’ successfully unpacked and SHA256 sums checked
+* ‘rearrr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rearrr’ as ‘rearrr_0.3.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rearrr)
+* installing *binary* package ‘clue’ ...
+* package ‘clue’ successfully unpacked and SHA256 sums checked
+* ‘clue’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘clue’ as ‘clue_0.3-68_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (clue)
+* installing *binary* package ‘GlobalOptions’ ...
+* package ‘GlobalOptions’ successfully unpacked and SHA256 sums checked
+* ‘GlobalOptions’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GlobalOptions’ as ‘GlobalOptions_0.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GlobalOptions)
+* installing *binary* package ‘ggsci’ ...
+* package ‘ggsci’ successfully unpacked and SHA256 sums checked
+* ‘ggsci’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggsci’ as ‘ggsci_5.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggsci)
+* installing *binary* package ‘ggsignif’ ...
+* package ‘ggsignif’ successfully unpacked and SHA256 sums checked
+* ‘ggsignif’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggsignif’ as ‘ggsignif_0.6.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggsignif)
+* installing *binary* package ‘polynom’ ...
+* package ‘polynom’ successfully unpacked and SHA256 sums checked
+* ‘polynom’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘polynom’ as ‘polynom_1.4-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (polynom)
+* installing *binary* package ‘ppcor’ ...
+* package ‘ppcor’ successfully unpacked and SHA256 sums checked
+* ‘ppcor’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ppcor’ as ‘ppcor_1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ppcor)
+* installing *binary* package ‘logger’ ...
+* package ‘logger’ successfully unpacked and SHA256 sums checked
+* ‘logger’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘logger’ as ‘logger_0.4.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (logger)
+* installing *binary* package ‘gRbase’ ...
+* package ‘gRbase’ successfully unpacked and SHA256 sums checked
+* ‘gRbase’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gRbase’ as ‘gRbase_2.0.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gRbase)
+* installing *binary* package ‘randomForest’ ...
+* package ‘randomForest’ successfully unpacked and SHA256 sums checked
+* ‘randomForest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘randomForest’ as ‘randomForest_4.7-1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (randomForest)
+* installing *binary* package ‘MetBrewer’ ...
+* package ‘MetBrewer’ successfully unpacked and SHA256 sums checked
+* ‘MetBrewer’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MetBrewer’ as ‘MetBrewer_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MetBrewer)
+* installing *binary* package ‘tnet’ ...
+* package ‘tnet’ successfully unpacked and SHA256 sums checked
+* ‘tnet’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tnet’ as ‘tnet_3.0.16_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tnet)
+* installing *binary* package ‘pscl’ ...
+* package ‘pscl’ successfully unpacked and SHA256 sums checked
+* ‘pscl’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pscl’ as ‘pscl_1.5.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pscl)
+* installing *binary* package ‘assertthat’ ...
+* package ‘assertthat’ successfully unpacked and SHA256 sums checked
+* ‘assertthat’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘assertthat’ as ‘assertthat_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (assertthat)
+* installing *binary* package ‘corrplot’ ...
+* package ‘corrplot’ successfully unpacked and SHA256 sums checked
+* ‘corrplot’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘corrplot’ as ‘corrplot_0.95_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (corrplot)
+* installing *binary* package ‘R.cache’ ...
+* package ‘R.cache’ successfully unpacked and SHA256 sums checked
+* ‘R.cache’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘R.cache’ as ‘R.cache_0.17.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (R.cache)
+* installing *binary* package ‘forecast’ ...
+* package ‘forecast’ successfully unpacked and SHA256 sums checked
+* ‘forecast’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘forecast’ as ‘forecast_9.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (forecast)
+* installing *binary* package ‘lava’ ...
+* package ‘lava’ successfully unpacked and SHA256 sums checked
+* ‘lava’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lava’ as ‘lava_1.12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lava)
+* installing *binary* package ‘hardhat’ ...
+* package ‘hardhat’ successfully unpacked and SHA256 sums checked
+* ‘hardhat’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hardhat’ as ‘hardhat_1.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hardhat)
+* installing *binary* package ‘datawizard’ ...
+* package ‘datawizard’ successfully unpacked and SHA256 sums checked
+* ‘datawizard’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘datawizard’ as ‘datawizard_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (datawizard)
+* installing *binary* package ‘groupdata2’ ...
+* package ‘groupdata2’ successfully unpacked and SHA256 sums checked
+* ‘groupdata2’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘groupdata2’ as ‘groupdata2_2.0.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (groupdata2)
+* installing *binary* package ‘MuMIn’ ...
+* package ‘MuMIn’ successfully unpacked and SHA256 sums checked
+* ‘MuMIn’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MuMIn’ as ‘MuMIn_1.48.19_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MuMIn)
+* installing *binary* package ‘circlize’ ...
+* package ‘circlize’ successfully unpacked and SHA256 sums checked
+* ‘circlize’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘circlize’ as ‘circlize_0.4.18_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (circlize)
+* installing *binary* package ‘GetoptLong’ ...
+* package ‘GetoptLong’ successfully unpacked and SHA256 sums checked
+* ‘GetoptLong’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GetoptLong’ as ‘GetoptLong_1.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GetoptLong)
+* installing *source* package ‘mirTarRnaSeq’ ...
+** this is package ‘mirTarRnaSeq’ version ‘1.22.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mirTarRnaSeq’ as ‘mirTarRnaSeq_1.22.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mirTarRnaSeq)
+* installing *binary* package ‘doBy’ ...
+* package ‘doBy’ successfully unpacked and SHA256 sums checked
+* ‘doBy’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘doBy’ as ‘doBy_4.7.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (doBy)
+* installing *binary* package ‘prodlim’ ...
+* package ‘prodlim’ successfully unpacked and SHA256 sums checked
+* ‘prodlim’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prodlim’ as ‘prodlim_2026.03.11_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prodlim)
+* installing *binary* package ‘bayestestR’ ...
+* package ‘bayestestR’ successfully unpacked and SHA256 sums checked
+* ‘bayestestR’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bayestestR’ as ‘bayestestR_0.20.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bayestestR)
+* installing *binary* package ‘yardstick’ ...
+* package ‘yardstick’ successfully unpacked and SHA256 sums checked
+* ‘yardstick’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘yardstick’ as ‘yardstick_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (yardstick)
+* installing *source* package ‘ComplexHeatmap’ ...
+** this is package ‘ComplexHeatmap’ version ‘2.30.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ComplexHeatmap’ as ‘ComplexHeatmap_2.30.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ComplexHeatmap)
+* installing *binary* package ‘pbkrtest’ ...
+* package ‘pbkrtest’ successfully unpacked and SHA256 sums checked
+* ‘pbkrtest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pbkrtest’ as ‘pbkrtest_0.5.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pbkrtest)
+* installing *binary* package ‘ipred’ ...
+* package ‘ipred’ successfully unpacked and SHA256 sums checked
+* ‘ipred’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ipred’ as ‘ipred_0.9-16_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ipred)
+* installing *binary* package ‘parameters’ ...
+* package ‘parameters’ successfully unpacked and SHA256 sums checked
+* ‘parameters’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘parameters’ as ‘parameters_0.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (parameters)
+* installing *binary* package ‘car’ ...
+* package ‘car’ successfully unpacked and SHA256 sums checked
+* ‘car’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘car’ as ‘car_3.1-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (car)
+* installing *binary* package ‘recipes’ ...
+* package ‘recipes’ successfully unpacked and SHA256 sums checked
+* ‘recipes’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘recipes’ as ‘recipes_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (recipes)
+* installing *binary* package ‘rstatix’ ...
+* package ‘rstatix’ successfully unpacked and SHA256 sums checked
+* ‘rstatix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rstatix’ as ‘rstatix_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rstatix)
+* installing *binary* package ‘caret’ ...
+* package ‘caret’ successfully unpacked and SHA256 sums checked
+* ‘caret’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘caret’ as ‘caret_7.1-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (caret)
+* installing *binary* package ‘cvms’ ...
+* package ‘cvms’ successfully unpacked and SHA256 sums checked
+* ‘cvms’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cvms’ as ‘cvms_2.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cvms)
+* installing *binary* package ‘ggpubr’ ...
+* package ‘ggpubr’ successfully unpacked and SHA256 sums checked
+* ‘ggpubr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggpubr’ as ‘ggpubr_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggpubr)
+* installing *source* package ‘SPONGE’ ...
+** this is package ‘SPONGE’ version ‘1.36.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SPONGE’ as ‘SPONGE_1.36.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SPONGE)
+
+The downloaded source packages are in
+	‘/tmp/RtmpKwfeAZ/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	1m58.975s
+user	1m48.300s
+sys	0m12.624s
