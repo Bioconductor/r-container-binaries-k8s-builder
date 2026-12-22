@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 782 (31%)
+- **Successfully Built:** 790 (31%)
 - **Failed:** 10 (0%)
-- **In Progress:** 116
-- **Not Started:** 1581
+- **In Progress:** 128
+- **Not Started:** 1561
 
-**Progress:** 31%
+**Progress:** 32%
 ```
-███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (782)
+## Successfully Built Packages (790)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 732 more ...*
+*... and 740 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,8 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (128)
+- ⏳ `Aerith`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
@@ -110,9 +111,8 @@
 - ⏳ `DelayedRandomArray`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `EnrichedHeatmap`
-- ⏳ `GBScleanR`
-- ⏳ `GDSArray`
 - ⏳ `GMRP`
+- ⏳ `GeDi`
 - ⏳ `GeneRegionScan`
 - ⏳ `GenomAutomorphism`
 - ⏳ `GenomicDataCommons`
@@ -123,7 +123,6 @@
 - ⏳ `HilbertCurve`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
-- ⏳ `LymphoSeq`
 - ⏳ `MEDME`
 - ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
@@ -138,14 +137,15 @@
 - ⏳ `MsBackendSql`
 - ⏳ `PWMEnrich`
 - ⏳ `PhyloProfile`
+- ⏳ `QDNAseq`
 - ⏳ `R4RNA`
+- ⏳ `Rbowtie2`
 - ⏳ `Rcwl`
 - ⏳ `ResidualMatrix`
-- ⏳ `SAIGEgds`
 
-... and 66 more ...
+... and 78 more ...
 
-## Not Yet Started (1581)
+## Not Yet Started (1561)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -164,7 +164,6 @@
 - ⏸️ `ATACseqQC`
 - ⏸️ `ATACseqTFEA`
 - ⏸️ `AUCell`
-- ⏸️ `Aerith`
 - ⏸️ `AffiXcan`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
@@ -196,9 +195,10 @@
 - ⏸️ `BasicSTARRseq`
 - ⏸️ `BatChef`
 - ⏸️ `BatchQC`
+- ⏸️ `BatchSVG`
 
-... and 1531 more ...
+... and 1511 more ...
 
 ---
-*Last updated: 2026-12-22 19:22:59 UTC*
+*Last updated: 2026-12-22 19:24:48 UTC*
 *Packages with verified BBS status: 209*
