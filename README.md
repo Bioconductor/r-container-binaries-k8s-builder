@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 912 (36%)
+- **Successfully Built:** 915 (36%)
 - **Failed:** 10 (0%)
-- **In Progress:** 66
-- **Not Started:** 1501
+- **In Progress:** 64
+- **Not Started:** 1500
 
 **Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (912)
+## Successfully Built Packages (915)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 862 more ...*
+*... and 865 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,11 +91,10 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (66)
+## In Progress (64)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
-- ⏳ `CGRphylo2`
 - ⏳ `Chromatograms`
 - ⏳ `DECIPHER`
 - ⏳ `DelayedMatrixStats`
@@ -103,7 +102,6 @@
 - ⏳ `GeneRegionScan`
 - ⏳ `KEGGREST`
 - ⏳ `MEDME`
-- ⏳ `MSstatsPTM`
 - ⏳ `MetCirc`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
@@ -132,7 +130,6 @@
 - ⏳ `epialleleR`
 - ⏳ `fastRanges`
 - ⏳ `fastseg`
-- ⏳ `fraq`
 - ⏳ `geneRxCluster`
 - ⏳ `genomeIntervals`
 - ⏳ `ggmanh`
@@ -142,10 +139,13 @@
 - ⏳ `igvShiny`
 - ⏳ `loci2path`
 - ⏳ `megadepth`
+- ⏳ `methimpute`
+- ⏳ `oncoscanR`
+- ⏳ `packFinder`
 
-... and 16 more ...
+... and 14 more ...
 
-## Not Yet Started (1501)
+## Not Yet Started (1500)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -197,8 +197,8 @@
 - ⏸️ `BatchVaria`
 - ⏸️ `Battlefield`
 
-... and 1451 more ...
+... and 1450 more ...
 
 ---
-*Last updated: 2026-12-22 19:52:48 UTC*
+*Last updated: 2026-12-22 19:53:38 UTC*
 *Packages with verified BBS status: 214*
