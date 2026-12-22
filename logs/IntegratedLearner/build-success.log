@@ -1,0 +1,195 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'IntegratedLearner\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'IntegratedLearner'
+also installing the dependencies ‘cmprsk’, ‘mets’, ‘Publish’, ‘riskRegression’, ‘timereg’, ‘pgdraw’, ‘bartMachineJARs’, ‘pec’, ‘gam’, ‘cvAUC’, ‘BART’, ‘CoxBoost’, ‘bayesreg’, ‘bartMachine’, ‘glmnetUtils’, ‘randomForestSRC’, ‘timeROC’, ‘SuperLearner’, ‘multiview’, ‘prediction’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/cmprsk_2.2-12.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/mets_1.3.12.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/Publish_2025.07.24.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/riskRegression_2026.12.19.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/timereg_2.0.7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pgdraw_1.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/bartMachineJARs_1.2.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/pec_2025.06.24.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gam_1.22-8.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/cvAUC_1.1.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/BART_2.9.10.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/CoxBoost_1.5.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/bayesreg_1.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/bartMachine_1.4.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/glmnetUtils_1.1.9.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/randomForestSRC_3.10.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/timeROC_0.4.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/SuperLearner_2.0-43.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/multiview_1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/prediction_0.3.18.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/IntegratedLearner_1.0.0.tar.gz'
+* installing *binary* package ‘cmprsk’ ...
+* package ‘cmprsk’ successfully unpacked and SHA256 sums checked
+* ‘cmprsk’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cmprsk’ as ‘cmprsk_2.2-12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cmprsk)
+* installing *binary* package ‘Publish’ ...
+* package ‘Publish’ successfully unpacked and SHA256 sums checked
+* ‘Publish’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Publish’ as ‘Publish_2025.07.24_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Publish)
+* installing *binary* package ‘timereg’ ...
+* package ‘timereg’ successfully unpacked and SHA256 sums checked
+* ‘timereg’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘timereg’ as ‘timereg_2.0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (timereg)
+* installing *binary* package ‘pgdraw’ ...
+* package ‘pgdraw’ successfully unpacked and SHA256 sums checked
+* ‘pgdraw’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pgdraw’ as ‘pgdraw_1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pgdraw)
+* installing *binary* package ‘bartMachineJARs’ ...
+* package ‘bartMachineJARs’ successfully unpacked and SHA256 sums checked
+* ‘bartMachineJARs’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bartMachineJARs’ as ‘bartMachineJARs_1.2.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bartMachineJARs)
+* installing *binary* package ‘gam’ ...
+* package ‘gam’ successfully unpacked and SHA256 sums checked
+* ‘gam’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gam’ as ‘gam_1.22-8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gam)
+* installing *binary* package ‘cvAUC’ ...
+* package ‘cvAUC’ successfully unpacked and SHA256 sums checked
+* ‘cvAUC’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cvAUC’ as ‘cvAUC_1.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cvAUC)
+* installing *binary* package ‘BART’ ...
+* package ‘BART’ successfully unpacked and SHA256 sums checked
+* ‘BART’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BART’ as ‘BART_2.9.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BART)
+* installing *binary* package ‘CoxBoost’ ...
+* package ‘CoxBoost’ successfully unpacked and SHA256 sums checked
+* ‘CoxBoost’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CoxBoost’ as ‘CoxBoost_1.5.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CoxBoost)
+* installing *binary* package ‘glmnetUtils’ ...
+* package ‘glmnetUtils’ successfully unpacked and SHA256 sums checked
+* ‘glmnetUtils’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘glmnetUtils’ as ‘glmnetUtils_1.1.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (glmnetUtils)
+* installing *binary* package ‘randomForestSRC’ ...
+* package ‘randomForestSRC’ successfully unpacked and SHA256 sums checked
+* ‘randomForestSRC’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘randomForestSRC’ as ‘randomForestSRC_3.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (randomForestSRC)
+* installing *binary* package ‘multiview’ ...
+* package ‘multiview’ successfully unpacked and SHA256 sums checked
+* ‘multiview’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘multiview’ as ‘multiview_1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (multiview)
+* installing *binary* package ‘prediction’ ...
+* package ‘prediction’ successfully unpacked and SHA256 sums checked
+* ‘prediction’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prediction’ as ‘prediction_0.3.18_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prediction)
+* installing *binary* package ‘mets’ ...
+* package ‘mets’ successfully unpacked and SHA256 sums checked
+* ‘mets’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mets’ as ‘mets_1.3.12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mets)
+* installing *binary* package ‘bayesreg’ ...
+* package ‘bayesreg’ successfully unpacked and SHA256 sums checked
+* ‘bayesreg’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bayesreg’ as ‘bayesreg_1.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bayesreg)
+* installing *binary* package ‘bartMachine’ ...
+* package ‘bartMachine’ successfully unpacked and SHA256 sums checked
+* ‘bartMachine’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bartMachine’ as ‘bartMachine_1.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bartMachine)
+* installing *binary* package ‘SuperLearner’ ...
+* package ‘SuperLearner’ successfully unpacked and SHA256 sums checked
+* ‘SuperLearner’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SuperLearner’ as ‘SuperLearner_2.0-43_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SuperLearner)
+* installing *binary* package ‘riskRegression’ ...
+* package ‘riskRegression’ successfully unpacked and SHA256 sums checked
+* ‘riskRegression’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘riskRegression’ as ‘riskRegression_2026.12.19_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (riskRegression)
+* installing *binary* package ‘pec’ ...
+* package ‘pec’ successfully unpacked and SHA256 sums checked
+* ‘pec’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pec’ as ‘pec_2025.06.24_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pec)
+* installing *binary* package ‘timeROC’ ...
+* package ‘timeROC’ successfully unpacked and SHA256 sums checked
+* ‘timeROC’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘timeROC’ as ‘timeROC_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (timeROC)
+* installing *source* package ‘IntegratedLearner’ ...
+** this is package ‘IntegratedLearner’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IntegratedLearner’ as ‘IntegratedLearner_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IntegratedLearner)
+
+The downloaded source packages are in
+	‘/tmp/RtmpVnp3uk/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m43.521s
+user	0m38.067s
+sys	0m4.882s

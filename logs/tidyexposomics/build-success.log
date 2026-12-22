@@ -1,0 +1,116 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'tidyexposomics\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'tidyexposomics'
+also installing the dependencies ‘audio’, ‘beepr’, ‘visdat’, ‘splines2’, ‘dcurver’, ‘SimDesign’, ‘naniar’, ‘densityClust’, ‘mirt’, ‘RGCCA’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/audio_0.1-13.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/beepr_2.0.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/visdat_0.6.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/splines2_0.5.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/dcurver_0.9.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/SimDesign_2.29.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/naniar_1.1.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/densityClust_0.3.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/mirt_1.49.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/RGCCA_3.0.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/tidyexposomics_1.2.0.tar.gz'
+* installing *binary* package ‘audio’ ...
+* package ‘audio’ successfully unpacked and SHA256 sums checked
+* ‘audio’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘audio’ as ‘audio_0.1-13_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (audio)
+* installing *binary* package ‘visdat’ ...
+* package ‘visdat’ successfully unpacked and SHA256 sums checked
+* ‘visdat’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘visdat’ as ‘visdat_0.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (visdat)
+* installing *binary* package ‘splines2’ ...
+* package ‘splines2’ successfully unpacked and SHA256 sums checked
+* ‘splines2’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘splines2’ as ‘splines2_0.5.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (splines2)
+* installing *binary* package ‘dcurver’ ...
+* package ‘dcurver’ successfully unpacked and SHA256 sums checked
+* ‘dcurver’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dcurver’ as ‘dcurver_0.9.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dcurver)
+* installing *binary* package ‘densityClust’ ...
+* package ‘densityClust’ successfully unpacked and SHA256 sums checked
+* ‘densityClust’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘densityClust’ as ‘densityClust_0.3.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (densityClust)
+* installing *binary* package ‘RGCCA’ ...
+* package ‘RGCCA’ successfully unpacked and SHA256 sums checked
+* ‘RGCCA’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RGCCA’ as ‘RGCCA_3.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RGCCA)
+* installing *binary* package ‘beepr’ ...
+* package ‘beepr’ successfully unpacked and SHA256 sums checked
+* ‘beepr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘beepr’ as ‘beepr_2.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (beepr)
+* installing *binary* package ‘naniar’ ...
+* package ‘naniar’ successfully unpacked and SHA256 sums checked
+* ‘naniar’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘naniar’ as ‘naniar_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (naniar)
+* installing *binary* package ‘SimDesign’ ...
+* package ‘SimDesign’ successfully unpacked and SHA256 sums checked
+* ‘SimDesign’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SimDesign’ as ‘SimDesign_2.29_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SimDesign)
+* installing *source* package ‘tidyexposomics’ ...
+** this is package ‘tidyexposomics’ version ‘1.2.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyexposomics’ as ‘tidyexposomics_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyexposomics)
+* installing *binary* package ‘mirt’ ...
+* package ‘mirt’ successfully unpacked and SHA256 sums checked
+* ‘mirt’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mirt’ as ‘mirt_1.49_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mirt)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp2nSFC5/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m49.876s
+user	0m42.990s
+sys	0m4.975s
