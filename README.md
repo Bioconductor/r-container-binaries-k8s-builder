@@ -8,8 +8,8 @@
 - **Total Packages:** 2488
 - **Successfully Built:** 13 (0%)
 - **Failed:** 0 (0%)
-- **In Progress:** 335
-- **Not Started:** 2140
+- **In Progress:** 336
+- **Not Started:** 2139
 
 **Progress:** 0%
 ```
@@ -34,7 +34,7 @@
 | [ComPrAn](https://bioconductor.org/packages/3.24/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ComPrAn) |
 | [DART](https://bioconductor.org/packages/3.24/bioc/html/DART.html) | [log](logs/DART/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DART) |
 
-## In Progress (335)
+## In Progress (336)
 - ⏳ `ANCOMBC`
 - ⏳ `BADER`
 - ⏳ `BG2`
@@ -86,9 +86,9 @@
 - ⏳ `GPA`
 - ⏳ `GRENITS`
 
-... and 285 more ...
+... and 286 more ...
 
-## Not Yet Started (2140)
+## Not Yet Started (2139)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -140,8 +140,8 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 
-... and 2090 more ...
+... and 2089 more ...
 
 ---
-*Last updated: 2026-12-22 15:59:53 UTC*
+*Last updated: 2026-12-22 16:03:55 UTC*
 *Packages with verified BBS status: 13*
