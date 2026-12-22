@@ -1,0 +1,36 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'alabaster.schemas\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'alabaster.schemas'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/alabaster.schemas_1.14.0.tar.gz'
+Content type 'application/gzip' length 245632 bytes (239 KB)
+==================================================
+downloaded 239 KB
+
+* installing *source* package ‘alabaster.schemas’ ...
+** this is package ‘alabaster.schemas’ version ‘1.14.0’
+** using staged installation
+** inst
+** help
+No man pages found in package  ‘alabaster.schemas’ 
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘alabaster.schemas’ as ‘alabaster.schemas_1.14.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (alabaster.schemas)
+
+The downloaded source packages are in
+	‘/tmp/RtmpTONoLZ/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m8.720s
+user	0m6.079s
+sys	0m1.122s
