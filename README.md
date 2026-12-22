@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1501 (60%)
-- **Failed:** 16 (0%)
-- **In Progress:** 87
-- **Not Started:** 896
+- **Successfully Built:** 1507 (60%)
+- **Failed:** 17 (0%)
+- **In Progress:** 125
+- **Not Started:** 851
 
-**Progress:** 60%
+**Progress:** 61%
 ```
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1501)
+## Successfully Built Packages (1507)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1451 more ...*
+*... and 1457 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.24/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.24/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zFPKM) |
 
-## Failed Packages (16)
+## Failed Packages (17)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -86,6 +86,7 @@
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
 | [anansi](https://bioconductor.org/packages/3.24/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/anansi) | Build failed with unknown error |
+| [cTRAP](https://bioconductor.org/packages/3.24/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cTRAP) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.24/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ccImpute) | Build failed with unknown error |
 | [cellchatr](https://bioconductor.org/packages/3.24/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.24/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cytolib) | Build failed with unknown error |
@@ -97,15 +98,15 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (87)
+## In Progress (125)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
 - ⏳ `BreedingExperiment`
-- ⏳ `CAEN`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
+- ⏳ `ClassifyR`
 - ⏳ `CluMSID`
 - ⏳ `CompoundDb`
 - ⏳ `CoreGx`
@@ -113,45 +114,45 @@
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DESeq2`
+- ⏳ `DNEA`
+- ⏳ `DrugVsDisease`
 - ⏳ `EDIRquery`
+- ⏳ `EpiDISH`
+- ⏳ `GOexpress`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
+- ⏳ `GeneMeta`
 - ⏳ `GeoTcgaData`
 - ⏳ `HiCDOC`
+- ⏳ `InterCellar`
+- ⏳ `LACE`
 - ⏳ `LRcell`
 - ⏳ `MGFM`
+- ⏳ `MGFR`
+- ⏳ `MLInterfaces`
 - ⏳ `MRCCC`
-- ⏳ `MSstatsQC`
 - ⏳ `MoleculeExperiment`
+- ⏳ `MouseFM`
 - ⏳ `MsQuality`
 - ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `MultiBaC`
+- ⏳ `NetSAM`
 - ⏳ `OAtools`
 - ⏳ `OmaDB`
+- ⏳ `OncoScore`
 - ⏳ `PACE`
+- ⏳ `PECA`
+- ⏳ `PPInfer`
 - ⏳ `PREDA`
 - ⏳ `PrInCE`
 - ⏳ `ProteinBatcher`
+- ⏳ `ProteoMM`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
-- ⏳ `RolDE`
-- ⏳ `SPIAT`
-- ⏳ `SVP`
-- ⏳ `SeqVarTools`
-- ⏳ `SingleCellAlleleExperiment`
-- ⏳ `SpNeigh`
-- ⏳ `SpaceMarkers`
-- ⏳ `SpotClean`
-- ⏳ `SpotSweeper`
-- ⏳ `Statial`
-- ⏳ `SynExtend`
-- ⏳ `TSENAT`
-- ⏳ `TTMap`
-- ⏳ `VisiumIO`
 
-... and 37 more ...
+... and 75 more ...
 
-## Not Yet Started (896)
+## Not Yet Started (851)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +204,8 @@
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
 
-... and 846 more ...
+... and 801 more ...
 
 ---
-*Last updated: 2026-12-22 23:03:00 UTC*
-*Packages with verified BBS status: 239*
+*Last updated: 2026-12-22 23:05:36 UTC*
+*Packages with verified BBS status: 240*
