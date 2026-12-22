@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1043 (41%)
+- **Successfully Built:** 1047 (42%)
 - **Failed:** 12 (0%)
-- **In Progress:** 218
+- **In Progress:** 214
 - **Not Started:** 1216
 
 **Progress:** 42%
@@ -16,7 +16,7 @@
 █████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1043)
+## Successfully Built Packages (1047)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 
-*... and 993 more ...*
+*... and 997 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -93,7 +93,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (218)
+## In Progress (214)
 - ⏳ `ADAMgui`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
@@ -145,7 +145,7 @@
 - ⏳ `MetMashR`
 - ⏳ `MetNet`
 
-... and 168 more ...
+... and 164 more ...
 
 ## Not Yet Started (1216)
 - ⏸️ `ADImpute`
@@ -202,5 +202,5 @@
 ... and 1166 more ...
 
 ---
-*Last updated: 2026-12-22 20:34:43 UTC*
+*Last updated: 2026-12-22 20:36:32 UTC*
 *Packages with verified BBS status: 223*
