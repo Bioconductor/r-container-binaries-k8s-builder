@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1292 (51%)
+- **Successfully Built:** 1297 (52%)
 - **Failed:** 16 (0%)
-- **In Progress:** 185
-- **Not Started:** 1001
+- **In Progress:** 183
+- **Not Started:** 998
 
 **Progress:** 52%
 ```
 ██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1292)
+## Successfully Built Packages (1297)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1242 more ...*
+*... and 1247 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,11 +97,10 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (185)
+## In Progress (183)
 - ⏳ `ADAMgui`
 - ⏳ `ASICS`
 - ⏳ `ASURAT`
-- ⏳ `ArrayExpress`
 - ⏳ `BLMA`
 - ⏳ `BUSseq`
 - ⏳ `BatChef`
@@ -140,7 +139,6 @@
 - ⏳ `HERON`
 - ⏳ `HiCDOC`
 - ⏳ `ISLET`
-- ⏳ `ITALICS`
 - ⏳ `IgGeneUsage`
 - ⏳ `LRcell`
 - ⏳ `LimROTS`
@@ -148,10 +146,12 @@
 - ⏳ `MACSr`
 - ⏳ `MGFM`
 - ⏳ `MPRAnalyze`
+- ⏳ `MRCCC`
+- ⏳ `MSnbase`
 
-... and 135 more ...
+... and 133 more ...
 
-## Not Yet Started (1001)
+## Not Yet Started (998)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 
-... and 951 more ...
+... and 948 more ...
 
 ---
-*Last updated: 2026-12-22 21:57:24 UTC*
+*Last updated: 2026-12-22 21:59:00 UTC*
 *Packages with verified BBS status: 233*
