@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 735 (29%)
+- **Successfully Built:** 736 (29%)
 - **Failed:** 10 (0%)
-- **In Progress:** 17
-- **Not Started:** 1727
+- **In Progress:** 29
+- **Not Started:** 1714
 
 **Progress:** 29%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (735)
+## Successfully Built Packages (736)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.24/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.24/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILVRS) |
 
-*... and 685 more ...*
+*... and 686 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,26 +91,38 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (17)
+## In Progress (29)
 - ⏳ `BiocHail`
 - ⏳ `Biostrings`
+- ⏳ `Chromatograms`
 - ⏳ `DNAcycP2`
 - ⏳ `DelayedArray`
 - ⏳ `Doscheda`
 - ⏳ `GenomeInfoDb`
 - ⏳ `GenomicRanges`
+- ⏳ `MetCirc`
+- ⏳ `MsBackendMassIVE`
+- ⏳ `MsBackendMassbank`
+- ⏳ `MsBackendMetaboLights`
+- ⏳ `MsBackendMetabolomicsWorkbench`
+- ⏳ `MsBackendMgf`
+- ⏳ `MsBackendMsp`
+- ⏳ `MsBackendParquet`
+- ⏳ `MsBackendRawFileReader`
+- ⏳ `MsBackendSql`
 - ⏳ `Rcwl`
 - ⏳ `Rhdf5lib`
 - ⏳ `Rigraphlib`
+- ⏳ `SpectraQL`
+- ⏳ `SpectriPy`
 - ⏳ `cbpManager`
 - ⏳ `densvis`
 - ⏳ `grayleafspotr`
 - ⏳ `ldblock`
 - ⏳ `pvca`
-- ⏳ `simona`
 - ⏳ `snifter`
 
-## Not Yet Started (1727)
+## Not Yet Started (1714)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -162,8 +174,8 @@
 - ⏸️ `BamScale`
 - ⏸️ `Banksy`
 
-... and 1677 more ...
+... and 1664 more ...
 
 ---
-*Last updated: 2026-12-22 19:06:01 UTC*
+*Last updated: 2026-12-22 19:07:00 UTC*
 *Packages with verified BBS status: 209*
