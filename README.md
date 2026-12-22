@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 310 (12%)
+- **Successfully Built:** 313 (12%)
 - **Failed:** 4 (0%)
 - **In Progress:** 145
-- **Not Started:** 2029
+- **Not Started:** 2026
 
 **Progress:** 12%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (310)
+## Successfully Built Packages (313)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 260 more ...*
+*... and 263 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,6 +87,8 @@
 
 ## In Progress (145)
 - ⏳ `AlphaBeta`
+- ⏳ `AnVIL`
+- ⏳ `AnVILGCP`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
@@ -114,7 +116,6 @@
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
 - ⏳ `Icens`
-- ⏳ `IntramiRExploreR`
 - ⏳ `IsoCorrectoR`
 - ⏳ `KinSwingR`
 - ⏳ `MSstatsResponse`
@@ -126,8 +127,6 @@
 - ⏳ `RImmPort`
 - ⏳ `RNASeqPower`
 - ⏳ `RProtoBufLib`
-- ⏳ `RankProd`
-- ⏳ `Rbowtie`
 - ⏳ `RbowtieCuda`
 - ⏳ `Rbwa`
 - ⏳ `Rdisop`
@@ -136,10 +135,11 @@
 - ⏳ `S4Cartographer`
 - ⏳ `SANTA`
 - ⏳ `SBMLR`
+- ⏳ `SCFA`
 
 ... and 95 more ...
 
-## Not Yet Started (2029)
+## Not Yet Started (2026)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -168,8 +168,6 @@
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
 - ⏸️ `AlpsNMR`
-- ⏸️ `AnVIL`
-- ⏸️ `AnVILGCP`
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILVRS`
 - ⏸️ `AnVILWorkflow`
@@ -190,9 +188,11 @@
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BRAIN`
+- ⏸️ `BREW3R.r`
+- ⏸️ `BSgenome`
 
-... and 1979 more ...
+... and 1976 more ...
 
 ---
-*Last updated: 2026-12-22 17:31:50 UTC*
+*Last updated: 2026-12-22 17:34:20 UTC*
 *Packages with verified BBS status: 160*

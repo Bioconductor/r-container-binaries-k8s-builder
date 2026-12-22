@@ -1,0 +1,127 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'Rbowtie\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'Rbowtie'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/Rbowtie_1.54.0.tar.gz'
+Content type 'application/gzip' length 925534 bytes (903 KB)
+==================================================
+downloaded 903 KB
+
+* installing *source* package ‘Rbowtie’ ...
+** this is package ‘Rbowtie’ version ‘1.54.0’
+** using staged installation
+** libs
+g++ -O3 -DCOMPILER_OPTIONS="\"-O3 -Wl,--hash-style=both -DPOPCNT_CAPABILITY -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  \"" -Wl,--hash-style=both -DPOPCNT_CAPABILITY -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g    \
+	-fno-strict-aliasing -DBOWTIE_VERSION="\"`cat VERSION`\"" -DBUILD_HOST="\"`hostname`\"" -DBUILD_TIME="\"2026-12-22T17:31:35\"" -DCOMPILER_VERSION="\"`g++ -v 2>&1 | tail -1`\"" -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE  -DPREFETCH_LOCALITY=2 -DBOWTIE_MM -DBOWTIE_SHARED_MEM -DNDEBUG -Wall -Wno-unused-parameter -Wno-reorder \
+	 -I third_party -I third_party \
+	-o bowtie-build-s ebwt_build.cpp \
+	ccnt_lut.cpp ref_read.cpp alphabet.cpp shmem.cpp edit.cpp ebwt.cpp bt2_locks.cpp tinythread.cpp  bowtie_build_main.cpp \
+	-L/usr/local/lib  -lz -lpthread 
+In file included from ebwt.h:41,
+                 from ebwt_build.cpp:10:
+In member function ‘bool ProcessorSupport::POPCNTenabled()’,
+    inlined from ‘Ebwt::Ebwt(TStr, bool, int32_t, int32_t, int32_t, int32_t, int32_t, int, const std::string&, bool, bool, TIndexOffU, TIndexOffU, TIndexOffU, int, EList<FileBuf*>&, EList<RefRecord>&, EList<unsigned int>&, TIndexOffU, const RefReadInParams&, uint32_t, int32_t, int32_t, bool, bool, bool, bool) [with TStr = S2bDnaString]’ at ebwt.h:495:49:
+processor_support.h:55:26: warning: ‘regs.regs_t::ECX’ may be used uninitialized [-Wmaybe-uninitialized]
+   55 |         if( !( (regs.ECX & BIT(20)) && (regs.ECX & BIT(23)) ) ) return false;
+      |                ~~~~~~~~~~^~~~~~~~~~
+processor_support.h: In constructor ‘Ebwt::Ebwt(TStr, bool, int32_t, int32_t, int32_t, int32_t, int32_t, int, const std::string&, bool, bool, TIndexOffU, TIndexOffU, TIndexOffU, int, EList<FileBuf*>&, EList<RefRecord>&, EList<unsigned int>&, TIndexOffU, const RefReadInParams&, uint32_t, int32_t, int32_t, bool, bool, bool, bool) [with TStr = S2bDnaString]’:
+processor_support.h:43:12: note: ‘regs.regs_t::ECX’ was declared here
+   43 |     regs_t regs;
+      |            ^~~~
+In member function ‘bool ProcessorSupport::POPCNTenabled()’,
+    inlined from ‘Ebwt::Ebwt(TStr, bool, int32_t, int32_t, int32_t, int32_t, int32_t, int, const std::string&, bool, bool, TIndexOffU, TIndexOffU, TIndexOffU, int, EList<FileBuf*>&, EList<RefRecord>&, EList<unsigned int>&, TIndexOffU, const RefReadInParams&, uint32_t, int32_t, int32_t, bool, bool, bool, bool) [with TStr = SString<char>]’ at ebwt.h:495:49:
+processor_support.h:55:26: warning: ‘regs.regs_t::ECX’ may be used uninitialized [-Wmaybe-uninitialized]
+   55 |         if( !( (regs.ECX & BIT(20)) && (regs.ECX & BIT(23)) ) ) return false;
+      |                ~~~~~~~~~~^~~~~~~~~~
+processor_support.h: In constructor ‘Ebwt::Ebwt(TStr, bool, int32_t, int32_t, int32_t, int32_t, int32_t, int, const std::string&, bool, bool, TIndexOffU, TIndexOffU, TIndexOffU, int, EList<FileBuf*>&, EList<RefRecord>&, EList<unsigned int>&, TIndexOffU, const RefReadInParams&, uint32_t, int32_t, int32_t, bool, bool, bool, bool) [with TStr = SString<char>]’:
+processor_support.h:43:12: note: ‘regs.regs_t::ECX’ was declared here
+   43 |     regs_t regs;
+      |            ^~~~
+g++ -O3 -DCOMPILER_OPTIONS="\"-O3 -Wl,--hash-style=both -DPOPCNT_CAPABILITY -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  \"" -Wl,--hash-style=both -DPOPCNT_CAPABILITY -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   \
+	-fno-strict-aliasing -DBOWTIE_VERSION="\"`cat VERSION`\"" -DBUILD_HOST="\"`hostname`\"" -DBUILD_TIME="\"2026-12-22T17:31:51\"" -DCOMPILER_VERSION="\"`g++ -v 2>&1 | tail -1`\"" -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE  -DPREFETCH_LOCALITY=2 -DBOWTIE_MM -DBOWTIE_SHARED_MEM -DNDEBUG -Wall -Wno-unused-parameter -Wno-reorder \
+	 -I third_party -I third_party \
+	-o bowtie-align-s ebwt_search.cpp \
+	ccnt_lut.cpp ref_read.cpp alphabet.cpp shmem.cpp edit.cpp ebwt.cpp bt2_locks.cpp tinythread.cpp qual.cpp pat.cpp ebwt_search_util.cpp ref_aligner.cpp log.cpp hit_set.cpp sam.cpp hit.cpp bowtie_main.cpp \
+	-L/usr/local/lib  -lz -lpthread 
+In file included from ebwt.h:41,
+                 from aligner.h:18,
+                 from ebwt_search.cpp:17:
+In member function ‘bool ProcessorSupport::POPCNTenabled()’,
+    inlined from ‘Ebwt::Ebwt(const std::string&, int, bool, int32_t, int32_t, bool, bool, bool, bool, bool, bool, bool, bool, bool)’ at ebwt.h:421:49:
+processor_support.h:55:26: warning: ‘regs.regs_t::ECX’ may be used uninitialized [-Wmaybe-uninitialized]
+   55 |         if( !( (regs.ECX & BIT(20)) && (regs.ECX & BIT(23)) ) ) return false;
+      |                ~~~~~~~~~~^~~~~~~~~~
+processor_support.h: In constructor ‘Ebwt::Ebwt(const std::string&, int, bool, int32_t, int32_t, bool, bool, bool, bool, bool, bool, bool, bool, bool)’:
+processor_support.h:43:12: note: ‘regs.regs_t::ECX’ was declared here
+   43 |     regs_t regs;
+      |            ^~~~
+mkdir -p ../inst
+cp bowtie-align-s ../inst/bowtie
+cp bowtie-build-s ../inst/bowtie-build
+cd SpliceMap; \
+make -f Makefile; \
+echo "MAKE of SpliceMap DONE"	
+make[1]: Entering directory '/tmp/RtmpRHsMlJ/R.INSTALL2d76ba5c37/Rbowtie/src/SpliceMap'
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -c SpliceMap_utils_QuasR.cpp
+In file included from /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h:33,
+                 from /usr/include/c++/15/bits/allocator.h:46,
+                 from /usr/include/c++/15/string:45,
+                 from SpliceMap_utils_QuasR.h:7,
+                 from SpliceMap_utils_QuasR.cpp:3:
+In member function ‘void std::__new_allocator<_Tp>::deallocate(_Tp*, size_type) [with _Tp = std::_List_node<int>]’,
+    inlined from ‘constexpr void std::allocator< <template-parameter-1-1> >::deallocate(_Tp*, std::size_t) [with _Tp = std::_List_node<int>]’ at /usr/include/c++/15/bits/allocator.h:215:35,
+    inlined from ‘static constexpr void std::allocator_traits<std::allocator<_CharT> >::deallocate(allocator_type&, pointer, size_type) [with _Tp = std::_List_node<int>]’ at /usr/include/c++/15/bits/alloc_traits.h:649:23,
+    inlined from ‘void std::__cxx11::_List_base<_Tp, _Alloc>::_M_put_node(_Node_ptr) [with _Tp = int; _Alloc = std::allocator<int>]’ at /usr/include/c++/15/bits/stl_list.h:820:32,
+    inlined from ‘void std::__cxx11::_List_base<_Tp, _Alloc>::_M_destroy_node(_Node_ptr) [with _Tp = int; _Alloc = std::allocator<int>]’ at /usr/include/c++/15/bits/stl_list.h:855:19,
+    inlined from ‘void std::__cxx11::list<_Tp, _Allocator>::_M_erase(iterator) [with _Tp = int; _Alloc = std::allocator<int>]’ at /usr/include/c++/15/bits/stl_list.h:2486:23,
+    inlined from ‘void std::__cxx11::list<_Tp, _Allocator>::pop_back() [with _Tp = int; _Alloc = std::allocator<int>]’ at /usr/include/c++/15/bits/stl_list.h:1841:16,
+    inlined from ‘void load_bed_ref_file(std::ifstream&, chrdict_t&, int)’ at SpliceMap_utils_QuasR.cpp:438:26:
+/usr/include/c++/15/bits/new_allocator.h:172:66: warning: ‘void operator delete(void*, std::size_t)’ called on unallocated object ‘exon_end_list’ [-Wfree-nonheap-object]
+  172 |         _GLIBCXX_OPERATOR_DELETE(_GLIBCXX_SIZED_DEALLOC(__p, __n));
+      |                                                                  ^
+SpliceMap_utils_QuasR.cpp: In function ‘void load_bed_ref_file(std::ifstream&, chrdict_t&, int)’:
+SpliceMap_utils_QuasR.cpp:434:35: note: declared here
+  434 |                         list<int> exon_end_list;
+      |                                   ^~~~~~~~~~~~~
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -c params.cpp
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -c cfgfile.cpp
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o runSpliceMap_QuasR SpliceMap_utils_QuasR.o cfgfile.o runSpliceMap_QuasR.cpp params.o
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o sortsam sortsam.cpp SpliceMap_utils_QuasR.o params.o
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o amalgamateSAM amalgamateSAM.cpp SpliceMap_utils_QuasR.o params.o
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o getSpliceMapUnmapped getSpliceMapUnmapped.cpp
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o fuseReorder fuseReorder.cpp
+`"/usr/local/lib/R/bin/R" CMD config CXX` `"/usr/local/lib/R/bin/R" CMD config LDFLAGS` `"/usr/local/lib/R/bin/R" CMD config CXXFLAGS` -o SpliceMap main.cpp SpliceMap_utils_QuasR.o params.o cfgfile.o
+make[1]: Leaving directory '/tmp/RtmpRHsMlJ/R.INSTALL2d76ba5c37/Rbowtie/src/SpliceMap'
+MAKE of SpliceMap DONE
+mkdir -p ../inst
+cp SpliceMap/SpliceMap ../inst/SpliceMap
+cp SpliceMap/amalgamateSAM ../inst/amalgamateSAM
+cp SpliceMap/getSpliceMapUnmapped ../inst/getSpliceMapUnmapped
+cp SpliceMap/fuseReorder ../inst/fuseReorder
+cp SpliceMap/runSpliceMap_QuasR ../inst/runSpliceMap_QuasR
+cp SpliceMap/sortsam ../inst/sortsam
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Rbowtie’ as ‘Rbowtie_1.54.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Rbowtie)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp6NNjd1/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	1m34.198s
+user	1m21.742s
+sys	0m8.707s
