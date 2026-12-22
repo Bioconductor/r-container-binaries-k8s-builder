@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1400 (56%)
+- **Successfully Built:** 1405 (56%)
 - **Failed:** 16 (0%)
-- **In Progress:** 126
+- **In Progress:** 121
 - **Not Started:** 952
 
-**Progress:** 56%
+**Progress:** 57%
 ```
 ████████████████████████████░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1400)
+## Successfully Built Packages (1405)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1350 more ...*
+*... and 1355 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (126)
+## In Progress (121)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `ASICS`
@@ -109,12 +109,10 @@
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
 - ⏳ `CDI`
-- ⏳ `CPSM`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
 - ⏳ `CluMSID`
-- ⏳ `CoGAPS`
 - ⏳ `CompoundDb`
 - ⏳ `CoreGx`
 - ⏳ `DAPAR`
@@ -137,7 +135,6 @@
 - ⏳ `MRCCC`
 - ⏳ `MSstatsQC`
 - ⏳ `MWASTools`
-- ⏳ `MetNet`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsQuality`
 - ⏳ `MultiBaC`
@@ -148,8 +145,11 @@
 - ⏳ `PAIRADISE`
 - ⏳ `PIUMA`
 - ⏳ `PREDA`
+- ⏳ `Pirat`
+- ⏳ `PlinkMatrix`
+- ⏳ `PrInCE`
 
-... and 76 more ...
+... and 71 more ...
 
 ## Not Yet Started (952)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 902 more ...
 
 ---
-*Last updated: 2026-12-22 22:36:52 UTC*
+*Last updated: 2026-12-22 22:37:52 UTC*
 *Packages with verified BBS status: 234*
