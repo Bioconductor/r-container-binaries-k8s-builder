@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1133 (45%)
-- **Failed:** 14 (0%)
-- **In Progress:** 242
-- **Not Started:** 1105
+- **Successfully Built:** 1149 (46%)
+- **Failed:** 15 (0%)
+- **In Progress:** 229
+- **Not Started:** 1101
 
 **Progress:** 46%
 ```
 ███████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1133)
+## Successfully Built Packages (1149)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlpsNMR](https://bioconductor.org/packages/3.24/bioc/html/AlpsNMR.html) | [log](logs/AlpsNMR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlpsNMR) |
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 
-*... and 1083 more ...*
+*... and 1099 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.24/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.24/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zFPKM) |
 
-## Failed Packages (14)
+## Failed Packages (15)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -85,6 +85,7 @@
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
+| [ccImpute](https://bioconductor.org/packages/3.24/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ccImpute) | Build failed with unknown error |
 | [cellchatr](https://bioconductor.org/packages/3.24/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.24/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
@@ -95,7 +96,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (242)
+## In Progress (229)
 - ⏳ `ADAMgui`
 - ⏳ `ASURAT`
 - ⏳ `AnnotationFilter`
@@ -112,7 +113,6 @@
 - ⏳ `CDI`
 - ⏳ `CHETAH`
 - ⏳ `CPSM`
-- ⏳ `CRISPRball`
 - ⏳ `CSOA`
 - ⏳ `CTdata`
 - ⏳ `CaDrA`
@@ -123,13 +123,14 @@
 - ⏳ `CellTrails`
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoGAPS`
+- ⏳ `CrcBiomeScreen`
 - ⏳ `DESeq2`
 - ⏳ `DOSE`
 - ⏳ `DeepTarget`
+- ⏳ `DiPPER`
 - ⏳ `DifferentialRegulation`
 - ⏳ `DiscoRhythm`
 - ⏳ `Dune`
-- ⏳ `ECLIPSE`
 - ⏳ `EWCE`
 - ⏳ `EpipwR`
 - ⏳ `ExpoRiskR`
@@ -147,9 +148,9 @@
 - ⏳ `HIPPO`
 - ⏳ `IFAA`
 
-... and 192 more ...
+... and 179 more ...
 
-## Not Yet Started (1105)
+## Not Yet Started (1101)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -201,8 +202,8 @@
 - ⏸️ `BiocPkgDash`
 - ⏸️ `BiocPkgTools`
 
-... and 1055 more ...
+... and 1051 more ...
 
 ---
-*Last updated: 2026-12-22 21:18:30 UTC*
-*Packages with verified BBS status: 226*
+*Last updated: 2026-12-22 21:22:47 UTC*
+*Packages with verified BBS status: 227*
