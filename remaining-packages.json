@@ -1,8 +1,6 @@
 {
   "ADAMgui": [],
-  "ADImpute": [
-    "SingleCellExperiment"
-  ],
+  "ADImpute": [],
   "ADaCGH2": [
     "tilingArray",
     "genefilter",
@@ -27,7 +25,6 @@
     "MultiAssayExperiment"
   ],
   "APL": [
-    "SingleCellExperiment",
     "topGO"
   ],
   "ASICS": [
@@ -40,9 +37,7 @@
     "genefilter",
     "annotate"
   ],
-  "ASURAT": [
-    "SingleCellExperiment"
-  ],
+  "ASURAT": [],
   "ASpli": [
     "GenomicFeatures",
     "GenomicAlignments",
@@ -144,7 +139,6 @@
     "oligoClasses"
   ],
   "BASiCS": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
@@ -152,8 +146,7 @@
     "BASiCS",
     "glmGamPoi",
     "scran",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "BBCAnalyzer": [
     "VariantAnnotation",
@@ -214,9 +207,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "BUSseq": [
-    "SingleCellExperiment"
-  ],
+  "BUSseq": [],
   "BaalChIP": [
     "GenomicAlignments",
     "cigarillo"
@@ -235,8 +226,7 @@
     "cigarillo"
   ],
   "Banksy": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "Basic4Cseq": [
     "GenomicAlignments",
@@ -248,21 +238,17 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "BatChef": [
-    "SingleCellExperiment"
-  ],
+  "BatChef": [],
   "BatchQC": [
     "DESeq2",
     "scran",
     "sva",
-    "SingleCellExperiment",
     "scuttle",
     "genefilter",
     "annotate"
   ],
   "BatchSVG": [
-    "scry",
-    "SingleCellExperiment"
+    "scry"
   ],
   "BatchVaria": [
     "sva",
@@ -270,7 +256,6 @@
     "annotate"
   ],
   "BayesSpace": [
-    "SingleCellExperiment",
     "scater",
     "scran",
     "scuttle"
@@ -285,8 +270,7 @@
   ],
   "BgeeDB": [
     "topGO",
-    "zellkonverter",
-    "SingleCellExperiment"
+    "zellkonverter"
   ],
   "BiSeq": [
     "rtracklayer",
@@ -323,7 +307,6 @@
   ],
   "BioTIP": [
     "scran",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "BiocCheck": [
@@ -331,7 +314,6 @@
     "RBGL"
   ],
   "BiocDuckDB": [
-    "SingleCellExperiment",
     "MultiAssayExperiment",
     "MultiAssaySpatialExperiment",
     "scran",
@@ -353,8 +335,7 @@
   "BreastSubtypeR": [],
   "BreedingExperiment": [],
   "BulkSignalR": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "CAEN": [],
   "CAFE": [
@@ -418,11 +399,9 @@
     "AnnotationFilter"
   ],
   "CARDspa": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "CATALYST": [
-    "SingleCellExperiment",
     "flowCore",
     "FlowSOM",
     "scater",
@@ -452,17 +431,13 @@
     "GSEABase",
     "annotate"
   ],
-  "CDI": [
-    "SingleCellExperiment"
-  ],
+  "CDI": [],
   "CEMiTool": [
     "clusterProfiler",
     "enrichplot",
     "DOSE"
   ],
-  "CHETAH": [
-    "SingleCellExperiment"
-  ],
+  "CHETAH": [],
   "CHRONOS": [
     "RBGL",
     "biomaRt"
@@ -549,13 +524,11 @@
     "cytolib"
   ],
   "COTAN": [
-    "SingleCellExperiment",
     "GEOquery"
   ],
   "CPSM": [],
   "CRISPRball": [
-    "dittoSeq",
-    "SingleCellExperiment"
+    "dittoSeq"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
@@ -572,13 +545,11 @@
     "cigarillo"
   ],
   "CTSV": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "CTdata": [],
   "CTexploreR": [
-    "CTdata",
-    "SingleCellExperiment"
+    "CTdata"
   ],
   "CaDrA": [],
   "CaMutQC": [
@@ -595,7 +566,6 @@
     "annotate"
   ],
   "CatsCradle": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "CeTF": [
@@ -609,27 +579,20 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "CellBench": [
-    "SingleCellExperiment"
-  ],
+  "CellBench": [],
   "CellMentor": [
-    "SingleR",
-    "SingleCellExperiment"
+    "SingleR"
   ],
   "CellMixS": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "CellNOptR": [
     "RBGL"
   ],
-  "CellTrails": [
-    "SingleCellExperiment"
-  ],
+  "CellTrails": [],
   "Cepo": [
     "GSEABase",
-    "SingleCellExperiment",
     "annotate"
   ],
   "CexoR": [
@@ -676,7 +639,6 @@
     "ShortRead",
     "systemPipeR",
     "DESeq2",
-    "apeglm",
     "GreyListChIP",
     "cigarillo",
     "rtracklayer",
@@ -747,7 +709,6 @@
     "batchelor",
     "scran",
     "scater",
-    "SingleCellExperiment",
     "scuttle",
     "GenomicAlignments",
     "cigarillo"
@@ -764,7 +725,6 @@
     "biomaRt"
   ],
   "CiteFuse": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
@@ -802,16 +762,11 @@
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
-  "ClusterFoldSimilarity": [
-    "SingleCellExperiment"
-  ],
+  "ClusterFoldSimilarity": [],
   "ClusterGVis": [
-    "SingleCellExperiment",
     "scuttle"
   ],
-  "CoGAPS": [
-    "SingleCellExperiment"
-  ],
+  "CoGAPS": [],
   "CoSIA": [
     "biomaRt"
   ],
@@ -851,7 +806,6 @@
     "MultiAssayExperiment"
   ],
   "Coralysis": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
@@ -864,8 +818,7 @@
     "cigarillo"
   ],
   "CrcBiomeScreen": [
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "CrispRVariants": [
     "GenomicAlignments",
@@ -879,7 +832,6 @@
     "ncdfFlow"
   ],
   "CySA": [
-    "SingleCellExperiment",
     "CATALYST",
     "FlowSOM",
     "flowCore",
@@ -996,8 +948,7 @@
   "DESeq2": [],
   "DESpace": [
     "SpatialExperiment",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "DEWSeq": [
     "DESeq2"
@@ -1085,7 +1036,6 @@
     "scDblFinder",
     "DESeq2",
     "glmGamPoi",
-    "SingleCellExperiment",
     "scuttle",
     "scater",
     "rtracklayer",
@@ -1142,7 +1092,6 @@
   ],
   "DeconvoBuddies": [
     "scuttle",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "scater",
     "rtracklayer",
@@ -1150,7 +1099,6 @@
     "cigarillo"
   ],
   "DeeDeeExperiment": [
-    "SingleCellExperiment",
     "DESeq2"
   ],
   "DeepTarget": [],
@@ -1172,29 +1120,23 @@
     "biomaRt"
   ],
   "DenoIST": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "DiPPER": [
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "DiffBind": [
     "GenomicAlignments",
     "systemPipeR",
     "DESeq2",
-    "apeglm",
     "GreyListChIP",
     "cigarillo",
     "BSgenome",
     "rtracklayer",
     "ShortRead"
   ],
-  "DifferentialRegulation": [
-    "SingleCellExperiment"
-  ],
+  "DifferentialRegulation": [],
   "Dino": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
@@ -1209,7 +1151,6 @@
     "cigarillo"
   ],
   "DropletUtils": [
-    "SingleCellExperiment",
     "scuttle"
   ],
   "DrugVsDisease": [
@@ -1222,8 +1163,7 @@
   ],
   "DspikeIn": [
     "DESeq2",
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "Dune": [],
   "DuplexDiscovereR": [
@@ -1246,8 +1186,7 @@
   "ECLIPSE": [
     "scRepertoire",
     "VDJdive",
-    "immApex",
-    "SingleCellExperiment"
+    "immApex"
   ],
   "EDASeq": [
     "ShortRead",
@@ -1272,7 +1211,6 @@
     "safe",
     "annotate",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "ELMER": [
@@ -1303,7 +1241,6 @@
     "GSEABase",
     "GSVA",
     "annotate",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "ENmix": [
@@ -1319,12 +1256,9 @@
     "cigarillo"
   ],
   "ERSSA": [
-    "DESeq2",
-    "apeglm"
+    "DESeq2"
   ],
-  "EWCE": [
-    "SingleCellExperiment"
-  ],
+  "EWCE": [],
   "EnrichmentBrowser": [
     "GSEABase",
     "graphite",
@@ -1393,19 +1327,16 @@
     "cigarillo"
   ],
   "ExperimentSubset": [
-    "SingleCellExperiment",
     "SpatialExperiment",
     "TreeSummarizedExperiment"
   ],
   "ExpoRiskR": [],
   "ExpressionAtlas": [
-    "SingleCellExperiment",
     "zellkonverter",
     "genefilter",
     "annotate"
   ],
   "FEAST": [
-    "SingleCellExperiment",
     "TSCAN",
     "SC3",
     "TrajectoryUtils"
@@ -1416,7 +1347,6 @@
     "GenomicAlignments",
     "rtracklayer",
     "ShortRead",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "scater",
     "scuttle",
@@ -1558,7 +1488,6 @@
     "MultiAssayExperiment",
     "ensembldb",
     "biomaRt",
-    "SingleCellExperiment",
     "GenomicFeatures",
     "AnnotationFilter",
     "rtracklayer",
@@ -1609,7 +1538,6 @@
   ],
   "GSVA": [
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
   ],
@@ -1755,9 +1683,7 @@
   "Glimma": [
     "DESeq2"
   ],
-  "GloScope": [
-    "SingleCellExperiment"
-  ],
+  "GloScope": [],
   "GlobalAncova": [
     "globaltest",
     "annotate",
@@ -1771,9 +1697,7 @@
     "genefilter",
     "annotate"
   ],
-  "GraphExperiment": [
-    "SingleCellExperiment"
-  ],
+  "GraphExperiment": [],
   "GreyListChIP": [
     "GenomicAlignments",
     "BSgenome",
@@ -1799,12 +1723,9 @@
     "AnnotationFilter"
   ],
   "HERON": [],
-  "HIPPO": [
-    "SingleCellExperiment"
-  ],
+  "HIPPO": [],
   "HTAN": [
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "HTSFilter": [
@@ -1906,7 +1827,6 @@
   "HistoImagePlot": [
     "imageFeatureTCGA",
     "SpatialExperiment",
-    "SingleCellExperiment",
     "TCGAutils",
     "TENxIO",
     "GenomicFeatures",
@@ -1918,16 +1838,13 @@
   ],
   "HoloFoodR": [
     "MultiAssayExperiment",
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "HybridExpress": [
     "DESeq2"
   ],
   "IFAA": [],
-  "ILoReg": [
-    "SingleCellExperiment"
-  ],
+  "ILoReg": [],
   "INSPEcT": [
     "GenomicFeatures",
     "GenomicAlignments",
@@ -1960,8 +1877,7 @@
   ],
   "Ibex": [
     "immApex",
-    "scRepertoire",
-    "SingleCellExperiment"
+    "scRepertoire"
   ],
   "IdeoViz": [
     "rtracklayer",
@@ -2061,12 +1977,9 @@
     "MultiAssayExperiment"
   ],
   "LipidTrend": [],
-  "LoomExperiment": [
-    "SingleCellExperiment"
-  ],
+  "LoomExperiment": [],
   "M3Drop": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "MACSr": [],
@@ -2101,9 +2014,7 @@
     "flowCore",
     "cytolib"
   ],
-  "MAST": [
-    "SingleCellExperiment"
-  ],
+  "MAST": [],
   "MBECS": [
     "sva",
     "genefilter",
@@ -2163,7 +2074,6 @@
   ],
   "MEB": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "MEDIPS": [
@@ -2187,8 +2097,7 @@
   ],
   "MGnifyR": [
     "TreeSummarizedExperiment",
-    "MultiAssayExperiment",
-    "SingleCellExperiment"
+    "MultiAssayExperiment"
   ],
   "MICSQTL": [
     "TOAST",
@@ -2239,11 +2148,9 @@
   ],
   "MOSim": [
     "scran",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "MPAC": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
@@ -2384,8 +2291,7 @@
     "cigarillo"
   ],
   "MoleculeExperiment": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "Moonlight2R": [
     "clusterProfiler",
@@ -2445,13 +2351,11 @@
     "AnnotationFilter"
   ],
   "MuData": [
-    "MultiAssayExperiment",
-    "SingleCellExperiment"
+    "MultiAssayExperiment"
   ],
   "MultiAssayExperiment": [],
   "MultiAssaySpatialExperiment": [
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "MultiBaC": [
@@ -2531,18 +2435,14 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "Nebulosa": [
-    "SingleCellExperiment"
-  ],
+  "Nebulosa": [],
   "NetActivity": [
     "DESeq2"
   ],
   "NetSAM": [
     "biomaRt"
   ],
-  "NewWave": [
-    "SingleCellExperiment"
-  ],
+  "NewWave": [],
   "NoRCE": [
     "biomaRt",
     "rtracklayer",
@@ -2630,8 +2530,7 @@
     "annotate"
   ],
   "PACE": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "PAIRADISE": [],
   "PAST": [
@@ -2666,7 +2565,6 @@
     "annotate"
   ],
   "POWSC": [
-    "SingleCellExperiment",
     "MAST"
   ],
   "PPInfer": [
@@ -2803,7 +2701,6 @@
   "QFeaturesGUI": [
     "QFeatures",
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "AnnotationFilter"
   ],
   "QTLExperiment": [],
@@ -2897,9 +2794,7 @@
     "biomaRt",
     "cigarillo"
   ],
-  "RCSL": [
-    "SingleCellExperiment"
-  ],
+  "RCSL": [],
   "REDseq": [
     "BSgenome",
     "ChIPpeakAnno",
@@ -2958,7 +2853,6 @@
     "zellkonverter",
     "rtracklayer",
     "GenomicAlignments",
-    "SingleCellExperiment",
     "cigarillo"
   ],
   "RJMCMCNucleosomes": [
@@ -3050,7 +2944,6 @@
   "RNAshapeQC": [],
   "ROCpAI": [],
   "RPBC": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "RSVSim": [
@@ -3075,9 +2968,7 @@
     "RTN",
     "RTNduals"
   ],
-  "RUCova": [
-    "SingleCellExperiment"
-  ],
+  "RUCova": [],
   "RUVSeq": [
     "EDASeq",
     "ShortRead",
@@ -3132,7 +3023,6 @@
   "RegionalST": [
     "scater",
     "BayesSpace",
-    "SingleCellExperiment",
     "TOAST",
     "scran",
     "scuttle",
@@ -3195,7 +3085,6 @@
   ],
   "Rmmquant": [
     "DESeq2",
-    "apeglm",
     "GenomicFeatures",
     "rtracklayer",
     "GenomicAlignments",
@@ -3245,9 +3134,7 @@
   "SBGNview": [
     "pathview"
   ],
-  "SC3": [
-    "SingleCellExperiment"
-  ],
+  "SC3": [],
   "SCAN.UPC": [
     "oligo",
     "GEOquery",
@@ -3261,12 +3148,9 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "SCArray": [
-    "SingleCellExperiment"
-  ],
+  "SCArray": [],
   "SCArray.sat": [
-    "SCArray",
-    "SingleCellExperiment"
+    "SCArray"
   ],
   "SCOPE": [
     "BSgenome",
@@ -3274,9 +3158,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "SCnorm": [
-    "SingleCellExperiment"
-  ],
+  "SCnorm": [],
   "SDAMS": [],
   "SEMPLR": [
     "VariantAnnotation",
@@ -3286,12 +3168,9 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "SETA": [
-    "SingleCellExperiment"
-  ],
+  "SETA": [],
   "SEraster": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "SEtools": [
     "DESeq2",
@@ -3337,8 +3216,7 @@
   ],
   "SPIAT": [
     "SpatialExperiment",
-    "dittoSeq",
-    "SingleCellExperiment"
+    "dittoSeq"
   ],
   "SPICEY": [
     "GenomicFeatures",
@@ -3362,12 +3240,8 @@
   "SPONGE": [
     "biomaRt"
   ],
-  "SPOTlight": [
-    "SingleCellExperiment"
-  ],
-  "SPsimSeq": [
-    "SingleCellExperiment"
-  ],
+  "SPOTlight": [],
+  "SPsimSeq": [],
   "STADyUM": [
     "rtracklayer",
     "plyranges",
@@ -3375,15 +3249,13 @@
     "cigarillo"
   ],
   "SVP": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "SWATH2stats": [
     "biomaRt"
   ],
   "SanityR": [
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "Scale4C": [],
   "Sconify": [
@@ -3404,9 +3276,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "SiPSiC": [
-    "SingleCellExperiment"
-  ],
+  "SiPSiC": [],
   "SigCheck": [
     "MLInterfaces",
     "annotate",
@@ -3420,14 +3290,10 @@
     "GenomicFeatures",
     "cigarillo"
   ],
-  "SingleCellAlleleExperiment": [
-    "SingleCellExperiment"
-  ],
-  "SingleCellExperiment": [],
+  "SingleCellAlleleExperiment": [],
   "SingleCellSignalR": [
     "BulkSignalR",
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "SingleR": [],
   "SomaticSignatures": [
@@ -3445,29 +3311,24 @@
     "RBGL"
   ],
   "SpNeigh": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "SpaNorm": [
     "scran",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "scuttle"
   ],
   "SpaceMarkers": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "SpaceTrooper": [
     "SpatialExperiment",
     "DropletUtils",
     "scater",
     "scuttle",
-    "SpatialExperimentIO",
-    "SingleCellExperiment"
+    "SpatialExperimentIO"
   ],
   "Spaniel": [
-    "SingleCellExperiment",
     "scater",
     "scran",
     "DropletUtils",
@@ -3481,32 +3342,25 @@
   ],
   "SpatialArtifacts": [
     "SpatialExperiment",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "SpatialCPie": [],
   "SpatialData.data": [
     "spatialdataR",
-    "RBGL",
-    "SingleCellExperiment"
+    "RBGL"
   ],
   "SpatialData.plot": [
     "spatialdataR",
-    "RBGL",
-    "SingleCellExperiment"
+    "RBGL"
   ],
-  "SpatialExperiment": [
-    "SingleCellExperiment"
-  ],
+  "SpatialExperiment": [],
   "SpatialExperimentIO": [
     "DropletUtils",
     "SpatialExperiment",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "SpatialFeatureExperiment": [
     "DropletUtils",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "scuttle"
   ],
@@ -3539,24 +3393,18 @@
     "rtracklayer"
   ],
   "SplineDV": [
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "SpotClean": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "SpotSweeper": [
     "SpatialExperiment",
-    "SingleCellExperiment",
     "escheR"
   ],
   "StabMap": [],
-  "StatescopeR": [
-    "SingleCellExperiment"
-  ],
+  "StatescopeR": [],
   "Statial": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "StructuralVariantAnnotation": [
@@ -3573,12 +3421,9 @@
     "SPsimSeq",
     "DESeq2",
     "TCGAbiolinks",
-    "biomaRt",
-    "SingleCellExperiment"
+    "biomaRt"
   ],
-  "SwarnSeq": [
-    "SingleCellExperiment"
-  ],
+  "SwarnSeq": [],
   "SynExtend": [],
   "TADCompare": [
     "HiCcompare",
@@ -3598,7 +3443,6 @@
     "singscore",
     "sva",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
     "genefilter"
@@ -3626,7 +3470,6 @@
     "TDbasedUFE"
   ],
   "TEKRABber": [
-    "apeglm",
     "biomaRt",
     "DESeq2",
     "rtracklayer",
@@ -3644,9 +3487,7 @@
     "biomaRt",
     "cigarillo"
   ],
-  "TENxIO": [
-    "SingleCellExperiment"
-  ],
+  "TENxIO": [],
   "TFBSTools": [
     "BSgenome",
     "rtracklayer",
@@ -3705,7 +3546,6 @@
     "cigarillo"
   ],
   "TSCAN": [
-    "SingleCellExperiment",
     "TrajectoryUtils"
   ],
   "TSENAT": [],
@@ -3751,15 +3591,9 @@
     "enrichplot",
     "clusterProfiler"
   ],
-  "TrajectoryUtils": [
-    "SingleCellExperiment"
-  ],
-  "TreeSummarizedExperiment": [
-    "SingleCellExperiment"
-  ],
-  "UCell": [
-    "SingleCellExperiment"
-  ],
+  "TrajectoryUtils": [],
+  "TreeSummarizedExperiment": [],
+  "UCell": [],
   "UMI4Cats": [
     "ShortRead",
     "regioneR",
@@ -3798,7 +3632,6 @@
     "cigarillo"
   ],
   "VAExprs": [
-    "SingleCellExperiment",
     "scater",
     "scuttle"
   ],
@@ -3811,9 +3644,7 @@
     "GenomicFeatures",
     "cigarillo"
   ],
-  "VDJdive": [
-    "SingleCellExperiment"
-  ],
+  "VDJdive": [],
   "VISTA": [
     "clusterProfiler",
     "DESeq2",
@@ -3882,12 +3713,10 @@
   ],
   "VisiumIO": [
     "TENxIO",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "Voyager": [
     "SpatialFeatureExperiment",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "DropletUtils",
     "scuttle"
@@ -3911,7 +3740,6 @@
   ],
   "XeniumIO": [
     "TENxIO",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "VisiumIO"
   ],
@@ -3980,13 +3808,9 @@
     "cigarillo"
   ],
   "affylmGUI": [],
-  "aggregateBioVar": [
-    "SingleCellExperiment"
-  ],
+  "aggregateBioVar": [],
   "airpart": [
-    "SingleCellExperiment",
     "scater",
-    "apeglm",
     "scuttle"
   ],
   "alabaster": [
@@ -3996,7 +3820,6 @@
     "alabaster.vcf",
     "alabaster.mae",
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "VariantAnnotation",
     "rtracklayer",
@@ -4010,7 +3833,6 @@
     "alabaster.se"
   ],
   "alabaster.sce": [
-    "SingleCellExperiment",
     "alabaster.se"
   ],
   "alabaster.se": [],
@@ -4019,7 +3841,6 @@
     "alabaster.sce",
     "alabaster.spatial",
     "RBioFormats",
-    "SingleCellExperiment",
     "alabaster.se",
     "SpatialExperiment",
     "DropletUtils",
@@ -4028,13 +3849,11 @@
   "alabaster.spatial": [
     "SpatialExperiment",
     "alabaster.sce",
-    "SingleCellExperiment",
     "alabaster.se"
   ],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
     "alabaster.sce",
-    "SingleCellExperiment",
     "alabaster.se"
   ],
   "alabaster.vcf": [
@@ -4053,12 +3872,9 @@
   ],
   "anansi": [
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment"
   ],
-  "anglemania": [
-    "SingleCellExperiment"
-  ],
+  "anglemania": [],
   "animalcules": [
     "DESeq2",
     "MultiAssayExperiment"
@@ -4093,7 +3909,6 @@
   "apComplex": [
     "RBGL"
   ],
-  "apeglm": [],
   "appreci8R": [
     "VariantAnnotation",
     "BSgenome",
@@ -4124,7 +3939,6 @@
     "annotate"
   ],
   "artMS": [],
-  "asuri": [],
   "atSNP": [
     "BSgenome",
     "motifStack",
@@ -4134,8 +3948,7 @@
     "cigarillo"
   ],
   "atacInferCnv": [
-    "infercnv",
-    "SingleCellExperiment"
+    "infercnv"
   ],
   "atena": [
     "GenomicFeatures",
@@ -4164,16 +3977,13 @@
   ],
   "augere.solo": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "autonomics": [
     "MultiAssayExperiment"
   ],
   "awst": [],
-  "bHIVE": [
-    "SingleCellExperiment"
-  ],
+  "bHIVE": [],
   "ballgown": [
     "sva",
     "rtracklayer",
@@ -4204,12 +4014,9 @@
   "barbieQ": [],
   "batchCorr": [],
   "batchelor": [
-    "SingleCellExperiment",
     "scuttle"
   ],
-  "bayNorm": [
-    "SingleCellExperiment"
-  ],
+  "bayNorm": [],
   "beadarray": [],
   "bedbaser": [
     "rtracklayer",
@@ -4221,7 +4028,6 @@
     "zinbwave",
     "DESeq2",
     "MAST",
-    "SingleCellExperiment",
     "genefilter",
     "annotate"
   ],
@@ -4319,7 +4125,6 @@
     "annotate"
   ],
   "blase": [
-    "SingleCellExperiment",
     "scater",
     "scuttle"
   ],
@@ -4479,21 +4284,13 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "ccImpute": [
-    "SingleCellExperiment"
-  ],
-  "ccfindR": [
-    "SingleCellExperiment"
-  ],
+  "ccImpute": [],
+  "ccfindR": [],
   "celaref": [
-    "MAST",
-    "SingleCellExperiment"
+    "MAST"
   ],
-  "celda": [
-    "SingleCellExperiment"
-  ],
+  "celda": [],
   "cellNexus": [
-    "SingleCellExperiment",
     "zellkonverter"
   ],
   "cellchatr": [],
@@ -4520,7 +4317,6 @@
     "annotate"
   ],
   "chevreulPlot": [
-    "SingleCellExperiment",
     "chevreulProcess",
     "scater",
     "scran",
@@ -4536,7 +4332,6 @@
     "cigarillo"
   ],
   "chevreulProcess": [
-    "SingleCellExperiment",
     "scater",
     "batchelor",
     "ensembldb",
@@ -4550,7 +4345,6 @@
     "cigarillo"
   ],
   "chevreulShiny": [
-    "SingleCellExperiment",
     "chevreulProcess",
     "chevreulPlot",
     "wiggleplotr",
@@ -4659,11 +4453,9 @@
   "clustSIGNAL": [
     "SpatialExperiment",
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "clusterExperiment": [
-    "SingleCellExperiment",
     "zinbwave",
     "mbkmeans",
     "genefilter",
@@ -4674,9 +4466,7 @@
     "DOSE"
   ],
   "clusterSeq": [],
-  "clustifyr": [
-    "SingleCellExperiment"
-  ],
+  "clustifyr": [],
   "cmapR": [
     "flowCore",
     "cytolib"
@@ -4724,12 +4514,10 @@
     "AnnotationFilter"
   ],
   "concordexR": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "condiments": [
     "slingshot",
-    "SingleCellExperiment",
     "TrajectoryUtils",
     "distinct",
     "scater",
@@ -4743,7 +4531,6 @@
     "genefu",
     "biomaRt",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
   ],
@@ -4769,8 +4556,7 @@
     "cigarillo"
   ],
   "corral": [
-    "MultiAssayExperiment",
-    "SingleCellExperiment"
+    "MultiAssayExperiment"
   ],
   "coseq": [
     "DESeq2",
@@ -4884,9 +4670,7 @@
   "crlmm": [
     "oligoClasses"
   ],
-  "crumblr": [
-    "SingleCellExperiment"
-  ],
+  "crumblr": [],
   "crupR": [
     "rtracklayer",
     "GenomicAlignments",
@@ -4897,7 +4681,6 @@
   "ctdR": [
     "GSVA",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
   ],
@@ -4910,7 +4693,6 @@
     "flowViz"
   ],
   "cydar": [
-    "SingleCellExperiment",
     "flowCore",
     "cytolib"
   ],
@@ -4928,7 +4710,6 @@
   "cytofQC": [
     "CATALYST",
     "flowCore",
-    "SingleCellExperiment",
     "FlowSOM",
     "scater",
     "cytolib",
@@ -4936,12 +4717,10 @@
   ],
   "cytolib": [],
   "cytomapper": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "cytoviewer": [
     "cytomapper",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "daVis": [
@@ -4977,13 +4756,11 @@
   ],
   "dandelionR": [
     "destiny",
-    "miloR",
-    "SingleCellExperiment"
+    "miloR"
   ],
   "dar": [
     "mia",
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "scater",
     "scuttle"
@@ -5027,9 +4804,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "decontX": [
-    "SingleCellExperiment"
-  ],
+  "decontX": [],
   "deconvR": [
     "methylKit",
     "minfi",
@@ -5055,7 +4830,6 @@
     "DESeq2"
   ],
   "demuxSNP": [
-    "SingleCellExperiment",
     "VariantAnnotation",
     "ensembldb",
     "GenomicFeatures",
@@ -5092,9 +4866,7 @@
     "cigarillo",
     "RBGL"
   ],
-  "destiny": [
-    "SingleCellExperiment"
-  ],
+  "destiny": [],
   "diffHic": [
     "InteractionSet",
     "BSgenome",
@@ -5123,13 +4895,10 @@
     "cytolib"
   ],
   "distinct": [
-    "SingleCellExperiment",
     "scater",
     "scuttle"
   ],
-  "dittoSeq": [
-    "SingleCellExperiment"
-  ],
+  "dittoSeq": [],
   "dmrseq": [
     "bsseq",
     "bumphunter",
@@ -5173,7 +4942,6 @@
     "cigarillo"
   ],
   "dreamlet": [
-    "SingleCellExperiment",
     "GSEABase",
     "zenith",
     "annotate",
@@ -5285,7 +5053,6 @@
     "cigarillo"
   ],
   "epiregulon": [
-    "SingleCellExperiment",
     "motifmatchr",
     "BSgenome",
     "TFBSTools",
@@ -5294,7 +5061,6 @@
     "cigarillo"
   ],
   "epiregulon.extra": [
-    "SingleCellExperiment",
     "clusterProfiler",
     "scater",
     "epiregulon",
@@ -5370,8 +5136,7 @@
     "DOSE"
   ],
   "escheR": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "evaluomeR": [
     "MultiAssayExperiment"
@@ -5381,7 +5146,6 @@
     "DeeDeeExperiment",
     "DESeq2",
     "enrichplot",
-    "SingleCellExperiment",
     "DOSE"
   ],
   "extraChIPs": [
@@ -5448,12 +5212,8 @@
     "RBGL"
   ],
   "findIPs": [],
-  "fishash": [
-    "SingleCellExperiment"
-  ],
-  "fishpond": [
-    "SingleCellExperiment"
-  ],
+  "fishash": [],
+  "fishpond": [],
   "flagme": [
     "xcms",
     "CAMERA",
@@ -5746,19 +5506,14 @@
     "cytolib",
     "RBGL"
   ],
-  "ggsc": [
-    "SingleCellExperiment"
-  ],
+  "ggsc": [],
   "ggspavis": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "ginmappeR": [
     "UniProt.ws"
   ],
-  "glmGamPoi": [
-    "SingleCellExperiment"
-  ],
+  "glmGamPoi": [],
   "glmSparseNet": [
     "biomaRt",
     "MultiAssayExperiment",
@@ -5840,8 +5595,7 @@
     "cigarillo"
   ],
   "hammers": [
-    "scLang",
-    "SingleCellExperiment"
+    "scLang"
   ],
   "hdxmsqc": [
     "QFeatures",
@@ -5864,8 +5618,7 @@
     "MultiAssayExperiment"
   ],
   "hoodscanR": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "hpar": [],
   "hummingbird": [],
@@ -5909,45 +5662,35 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "iSEE": [
-    "SingleCellExperiment"
-  ],
+  "iSEE": [],
   "iSEEde": [
     "iSEE",
-    "DESeq2",
-    "SingleCellExperiment"
+    "DESeq2"
   ],
   "iSEEfier": [
     "iSEE",
     "iSEEu",
-    "SingleCellExperiment",
     "iSEEhex"
   ],
   "iSEEhex": [
-    "iSEE",
-    "SingleCellExperiment"
+    "iSEE"
   ],
   "iSEEhub": [
-    "SingleCellExperiment",
     "iSEE"
   ],
   "iSEEid": [
-    "iSEE",
-    "SingleCellExperiment"
+    "iSEE"
   ],
   "iSEEindex": [
-    "SingleCellExperiment",
     "iSEE"
   ],
   "iSEEpathways": [
-    "iSEE",
-    "SingleCellExperiment"
+    "iSEE"
   ],
   "iSEEtree": [
     "iSEE",
     "miaViz",
     "mia",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "MultiAssayExperiment",
     "scater",
@@ -5955,8 +5698,7 @@
   ],
   "iSEEu": [
     "iSEE",
-    "iSEEhex",
-    "SingleCellExperiment"
+    "iSEEhex"
   ],
   "iasva": [],
   "icetea": [
@@ -6008,7 +5750,6 @@
   ],
   "igvShiny": [],
   "imageFeatureTCGA": [
-    "SingleCellExperiment",
     "SpatialExperiment",
     "TCGAutils",
     "TENxIO",
@@ -6020,24 +5761,18 @@
     "cigarillo"
   ],
   "imageTCGAutils": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "imcRtools": [
     "SpatialExperiment",
-    "cytomapper",
-    "SingleCellExperiment"
+    "cytomapper"
   ],
-  "immApex": [
-    "SingleCellExperiment"
-  ],
+  "immApex": [],
   "immGLIPH": [
-    "immApex",
-    "SingleCellExperiment"
+    "immApex"
   ],
   "immLynx": [
     "immApex",
-    "SingleCellExperiment",
     "zellkonverter"
   ],
   "immunoClust": [
@@ -6056,9 +5791,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "infercnv": [
-    "SingleCellExperiment"
-  ],
+  "infercnv": [],
   "infinityFlow": [
     "flowCore",
     "cytolib"
@@ -6090,12 +5823,10 @@
   ],
   "ivygapSE": [],
   "jazzPanda": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "karioCaS": [
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "karyoploteR": [
     "regioneR",
@@ -6145,13 +5876,11 @@
   "lefser": [
     "mia",
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "scater",
     "scuttle"
   ],
   "lemur": [
-    "SingleCellExperiment",
     "glmGamPoi"
   ],
   "levi": [],
@@ -6170,13 +5899,10 @@
     "MultiDataSet"
   ],
   "lisaClust": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "loci2path": [],
-  "looking4clusters": [
-    "SingleCellExperiment"
-  ],
+  "looking4clusters": [],
   "lumi": [
     "methylumi",
     "GenomicFeatures",
@@ -6247,12 +5973,9 @@
   ],
   "mastR": [
     "GSEABase",
-    "SingleCellExperiment",
     "annotate"
   ],
-  "mbkmeans": [
-    "SingleCellExperiment"
-  ],
+  "mbkmeans": [],
   "megadepth": [],
   "mesa": [
     "qsea",
@@ -6417,9 +6140,7 @@
     "cigarillo"
   ],
   "mgcca": [],
-  "miQC": [
-    "SingleCellExperiment"
-  ],
+  "miQC": [],
   "miRLAB": [
     "TCGAbiolinks",
     "Category",
@@ -6453,7 +6174,6 @@
   ],
   "mia": [
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "scater",
     "scuttle"
@@ -6464,18 +6184,15 @@
     "mia",
     "scater",
     "scuttle",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "miaViz",
     "MultiAssayExperiment"
   ],
   "miaSim": [
-    "TreeSummarizedExperiment",
-    "SingleCellExperiment"
+    "TreeSummarizedExperiment"
   ],
   "miaTime": [
     "mia",
-    "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "MultiAssayExperiment",
     "scater",
@@ -6485,7 +6202,6 @@
     "mia",
     "TreeSummarizedExperiment",
     "scater",
-    "SingleCellExperiment",
     "MultiAssayExperiment",
     "scuttle"
   ],
@@ -6495,9 +6211,7 @@
   "midasHLA": [
     "MultiAssayExperiment"
   ],
-  "miloR": [
-    "SingleCellExperiment"
-  ],
+  "miloR": [],
   "mimager": [
     "oligo",
     "oligoClasses"
@@ -6530,7 +6244,6 @@
   ],
   "mist": [
     "rtracklayer",
-    "SingleCellExperiment",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -6623,7 +6336,6 @@
   ],
   "msImpute": [
     "scran",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "msPurity": [
@@ -6699,26 +6411,21 @@
     "AnnotationFilter",
     "cigarillo"
   ],
-  "multipletR": [
-    "SingleCellExperiment"
-  ],
+  "multipletR": [],
   "multipointR": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "multistateQTL": [
     "QTLExperiment"
   ],
   "mumosa": [
-    "SingleCellExperiment",
     "scuttle",
     "scran",
     "batchelor"
   ],
   "muscat": [
     "scater",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "musicatk": [
     "VariantAnnotation",
@@ -6769,7 +6476,6 @@
   "netSmooth": [
     "scater",
     "clusterExperiment",
-    "SingleCellExperiment",
     "zinbwave",
     "mbkmeans",
     "scuttle",
@@ -6780,8 +6486,7 @@
     "MultiAssayExperiment"
   ],
   "nnSVG": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "normr": [
     "rtracklayer",
@@ -6815,7 +6520,6 @@
     "biomaRt",
     "GenomicFeatures",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
     "rtracklayer",
@@ -6846,7 +6550,6 @@
   ],
   "omicplotR": [],
   "omicsGMF": [
-    "SingleCellExperiment",
     "scuttle",
     "scater",
     "QFeatures",
@@ -6877,7 +6580,6 @@
     "GSEABase",
     "GSVA",
     "annotate",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "optimalFlow": [
@@ -6943,8 +6645,7 @@
   ],
   "panelcn.mops": [],
   "panoramic": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "parati": [
     "VariantAnnotation",
@@ -6996,7 +6697,6 @@
   ],
   "peco": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "pepStat": [],
@@ -7008,8 +6708,7 @@
   ],
   "phantasus": [
     "GEOquery",
-    "DESeq2",
-    "apeglm"
+    "DESeq2"
   ],
   "phenoTest": [
     "annotate",
@@ -7025,7 +6724,6 @@
     "MultiDataSet"
   ],
   "pipeComp": [
-    "SingleCellExperiment",
     "scran",
     "scater",
     "scuttle"
@@ -7039,7 +6737,6 @@
   "plaid": [
     "GSVA",
     "GSEABase",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate"
   ],
@@ -7167,9 +6864,7 @@
     "biomaRt",
     "DOSE"
   ],
-  "projectR": [
-    "SingleCellExperiment"
-  ],
+  "projectR": [],
   "protGear": [
     "genefilter",
     "annotate"
@@ -7268,7 +6963,6 @@
   ],
   "raer": [
     "BSgenome",
-    "SingleCellExperiment",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
@@ -7342,9 +7036,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "reglScatterplotR": [
-    "SingleCellExperiment"
-  ],
+  "reglScatterplotR": [],
   "regutools": [
     "Gviz",
     "rtracklayer",
@@ -7452,78 +7144,55 @@
   "sbivar": [
     "MultiAssayExperiment",
     "smoppix",
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
-  "scAnnotatR": [
-    "SingleCellExperiment"
-  ],
+  "scAnnotatR": [],
   "scBFA": [
-    "SingleCellExperiment",
     "zinbwave",
     "DESeq2",
     "genefilter",
     "annotate"
   ],
-  "scBatchQC": [
-    "SingleCellExperiment"
-  ],
+  "scBatchQC": [],
   "scCB2": [
-    "SingleCellExperiment",
     "DropletUtils",
     "scuttle"
   ],
   "scCertify": [
-    "SingleCellExperiment",
     "UCell"
   ],
   "scClassify": [
     "Cepo",
     "GSEABase",
-    "SingleCellExperiment",
     "annotate"
   ],
-  "scCompoundDE": [
-    "SingleCellExperiment"
-  ],
+  "scCompoundDE": [],
   "scDD": [
-    "SingleCellExperiment",
     "scran",
     "scuttle"
   ],
-  "scDDboost": [
-    "SingleCellExperiment"
-  ],
+  "scDDboost": [],
   "scDataviz": [
-    "SingleCellExperiment",
     "flowCore",
     "cytolib"
   ],
   "scDblFinder": [
-    "SingleCellExperiment",
     "scater",
     "rtracklayer",
     "GenomicAlignments",
     "scuttle",
     "cigarillo"
   ],
-  "scDesign3": [
-    "SingleCellExperiment"
-  ],
-  "scDiagnostics": [
-    "SingleCellExperiment"
-  ],
+  "scDesign3": [],
+  "scDiagnostics": [],
   "scDotPlot": [
     "scater",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "scECODA": [
     "DESeq2"
   ],
-  "scFastDE": [
-    "SingleCellExperiment"
-  ],
+  "scFastDE": [],
   "scFeatures": [
     "GSVA",
     "ensembldb",
@@ -7532,46 +7201,33 @@
     "GenomicFeatures",
     "AnnotationFilter",
     "rtracklayer",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "annotate",
     "GenomicAlignments",
     "cigarillo"
   ],
   "scGPS": [
-    "SingleCellExperiment",
     "DESeq2"
   ],
   "scGraphVerse": [
-    "MultiAssayExperiment",
-    "SingleCellExperiment"
+    "MultiAssayExperiment"
   ],
-  "scHOT": [
-    "SingleCellExperiment"
-  ],
+  "scHOT": [],
   "scHiCcompare": [
     "HiCcompare",
     "InteractionSet"
   ],
-  "scLang": [
-    "SingleCellExperiment"
-  ],
-  "scMET": [
-    "SingleCellExperiment"
-  ],
+  "scLang": [],
+  "scMET": [],
   "scMerge": [
     "M3Drop",
     "scater",
     "batchelor",
     "scran",
-    "SingleCellExperiment",
     "scuttle"
   ],
-  "scOverlay": [
-    "SingleCellExperiment"
-  ],
+  "scOverlay": [],
   "scPipe": [
-    "SingleCellExperiment",
     "biomaRt",
     "DropletUtils",
     "GenomicAlignments",
@@ -7580,38 +7236,29 @@
     "scuttle",
     "cigarillo"
   ],
-  "scProkaR": [
-    "SingleCellExperiment"
-  ],
+  "scProkaR": [],
   "scQTLtools": [
     "DESeq2",
-    "biomaRt",
-    "SingleCellExperiment"
+    "biomaRt"
   ],
   "scRNAseqApp": [
     "rtracklayer",
     "slingshot",
-    "SingleCellExperiment",
     "GenomicAlignments",
     "TrajectoryUtils",
     "cigarillo"
   ],
-  "scReClassify": [
-    "SingleCellExperiment"
-  ],
+  "scReClassify": [],
   "scRecover": [],
   "scRepertoire": [
-    "immApex",
-    "SingleCellExperiment"
+    "immApex"
   ],
   "scTGIF": [
     "GSEABase",
-    "SingleCellExperiment",
     "schex",
     "annotate"
   ],
   "scTensor": [
-    "SingleCellExperiment",
     "Category",
     "meshr",
     "GOstats",
@@ -7630,7 +7277,6 @@
     "scran",
     "epivizrData",
     "scater",
-    "SingleCellExperiment",
     "bumphunter",
     "OrganismDbi",
     "GenomicFeatures",
@@ -7645,13 +7291,11 @@
   "scTypeEval": [
     "scran",
     "SingleR",
-    "SingleCellExperiment",
     "scuttle"
   ],
   "scafari": [
     "ggbio",
     "biomaRt",
-    "SingleCellExperiment",
     "txdbmaker",
     "biovizBase",
     "GenomicAlignments",
@@ -7676,21 +7320,13 @@
     "cigarillo"
   ],
   "scater": [
-    "SingleCellExperiment",
     "scuttle"
   ],
-  "sccomp": [
-    "SingleCellExperiment"
-  ],
-  "scds": [
-    "SingleCellExperiment"
-  ],
-  "schex": [
-    "SingleCellExperiment"
-  ],
+  "sccomp": [],
+  "scds": [],
+  "schex": [],
   "scider": [
     "SpatialExperiment",
-    "SingleCellExperiment",
     "DropletUtils",
     "scuttle"
   ],
@@ -7698,9 +7334,7 @@
     "flowCore",
     "cytolib"
   ],
-  "scmap": [
-    "SingleCellExperiment"
-  ],
+  "scmap": [],
   "scmeth": [
     "bsseq",
     "BSgenome",
@@ -7713,7 +7347,6 @@
   ],
   "scone": [
     "RUVSeq",
-    "SingleCellExperiment",
     "EDASeq",
     "ShortRead",
     "biomaRt",
@@ -7733,11 +7366,9 @@
   "scp": [
     "QFeatures",
     "MultiAssayExperiment",
-    "SingleCellExperiment",
     "AnnotationFilter"
   ],
   "scran": [
-    "SingleCellExperiment",
     "scuttle"
   ],
   "scruff": [
@@ -7747,7 +7378,6 @@
     "ShortRead",
     "ggbio",
     "rtracklayer",
-    "SingleCellExperiment",
     "cigarillo",
     "biovizBase",
     "BSgenome",
@@ -7758,12 +7388,8 @@
     "biomaRt",
     "RBGL"
   ],
-  "scry": [
-    "SingleCellExperiment"
-  ],
-  "scuttle": [
-    "SingleCellExperiment"
-  ],
+  "scry": [],
+  "scuttle": [],
   "segmentSeq": [
     "ShortRead",
     "GenomicAlignments",
@@ -7820,7 +7446,6 @@
   ],
   "shinyDSP": [
     "scater",
-    "SingleCellExperiment",
     "standR",
     "scuttle",
     "SpatialExperiment",
@@ -7882,7 +7507,6 @@
     "AnnotationFilter",
     "rtracklayer",
     "GSEABase",
-    "SingleCellExperiment",
     "annotate",
     "biomaRt",
     "GenomicAlignments",
@@ -7896,25 +7520,21 @@
     "cigarillo"
   ],
   "simPIC": [
-    "SingleCellExperiment",
     "scuttle"
   ],
   "simpleSeg": [
     "cytomapper",
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "simplifyEnrichment": [],
   "singIST": [
     "GSEABase",
     "biomaRt",
-    "SingleCellExperiment",
     "scran",
     "scuttle",
     "annotate"
   ],
   "singleCellTK": [
-    "SingleCellExperiment",
     "batchelor",
     "DESeq2",
     "ensembldb",
@@ -7974,39 +7594,30 @@
   ],
   "slalom": [
     "GSEABase",
-    "SingleCellExperiment",
     "annotate"
   ],
   "slingshot": [
-    "TrajectoryUtils",
-    "SingleCellExperiment"
+    "TrajectoryUtils"
   ],
   "smoothclust": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "smoppix": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "sosta": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spARI": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spaSim": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spacexr": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spammR": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "sparrow": [
@@ -8014,29 +7625,22 @@
     "annotate"
   ],
   "spatialDE": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spatialFDA": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spatialHeatmap": [
     "genefilter",
-    "SingleCellExperiment",
     "annotate"
   ],
   "spatialSimGP": [
-    "SpatialExperiment",
-    "SingleCellExperiment"
+    "SpatialExperiment"
   ],
   "spatialdataR": [
-    "RBGL",
-    "SingleCellExperiment"
+    "RBGL"
   ],
-  "speckle": [
-    "SingleCellExperiment"
-  ],
+  "speckle": [],
   "spiky": [
     "GenomicAlignments",
     "BSgenome",
@@ -8045,7 +7649,6 @@
   ],
   "spillR": [
     "CATALYST",
-    "SingleCellExperiment",
     "flowCore",
     "FlowSOM",
     "scater",
@@ -8053,7 +7656,6 @@
     "scuttle"
   ],
   "splatter": [
-    "SingleCellExperiment",
     "scuttle"
   ],
   "splicelogic": [
@@ -8069,8 +7671,7 @@
   "spoon": [
     "SpatialExperiment",
     "nnSVG",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "squallms": [
     "xcms",
@@ -8100,7 +7701,6 @@
   "stPipe": [
     "DropletUtils",
     "scPipe",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "scuttle",
     "biomaRt",
@@ -8118,7 +7718,6 @@
   ],
   "standR": [
     "SpatialExperiment",
-    "SingleCellExperiment",
     "RUVSeq",
     "EDASeq",
     "ShortRead",
@@ -8163,9 +7762,7 @@
     "BSgenome",
     "cigarillo"
   ],
-  "switchde": [
-    "SingleCellExperiment"
-  ],
+  "switchde": [],
   "synergyfinder": [],
   "syntenet": [],
   "systemPipeR": [
@@ -8237,13 +7834,10 @@
     "flowCore",
     "cytolib"
   ],
-  "tidySingleCellExperiment": [
-    "SingleCellExperiment"
-  ],
+  "tidySingleCellExperiment": [],
   "tidySpatialExperiment": [
     "SpatialExperiment",
-    "tidySingleCellExperiment",
-    "SingleCellExperiment"
+    "tidySingleCellExperiment"
   ],
   "tidyexposomics": [
     "MultiAssayExperiment"
@@ -8254,7 +7848,6 @@
     "plyranges",
     "rtracklayer",
     "GenomicAlignments",
-    "SingleCellExperiment",
     "SpatialExperiment",
     "cigarillo"
   ],
@@ -8274,7 +7867,6 @@
     "AnnotationFilter"
   ],
   "tpSVG": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
   "trackViewer": [
@@ -8287,7 +7879,6 @@
     "biomaRt"
   ],
   "tradeSeq": [
-    "SingleCellExperiment",
     "slingshot",
     "TrajectoryUtils"
   ],
@@ -8304,8 +7895,7 @@
     "topGO"
   ],
   "transformGamPoi": [
-    "glmGamPoi",
-    "SingleCellExperiment"
+    "glmGamPoi"
   ],
   "transite": [],
   "transmogR": [
@@ -8327,18 +7917,15 @@
     "diffcyt",
     "flowCore",
     "FlowSOM",
-    "SingleCellExperiment",
     "cytolib"
   ],
   "treekoR": [
-    "SingleCellExperiment",
     "diffcyt",
     "flowCore",
     "FlowSOM",
     "cytolib"
   ],
   "tricycle": [
-    "SingleCellExperiment",
     "scater",
     "scuttle"
   ],
@@ -8390,8 +7977,7 @@
   ],
   "velociraptor": [
     "zellkonverter",
-    "scuttle",
-    "SingleCellExperiment"
+    "scuttle"
   ],
   "vidger": [
     "DESeq2"
@@ -8399,7 +7985,6 @@
   "visiumStitched": [
     "SpatialExperiment",
     "DropletUtils",
-    "SingleCellExperiment",
     "scuttle",
     "scater",
     "rtracklayer",
@@ -8446,7 +8031,6 @@
     "rtracklayer",
     "ensembldb",
     "systemPipeR",
-    "apeglm",
     "GreyListChIP",
     "AnnotationFilter",
     "cigarillo",
@@ -8454,12 +8038,9 @@
     "ShortRead"
   ],
   "wSIR": [
-    "SingleCellExperiment",
     "SpatialExperiment"
   ],
-  "waddR": [
-    "SingleCellExperiment"
-  ],
+  "waddR": [],
   "wateRmelon": [
     "methylumi",
     "lumi",
@@ -8493,7 +8074,6 @@
     "MultiAssayExperiment"
   ],
   "xCell2": [
-    "SingleCellExperiment",
     "singscore",
     "GSEABase",
     "annotate"
@@ -8512,7 +8092,6 @@
   ],
   "xenLite": [
     "SpatialExperiment",
-    "SingleCellExperiment",
     "TENxIO"
   ],
   "yarn": [
@@ -8528,9 +8107,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "zellkonverter": [
-    "SingleCellExperiment"
-  ],
+  "zellkonverter": [],
   "zenith": [
     "EnrichmentBrowser",
     "GSEABase",
@@ -8540,7 +8117,6 @@
     "annotate"
   ],
   "zinbwave": [
-    "SingleCellExperiment",
     "genefilter",
     "annotate"
   ],
