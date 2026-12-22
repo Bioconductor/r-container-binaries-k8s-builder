@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 813 (32%)
+- **Successfully Built:** 815 (32%)
 - **Failed:** 10 (0%)
-- **In Progress:** 111
+- **In Progress:** 109
 - **Not Started:** 1555
 
 **Progress:** 33%
@@ -16,7 +16,7 @@
 ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (813)
+## Successfully Built Packages (815)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.24/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILGCP) |
 
-*... and 763 more ...*
+*... and 765 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (111)
+## In Progress (109)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
@@ -99,8 +99,6 @@
 - ⏳ `CNViz`
 - ⏳ `Chromatograms`
 - ⏳ `DECIPHER`
-- ⏳ `DNAshapeR`
-- ⏳ `DRIMSeq`
 - ⏳ `DelayedDataFrame`
 - ⏳ `DelayedMatrixStats`
 - ⏳ `DelayedRandomArray`
@@ -142,8 +140,10 @@
 - ⏳ `Structstrings`
 - ⏳ `SummarizedExperiment`
 - ⏳ `SynMut`
+- ⏳ `TDbasedUFE`
+- ⏳ `TFARM`
 
-... and 61 more ...
+... and 59 more ...
 
 ## Not Yet Started (1555)
 - ⏸️ `ADAM`
@@ -200,5 +200,5 @@
 ... and 1505 more ...
 
 ---
-*Last updated: 2026-12-22 19:30:53 UTC*
+*Last updated: 2026-12-22 19:32:00 UTC*
 *Packages with verified BBS status: 212*
