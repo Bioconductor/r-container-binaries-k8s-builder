@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 216 (8%)
+- **Successfully Built:** 224 (9%)
 - **Failed:** 3 (0%)
-- **In Progress:** 223
+- **In Progress:** 215
 - **Not Started:** 2046
 
-**Progress:** 8%
+**Progress:** 9%
 ```
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (216)
+## Successfully Built Packages (224)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [DCATS](https://bioconductor.org/packages/3.24/bioc/html/DCATS.html) | [log](logs/DCATS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DCATS) |
 | [DEGseq](https://bioconductor.org/packages/3.24/bioc/html/DEGseq.html) | [log](logs/DEGseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/DEGseq) |
 
-*... and 166 more ...*
+*... and 174 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 
-## In Progress (223)
+## In Progress (215)
 - ⏳ `AlphaBeta`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
@@ -116,12 +116,10 @@
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
-- ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
 - ⏳ `FitHiC`
-- ⏳ `GAprediction`
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 - ⏳ `GEOmetadb`
@@ -135,8 +133,10 @@
 - ⏳ `GeneOverlap`
 - ⏳ `GeneticsPed`
 - ⏳ `GladiaTOX`
+- ⏳ `GraphAlignment`
+- ⏳ `HDTD`
 
-... and 173 more ...
+... and 165 more ...
 
 ## Not Yet Started (2046)
 - ⏸️ `ABarray`
@@ -193,5 +193,5 @@
 ... and 1996 more ...
 
 ---
-*Last updated: 2026-12-22 17:05:57 UTC*
+*Last updated: 2026-12-22 17:09:20 UTC*
 *Packages with verified BBS status: 133*
