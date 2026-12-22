@@ -1,0 +1,50 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'PECA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'PECA'
+also installing the dependency ‘SpikeIn’
+
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/SpikeIn_1.56.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/PECA_1.50.0.tar.gz'
+* installing *source* package ‘SpikeIn’ ...
+** this is package ‘SpikeIn’ version ‘1.56.0’
+** using staged installation
+** data
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SpikeIn’ as ‘SpikeIn_1.56.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SpikeIn)
+* installing *source* package ‘PECA’ ...
+** this is package ‘PECA’ version ‘1.50.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PECA’ as ‘PECA_1.50.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PECA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpRB85Co/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m41.119s
+user	0m32.730s
+sys	0m4.239s
