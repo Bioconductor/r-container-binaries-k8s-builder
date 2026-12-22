@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1015 (40%)
-- **Failed:** 11 (0%)
-- **In Progress:** 219
-- **Not Started:** 1244
+- **Successfully Built:** 1021 (41%)
+- **Failed:** 12 (0%)
+- **In Progress:** 235
+- **Not Started:** 1221
 
 **Progress:** 41%
 ```
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1015)
+## Successfully Built Packages (1021)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.24/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.24/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILAz) |
 
-*... and 965 more ...*
+*... and 971 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.24/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (11)
+## Failed Packages (12)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -90,24 +90,31 @@
 | [martini](https://bioconductor.org/packages/3.24/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/martini) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
+| [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (219)
+## In Progress (235)
+- ⏳ `ADAMgui`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
+- ⏳ `BiocHubsShiny`
+- ⏳ `BloodGen3Module`
 - ⏳ `BreastSubtypeR`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
 - ⏳ `CPSM`
 - ⏳ `CSOA`
+- ⏳ `CTdata`
 - ⏳ `CaDrA`
 - ⏳ `CalibraCurve`
 - ⏳ `CanvasXpressBio`
 - ⏳ `DESeq2`
 - ⏳ `DOSE`
+- ⏳ `DeepTarget`
 - ⏳ `DiscoRhythm`
 - ⏳ `Dune`
+- ⏳ `EpipwR`
 - ⏳ `ExpoRiskR`
 - ⏳ `FeatSeekR`
 - ⏳ `FuseSOM`
@@ -126,8 +133,10 @@
 - ⏳ `IsoBayes`
 - ⏳ `KEGGemUP`
 - ⏳ `LRDE`
+- ⏳ `LRcell`
 - ⏳ `LimROTS`
 - ⏳ `LipidTrend`
+- ⏳ `MACSr`
 - ⏳ `MPRAnalyze`
 - ⏳ `MRCCC`
 - ⏳ `MWASTools`
@@ -135,19 +144,10 @@
 - ⏳ `MetNet`
 - ⏳ `MetaboDynamics`
 - ⏳ `MicrobiotaProcess`
-- ⏳ `MsBackendMassIVE`
-- ⏳ `MsBackendMassbank`
-- ⏳ `MsFeatures`
-- ⏳ `MultiAssayExperiment`
-- ⏳ `MultiDataSet`
-- ⏳ `NADIA`
-- ⏳ `NormalyzerDE`
-- ⏳ `OAtools`
 
-... and 169 more ...
+... and 185 more ...
 
-## Not Yet Started (1244)
-- ⏸️ `ADAMgui`
+## Not Yet Started (1221)
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -197,9 +197,10 @@
 - ⏸️ `BioCor`
 - ⏸️ `BioGA`
 - ⏸️ `BioNERO`
+- ⏸️ `BioNet`
 
-... and 1194 more ...
+... and 1171 more ...
 
 ---
-*Last updated: 2026-12-22 20:20:31 UTC*
-*Packages with verified BBS status: 218*
+*Last updated: 2026-12-22 20:24:27 UTC*
+*Packages with verified BBS status: 219*

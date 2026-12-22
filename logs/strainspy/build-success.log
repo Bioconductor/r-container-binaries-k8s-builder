@@ -1,0 +1,43 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'strainspy\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'strainspy'
+also installing the dependency ‘fastglm’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fastglm_0.1.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/strainspy_1.0.0.tar.gz'
+* installing *binary* package ‘fastglm’ ...
+* package ‘fastglm’ successfully unpacked and SHA256 sums checked
+* ‘fastglm’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fastglm’ as ‘fastglm_0.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fastglm)
+* installing *source* package ‘strainspy’ ...
+** this is package ‘strainspy’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘strainspy’ as ‘strainspy_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (strainspy)
+
+The downloaded source packages are in
+	‘/tmp/RtmpzevKBz/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m46.033s
+user	0m39.218s
+sys	0m3.512s
