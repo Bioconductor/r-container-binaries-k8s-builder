@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 252 (10%)
+- **Successfully Built:** 259 (10%)
 - **Failed:** 3 (0%)
-- **In Progress:** 192
-- **Not Started:** 2041
+- **In Progress:** 186
+- **Not Started:** 2040
 
 **Progress:** 10%
 ```
 █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (252)
+## Successfully Built Packages (259)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ClusterSignificance](https://bioconductor.org/packages/3.24/bioc/html/ClusterSignificance.html) | [log](logs/ClusterSignificance/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ClusterSignificance) |
 | [ComPrAn](https://bioconductor.org/packages/3.24/bioc/html/ComPrAn.html) | [log](logs/ComPrAn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ComPrAn) |
 
-*... and 202 more ...*
+*... and 209 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,7 +84,7 @@
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 
-## In Progress (192)
+## In Progress (186)
 - ⏳ `AlphaBeta`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
@@ -106,18 +106,12 @@
 - ⏳ `Chicago`
 - ⏳ `CytoGLMM`
 - ⏳ `DEsingle`
-- ⏳ `DNABarcodes`
 - ⏳ `DNAcopy`
-- ⏳ `DTA`
-- ⏳ `DeMAND`
 - ⏳ `DepInfeR`
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `FGNet`
-- ⏳ `FRGEpistasis`
-- ⏳ `GENIE3`
-- ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
 - ⏳ `GRENITS`
@@ -135,10 +129,16 @@
 - ⏳ `HPAanalyze`
 - ⏳ `HPiP`
 - ⏳ `HVP`
+- ⏳ `Harman`
+- ⏳ `Heatplus`
+- ⏳ `HilbertVis`
+- ⏳ `IMPCdata`
+- ⏳ `INDEED`
+- ⏳ `INPower`
 
-... and 142 more ...
+... and 136 more ...
 
-## Not Yet Started (2041)
+## Not Yet Started (2040)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -190,8 +190,8 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 
-... and 1991 more ...
+... and 1990 more ...
 
 ---
-*Last updated: 2026-12-22 17:16:15 UTC*
+*Last updated: 2026-12-22 17:17:50 UTC*
 *Packages with verified BBS status: 143*
