@@ -1,0 +1,91 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'sbivar\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'sbivar'
+also installing the dependencies ‘sftime’, ‘spacetime’, ‘stars’, ‘fastmatrix’, ‘gstat’, ‘SpatialPack’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sftime_0.3.2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/spacetime_1.3-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/stars_0.7-4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fastmatrix_0.6-6.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gstat_2.1-7.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/SpatialPack_0.4-1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/sbivar_1.0.0.tar.gz'
+* installing *binary* package ‘sftime’ ...
+* package ‘sftime’ successfully unpacked and SHA256 sums checked
+* ‘sftime’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sftime’ as ‘sftime_0.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sftime)
+* installing *binary* package ‘spacetime’ ...
+* package ‘spacetime’ successfully unpacked and SHA256 sums checked
+* ‘spacetime’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spacetime’ as ‘spacetime_1.3-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spacetime)
+* installing *binary* package ‘stars’ ...
+* package ‘stars’ successfully unpacked and SHA256 sums checked
+* ‘stars’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘stars’ as ‘stars_0.7-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (stars)
+* installing *binary* package ‘fastmatrix’ ...
+* package ‘fastmatrix’ successfully unpacked and SHA256 sums checked
+* ‘fastmatrix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fastmatrix’ as ‘fastmatrix_0.6-6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fastmatrix)
+* installing *binary* package ‘gstat’ ...
+* package ‘gstat’ successfully unpacked and SHA256 sums checked
+* ‘gstat’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gstat’ as ‘gstat_2.1-7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gstat)
+* installing *binary* package ‘SpatialPack’ ...
+* package ‘SpatialPack’ successfully unpacked and SHA256 sums checked
+* ‘SpatialPack’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SpatialPack’ as ‘SpatialPack_0.4-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SpatialPack)
+* installing *source* package ‘sbivar’ ...
+** this is package ‘sbivar’ version ‘1.0.0’
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c computations.cpp -o computations.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o sbivar.so RcppExports.o computations.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-sbivar/00new/sbivar/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sbivar’ as ‘sbivar_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sbivar)
+
+The downloaded source packages are in
+	‘/tmp/RtmpNa6o3q/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	1m10.453s
+user	0m58.614s
+sys	0m7.072s
