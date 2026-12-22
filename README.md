@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 547 (21%)
+- **Successfully Built:** 550 (22%)
 - **Failed:** 6 (0%)
-- **In Progress:** 107
-- **Not Started:** 1828
+- **In Progress:** 108
+- **Not Started:** 1824
 
 **Progress:** 22%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (547)
+## Successfully Built Packages (550)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BG2](https://bioconductor.org/packages/3.24/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BG2) |
 | [BUS](https://bioconductor.org/packages/3.24/bioc/html/BUS.html) | [log](logs/BUS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BUS) |
 
-*... and 497 more ...*
+*... and 500 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,8 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (107)
+## In Progress (108)
+- ⏳ `AlpsNMR`
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
 - ⏳ `BEclear`
@@ -98,11 +99,11 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
+- ⏳ `DepecheR`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GRENITS`
 - ⏳ `GeneExpressionSignature`
-- ⏳ `GeneGA`
 - ⏳ `GeneSelectMMD`
 - ⏳ `GraphAT`
 - ⏳ `HELP`
@@ -122,6 +123,7 @@
 - ⏳ `MsCoreUtils`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
+- ⏳ `PLSDAbatch`
 - ⏳ `Pedixplorer`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
@@ -136,12 +138,10 @@
 - ⏳ `SPEM`
 - ⏳ `SRAdb`
 - ⏳ `Summix`
-- ⏳ `SuperCellCyto`
-- ⏳ `SwathXtend`
 
-... and 57 more ...
+... and 58 more ...
 
-## Not Yet Started (1828)
+## Not Yet Started (1824)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -165,7 +165,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlpsNMR`
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILWorkflow`
 - ⏸️ `Anaquin`
@@ -192,9 +191,10 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSpaRse`
 - ⏸️ `BUSseq`
+- ⏸️ `BaalChIP`
 
-... and 1778 more ...
+... and 1774 more ...
 
 ---
-*Last updated: 2026-12-22 18:20:33 UTC*
+*Last updated: 2026-12-22 18:21:43 UTC*
 *Packages with verified BBS status: 192*
