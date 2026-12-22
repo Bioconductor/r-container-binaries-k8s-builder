@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 481 (19%)
+- **Successfully Built:** 484 (19%)
 - **Failed:** 5 (0%)
-- **In Progress:** 133
-- **Not Started:** 1869
+- **In Progress:** 167
+- **Not Started:** 1832
 
 **Progress:** 19%
 ```
 █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (481)
+## Successfully Built Packages (484)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BayesKnockdown](https://bioconductor.org/packages/3.24/bioc/html/BayesKnockdown.html) | [log](logs/BayesKnockdown/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BayesKnockdown) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.24/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BeadDataPackR) |
 
-*... and 431 more ...*
+*... and 434 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (133)
+## In Progress (167)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
@@ -95,19 +95,26 @@
 - ⏳ `BG2`
 - ⏳ `BioQC`
 - ⏳ `BiocBook`
+- ⏳ `BiocFHIR`
+- ⏳ `BiocIO`
 - ⏳ `CARNIVAL`
-- ⏳ `CGHcall`
 - ⏳ `CGHregions`
+- ⏳ `CTDquerier`
+- ⏳ `CardinalIO`
 - ⏳ `CausalR`
+- ⏳ `CellMapper`
 - ⏳ `CytoGLMM`
+- ⏳ `DFplyr`
 - ⏳ `EBcoexpress`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
+- ⏳ `ExploreModelMatrix`
 - ⏳ `GGPA`
 - ⏳ `GRENITS`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneGA`
 - ⏳ `GeneSelectMMD`
+- ⏳ `GraphAT`
 - ⏳ `GraphAlignment`
 - ⏳ `HELP`
 - ⏳ `HEM`
@@ -117,30 +124,23 @@
 - ⏳ `HybridMTest`
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
+- ⏳ `IRanges`
 - ⏳ `KinSwingR`
+- ⏳ `MMUPHin`
+- ⏳ `MSstatsBig`
+- ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsResponse`
+- ⏳ `MSstatsTMT`
 - ⏳ `MiCARA`
+- ⏳ `MsCoreUtils`
 - ⏳ `MsStash`
 - ⏳ `NPARC`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
-- ⏳ `PCAN`
-- ⏳ `QRscore`
-- ⏳ `RImmPort`
-- ⏳ `Rbwa`
-- ⏳ `RedisParam`
-- ⏳ `Rhtslib`
-- ⏳ `Rmagpie`
-- ⏳ `Rtpca`
-- ⏳ `SANTA`
-- ⏳ `SCFA`
-- ⏳ `SIMLR`
-- ⏳ `SNPediaR`
-- ⏳ `SPEM`
 
-... and 83 more ...
+... and 117 more ...
 
-## Not Yet Started (1869)
+## Not Yet Started (1832)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +192,8 @@
 - ⏸️ `BUSpaRse`
 - ⏸️ `BUSseq`
 
-... and 1819 more ...
+... and 1782 more ...
 
 ---
-*Last updated: 2026-12-22 18:03:29 UTC*
+*Last updated: 2026-12-22 18:05:47 UTC*
 *Packages with verified BBS status: 181*
