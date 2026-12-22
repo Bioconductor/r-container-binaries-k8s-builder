@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1520 (61%)
-- **Failed:** 17 (0%)
-- **In Progress:** 116
+- **Successfully Built:** 1522 (61%)
+- **Failed:** 18 (0%)
+- **In Progress:** 113
 - **Not Started:** 847
 
 **Progress:** 61%
@@ -16,7 +16,7 @@
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1520)
+## Successfully Built Packages (1522)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1470 more ...*
+*... and 1472 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.24/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.24/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zFPKM) |
 
-## Failed Packages (17)
+## Failed Packages (18)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -84,6 +84,7 @@
 | [RBGL](https://bioconductor.org/packages/3.24/bioc/html/RBGL.html) | [log](logs/RBGL/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBGL) | Build failed: Log file missing |
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
+| [TCGAbiolinks](https://bioconductor.org/packages/3.24/bioc/html/TCGAbiolinks.html) | [log](logs/TCGAbiolinks/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TCGAbiolinks) | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
 | [anansi](https://bioconductor.org/packages/3.24/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/anansi) | Build failed with unknown error |
 | [cTRAP](https://bioconductor.org/packages/3.24/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/cTRAP) | Build failed with unknown error |
@@ -98,7 +99,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (113)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
@@ -150,7 +151,7 @@
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 
-... and 66 more ...
+... and 63 more ...
 
 ## Not Yet Started (847)
 - ⏸️ `ADaCGH2`
@@ -207,5 +208,5 @@
 ... and 797 more ...
 
 ---
-*Last updated: 2026-12-22 23:10:57 UTC*
-*Packages with verified BBS status: 240*
+*Last updated: 2026-12-22 23:12:01 UTC*
+*Packages with verified BBS status: 241*
