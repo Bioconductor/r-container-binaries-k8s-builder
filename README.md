@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 511 (20%)
-- **Failed:** 5 (0%)
-- **In Progress:** 143
-- **Not Started:** 1829
+- **Successfully Built:** 517 (20%)
+- **Failed:** 6 (0%)
+- **In Progress:** 137
+- **Not Started:** 1828
 
-**Progress:** 20%
+**Progress:** 21%
 ```
 ██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (511)
+## Successfully Built Packages (517)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BayesKnockdown](https://bioconductor.org/packages/3.24/bioc/html/BayesKnockdown.html) | [log](logs/BayesKnockdown/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BayesKnockdown) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.24/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BeadDataPackR) |
 
-*... and 461 more ...*
+*... and 467 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [survcomp](https://bioconductor.org/packages/3.24/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.24/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.24/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/switchBox) |
 | [synapsis](https://bioconductor.org/packages/3.24/bioc/html/synapsis.html) | [log](logs/synapsis/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synapsis) |
@@ -64,6 +63,7 @@
 | [treeio](https://bioconductor.org/packages/3.24/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.24/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/trio) |
 | [tripr](https://bioconductor.org/packages/3.24/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tripr) |
+| [tweeDEseq](https://bioconductor.org/packages/3.24/bioc/html/tweeDEseq.html) | [log](logs/tweeDEseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/tweeDEseq) |
 | [twilight](https://bioconductor.org/packages/3.24/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twilight) |
 | [twoddpcr](https://bioconductor.org/packages/3.24/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/twoddpcr) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.24/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/unifiedWMWqPCR) |
@@ -76,17 +76,18 @@
 | [widgetTools](https://bioconductor.org/packages/3.24/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/widgetTools) |
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
 
-## Failed Packages (5)
+## Failed Packages (6)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.24/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
 | [immunotation](https://bioconductor.org/packages/3.24/bioc/html/immunotation.html) | [log](logs/immunotation/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/immunotation) | Build failed with unknown error |
+| [martini](https://bioconductor.org/packages/3.24/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/martini) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (143)
+## In Progress (137)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
@@ -111,7 +112,6 @@
 - ⏳ `GeneGA`
 - ⏳ `GeneSelectMMD`
 - ⏳ `GraphAT`
-- ⏳ `GraphAlignment`
 - ⏳ `HELP`
 - ⏳ `HEM`
 - ⏳ `HVP`
@@ -129,7 +129,6 @@
 - ⏳ `MSstatsTMT`
 - ⏳ `MiCARA`
 - ⏳ `MsCoreUtils`
-- ⏳ `MsStash`
 - ⏳ `NPARC`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
@@ -137,10 +136,12 @@
 - ⏳ `Pedixplorer`
 - ⏳ `QRscore`
 - ⏳ `RBGL`
+- ⏳ `RBioFormats`
+- ⏳ `RCy3`
 
-... and 93 more ...
+... and 87 more ...
 
-## Not Yet Started (1829)
+## Not Yet Started (1828)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,8 +193,8 @@
 - ⏸️ `BUSpaRse`
 - ⏸️ `BUSseq`
 
-... and 1779 more ...
+... and 1778 more ...
 
 ---
-*Last updated: 2026-12-22 18:12:52 UTC*
-*Packages with verified BBS status: 185*
+*Last updated: 2026-12-22 18:15:03 UTC*
+*Packages with verified BBS status: 187*
