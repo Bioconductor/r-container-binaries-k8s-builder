@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 526 (21%)
+- **Successfully Built:** 534 (21%)
 - **Failed:** 6 (0%)
-- **In Progress:** 128
+- **In Progress:** 120
 - **Not Started:** 1828
 
 **Progress:** 21%
@@ -16,7 +16,7 @@
 ██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (526)
+## Successfully Built Packages (534)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BUS](https://bioconductor.org/packages/3.24/bioc/html/BUS.html) | [log](logs/BUS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BUS) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.24/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BaseSpaceR) |
 
-*... and 476 more ...*
+*... and 484 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (128)
+## In Progress (120)
 - ⏳ `AnVIL`
 - ⏳ `AnnotationGx`
 - ⏳ `BEclear`
@@ -119,15 +119,12 @@
 - ⏳ `MMUPHin`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
-- ⏳ `MSstatsResponse`
 - ⏳ `MSstatsTMT`
 - ⏳ `MiCARA`
 - ⏳ `MsCoreUtils`
 - ⏳ `NormqPCR`
 - ⏳ `OmicsMLRepoR`
-- ⏳ `PCAN`
 - ⏳ `Pedixplorer`
-- ⏳ `QRscore`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
 - ⏳ `RCy3`
@@ -135,11 +132,14 @@
 - ⏳ `RImmPort`
 - ⏳ `RbcBook1`
 - ⏳ `Rbwa`
-- ⏳ `RedisParam`
 - ⏳ `Rgraphviz`
 - ⏳ `Rhtslib`
+- ⏳ `Rmagpie`
+- ⏳ `Rtpca`
+- ⏳ `SNPediaR`
+- ⏳ `SPEM`
 
-... and 78 more ...
+... and 70 more ...
 
 ## Not Yet Started (1828)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1778 more ...
 
 ---
-*Last updated: 2026-12-22 18:16:21 UTC*
+*Last updated: 2026-12-22 18:17:38 UTC*
 *Packages with verified BBS status: 190*
