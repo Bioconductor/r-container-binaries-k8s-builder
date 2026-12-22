@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1322 (53%)
+- **Successfully Built:** 1328 (53%)
 - **Failed:** 16 (0%)
-- **In Progress:** 185
+- **In Progress:** 179
 - **Not Started:** 971
 
-**Progress:** 53%
+**Progress:** 54%
 ```
-██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1322)
+## Successfully Built Packages (1328)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1272 more ...*
+*... and 1278 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (185)
+## In Progress (179)
 - ⏳ `ADAMgui`
 - ⏳ `ASICS`
 - ⏳ `ASURAT`
@@ -111,7 +111,6 @@
 - ⏳ `CAEN`
 - ⏳ `CDI`
 - ⏳ `CHETAH`
-- ⏳ `CNVRanger`
 - ⏳ `CPSM`
 - ⏳ `CTdata`
 - ⏳ `CanvasXpressBio`
@@ -127,7 +126,6 @@
 - ⏳ `DAssemble`
 - ⏳ `DEP`
 - ⏳ `DESeq2`
-- ⏳ `DeepTarget`
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
 - ⏳ `ExpoRiskR`
@@ -143,13 +141,15 @@
 - ⏳ `ISLET`
 - ⏳ `IgGeneUsage`
 - ⏳ `LRcell`
-- ⏳ `LimROTS`
 - ⏳ `LoomExperiment`
 - ⏳ `MACSr`
 - ⏳ `MGFM`
 - ⏳ `MPRAnalyze`
+- ⏳ `MRCCC`
+- ⏳ `MSstatsQC`
+- ⏳ `MWASTools`
 
-... and 135 more ...
+... and 129 more ...
 
 ## Not Yet Started (971)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 921 more ...
 
 ---
-*Last updated: 2026-12-22 22:16:58 UTC*
+*Last updated: 2026-12-22 22:18:59 UTC*
 *Packages with verified BBS status: 234*
