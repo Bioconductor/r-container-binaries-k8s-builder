@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1347 (54%)
+- **Successfully Built:** 1353 (54%)
 - **Failed:** 16 (0%)
-- **In Progress:** 170
-- **Not Started:** 961
+- **In Progress:** 165
+- **Not Started:** 960
 
-**Progress:** 54%
+**Progress:** 55%
 ```
 ███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1347)
+## Successfully Built Packages (1353)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1297 more ...*
+*... and 1303 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (170)
+## In Progress (165)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `ASICS`
@@ -111,6 +111,7 @@
 - ⏳ `CDI`
 - ⏳ `CHETAH`
 - ⏳ `CPSM`
+- ⏳ `CTexploreR`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
@@ -127,7 +128,6 @@
 - ⏳ `DiscoRhythm`
 - ⏳ `EDIRquery`
 - ⏳ `ExpoRiskR`
-- ⏳ `FEAST`
 - ⏳ `GEOquery`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
@@ -147,11 +147,11 @@
 - ⏳ `MetNet`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
-- ⏳ `MsDataHub`
+- ⏳ `MultiBaC`
 
-... and 120 more ...
+... and 115 more ...
 
-## Not Yet Started (961)
+## Not Yet Started (960)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CAGEr`
 - ⏸️ `CAMERA`
 
-... and 911 more ...
+... and 910 more ...
 
 ---
-*Last updated: 2026-12-22 22:25:04 UTC*
+*Last updated: 2026-12-22 22:26:17 UTC*
 *Packages with verified BBS status: 234*
