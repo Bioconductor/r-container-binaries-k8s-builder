@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1663 (66%)
+- **Successfully Built:** 1667 (67%)
 - **Failed:** 18 (0%)
-- **In Progress:** 86
+- **In Progress:** 82
 - **Not Started:** 734
 
 **Progress:** 67%
@@ -16,7 +16,7 @@
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1663)
+## Successfully Built Packages (1667)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1613 more ...*
+*... and 1617 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [updateObject](https://bioconductor.org/packages/3.24/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.24/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.24/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vbmp) |
 | [velociraptor](https://bioconductor.org/packages/3.24/bioc/html/velociraptor.html) | [log](logs/velociraptor/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/velociraptor) |
@@ -69,6 +68,7 @@
 | [woven](https://bioconductor.org/packages/3.24/bioc/html/woven.html) | [log](logs/woven/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/woven) |
 | [wpm](https://bioconductor.org/packages/3.24/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wpm) |
 | [wppi](https://bioconductor.org/packages/3.24/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wppi) |
+| [xCell2](https://bioconductor.org/packages/3.24/bioc/html/xCell2.html) | [log](logs/xCell2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xCell2) |
 | [xcore](https://bioconductor.org/packages/3.24/bioc/html/xcore.html) | [log](logs/xcore/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xcore) |
 | [xenLite](https://bioconductor.org/packages/3.24/bioc/html/xenLite.html) | [log](logs/xenLite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xenLite) |
 | [xmapbridge](https://bioconductor.org/packages/3.24/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/xmapbridge) |
@@ -99,7 +99,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (86)
+## In Progress (82)
 - ⏳ `BERT`
 - ⏳ `BatchVaria`
 - ⏳ `BioCor`
@@ -119,14 +119,12 @@
 - ⏳ `GSVA`
 - ⏳ `GlobalAncova`
 - ⏳ `MGFM`
-- ⏳ `MetaboAnnotation`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MultiAssaySpatialExperiment`
 - ⏳ `OmaDB`
 - ⏳ `PACE`
 - ⏳ `PROMISE`
 - ⏳ `PanomiR`
-- ⏳ `Prostar`
 - ⏳ `ProteoMM`
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
@@ -150,8 +148,10 @@
 - ⏳ `exploreSE`
 - ⏳ `geneplotter`
 - ⏳ `gep2pep`
+- ⏳ `hpar`
+- ⏳ `imcRtools`
 
-... and 36 more ...
+... and 32 more ...
 
 ## Not Yet Started (734)
 - ⏸️ `AHMassBank`
@@ -208,5 +208,5 @@
 ... and 684 more ...
 
 ---
-*Last updated: 2026-12-22 23:48:22 UTC*
-*Packages with verified BBS status: 250*
+*Last updated: 2026-12-22 23:49:13 UTC*
+*Packages with verified BBS status: 251*
