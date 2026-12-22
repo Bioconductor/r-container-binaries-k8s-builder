@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1297 (52%)
+- **Successfully Built:** 1301 (52%)
 - **Failed:** 16 (0%)
-- **In Progress:** 183
-- **Not Started:** 998
+- **In Progress:** 193
+- **Not Started:** 984
 
 **Progress:** 52%
 ```
 ██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1297)
+## Successfully Built Packages (1301)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1247 more ...*
+*... and 1251 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (183)
+## In Progress (193)
 - ⏳ `ADAMgui`
 - ⏳ `ASICS`
 - ⏳ `ASURAT`
@@ -109,11 +109,14 @@
 - ⏳ `BloodGen3Module`
 - ⏳ `BreedingExperiment`
 - ⏳ `CAEN`
+- ⏳ `CBNplot`
 - ⏳ `CDI`
+- ⏳ `CEMiTool`
 - ⏳ `CHETAH`
 - ⏳ `CNVRanger`
 - ⏳ `CPSM`
 - ⏳ `CTdata`
+- ⏳ `CaMutQC`
 - ⏳ `CanvasXpressBio`
 - ⏳ `CellBench`
 - ⏳ `CellMentor`
@@ -129,6 +132,7 @@
 - ⏳ `EDIRquery`
 - ⏳ `ExpoRiskR`
 - ⏳ `GEOquery`
+- ⏳ `GOaGO`
 - ⏳ `GRmetrics`
 - ⏳ `GSEABase`
 - ⏳ `GWENA`
@@ -144,14 +148,10 @@
 - ⏳ `LimROTS`
 - ⏳ `LoomExperiment`
 - ⏳ `MACSr`
-- ⏳ `MGFM`
-- ⏳ `MPRAnalyze`
-- ⏳ `MRCCC`
-- ⏳ `MSnbase`
 
-... and 133 more ...
+... and 143 more ...
 
-## Not Yet Started (998)
+## Not Yet Started (984)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 
-... and 948 more ...
+... and 934 more ...
 
 ---
-*Last updated: 2026-12-22 21:59:00 UTC*
+*Last updated: 2026-12-22 22:01:02 UTC*
 *Packages with verified BBS status: 233*
