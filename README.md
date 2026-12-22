@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1697 (68%)
+- **Successfully Built:** 1700 (68%)
 - **Failed:** 19 (0%)
-- **In Progress:** 78
+- **In Progress:** 75
 - **Not Started:** 707
 
-**Progress:** 68%
+**Progress:** 69%
 ```
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1697)
+## Successfully Built Packages (1700)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1647 more ...*
+*... and 1650 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (78)
+## In Progress (75)
 - ⏳ `BERT`
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
@@ -112,9 +112,7 @@
 - ⏳ `CrispRVariants`
 - ⏳ `DAssemble`
 - ⏳ `DeMixT`
-- ⏳ `EGSEA`
 - ⏳ `EMTscore`
-- ⏳ `EnrichmentBrowser`
 - ⏳ `GDCRNATools`
 - ⏳ `MDTS`
 - ⏳ `MGFM`
@@ -141,7 +139,6 @@
 - ⏳ `VplotR`
 - ⏳ `breakpointR`
 - ⏳ `consICA`
-- ⏳ `consensusOV`
 - ⏳ `ctdR`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
@@ -151,8 +148,11 @@
 - ⏳ `mgcca`
 - ⏳ `miRSM`
 - ⏳ `miRspongeR`
+- ⏳ `mosaics`
+- ⏳ `msmsTests`
+- ⏳ `oppar`
 
-... and 28 more ...
+... and 25 more ...
 
 ## Not Yet Started (707)
 - ⏸️ `AHMassBank`
@@ -209,5 +209,5 @@
 ... and 657 more ...
 
 ---
-*Last updated: 2026-12-22 23:58:49 UTC*
+*Last updated: 2026-12-22 23:59:50 UTC*
 *Packages with verified BBS status: 252*
