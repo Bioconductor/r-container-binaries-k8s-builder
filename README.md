@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1510 (60%)
+- **Successfully Built:** 1513 (60%)
 - **Failed:** 17 (0%)
-- **In Progress:** 124
-- **Not Started:** 849
+- **In Progress:** 122
+- **Not Started:** 848
 
 **Progress:** 61%
 ```
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1510)
+## Successfully Built Packages (1513)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.24/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.24/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1460 more ...*
+*... and 1463 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -98,7 +98,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (124)
+## In Progress (122)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `BiocHail`
@@ -131,7 +131,6 @@
 - ⏳ `MGFR`
 - ⏳ `MLInterfaces`
 - ⏳ `MRCCC`
-- ⏳ `MSstatsQCgui`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MouseFM`
 - ⏳ `MsQuality`
@@ -149,10 +148,11 @@
 - ⏳ `ProteinBatcher`
 - ⏳ `ProteoMM`
 - ⏳ `RMassBank`
+- ⏳ `RPBC`
 
-... and 74 more ...
+... and 72 more ...
 
-## Not Yet Started (849)
+## Not Yet Started (848)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -204,8 +204,8 @@
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
 
-... and 799 more ...
+... and 798 more ...
 
 ---
-*Last updated: 2026-12-22 23:06:40 UTC*
+*Last updated: 2026-12-22 23:08:23 UTC*
 *Packages with verified BBS status: 240*
