@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 346 (13%)
+- **Successfully Built:** 359 (14%)
 - **Failed:** 5 (0%)
-- **In Progress:** 117
-- **Not Started:** 2020
+- **In Progress:** 105
+- **Not Started:** 2019
 
 **Progress:** 14%
 ```
 ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (346)
+## Successfully Built Packages (359)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 
-*... and 296 more ...*
+*... and 309 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -86,7 +86,7 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (117)
+## In Progress (105)
 - ⏳ `AlphaBeta`
 - ⏳ `AnVIL`
 - ⏳ `AnVILGCP`
@@ -101,7 +101,6 @@
 - ⏳ `CytoGLMM`
 - ⏳ `DEsingle`
 - ⏳ `DepInfeR`
-- ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `GGPA`
@@ -113,7 +112,6 @@
 - ⏳ `HVP`
 - ⏳ `Harman`
 - ⏳ `HilbertVisGUI`
-- ⏳ `HubPub`
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
 - ⏳ `KinSwingR`
@@ -133,14 +131,16 @@
 - ⏳ `SCFA`
 - ⏳ `SIMLR`
 - ⏳ `SNPediaR`
-- ⏳ `STRINGdb`
 - ⏳ `SUITOR`
 - ⏳ `Summix`
 - ⏳ `SuperCellCyto`
+- ⏳ `SwathXtend`
+- ⏳ `VennDetail`
+- ⏳ `affxparser`
 
-... and 67 more ...
+... and 55 more ...
 
-## Not Yet Started (2020)
+## Not Yet Started (2019)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -192,8 +192,8 @@
 - ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 
-... and 1970 more ...
+... and 1969 more ...
 
 ---
-*Last updated: 2026-12-22 17:42:35 UTC*
+*Last updated: 2026-12-22 17:44:37 UTC*
 *Packages with verified BBS status: 161*
