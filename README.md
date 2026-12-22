@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 961 (38%)
+- **Successfully Built:** 966 (38%)
 - **Failed:** 11 (0%)
-- **In Progress:** 90
-- **Not Started:** 1427
+- **In Progress:** 86
+- **Not Started:** 1426
 
 **Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (961)
+## Successfully Built Packages (966)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 911 more ...*
+*... and 916 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,17 +92,13 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (90)
+## In Progress (86)
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
 - ⏳ `ExperimentHub`
-- ⏳ `GOfan`
-- ⏳ `GOfuncR`
 - ⏳ `GenomicScores`
 - ⏳ `KEGGemUP`
-- ⏳ `MeSHDbi`
-- ⏳ `MesKit`
 - ⏳ `MiRaGE`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
@@ -110,7 +106,6 @@
 - ⏳ `PADOG`
 - ⏳ `PinPath`
 - ⏳ `ROntoTools`
-- ⏳ `Rcpi`
 - ⏳ `ReUseData`
 - ⏳ `SeqVarTools`
 - ⏳ `SubCellBarCode`
@@ -138,15 +133,20 @@
 - ⏳ `customCMPdb`
 - ⏳ `epialleleR`
 - ⏳ `esetVis`
+- ⏳ `fastLiquidAssociation`
 - ⏳ `fastRanges`
 - ⏳ `fastseg`
 - ⏳ `funOmics`
 - ⏳ `gage`
 - ⏳ `geneRxCluster`
+- ⏳ `genomeIntervals`
+- ⏳ `goProfiles`
+- ⏳ `goTools`
+- ⏳ `graphite`
 
-... and 40 more ...
+... and 36 more ...
 
-## Not Yet Started (1427)
+## Not Yet Started (1426)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -198,8 +198,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 
-... and 1377 more ...
+... and 1376 more ...
 
 ---
-*Last updated: 2026-12-22 20:05:58 UTC*
+*Last updated: 2026-12-22 20:06:58 UTC*
 *Packages with verified BBS status: 216*
