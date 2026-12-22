@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1395 (56%)
+- **Successfully Built:** 1400 (56%)
 - **Failed:** 16 (0%)
-- **In Progress:** 131
+- **In Progress:** 126
 - **Not Started:** 952
 
 **Progress:** 56%
@@ -16,7 +16,7 @@
 ████████████████████████████░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1395)
+## Successfully Built Packages (1400)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.24/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaBeta) |
 | [AlphaMissenseR](https://bioconductor.org/packages/3.24/bioc/html/AlphaMissenseR.html) | [log](logs/AlphaMissenseR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AlphaMissenseR) |
 
-*... and 1345 more ...*
+*... and 1350 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (131)
+## In Progress (126)
 - ⏳ `ADAMgui`
 - ⏳ `APL`
 - ⏳ `ASICS`
@@ -137,7 +137,6 @@
 - ⏳ `MRCCC`
 - ⏳ `MSstatsQC`
 - ⏳ `MWASTools`
-- ⏳ `MetMashR`
 - ⏳ `MetNet`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsQuality`
@@ -148,8 +147,9 @@
 - ⏳ `OmaDB`
 - ⏳ `PAIRADISE`
 - ⏳ `PIUMA`
+- ⏳ `PREDA`
 
-... and 81 more ...
+... and 76 more ...
 
 ## Not Yet Started (952)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 902 more ...
 
 ---
-*Last updated: 2026-12-22 22:35:39 UTC*
+*Last updated: 2026-12-22 22:36:52 UTC*
 *Packages with verified BBS status: 234*
