@@ -1,0 +1,137 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'Linnorm\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'Linnorm'
+also installing the dependencies ‘modeltools’, ‘flexmix’, ‘prabclus’, ‘diptest’, ‘gdata’, ‘fpc’, ‘mclust’, ‘ggdendro’, ‘amap’, ‘gmodels’, ‘moments’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/modeltools_0.2-25.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/flexmix_2.3-21.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/prabclus_2.3-5.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/diptest_0.77-2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gdata_3.0.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/fpc_2.2-15.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/mclust_6.1.4.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/ggdendro_0.2.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/amap_0.8-20.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/gmodels_2.19.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/moments_0.14.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/Linnorm_2.38.0.tar.gz'
+* installing *binary* package ‘modeltools’ ...
+* package ‘modeltools’ successfully unpacked and SHA256 sums checked
+* ‘modeltools’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘modeltools’ as ‘modeltools_0.2-25_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (modeltools)
+* installing *binary* package ‘diptest’ ...
+* package ‘diptest’ successfully unpacked and SHA256 sums checked
+* ‘diptest’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘diptest’ as ‘diptest_0.77-2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (diptest)
+* installing *binary* package ‘gdata’ ...
+* package ‘gdata’ successfully unpacked and SHA256 sums checked
+* ‘gdata’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gdata’ as ‘gdata_3.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gdata)
+* installing *binary* package ‘mclust’ ...
+* package ‘mclust’ successfully unpacked and SHA256 sums checked
+* ‘mclust’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mclust’ as ‘mclust_6.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mclust)
+* installing *binary* package ‘ggdendro’ ...
+* package ‘ggdendro’ successfully unpacked and SHA256 sums checked
+* ‘ggdendro’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggdendro’ as ‘ggdendro_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggdendro)
+* installing *binary* package ‘amap’ ...
+* package ‘amap’ successfully unpacked and SHA256 sums checked
+* ‘amap’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘amap’ as ‘amap_0.8-20_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (amap)
+* installing *binary* package ‘moments’ ...
+* package ‘moments’ successfully unpacked and SHA256 sums checked
+* ‘moments’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘moments’ as ‘moments_0.14.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (moments)
+* installing *binary* package ‘flexmix’ ...
+* package ‘flexmix’ successfully unpacked and SHA256 sums checked
+* ‘flexmix’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘flexmix’ as ‘flexmix_2.3-21_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (flexmix)
+* installing *binary* package ‘prabclus’ ...
+* package ‘prabclus’ successfully unpacked and SHA256 sums checked
+* ‘prabclus’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prabclus’ as ‘prabclus_2.3-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prabclus)
+* installing *binary* package ‘gmodels’ ...
+* package ‘gmodels’ successfully unpacked and SHA256 sums checked
+* ‘gmodels’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gmodels’ as ‘gmodels_2.19.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gmodels)
+* installing *binary* package ‘fpc’ ...
+* package ‘fpc’ successfully unpacked and SHA256 sums checked
+* ‘fpc’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fpc’ as ‘fpc_2.2-15_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fpc)
+* installing *source* package ‘Linnorm’ ...
+** this is package ‘Linnorm’ version ‘2.38.0’
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Misc.cpp -o Misc.o
+In file included from /usr/local/lib/R/site-library/Rcpp/include/RcppCommon.h:29,
+                 from /mnt/library/RcppArmadillo/include/RcppArmadillo/interface/RcppArmadilloForward.h:26,
+                 from /mnt/library/RcppArmadillo/include/RcppArmadillo.h:29,
+                 from Misc.cpp:18:
+/usr/local/lib/R/site-library/Rcpp/include/Rcpp/r/check_r_headers.h:27:21: note: ‘#pragma message: R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410’
+   27 |     #pragma message "R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410"
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o Linnorm.so Misc.o -std=c++11 -llapack -lblas -lgfortran -lm -lquadmath -DARMA_64BIT_WORD=1 -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-Linnorm/00new/Linnorm/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Linnorm’ as ‘Linnorm_2.38.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Linnorm)
+
+The downloaded source packages are in
+	‘/tmp/RtmpmnSRMR/downloaded_packages’
+Old packages: 'BiocManager', 'shiny', 'xfun'
+
+real	0m31.576s
+user	0m26.387s
+sys	0m3.874s
