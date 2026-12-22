@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 930 (37%)
+- **Successfully Built:** 938 (37%)
 - **Failed:** 11 (0%)
-- **In Progress:** 61
-- **Not Started:** 1487
+- **In Progress:** 54
+- **Not Started:** 1486
 
-**Progress:** 37%
+**Progress:** 38%
 ```
-██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (930)
+## Successfully Built Packages (938)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBase](https://bioconductor.org/packages/3.24/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.24/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/AnVILBilling) |
 
-*... and 880 more ...*
+*... and 888 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,21 +92,15 @@
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (61)
-- ⏳ `AnnotationDbi`
+## In Progress (54)
 - ⏳ `AnnotationFilter`
-- ⏳ `AssessORF`
 - ⏳ `BREW3R.r`
 - ⏳ `BiocHail`
 - ⏳ `DelayedMatrixStats`
 - ⏳ `DelayedRandomArray`
-- ⏳ `FELLA`
 - ⏳ `KEGGemUP`
 - ⏳ `MsBackendMassIVE`
 - ⏳ `MsBackendMassbank`
-- ⏳ `MsBackendMetabolomicsWorkbench`
-- ⏳ `MsBackendMgf`
-- ⏳ `MsBackendMsp`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsBackendRawFileReader`
 - ⏳ `MsBackendSql`
@@ -143,10 +137,16 @@
 - ⏳ `packFinder`
 - ⏳ `panelcn.mops`
 - ⏳ `peakCombiner`
+- ⏳ `pepStat`
+- ⏳ `pqsfinder`
+- ⏳ `punKEGGer`
+- ⏳ `ramr`
+- ⏳ `rigvf`
+- ⏳ `seqPattern`
 
-... and 11 more ...
+... and 4 more ...
 
-## Not Yet Started (1487)
+## Not Yet Started (1486)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
@@ -198,8 +198,8 @@
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 
-... and 1437 more ...
+... and 1436 more ...
 
 ---
-*Last updated: 2026-12-22 19:56:43 UTC*
+*Last updated: 2026-12-22 19:57:38 UTC*
 *Packages with verified BBS status: 216*
