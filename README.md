@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 287 (11%)
+- **Successfully Built:** 303 (12%)
 - **Failed:** 4 (0%)
-- **In Progress:** 161
-- **Not Started:** 2036
+- **In Progress:** 151
+- **Not Started:** 2030
 
-**Progress:** 11%
+**Progress:** 12%
 ```
-█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (287)
+## Successfully Built Packages (303)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -40,17 +40,16 @@
 | [BiocBaseUtils](https://bioconductor.org/packages/3.24/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBaseUtils) |
 | [BiocBuildReporter](https://bioconductor.org/packages/3.24/bioc/html/BiocBuildReporter.html) | [log](logs/BiocBuildReporter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocBuildReporter) |
 | [BiocFileCache](https://bioconductor.org/packages/3.24/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocFileCache) |
+| [BiocMaintainerApp](https://bioconductor.org/packages/3.24/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.24/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.24/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocStyle) |
 | [BiocWorkflowTools](https://bioconductor.org/packages/3.24/bioc/html/BiocWorkflowTools.html) | [log](logs/BiocWorkflowTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BiocWorkflowTools) |
 | [BridgeDbR](https://bioconductor.org/packages/3.24/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BridgeDbR) |
-| [BufferedMatrix](https://bioconductor.org/packages/3.24/bioc/html/BufferedMatrix.html) | [log](logs/BufferedMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/BufferedMatrix) |
 
-*... and 237 more ...*
+*... and 253 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [shiny.gosling](https://bioconductor.org/packages/3.24/bioc/html/shiny.gosling.html) | [log](logs/shiny.gosling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/shiny.gosling) |
 | [shinybiocloader](https://bioconductor.org/packages/3.24/bioc/html/shinybiocloader.html) | [log](logs/shinybiocloader/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/shinybiocloader) |
 | [sights](https://bioconductor.org/packages/3.24/bioc/html/sights.html) | [log](logs/sights/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/sights) |
 | [similaRpeak](https://bioconductor.org/packages/3.24/bioc/html/similaRpeak.html) | [log](logs/similaRpeak/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/similaRpeak) |
@@ -64,6 +63,7 @@
 | [splots](https://bioconductor.org/packages/3.24/bioc/html/splots.html) | [log](logs/splots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/splots) |
 | [ssize](https://bioconductor.org/packages/3.24/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssize) |
 | [ssrch](https://bioconductor.org/packages/3.24/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssrch) |
+| [statTarget](https://bioconductor.org/packages/3.24/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/statTarget) |
 | [stepNorm](https://bioconductor.org/packages/3.24/bioc/html/stepNorm.html) | [log](logs/stepNorm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/stepNorm) |
 | [survcomp](https://bioconductor.org/packages/3.24/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.24/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/swfdr) |
@@ -85,48 +85,40 @@
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (161)
+## In Progress (151)
 - ⏳ `AlphaBeta`
+- ⏳ `AlphaMissenseR`
+- ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BANDITS`
 - ⏳ `BEclear`
 - ⏳ `BG2`
 - ⏳ `BiocGenerics`
-- ⏳ `BiocMaintainerApp`
 - ⏳ `BiocVersion`
 - ⏳ `CARNIVAL`
 - ⏳ `CONSTANd`
 - ⏳ `CausalR`
-- ⏳ `Chicago`
 - ⏳ `CytoGLMM`
 - ⏳ `DEsingle`
 - ⏳ `DepInfeR`
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
+- ⏳ `GCPtools`
 - ⏳ `GGPA`
 - ⏳ `GRENITS`
 - ⏳ `GSEAmining`
 - ⏳ `GeneGA`
 - ⏳ `GladiaTOX`
 - ⏳ `GraphAlignment`
-- ⏳ `HPAanalyze`
-- ⏳ `HPiP`
 - ⏳ `HVP`
 - ⏳ `Harman`
-- ⏳ `Heatplus`
-- ⏳ `HilbertVis`
 - ⏳ `IMPCdata`
-- ⏳ `INDEED`
 - ⏳ `INPower`
-- ⏳ `INTACT`
-- ⏳ `ISAnalytics`
 - ⏳ `Icens`
-- ⏳ `Informeasure`
+- ⏳ `IntramiRExploreR`
 - ⏳ `IsoCorrectoR`
-- ⏳ `KBoost`
 - ⏳ `KinSwingR`
-- ⏳ `LEA`
 - ⏳ `LPE`
 - ⏳ `LedPred`
 - ⏳ `MSstatsResponse`
@@ -136,10 +128,18 @@
 - ⏳ `PCAN`
 - ⏳ `QRscore`
 - ⏳ `RImmPort`
+- ⏳ `RNASeqPower`
+- ⏳ `RProtoBufLib`
+- ⏳ `RankProd`
+- ⏳ `Rbowtie`
+- ⏳ `RbowtieCuda`
+- ⏳ `Rbwa`
+- ⏳ `Rdisop`
+- ⏳ `RedisParam`
 
-... and 111 more ...
+... and 101 more ...
 
-## Not Yet Started (2036)
+## Not Yet Started (2030)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -167,10 +167,8 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AllelicImbalance`
-- ⏸️ `AlphaMissenseR`
 - ⏸️ `AlpsNMR`
 - ⏸️ `AnVIL`
-- ⏸️ `AnVILAz`
 - ⏸️ `AnVILGCP`
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILVRS`
@@ -190,9 +188,11 @@
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
+- ⏸️ `BOBaFIT`
+- ⏸️ `BRAIN`
 
-... and 1986 more ...
+... and 1980 more ...
 
 ---
-*Last updated: 2026-12-22 17:28:44 UTC*
-*Packages with verified BBS status: 155*
+*Last updated: 2026-12-22 17:30:27 UTC*
+*Packages with verified BBS status: 157*
