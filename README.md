@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2193 (88%)
-- **Failed:** 26 (1%)
-- **In Progress:** 25
+- **Successfully Built:** 2200 (88%)
+- **Failed:** 27 (1%)
+- **In Progress:** 17
 - **Not Started:** 257
 
 **Progress:** 89%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2193)
+## Successfully Built Packages (2200)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2143 more ...*
+*... and 2150 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,13 +76,14 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (26)
+## Failed Packages (27)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [CNVrd2](https://bioconductor.org/packages/3.24/bioc/html/CNVrd2.html) | [log](logs/CNVrd2/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/CNVrd2) | Build failed with unknown error |
 | [Cepo](https://bioconductor.org/packages/3.24/bioc/html/Cepo.html) | [log](logs/Cepo/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Cepo) | Build failed with unknown error |
 | [ChAMP](https://bioconductor.org/packages/3.24/bioc/html/ChAMP.html) | [log](logs/ChAMP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ChAMP) | Build failed with unknown error |
+| [ENmix](https://bioconductor.org/packages/3.24/bioc/html/ENmix.html) | [log](logs/ENmix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ENmix) | Build failed with unknown error |
 | [EpiMix](https://bioconductor.org/packages/3.24/bioc/html/EpiMix.html) | [log](logs/EpiMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/EpiMix) | Build failed with unknown error |
 | [HiLDA](https://bioconductor.org/packages/3.24/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/HiLDA) | Build failed with unknown error |
 | [MEAT](https://bioconductor.org/packages/3.24/bioc/html/MEAT.html) | [log](logs/MEAT/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MEAT) | Build failed with unknown error |
@@ -107,16 +108,9 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (25)
+## In Progress (17)
 - ⏳ `BiocHail`
-- ⏳ `CAGEr`
-- ⏳ `CopyNumberPlots`
-- ⏳ `ENmix`
-- ⏳ `HelloRanges`
-- ⏳ `Pviz`
-- ⏳ `SOMNiBUS`
 - ⏳ `decemedip`
-- ⏳ `dmrseq`
 - ⏳ `epiRomics`
 - ⏳ `fourSynergy`
 - ⏳ `mgcca`
@@ -126,7 +120,6 @@
 - ⏳ `scds`
 - ⏳ `schex`
 - ⏳ `scmap`
-- ⏳ `scmeth`
 - ⏳ `scry`
 - ⏳ `scuttle`
 - ⏳ `speckle`
@@ -189,5 +182,5 @@
 ... and 207 more ...
 
 ---
-*Last updated: 2026-12-23 02:52:43 UTC*
-*Packages with verified BBS status: 268*
+*Last updated: 2026-12-23 02:56:15 UTC*
+*Packages with verified BBS status: 269*
