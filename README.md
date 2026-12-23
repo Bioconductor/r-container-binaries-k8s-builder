@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2056 (82%)
+- **Successfully Built:** 2062 (82%)
 - **Failed:** 23 (0%)
-- **In Progress:** 113
+- **In Progress:** 107
 - **Not Started:** 309
 
 **Progress:** 83%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2056)
+## Successfully Built Packages (2062)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2006 more ...*
+*... and 2012 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,13 +104,11 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (113)
+## In Progress (107)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
-- ⏳ `CexoR`
 - ⏳ `ChIPseeker`
-- ⏳ `DMRcaller`
 - ⏳ `DMRcate`
 - ⏳ `DNAfusion`
 - ⏳ `DaMiRseq`
@@ -122,7 +120,6 @@
 - ⏳ `GenVisR`
 - ⏳ `GeneStructureTools`
 - ⏳ `GeneTonic`
-- ⏳ `GenomicCoordinates`
 - ⏳ `GenomicInteractions`
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
@@ -140,12 +137,10 @@
 - ⏳ `MungeSumstats`
 - ⏳ `NoRCE`
 - ⏳ `OGRE`
-- ⏳ `PMScanR`
 - ⏳ `PostChicago`
 - ⏳ `Pviz`
 - ⏳ `QuasR`
 - ⏳ `RAMEN`
-- ⏳ `RBPEqBind`
 - ⏳ `REMP`
 - ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
@@ -154,9 +149,14 @@
 - ⏳ `SpliceImpactR`
 - ⏳ `SplicingGraphs`
 - ⏳ `TAPseq`
-- ⏳ `TEKRABber`
+- ⏳ `TFHAZ`
+- ⏳ `TFutils`
+- ⏳ `TVTB`
+- ⏳ `VCFArray`
+- ⏳ `VariantTools`
+- ⏳ `alabaster`
 
-... and 63 more ...
+... and 57 more ...
 
 ## Not Yet Started (309)
 - ⏸️ `AHMassBank`
@@ -213,5 +213,5 @@
 ... and 259 more ...
 
 ---
-*Last updated: 2026-12-23 02:06:13 UTC*
+*Last updated: 2026-12-23 02:08:11 UTC*
 *Packages with verified BBS status: 264*
