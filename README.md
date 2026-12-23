@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2188 (87%)
+- **Successfully Built:** 2190 (88%)
 - **Failed:** 26 (1%)
-- **In Progress:** 23
-- **Not Started:** 264
+- **In Progress:** 28
+- **Not Started:** 257
 
-**Progress:** 88%
+**Progress:** 89%
 ```
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2188)
+## Successfully Built Packages (2190)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2138 more ...*
+*... and 2140 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,23 +107,28 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (23)
+## In Progress (28)
 - ⏳ `BiocHail`
 - ⏳ `CAGEr`
+- ⏳ `CopyNumberPlots`
 - ⏳ `ENmix`
 - ⏳ `GeneStructureTools`
 - ⏳ `HelloRanges`
 - ⏳ `Pviz`
+- ⏳ `SOMNiBUS`
 - ⏳ `decemedip`
-- ⏳ `deconvR`
-- ⏳ `methInheritSim`
+- ⏳ `dmrseq`
+- ⏳ `epiRomics`
+- ⏳ `fourSynergy`
 - ⏳ `methylInheritance`
 - ⏳ `mgcca`
+- ⏳ `multicrispr`
 - ⏳ `scMET`
 - ⏳ `sccomp`
 - ⏳ `scds`
 - ⏳ `schex`
 - ⏳ `scmap`
+- ⏳ `scmeth`
 - ⏳ `scry`
 - ⏳ `scuttle`
 - ⏳ `speckle`
@@ -132,7 +137,7 @@
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (264)
+## Not Yet Started (257)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -170,7 +175,6 @@
 - ⏸️ `CiteFuse`
 - ⏸️ `ClusterGVis`
 - ⏸️ `CompensAID`
-- ⏸️ `CopyNumberPlots`
 - ⏸️ `Coralysis`
 - ⏸️ `CyFj11`
 - ⏸️ `CySA`
@@ -183,9 +187,10 @@
 - ⏸️ `DEGraph`
 - ⏸️ `DEScan2`
 - ⏸️ `DESpace`
+- ⏸️ `DEsubs`
 
-... and 214 more ...
+... and 207 more ...
 
 ---
-*Last updated: 2026-12-23 02:50:50 UTC*
+*Last updated: 2026-12-23 02:51:27 UTC*
 *Packages with verified BBS status: 268*
