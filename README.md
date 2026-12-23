@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1975 (79%)
+- **Successfully Built:** 1976 (79%)
 - **Failed:** 20 (0%)
 - **In Progress:** 121
-- **Not Started:** 385
+- **Not Started:** 384
 
 **Progress:** 80%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1975)
+## Successfully Built Packages (1976)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1925 more ...*
+*... and 1926 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -115,10 +115,10 @@
 - ⏳ `EpiMix`
 - ⏳ `FRASER`
 - ⏳ `FindIT2`
+- ⏳ `GA4GHshiny`
 - ⏳ `GOTHiC`
 - ⏳ `GenVisR`
 - ⏳ `GenomicCoordinates`
-- ⏳ `GenomicFiles`
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
@@ -155,7 +155,7 @@
 
 ... and 71 more ...
 
-## Not Yet Started (385)
+## Not Yet Started (384)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `Coralysis`
 - ⏸️ `CyFj11`
 
-... and 335 more ...
+... and 334 more ...
 
 ---
-*Last updated: 2026-12-23 01:28:04 UTC*
+*Last updated: 2026-12-23 01:29:34 UTC*
 *Packages with verified BBS status: 260*
