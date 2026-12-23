@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1973 (79%)
+- **Successfully Built:** 1975 (79%)
 - **Failed:** 20 (0%)
-- **In Progress:** 123
+- **In Progress:** 121
 - **Not Started:** 385
 
 **Progress:** 80%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1973)
+## Successfully Built Packages (1975)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1923 more ...*
+*... and 1925 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (123)
+## In Progress (121)
 - ⏳ `BiocHail`
 - ⏳ `CNVrd2`
 - ⏳ `CexoR`
@@ -115,8 +115,6 @@
 - ⏳ `EpiMix`
 - ⏳ `FRASER`
 - ⏳ `FindIT2`
-- ⏳ `G4SNVHunter`
-- ⏳ `GA4GHclient`
 - ⏳ `GOTHiC`
 - ⏳ `GenVisR`
 - ⏳ `GenomicCoordinates`
@@ -152,8 +150,10 @@
 - ⏳ `RiboCrypt`
 - ⏳ `RiboDiPA`
 - ⏳ `Rmmquant`
+- ⏳ `SCANVIS`
+- ⏳ `SGSeq`
 
-... and 73 more ...
+... and 71 more ...
 
 ## Not Yet Started (385)
 - ⏸️ `AHMassBank`
@@ -210,5 +210,5 @@
 ... and 335 more ...
 
 ---
-*Last updated: 2026-12-23 01:27:06 UTC*
+*Last updated: 2026-12-23 01:28:04 UTC*
 *Packages with verified BBS status: 260*
