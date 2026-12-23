@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2011 (80%)
-- **Failed:** 21 (0%)
-- **In Progress:** 124
+- **Successfully Built:** 2013 (80%)
+- **Failed:** 22 (0%)
+- **In Progress:** 121
 - **Not Started:** 345
 
 **Progress:** 81%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (2011)
+## Successfully Built Packages (2013)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1961 more ...*
+*... and 1963 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,12 +76,13 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (21)
+## Failed Packages (22)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [CNVrd2](https://bioconductor.org/packages/3.24/bioc/html/CNVrd2.html) | [log](logs/CNVrd2/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/CNVrd2) | Build failed with unknown error |
 | [Cepo](https://bioconductor.org/packages/3.24/bioc/html/Cepo.html) | [log](logs/Cepo/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Cepo) | Build failed with unknown error |
+| [HiLDA](https://bioconductor.org/packages/3.24/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/HiLDA) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.24/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RBGL](https://bioconductor.org/packages/3.24/bioc/html/RBGL.html) | [log](logs/RBGL/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBGL) | Build failed: Log file missing |
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
@@ -102,7 +103,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (124)
+## In Progress (121)
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
@@ -121,17 +122,14 @@
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
 - ⏳ `HelloRanges`
-- ⏳ `HiLDA`
 - ⏳ `INSPEcT`
 - ⏳ `IVAS`
 - ⏳ `InPAS`
 - ⏳ `InTAD`
 - ⏳ `IntEREst`
-- ⏳ `IsoNetAnalyzeR`
 - ⏳ `MAGAR`
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
-- ⏳ `MetaPathNet`
 - ⏳ `MetaboSignal`
 - ⏳ `MethylAid`
 - ⏳ `MungeSumstats`
@@ -153,8 +151,11 @@
 - ⏳ `SplicingGraphs`
 - ⏳ `TAPseq`
 - ⏳ `TEKRABber`
+- ⏳ `TFHAZ`
+- ⏳ `TFutils`
+- ⏳ `VCFArray`
 
-... and 74 more ...
+... and 71 more ...
 
 ## Not Yet Started (345)
 - ⏸️ `AHMassBank`
@@ -211,5 +212,5 @@
 ... and 295 more ...
 
 ---
-*Last updated: 2026-12-23 01:44:11 UTC*
-*Packages with verified BBS status: 262*
+*Last updated: 2026-12-23 01:46:11 UTC*
+*Packages with verified BBS status: 263*
