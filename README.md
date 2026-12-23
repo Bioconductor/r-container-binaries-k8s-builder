@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1763 (70%)
+- **Successfully Built:** 1765 (70%)
 - **Failed:** 20 (0%)
-- **In Progress:** 35
-- **Not Started:** 683
+- **In Progress:** 48
+- **Not Started:** 668
 
 **Progress:** 71%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1763)
+## Successfully Built Packages (1765)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1713 more ...*
+*... and 1715 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,27 +101,38 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (35)
+## In Progress (48)
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
+- ⏳ `CellBarcode`
+- ⏳ `ChIPseqR`
+- ⏳ `ChIPsim`
 - ⏳ `DeMixT`
+- ⏳ `FastqCleaner`
 - ⏳ `MDTS`
-- ⏳ `MetaboAnnotatoR`
+- ⏳ `OTUbase`
+- ⏳ `RSVSim`
 - ⏳ `SpNeigh`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `VplotR`
+- ⏳ `amplican`
 - ⏳ `biocGraph`
 - ⏳ `blacksheepr`
 - ⏳ `breakpointR`
+- ⏳ `chipseq`
 - ⏳ `cliqueMS`
 - ⏳ `consICA`
 - ⏳ `cosmiq`
-- ⏳ `lcmsPlot`
+- ⏳ `dada2`
+- ⏳ `easyRNASeq`
+- ⏳ `metabinR`
 - ⏳ `mgcca`
 - ⏳ `mosaics`
 - ⏳ `ncGTW`
+- ⏳ `nucleR`
 - ⏳ `pairedGSEA`
+- ⏳ `posDemux`
 - ⏳ `prebs`
 - ⏳ `ramwas`
 - ⏳ `rtracklayer`
@@ -132,13 +143,15 @@
 - ⏳ `scmap`
 - ⏳ `scry`
 - ⏳ `scuttle`
+- ⏳ `segmentSeq`
 - ⏳ `speckle`
 - ⏳ `squallms`
 - ⏳ `switchde`
+- ⏳ `systemPipeR`
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (683)
+## Not Yet Started (668)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -190,8 +203,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 633 more ...
+... and 618 more ...
 
 ---
-*Last updated: 2026-12-23 00:17:40 UTC*
+*Last updated: 2026-12-23 00:18:47 UTC*
 *Packages with verified BBS status: 256*
