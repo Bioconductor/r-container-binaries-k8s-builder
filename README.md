@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1736 (69%)
-- **Failed:** 19 (0%)
-- **In Progress:** 51
+- **Successfully Built:** 1737 (69%)
+- **Failed:** 20 (0%)
+- **In Progress:** 49
 - **Not Started:** 695
 
 **Progress:** 70%
@@ -16,7 +16,7 @@
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1736)
+## Successfully Built Packages (1737)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1686 more ...*
+*... and 1687 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (19)
+## Failed Packages (20)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -85,6 +85,7 @@
 | [RBGL](https://bioconductor.org/packages/3.24/bioc/html/RBGL.html) | [log](logs/RBGL/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBGL) | Build failed: Log file missing |
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [RbowtieCuda](https://bioconductor.org/packages/3.24/bioc/html/RbowtieCuda.html) | [log](logs/RbowtieCuda/build-fail.log) | Not Found | Build failed with unknown error |
+| [SynExtend](https://bioconductor.org/packages/3.24/bioc/html/SynExtend.html) | [log](logs/SynExtend/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/SynExtend) | Build failed with unknown error |
 | [TCGAbiolinks](https://bioconductor.org/packages/3.24/bioc/html/TCGAbiolinks.html) | [log](logs/TCGAbiolinks/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TCGAbiolinks) | Build failed with unknown error |
 | [TurboNorm](https://bioconductor.org/packages/3.24/bioc/html/TurboNorm.html) | [log](logs/TurboNorm/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/TurboNorm) | Build failed: Log file missing |
 | [anansi](https://bioconductor.org/packages/3.24/bioc/html/anansi.html) | [log](logs/anansi/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/anansi) | Build failed with unknown error |
@@ -100,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (51)
+## In Progress (49)
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
@@ -118,7 +119,6 @@
 - ⏳ `ShortRead`
 - ⏳ `SpNeigh`
 - ⏳ `SpotClean`
-- ⏳ `SynExtend`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCseq`
 - ⏳ `VplotR`
@@ -148,11 +148,9 @@
 - ⏳ `scuttle`
 - ⏳ `speckle`
 - ⏳ `switchde`
-- ⏳ `topdownr`
 - ⏳ `waddR`
 - ⏳ `xcms`
-
-... and 1 more ...
+- ⏳ `zellkonverter`
 
 ## Not Yet Started (695)
 - ⏸️ `AHMassBank`
@@ -209,5 +207,5 @@
 ... and 645 more ...
 
 ---
-*Last updated: 2026-12-23 00:10:22 UTC*
-*Packages with verified BBS status: 254*
+*Last updated: 2026-12-23 00:11:00 UTC*
+*Packages with verified BBS status: 255*
