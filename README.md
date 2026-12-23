@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2163 (86%)
+- **Successfully Built:** 2168 (87%)
 - **Failed:** 26 (1%)
-- **In Progress:** 41
-- **Not Started:** 271
+- **In Progress:** 39
+- **Not Started:** 268
 
-**Progress:** 87%
+**Progress:** 88%
 ```
-███████████████████████████████████████████░░░░░░░
+████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2163)
+## Successfully Built Packages (2168)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2113 more ...*
+*... and 2118 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,18 +107,15 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (41)
+## In Progress (39)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
 - ⏳ `CAGEr`
 - ⏳ `ENmix`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
-- ⏳ `GeneTonic`
 - ⏳ `HelloRanges`
-- ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
-- ⏳ `NoRCE`
 - ⏳ `Pviz`
 - ⏳ `SpliceImpactR`
 - ⏳ `TAPseq`
@@ -127,14 +124,15 @@
 - ⏳ `annotatr`
 - ⏳ `ballgown`
 - ⏳ `chipenrich`
-- ⏳ `clipper`
+- ⏳ `compEpiTools`
+- ⏳ `crisprShiny`
+- ⏳ `crisprVerse`
 - ⏳ `decemedip`
 - ⏳ `deconvR`
 - ⏳ `karyoploteR`
 - ⏳ `methInheritSim`
 - ⏳ `methylInheritance`
 - ⏳ `mgcca`
-- ⏳ `regioneReloaded`
 - ⏳ `scMET`
 - ⏳ `sccomp`
 - ⏳ `scds`
@@ -150,7 +148,7 @@
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (271)
+## Not Yet Started (268)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -202,8 +200,8 @@
 - ⏸️ `DEScan2`
 - ⏸️ `DESpace`
 
-... and 221 more ...
+... and 218 more ...
 
 ---
-*Last updated: 2026-12-23 02:44:14 UTC*
+*Last updated: 2026-12-23 02:45:24 UTC*
 *Packages with verified BBS status: 268*
