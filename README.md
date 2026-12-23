@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2015 (80%)
-- **Failed:** 22 (0%)
-- **In Progress:** 119
+- **Successfully Built:** 2016 (81%)
+- **Failed:** 23 (0%)
+- **In Progress:** 117
 - **Not Started:** 345
 
 **Progress:** 81%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (2015)
+## Successfully Built Packages (2016)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1965 more ...*
+*... and 1966 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,12 +76,13 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (22)
+## Failed Packages (23)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [CNVrd2](https://bioconductor.org/packages/3.24/bioc/html/CNVrd2.html) | [log](logs/CNVrd2/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/CNVrd2) | Build failed with unknown error |
 | [Cepo](https://bioconductor.org/packages/3.24/bioc/html/Cepo.html) | [log](logs/Cepo/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Cepo) | Build failed with unknown error |
+| [EpiMix](https://bioconductor.org/packages/3.24/bioc/html/EpiMix.html) | [log](logs/EpiMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/EpiMix) | Build failed with unknown error |
 | [HiLDA](https://bioconductor.org/packages/3.24/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/HiLDA) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.24/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RBGL](https://bioconductor.org/packages/3.24/bioc/html/RBGL.html) | [log](logs/RBGL/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBGL) | Build failed: Log file missing |
@@ -103,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (119)
+## In Progress (117)
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
@@ -112,7 +113,6 @@
 - ⏳ `DaMiRseq`
 - ⏳ `DegCre`
 - ⏳ `ENmix`
-- ⏳ `EpiMix`
 - ⏳ `FRASER`
 - ⏳ `GOTHiC`
 - ⏳ `GRaNIE`
@@ -139,7 +139,6 @@
 - ⏳ `RAMEN`
 - ⏳ `RBPEqBind`
 - ⏳ `REMP`
-- ⏳ `RTCGAToolbox`
 - ⏳ `RUVSeq`
 - ⏳ `Rhisat2`
 - ⏳ `RiboCrypt`
@@ -154,8 +153,10 @@
 - ⏳ `VCFArray`
 - ⏳ `VariantTools`
 - ⏳ `VplotR`
+- ⏳ `alabaster`
+- ⏳ `annoLinker`
 
-... and 69 more ...
+... and 67 more ...
 
 ## Not Yet Started (345)
 - ⏸️ `AHMassBank`
@@ -212,5 +213,5 @@
 ... and 295 more ...
 
 ---
-*Last updated: 2026-12-23 01:48:44 UTC*
-*Packages with verified BBS status: 263*
+*Last updated: 2026-12-23 01:50:18 UTC*
+*Packages with verified BBS status: 264*
