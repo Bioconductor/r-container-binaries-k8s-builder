@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1700 (68%)
+- **Successfully Built:** 1705 (68%)
 - **Failed:** 19 (0%)
-- **In Progress:** 75
-- **Not Started:** 707
+- **In Progress:** 72
+- **Not Started:** 705
 
 **Progress:** 69%
 ```
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1700)
+## Successfully Built Packages (1705)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1650 more ...*
+*... and 1655 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (75)
+## In Progress (72)
 - ⏳ `BERT`
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
@@ -112,8 +112,7 @@
 - ⏳ `CrispRVariants`
 - ⏳ `DAssemble`
 - ⏳ `DeMixT`
-- ⏳ `EMTscore`
-- ⏳ `GDCRNATools`
+- ⏳ `GSEABenchmarkeR`
 - ⏳ `MDTS`
 - ⏳ `MGFM`
 - ⏳ `MoleculeExperiment`
@@ -124,7 +123,6 @@
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 - ⏳ `RcisTarget`
-- ⏳ `SBGNview`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
 - ⏳ `ShortRead`
@@ -139,7 +137,6 @@
 - ⏳ `VplotR`
 - ⏳ `breakpointR`
 - ⏳ `consICA`
-- ⏳ `ctdR`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
 - ⏳ `hpar`
@@ -151,10 +148,13 @@
 - ⏳ `mosaics`
 - ⏳ `msmsTests`
 - ⏳ `oppar`
+- ⏳ `plaid`
+- ⏳ `prebs`
+- ⏳ `proBatch`
 
-... and 25 more ...
+... and 22 more ...
 
-## Not Yet Started (707)
+## Not Yet Started (705)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -206,8 +206,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 657 more ...
+... and 655 more ...
 
 ---
-*Last updated: 2026-12-22 23:59:50 UTC*
+*Last updated: 2026-12-23 00:01:06 UTC*
 *Packages with verified BBS status: 252*
