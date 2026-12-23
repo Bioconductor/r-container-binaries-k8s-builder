@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1850 (74%)
+- **Successfully Built:** 1854 (74%)
 - **Failed:** 20 (0%)
 - **In Progress:** 75
-- **Not Started:** 556
+- **Not Started:** 552
 
 **Progress:** 75%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1850)
+## Successfully Built Packages (1854)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1800 more ...*
+*... and 1804 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,6 +107,7 @@
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `DMRcaller`
+- ⏳ `DSS`
 - ⏳ `DeMixT`
 - ⏳ `GOTHiC`
 - ⏳ `GenomicCoordinates`
@@ -117,14 +118,16 @@
 - ⏳ `IdeoViz`
 - ⏳ `InTAD`
 - ⏳ `MEDIPS`
+- ⏳ `MIRA`
 - ⏳ `MMDiff2`
 - ⏳ `MethylSeekR`
-- ⏳ `MinimumDistance`
 - ⏳ `MotifDb`
+- ⏳ `NanoMethViz`
 - ⏳ `PAST`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
 - ⏳ `RBPEqBind`
+- ⏳ `RBedMethyl`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
 - ⏳ `SpliceImpactR`
@@ -135,7 +138,6 @@
 - ⏳ `bedbaser`
 - ⏳ `biocGraph`
 - ⏳ `blacksheepr`
-- ⏳ `cfDNAPro`
 - ⏳ `chipenrich`
 - ⏳ `cleanUpdTSeq`
 - ⏳ `cliProfiler`
@@ -150,12 +152,10 @@
 - ⏳ `hicVennDiagram`
 - ⏳ `mariner`
 - ⏳ `metagene2`
-- ⏳ `methylKit`
-- ⏳ `mgcca`
 
 ... and 25 more ...
 
-## Not Yet Started (556)
+## Not Yet Started (552)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `ChAMP`
 - ⏸️ `ChIPQC`
 
-... and 506 more ...
+... and 502 more ...
 
 ---
-*Last updated: 2026-12-23 00:46:21 UTC*
+*Last updated: 2026-12-23 00:47:44 UTC*
 *Packages with verified BBS status: 257*
