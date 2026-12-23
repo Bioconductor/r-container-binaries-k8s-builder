@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2066 (83%)
+- **Successfully Built:** 2069 (83%)
 - **Failed:** 23 (0%)
-- **In Progress:** 103
-- **Not Started:** 309
+- **In Progress:** 104
+- **Not Started:** 305
 
-**Progress:** 83%
+**Progress:** 84%
 ```
-█████████████████████████████████████████░░░░░░░░░
+██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2066)
+## Successfully Built Packages (2069)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2016 more ...*
+*... and 2019 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (103)
+## In Progress (104)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -149,16 +149,16 @@
 - ⏳ `SplicingGraphs`
 - ⏳ `TAPseq`
 - ⏳ `TFHAZ`
-- ⏳ `TFutils`
 - ⏳ `TVTB`
+- ⏳ `UMI4Cats`
 - ⏳ `VCFArray`
-- ⏳ `VariantTools`
 - ⏳ `alabaster`
+- ⏳ `annotatr`
 - ⏳ `arrayMvout`
 
-... and 53 more ...
+... and 54 more ...
 
-## Not Yet Started (309)
+## Not Yet Started (305)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 259 more ...
+... and 255 more ...
 
 ---
-*Last updated: 2026-12-23 02:09:11 UTC*
+*Last updated: 2026-12-23 02:10:11 UTC*
 *Packages with verified BBS status: 264*
