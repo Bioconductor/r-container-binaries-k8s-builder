@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1789 (71%)
+- **Successfully Built:** 1796 (72%)
 - **Failed:** 20 (0%)
-- **In Progress:** 25
-- **Not Started:** 667
+- **In Progress:** 70
+- **Not Started:** 615
 
 **Progress:** 72%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1789)
+## Successfully Built Packages (1796)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1739 more ...*
+*... and 1746 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,34 +101,61 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (25)
+## In Progress (70)
+- ⏳ `BSgenome`
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
+- ⏳ `CNEr`
+- ⏳ `DMCFB`
+- ⏳ `DMCHMM`
 - ⏳ `DeMixT`
-- ⏳ `MDTS`
-- ⏳ `SpNeigh`
+- ⏳ `ExCluster`
+- ⏳ `GenomicFeatures`
+- ⏳ `HiCPotts`
+- ⏳ `HiTC`
+- ⏳ `HicAggR`
+- ⏳ `IdeoViz`
+- ⏳ `InTAD`
+- ⏳ `MotifDb`
+- ⏳ `PAST`
+- ⏳ `PMScanR`
+- ⏳ `PostChicago`
+- ⏳ `RBPEqBind`
+- ⏳ `SCANVIS`
+- ⏳ `SMTrackR`
+- ⏳ `SpliceImpactR`
 - ⏳ `TBSignatureProfiler`
+- ⏳ `TEKRABber`
 - ⏳ `VplotR`
+- ⏳ `ballgown`
+- ⏳ `bedbaser`
 - ⏳ `biocGraph`
 - ⏳ `blacksheepr`
-- ⏳ `consICA`
+- ⏳ `chipenrich`
+- ⏳ `consensusRegions`
+- ⏳ `consensusSeekeR`
+- ⏳ `easylift`
+- ⏳ `epidecodeR`
+- ⏳ `extraChIPs`
+- ⏳ `gVenn`
+- ⏳ `groHMM`
+- ⏳ `hicVennDiagram`
+- ⏳ `metagene2`
+- ⏳ `methylKit`
 - ⏳ `mgcca`
+- ⏳ `mist`
+- ⏳ `mobileRNA`
+- ⏳ `normr`
 - ⏳ `pairedGSEA`
-- ⏳ `ramwas`
-- ⏳ `scMET`
-- ⏳ `sccomp`
-- ⏳ `scds`
-- ⏳ `schex`
-- ⏳ `scmap`
-- ⏳ `scry`
-- ⏳ `scuttle`
-- ⏳ `speckle`
-- ⏳ `switchde`
-- ⏳ `waddR`
-- ⏳ `zellkonverter`
+- ⏳ `plyranges`
+- ⏳ `pram`
+- ⏳ `r3Cseq`
+- ⏳ `recount3`
 
-## Not Yet Started (667)
+... and 20 more ...
+
+## Not Yet Started (615)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -141,7 +168,6 @@
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BEAT`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUSpaRse`
 - ⏸️ `BadRegionFinder`
@@ -151,7 +177,6 @@
 - ⏸️ `BayesSpace`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
-- ⏸️ `BiSeq`
 - ⏸️ `BindingSiteFinder`
 - ⏸️ `BioGA`
 - ⏸️ `BioNet`
@@ -169,7 +194,6 @@
 - ⏸️ `CCAFE`
 - ⏸️ `CHRONOS`
 - ⏸️ `CMEnt`
-- ⏸️ `CNEr`
 - ⏸️ `CNORdt`
 - ⏸️ `CNORfeeder`
 - ⏸️ `CNORfuzzy`
@@ -179,9 +203,12 @@
 - ⏸️ `COCOA`
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
+- ⏸️ `CRISPRseek`
+- ⏸️ `CSSQ`
+- ⏸️ `Category`
 
-... and 617 more ...
+... and 565 more ...
 
 ---
-*Last updated: 2026-12-23 00:24:09 UTC*
+*Last updated: 2026-12-23 00:26:51 UTC*
 *Packages with verified BBS status: 256*
