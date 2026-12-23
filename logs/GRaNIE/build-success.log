@@ -1,0 +1,192 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GRaNIE\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'GRaNIE'
+also installing the dependencies ‘BSgenome.Rnorvegicus.UCSC.rn6’, ‘BSgenome.Rnorvegicus.UCSC.rn7’, ‘BSgenome.Mmulatta.UCSC.rheMac10’, ‘TxDb.Mmusculus.UCSC.mm39.knownGene’, ‘TxDb.Rnorvegicus.UCSC.rn6.refGene’, ‘TxDb.Rnorvegicus.UCSC.rn7.refGene’, ‘TxDb.Mmulatta.UCSC.rheMac10.refGene’, ‘ChIPseeker’, ‘rbioapi’, ‘LDlinkR’
+
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/BSgenome.Rnorvegicus.UCSC.rn6_1.4.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/BSgenome.Rnorvegicus.UCSC.rn7_1.4.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/BSgenome.Mmulatta.UCSC.rheMac10_1.4.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/TxDb.Mmusculus.UCSC.mm39.knownGene_3.24.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/TxDb.Rnorvegicus.UCSC.rn6.refGene_3.4.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/TxDb.Rnorvegicus.UCSC.rn7.refGene_3.15.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/TxDb.Mmulatta.UCSC.rheMac10.refGene_3.14.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/ChIPseeker_1.50.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rbioapi_0.8.3.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/LDlinkR_1.4.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/GRaNIE_1.18.0.tar.gz'
+* installing *source* package ‘BSgenome.Rnorvegicus.UCSC.rn6’ ...
+** this is package ‘BSgenome.Rnorvegicus.UCSC.rn6’ version ‘1.4.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Rnorvegicus.UCSC.rn6’ as ‘BSgenome.Rnorvegicus.UCSC.rn6_1.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Rnorvegicus.UCSC.rn6)
+* installing *source* package ‘BSgenome.Rnorvegicus.UCSC.rn7’ ...
+** this is package ‘BSgenome.Rnorvegicus.UCSC.rn7’ version ‘1.4.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Rnorvegicus.UCSC.rn7’ as ‘BSgenome.Rnorvegicus.UCSC.rn7_1.4.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Rnorvegicus.UCSC.rn7)
+* installing *source* package ‘BSgenome.Mmulatta.UCSC.rheMac10’ ...
+** this is package ‘BSgenome.Mmulatta.UCSC.rheMac10’ version ‘1.4.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Mmulatta.UCSC.rheMac10’ as ‘BSgenome.Mmulatta.UCSC.rheMac10_1.4.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Mmulatta.UCSC.rheMac10)
+* installing *source* package ‘TxDb.Mmusculus.UCSC.mm39.knownGene’ ...
+** this is package ‘TxDb.Mmusculus.UCSC.mm39.knownGene’ version ‘3.24.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TxDb.Mmusculus.UCSC.mm39.knownGene’ as ‘TxDb.Mmusculus.UCSC.mm39.knownGene_3.24.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TxDb.Mmusculus.UCSC.mm39.knownGene)
+* installing *source* package ‘TxDb.Rnorvegicus.UCSC.rn6.refGene’ ...
+** this is package ‘TxDb.Rnorvegicus.UCSC.rn6.refGene’ version ‘3.4.6’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TxDb.Rnorvegicus.UCSC.rn6.refGene’ as ‘TxDb.Rnorvegicus.UCSC.rn6.refGene_3.4.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TxDb.Rnorvegicus.UCSC.rn6.refGene)
+* installing *source* package ‘TxDb.Rnorvegicus.UCSC.rn7.refGene’ ...
+** this is package ‘TxDb.Rnorvegicus.UCSC.rn7.refGene’ version ‘3.15.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TxDb.Rnorvegicus.UCSC.rn7.refGene’ as ‘TxDb.Rnorvegicus.UCSC.rn7.refGene_3.15.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TxDb.Rnorvegicus.UCSC.rn7.refGene)
+* installing *source* package ‘TxDb.Mmulatta.UCSC.rheMac10.refGene’ ...
+** this is package ‘TxDb.Mmulatta.UCSC.rheMac10.refGene’ version ‘3.14.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TxDb.Mmulatta.UCSC.rheMac10.refGene’ as ‘TxDb.Mmulatta.UCSC.rheMac10.refGene_3.14.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TxDb.Mmulatta.UCSC.rheMac10.refGene)
+* installing *source* package ‘ChIPseeker’ ...
+** this is package ‘ChIPseeker’ version ‘1.50.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ChIPseeker’ as ‘ChIPseeker_1.50.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ChIPseeker)
+* installing *binary* package ‘rbioapi’ ...
+* package ‘rbioapi’ successfully unpacked and SHA256 sums checked
+* ‘rbioapi’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rbioapi’ as ‘rbioapi_0.8.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rbioapi)
+* installing *binary* package ‘LDlinkR’ ...
+* package ‘LDlinkR’ successfully unpacked and SHA256 sums checked
+* ‘LDlinkR’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘LDlinkR’ as ‘LDlinkR_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (LDlinkR)
+* installing *source* package ‘GRaNIE’ ...
+** this is package ‘GRaNIE’ version ‘1.18.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GRaNIE’ as ‘GRaNIE_1.18.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GRaNIE)
+
+The downloaded source packages are in
+	‘/tmp/RtmpObg4u5/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	8m35.671s
+user	7m30.444s
+sys	0m42.216s
