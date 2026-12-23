@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1796 (72%)
+- **Successfully Built:** 1799 (72%)
 - **Failed:** 20 (0%)
-- **In Progress:** 70
+- **In Progress:** 67
 - **Not Started:** 615
 
-**Progress:** 72%
+**Progress:** 73%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1796)
+## Successfully Built Packages (1799)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1746 more ...*
+*... and 1749 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,16 +101,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (70)
+## In Progress (67)
 - ⏳ `BSgenome`
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
 - ⏳ `CNEr`
-- ⏳ `DMCFB`
-- ⏳ `DMCHMM`
 - ⏳ `DeMixT`
-- ⏳ `ExCluster`
 - ⏳ `GenomicFeatures`
 - ⏳ `HiCPotts`
 - ⏳ `HiTC`
@@ -152,8 +149,11 @@
 - ⏳ `pram`
 - ⏳ `r3Cseq`
 - ⏳ `recount3`
+- ⏳ `rifi`
+- ⏳ `rifiComparative`
+- ⏳ `rmspc`
 
-... and 20 more ...
+... and 17 more ...
 
 ## Not Yet Started (615)
 - ⏸️ `AHMassBank`
@@ -210,5 +210,5 @@
 ... and 565 more ...
 
 ---
-*Last updated: 2026-12-23 00:26:51 UTC*
+*Last updated: 2026-12-23 00:27:38 UTC*
 *Packages with verified BBS status: 256*
