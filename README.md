@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2118 (85%)
+- **Successfully Built:** 2121 (85%)
 - **Failed:** 24 (0%)
-- **In Progress:** 75
-- **Not Started:** 284
+- **In Progress:** 73
+- **Not Started:** 283
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2118)
+## Successfully Built Packages (2121)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2068 more ...*
+*... and 2071 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,7 +105,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (75)
+## In Progress (73)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -113,7 +113,7 @@
 - ⏳ `DNAfusion`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
-- ⏳ `EpiCompare`
+- ⏳ `GARS`
 - ⏳ `GNOSIS`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
@@ -149,17 +149,17 @@
 - ⏳ `iCheck`
 - ⏳ `karyoploteR`
 - ⏳ `maser`
-- ⏳ `mesa`
 - ⏳ `methInheritSim`
 - ⏳ `methylInheritance`
 - ⏳ `methylPipe`
 - ⏳ `mgcca`
 - ⏳ `motifbreakR`
 - ⏳ `orthoRibbon`
+- ⏳ `primirTSS`
 
-... and 25 more ...
+... and 23 more ...
 
-## Not Yet Started (284)
+## Not Yet Started (283)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -211,8 +211,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 234 more ...
+... and 233 more ...
 
 ---
-*Last updated: 2026-12-23 02:27:08 UTC*
+*Last updated: 2026-12-23 02:28:44 UTC*
 *Packages with verified BBS status: 266*
