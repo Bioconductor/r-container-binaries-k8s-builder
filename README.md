@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1753 (70%)
+- **Successfully Built:** 1754 (70%)
 - **Failed:** 20 (0%)
 - **In Progress:** 36
-- **Not Started:** 692
+- **Not Started:** 691
 
 **Progress:** 71%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1753)
+## Successfully Built Packages (1754)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1703 more ...*
+*... and 1704 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,9 +107,9 @@
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
 - ⏳ `CrispRVariants`
-- ⏳ `DEXSeq`
 - ⏳ `DeMixT`
 - ⏳ `MDTS`
+- ⏳ `MSnID`
 - ⏳ `PICB`
 - ⏳ `ShortRead`
 - ⏳ `SpNeigh`
@@ -139,7 +139,7 @@
 - ⏳ `xcms`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (692)
+## Not Yet Started (691)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -191,8 +191,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 642 more ...
+... and 641 more ...
 
 ---
-*Last updated: 2026-12-23 00:15:07 UTC*
+*Last updated: 2026-12-23 00:15:42 UTC*
 *Packages with verified BBS status: 255*
