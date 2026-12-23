@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2016 (81%)
+- **Successfully Built:** 2017 (81%)
 - **Failed:** 23 (0%)
 - **In Progress:** 117
-- **Not Started:** 345
+- **Not Started:** 344
 
 **Progress:** 81%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (2016)
+## Successfully Built Packages (2017)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1966 more ...*
+*... and 1967 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -154,11 +154,11 @@
 - ⏳ `VariantTools`
 - ⏳ `VplotR`
 - ⏳ `alabaster`
-- ⏳ `annoLinker`
+- ⏳ `arrayMvout`
 
 ... and 67 more ...
 
-## Not Yet Started (345)
+## Not Yet Started (344)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -210,8 +210,8 @@
 - ⏸️ `CySA`
 - ⏸️ `CyTOFpower`
 
-... and 295 more ...
+... and 294 more ...
 
 ---
-*Last updated: 2026-12-23 01:50:18 UTC*
+*Last updated: 2026-12-23 01:51:44 UTC*
 *Packages with verified BBS status: 264*
