@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1835 (73%)
+- **Successfully Built:** 1836 (73%)
 - **Failed:** 20 (0%)
-- **In Progress:** 81
-- **Not Started:** 565
+- **In Progress:** 82
+- **Not Started:** 563
 
 **Progress:** 74%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1835)
+## Successfully Built Packages (1836)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1785 more ...*
+*... and 1786 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (81)
+## In Progress (82)
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
@@ -109,6 +109,7 @@
 - ⏳ `DMRcaller`
 - ⏳ `DeMixT`
 - ⏳ `GOTHiC`
+- ⏳ `GenomicCoordinates`
 - ⏳ `GenomicFeatures`
 - ⏳ `GreyListChIP`
 - ⏳ `HiCPotts`
@@ -126,7 +127,6 @@
 - ⏳ `SCANVIS`
 - ⏳ `SCOPE`
 - ⏳ `SMTrackR`
-- ⏳ `STADyUM`
 - ⏳ `SparseSignatures`
 - ⏳ `SpliceImpactR`
 - ⏳ `SpliceWiz`
@@ -153,9 +153,9 @@
 - ⏳ `epidecodeR`
 - ⏳ `extraChIPs`
 
-... and 31 more ...
+... and 32 more ...
 
-## Not Yet Started (565)
+## Not Yet Started (563)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `ChAMP`
 - ⏸️ `ChIPQC`
 
-... and 515 more ...
+... and 513 more ...
 
 ---
-*Last updated: 2026-12-23 00:39:32 UTC*
+*Last updated: 2026-12-23 00:40:41 UTC*
 *Packages with verified BBS status: 257*
