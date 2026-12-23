@@ -1,0 +1,128 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'PscanR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'PscanR'
+also installing the dependencies ‘JASPAR2020’, ‘JASPAR2022’, ‘JASPAR2024’, ‘PscanRBackgrounds’, ‘TxDb.Scerevisiae.UCSC.sacCer3.sgdGene’
+
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/JASPAR2020_0.99.10.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/JASPAR2022_0.99.8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/JASPAR2024_0.99.7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/PscanRBackgrounds_1.0.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/TxDb.Scerevisiae.UCSC.sacCer3.sgdGene_3.2.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/PscanR_1.0.0.tar.gz'
+* installing *source* package ‘JASPAR2020’ ...
+** this is package ‘JASPAR2020’ version ‘0.99.10’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘JASPAR2020’ as ‘JASPAR2020_0.99.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (JASPAR2020)
+* installing *source* package ‘JASPAR2022’ ...
+** this is package ‘JASPAR2022’ version ‘0.99.8’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+adding rname 'https://jaspar2022.genereg.net/download/database/JASPAR2022.sqlite'
+
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘JASPAR2022’ as ‘JASPAR2022_0.99.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (JASPAR2022)
+* installing *source* package ‘JASPAR2024’ ...
+** this is package ‘JASPAR2024’ version ‘0.99.7’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘JASPAR2024’ as ‘JASPAR2024_0.99.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (JASPAR2024)
+* installing *source* package ‘PscanRBackgrounds’ ...
+** this is package ‘PscanRBackgrounds’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PscanRBackgrounds’ as ‘PscanRBackgrounds_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PscanRBackgrounds)
+* installing *source* package ‘TxDb.Scerevisiae.UCSC.sacCer3.sgdGene’ ...
+** this is package ‘TxDb.Scerevisiae.UCSC.sacCer3.sgdGene’ version ‘3.2.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TxDb.Scerevisiae.UCSC.sacCer3.sgdGene’ as ‘TxDb.Scerevisiae.UCSC.sacCer3.sgdGene_3.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TxDb.Scerevisiae.UCSC.sacCer3.sgdGene)
+* installing *source* package ‘PscanR’ ...
+** this is package ‘PscanR’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PscanR’ as ‘PscanR_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PscanR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpsGgMCr/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m40.920s
+user	1m19.622s
+sys	0m9.584s
