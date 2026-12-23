@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2083 (83%)
+- **Successfully Built:** 2086 (83%)
 - **Failed:** 23 (0%)
-- **In Progress:** 94
-- **Not Started:** 301
+- **In Progress:** 93
+- **Not Started:** 299
 
 **Progress:** 84%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2083)
+## Successfully Built Packages (2086)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2033 more ...*
+*... and 2036 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (94)
+## In Progress (93)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -112,6 +112,7 @@
 - ⏳ `DMRcate`
 - ⏳ `DNAfusion`
 - ⏳ `DaMiRseq`
+- ⏳ `DiffBind`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
 - ⏳ `GNOSIS`
@@ -138,7 +139,6 @@
 - ⏳ `SPLINTER`
 - ⏳ `SpliceImpactR`
 - ⏳ `TAPseq`
-- ⏳ `TFHAZ`
 - ⏳ `TVTB`
 - ⏳ `UMI4Cats`
 - ⏳ `VCFArray`
@@ -156,9 +156,9 @@
 - ⏳ `crisprViz`
 - ⏳ `deconvR`
 
-... and 44 more ...
+... and 43 more ...
 
-## Not Yet Started (301)
+## Not Yet Started (299)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 251 more ...
+... and 249 more ...
 
 ---
-*Last updated: 2026-12-23 02:15:12 UTC*
+*Last updated: 2026-12-23 02:16:10 UTC*
 *Packages with verified BBS status: 264*
