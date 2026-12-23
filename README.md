@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2136 (85%)
+- **Successfully Built:** 2137 (85%)
 - **Failed:** 24 (0%)
 - **In Progress:** 61
-- **Not Started:** 280
+- **Not Started:** 279
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2136)
+## Successfully Built Packages (2137)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2086 more ...*
+*... and 2087 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,7 +107,6 @@
 
 ## In Progress (61)
 - ⏳ `ASpli`
-- ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
 - ⏳ `DMRcate`
 - ⏳ `DuplexDiscovereR`
@@ -138,6 +137,7 @@
 - ⏳ `clipper`
 - ⏳ `comapr`
 - ⏳ `crisprViz`
+- ⏳ `decemedip`
 - ⏳ `deconvR`
 - ⏳ `karyoploteR`
 - ⏳ `maser`
@@ -159,7 +159,7 @@
 
 ... and 11 more ...
 
-## Not Yet Started (280)
+## Not Yet Started (279)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -211,8 +211,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 230 more ...
+... and 229 more ...
 
 ---
-*Last updated: 2026-12-23 02:33:29 UTC*
+*Last updated: 2026-12-23 02:34:10 UTC*
 *Packages with verified BBS status: 266*
