@@ -1,0 +1,91 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'RnBeads\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'RnBeads'
+Warning: dependency ‘RPMM’ is not available
+also installing the dependencies ‘findpython’, ‘RnBeads.hg19’, ‘RnBeads.mm9’, ‘argparse’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/findpython_1.0.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/RnBeads.hg19_1.46.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/RnBeads.mm9_1.46.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/argparse_2.3.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/RnBeads_2.32.0.tar.gz'
+* installing *binary* package ‘findpython’ ...
+* package ‘findpython’ successfully unpacked and SHA256 sums checked
+* ‘findpython’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘findpython’ as ‘findpython_1.0.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (findpython)
+* installing *source* package ‘RnBeads.hg19’ ...
+** this is package ‘RnBeads.hg19’ version ‘1.46.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads.hg19’ as ‘RnBeads.hg19_1.46.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads.hg19)
+* installing *source* package ‘RnBeads.mm9’ ...
+** this is package ‘RnBeads.mm9’ version ‘1.46.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads.mm9’ as ‘RnBeads.mm9_1.46.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads.mm9)
+* installing *source* package ‘RnBeads’ ...
+** this is package ‘RnBeads’ version ‘2.32.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads’ as ‘RnBeads_2.32.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads)
+* installing *binary* package ‘argparse’ ...
+* package ‘argparse’ successfully unpacked and SHA256 sums checked
+* ‘argparse’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘argparse’ as ‘argparse_2.3.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (argparse)
+
+The downloaded source packages are in
+	‘/tmp/RtmpOJXhvE/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	2m17.591s
+user	1m51.917s
+sys	0m10.384s
