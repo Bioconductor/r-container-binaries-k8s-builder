@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2072 (83%)
+- **Successfully Built:** 2078 (83%)
 - **Failed:** 23 (0%)
-- **In Progress:** 105
+- **In Progress:** 99
 - **Not Started:** 301
 
 **Progress:** 84%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2072)
+## Successfully Built Packages (2078)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2022 more ...*
+*... and 2028 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (105)
+## In Progress (99)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -123,7 +123,6 @@
 - ⏳ `GreyListChIP`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
-- ⏳ `InPAS`
 - ⏳ `InTAD`
 - ⏳ `IntEREst`
 - ⏳ `MAGAR`
@@ -131,19 +130,16 @@
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MethylAid`
-- ⏳ `MungeSumstats`
 - ⏳ `NoRCE`
 - ⏳ `OGRE`
 - ⏳ `PostChicago`
 - ⏳ `Pviz`
 - ⏳ `QuasR`
-- ⏳ `RAMEN`
 - ⏳ `REMP`
 - ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
 - ⏳ `SPLINTER`
 - ⏳ `SpliceImpactR`
-- ⏳ `SplicingGraphs`
 - ⏳ `TAPseq`
 - ⏳ `TFHAZ`
 - ⏳ `TVTB`
@@ -155,8 +151,12 @@
 - ⏳ `ballgown`
 - ⏳ `bioCancer`
 - ⏳ `biomvRCNS`
+- ⏳ `cbaf`
+- ⏳ `chimeraviz`
+- ⏳ `chipenrich`
+- ⏳ `clipper`
 
-... and 55 more ...
+... and 49 more ...
 
 ## Not Yet Started (301)
 - ⏸️ `AHMassBank`
@@ -213,5 +213,5 @@
 ... and 251 more ...
 
 ---
-*Last updated: 2026-12-23 02:12:03 UTC*
+*Last updated: 2026-12-23 02:13:00 UTC*
 *Packages with verified BBS status: 264*
