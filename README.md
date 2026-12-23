@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1839 (73%)
+- **Successfully Built:** 1841 (73%)
 - **Failed:** 20 (0%)
-- **In Progress:** 79
-- **Not Started:** 563
+- **In Progress:** 83
+- **Not Started:** 557
 
 **Progress:** 74%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1839)
+## Successfully Built Packages (1841)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1789 more ...*
+*... and 1791 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (79)
+## In Progress (83)
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
@@ -118,17 +118,17 @@
 - ⏳ `InTAD`
 - ⏳ `MEDIPS`
 - ⏳ `MMDiff2`
+- ⏳ `MatrixRider`
 - ⏳ `MethylSeekR`
 - ⏳ `MotifDb`
 - ⏳ `PAST`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
+- ⏳ `PscanR`
 - ⏳ `RBPEqBind`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
-- ⏳ `SparseSignatures`
 - ⏳ `SpliceImpactR`
-- ⏳ `SpliceWiz`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TEKRABber`
 - ⏳ `VanillaICE`
@@ -142,6 +142,7 @@
 - ⏳ `bsseq`
 - ⏳ `cfDNAPro`
 - ⏳ `chipenrich`
+- ⏳ `chromVAR`
 - ⏳ `cleanUpdTSeq`
 - ⏳ `cliProfiler`
 - ⏳ `consensusRegions`
@@ -151,11 +152,10 @@
 - ⏳ `extraChIPs`
 - ⏳ `fCCAC`
 - ⏳ `gVenn`
-- ⏳ `groHMM`
 
-... and 29 more ...
+... and 33 more ...
 
-## Not Yet Started (563)
+## Not Yet Started (557)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `ChAMP`
 - ⏸️ `ChIPQC`
 
-... and 513 more ...
+... and 507 more ...
 
 ---
-*Last updated: 2026-12-23 00:42:22 UTC*
+*Last updated: 2026-12-23 00:43:23 UTC*
 *Packages with verified BBS status: 257*
