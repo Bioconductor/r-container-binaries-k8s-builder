@@ -1,0 +1,42 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GenVisR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'GenVisR'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/GenVisR_1.45.0.tar.gz'
+Content type 'application/gzip' length 5523631 bytes (5.3 MB)
+==================================================
+downloaded 5.3 MB
+
+* installing *source* package ‘GenVisR’ ...
+** this is package ‘GenVisR’ version ‘1.45.0’
+** package ‘GenVisR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GenVisR’ as ‘GenVisR_1.45.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GenVisR)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp372mXV/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m0.474s
+user	0m52.214s
+sys	0m4.293s
