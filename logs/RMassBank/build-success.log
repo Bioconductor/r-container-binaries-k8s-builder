@@ -1,0 +1,61 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'RMassBank\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'RMassBank'
+also installing the dependency ‘RMassBankData’
+
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/RMassBankData_1.52.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/RMassBank_3.23.0.tar.gz'
+* installing *source* package ‘RMassBankData’ ...
+** this is package ‘RMassBankData’ version ‘1.52.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning in fun(libname, pkgname) :
+  Package 'RMassBankData' is deprecated and will be removed from
+  Bioconductor version 3.25
+** testing if installed package can be loaded from final location
+Warning in fun(libname, pkgname) :
+  Package 'RMassBankData' is deprecated and will be removed from
+  Bioconductor version 3.25
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RMassBankData’ as ‘RMassBankData_1.52.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RMassBankData)
+* installing *source* package ‘RMassBank’ ...
+** this is package ‘RMassBank’ version ‘3.23.0’
+** package ‘RMassBank’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RMassBank’ as ‘RMassBank_3.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RMassBank)
+
+The downloaded source packages are in
+	‘/tmp/RtmpfOZ2Ux/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m29.019s
+user	1m16.513s
+sys	0m7.458s

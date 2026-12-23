@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1730 (69%)
+- **Successfully Built:** 1734 (69%)
 - **Failed:** 19 (0%)
-- **In Progress:** 50
-- **Not Started:** 702
+- **In Progress:** 53
+- **Not Started:** 695
 
 **Progress:** 70%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1730)
+## Successfully Built Packages (1734)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1680 more ...*
+*... and 1684 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,22 +100,21 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (50)
-- ⏳ `BERT`
+## In Progress (53)
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BioNERO`
 - ⏳ `BiocHail`
-- ⏳ `BreedingExperiment`
 - ⏳ `CrispRVariants`
 - ⏳ `DAssemble`
 - ⏳ `DeMixT`
 - ⏳ `MDTS`
+- ⏳ `PDATK`
 - ⏳ `PICB`
+- ⏳ `PharmacoGx`
 - ⏳ `ProteoMM`
-- ⏳ `RMassBank`
-- ⏳ `RPBC`
+- ⏳ `RadioGx`
 - ⏳ `RcisTarget`
 - ⏳ `ShortRead`
 - ⏳ `SpNeigh`
@@ -123,8 +122,11 @@
 - ⏳ `SynExtend`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCseq`
+- ⏳ `ToxicoGx`
 - ⏳ `VplotR`
+- ⏳ `benchdamic`
 - ⏳ `breakpointR`
+- ⏳ `clusterExperiment`
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
@@ -138,6 +140,7 @@
 - ⏳ `qsmooth`
 - ⏳ `ramwas`
 - ⏳ `rtracklayer`
+- ⏳ `scBFA`
 - ⏳ `scMET`
 - ⏳ `sccomp`
 - ⏳ `scds`
@@ -148,11 +151,10 @@
 - ⏳ `speckle`
 - ⏳ `switchde`
 - ⏳ `topdownr`
-- ⏳ `waddR`
-- ⏳ `xcms`
-- ⏳ `zellkonverter`
 
-## Not Yet Started (702)
+... and 3 more ...
+
+## Not Yet Started (695)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -204,8 +206,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 652 more ...
+... and 645 more ...
 
 ---
-*Last updated: 2026-12-23 00:08:17 UTC*
+*Last updated: 2026-12-23 00:09:42 UTC*
 *Packages with verified BBS status: 254*
