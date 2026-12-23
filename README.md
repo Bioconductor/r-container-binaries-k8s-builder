@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2031 (81%)
+- **Successfully Built:** 2037 (81%)
 - **Failed:** 23 (0%)
-- **In Progress:** 110
-- **Not Started:** 337
+- **In Progress:** 128
+- **Not Started:** 313
 
 **Progress:** 82%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2031)
+## Successfully Built Packages (2037)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1981 more ...*
+*... and 1987 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,20 +104,26 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (128)
+- ⏳ `ASpli`
+- ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
 - ⏳ `DMRcaller`
+- ⏳ `DMRcate`
 - ⏳ `DNAfusion`
 - ⏳ `DaMiRseq`
 - ⏳ `DegCre`
+- ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
 - ⏳ `FRASER`
 - ⏳ `GNOSIS`
 - ⏳ `GOTHiC`
 - ⏳ `GenVisR`
+- ⏳ `GeneStructureTools`
 - ⏳ `GenomicCoordinates`
+- ⏳ `GenomicInteractions`
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
@@ -128,42 +134,34 @@
 - ⏳ `InTAD`
 - ⏳ `IntEREst`
 - ⏳ `MAGAR`
+- ⏳ `MEAL`
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MethylAid`
 - ⏳ `MungeSumstats`
 - ⏳ `NoRCE`
+- ⏳ `OGRE`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
+- ⏳ `Pviz`
 - ⏳ `QuasR`
 - ⏳ `RAMEN`
 - ⏳ `RBPEqBind`
 - ⏳ `REMP`
+- ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
 - ⏳ `RiboCrypt`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
+- ⏳ `SPLINTER`
 - ⏳ `SpliceImpactR`
-- ⏳ `SplicingGraphs`
-- ⏳ `TAPseq`
-- ⏳ `TEKRABber`
-- ⏳ `TFHAZ`
-- ⏳ `TFutils`
-- ⏳ `VCFArray`
-- ⏳ `VariantTools`
-- ⏳ `VplotR`
-- ⏳ `alabaster`
-- ⏳ `arrayMvout`
-- ⏳ `ballgown`
 
-... and 60 more ...
+... and 78 more ...
 
-## Not Yet Started (337)
+## Not Yet Started (313)
 - ⏸️ `AHMassBank`
-- ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
-- ⏸️ `AllelicImbalance`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
@@ -209,9 +207,11 @@
 - ⏸️ `CyTOFpower`
 - ⏸️ `CytoDx`
 - ⏸️ `CytoMDS`
+- ⏸️ `CytoML`
+- ⏸️ `CytoPipeline`
 
-... and 287 more ...
+... and 263 more ...
 
 ---
-*Last updated: 2026-12-23 01:57:08 UTC*
+*Last updated: 2026-12-23 01:59:19 UTC*
 *Packages with verified BBS status: 264*
