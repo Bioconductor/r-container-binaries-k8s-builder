@@ -1,0 +1,74 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'MultiAssaySpatialExperiment\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'MultiAssaySpatialExperiment'
+also installing the dependencies ‘sfarrow’, ‘RBioFormats’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/sfarrow_0.4.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/RBioFormats_1.14.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/MultiAssaySpatialExperiment_1.0.3.tar.gz'
+* installing *binary* package ‘sfarrow’ ...
+* package ‘sfarrow’ successfully unpacked and SHA256 sums checked
+* ‘sfarrow’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sfarrow’ as ‘sfarrow_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sfarrow)
+* installing *source* package ‘RBioFormats’ ...
+** this is package ‘RBioFormats’ version ‘1.14.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+trying URL 'https://downloads.openmicroscopy.org/bio-formats/7.3.0/artifacts/bioformats_package.jar'
+Warning in utils::download.file(bf_url, bf_jar, mode = "wb", quiet = FALSE) :
+  URL 'https://downloads.openmicroscopy.org/bio-formats/7.3.0/artifacts/bioformats_package.jar': Timeout of 600 seconds was reached
+Warning in file.remove(bf_jar) :
+  cannot remove file '/root/.cache/R/RBioFormats/bioformats_package_7.3.0.jar', reason 'No such file or directory'
+Error: package or namespace load failed for ‘RBioFormats’:
+ .onLoad failed in loadNamespace() for 'RBioFormats', details:
+  call: NULL
+  error: Failed to download Bio-Formats Java library.
+  Check your internet connection and try again. Consider setting the environment variable R_DEFAULT_INTERNET_TIMEOUT to a value higher than 100.
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing ‘/tmp/library/RBioFormats’
+* installing *source* package ‘MultiAssaySpatialExperiment’ ...
+** this is package ‘MultiAssaySpatialExperiment’ version ‘1.0.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MultiAssaySpatialExperiment’ as ‘MultiAssaySpatialExperiment_1.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MultiAssaySpatialExperiment)
+
+The downloaded source packages are in
+	‘/tmp/RtmpaetmFq/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+Warning message:
+In install.packages(...) :
+  installation of package ‘RBioFormats’ had non-zero exit status
+
+real	3m1.246s
+user	0m43.244s
+sys	0m4.539s
