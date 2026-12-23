@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2042 (82%)
+- **Successfully Built:** 2046 (82%)
 - **Failed:** 23 (0%)
-- **In Progress:** 125
-- **Not Started:** 311
+- **In Progress:** 122
+- **Not Started:** 310
 
-**Progress:** 82%
+**Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2042)
+## Successfully Built Packages (2046)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1992 more ...*
+*... and 1996 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (125)
+## In Progress (122)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -114,7 +114,6 @@
 - ⏳ `DMRcate`
 - ⏳ `DNAfusion`
 - ⏳ `DaMiRseq`
-- ⏳ `DegCre`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
 - ⏳ `FRASER`
@@ -130,10 +129,10 @@
 - ⏳ `Guitar`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
-- ⏳ `IVAS`
 - ⏳ `InPAS`
 - ⏳ `InTAD`
 - ⏳ `IntEREst`
+- ⏳ `IsoformSwitchAnalyzeR`
 - ⏳ `MAGAR`
 - ⏳ `MEAL`
 - ⏳ `MEDIPS`
@@ -152,13 +151,14 @@
 - ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
 - ⏳ `RiboCrypt`
-- ⏳ `SCANVIS`
-- ⏳ `SMTrackR`
 - ⏳ `SPLINTER`
+- ⏳ `SpliceImpactR`
+- ⏳ `SplicingGraphs`
+- ⏳ `TAPseq`
 
-... and 75 more ...
+... and 72 more ...
 
-## Not Yet Started (311)
+## Not Yet Started (310)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 261 more ...
+... and 260 more ...
 
 ---
-*Last updated: 2026-12-23 02:01:45 UTC*
+*Last updated: 2026-12-23 02:03:31 UTC*
 *Packages with verified BBS status: 264*
