@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2140 (86%)
-- **Failed:** 24 (0%)
-- **In Progress:** 58
-- **Not Started:** 279
+- **Successfully Built:** 2141 (86%)
+- **Failed:** 25 (1%)
+- **In Progress:** 60
+- **Not Started:** 275
 
-**Progress:** 86%
+**Progress:** 87%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2140)
+## Successfully Built Packages (2141)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2090 more ...*
+*... and 2091 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (24)
+## Failed Packages (25)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -101,21 +101,25 @@
 | [infercnv](https://bioconductor.org/packages/3.24/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.24/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/martini) | Build failed with unknown error |
 | [metahdep](https://bioconductor.org/packages/3.24/bioc/html/metahdep.html) | [log](logs/metahdep/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/metahdep) | Build failed with unknown error |
+| [psichomics](https://bioconductor.org/packages/3.24/bioc/html/psichomics.html) | [log](logs/psichomics/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/psichomics) | Build failed with unknown error |
 | [scRecover](https://bioconductor.org/packages/3.24/bioc/html/scRecover.html) | [log](logs/scRecover/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/scRecover) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (58)
+## In Progress (60)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
+- ⏳ `CAGEfightR`
+- ⏳ `ChAMP`
 - ⏳ `ENmix`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
 - ⏳ `GeneTonic`
 - ⏳ `HelloRanges`
+- ⏳ `HiCDCPlus`
+- ⏳ `HiCaptuRe`
 - ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
-- ⏳ `MEAL`
 - ⏳ `MethylAid`
 - ⏳ `NoRCE`
 - ⏳ `OGRE`
@@ -145,7 +149,6 @@
 - ⏳ `motifbreakR`
 - ⏳ `orthoRibbon`
 - ⏳ `primirTSS`
-- ⏳ `psichomics`
 - ⏳ `regioneReloaded`
 - ⏳ `regutools`
 - ⏳ `scMET`
@@ -154,12 +157,10 @@
 - ⏳ `schex`
 - ⏳ `scmap`
 - ⏳ `scry`
-- ⏳ `scuttle`
-- ⏳ `seqRdna`
 
-... and 8 more ...
+... and 10 more ...
 
-## Not Yet Started (279)
+## Not Yet Started (275)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -179,7 +180,6 @@
 - ⏸️ `BiocPkgDash`
 - ⏸️ `BiocPkgTools`
 - ⏸️ `CAFE`
-- ⏸️ `CAGEfightR`
 - ⏸️ `CAGEr`
 - ⏸️ `CAMERA`
 - ⏸️ `CATALYST`
@@ -194,7 +194,6 @@
 - ⏸️ `Category`
 - ⏸️ `CellMixS`
 - ⏸️ `CellNOptR`
-- ⏸️ `ChAMP`
 - ⏸️ `ChIPpeakAnno`
 - ⏸️ `ChromSCape`
 - ⏸️ `CiteFuse`
@@ -210,9 +209,11 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
+- ⏸️ `DEGraph`
+- ⏸️ `DEScan2`
 
-... and 229 more ...
+... and 225 more ...
 
 ---
-*Last updated: 2026-12-23 02:35:31 UTC*
-*Packages with verified BBS status: 266*
+*Last updated: 2026-12-23 02:36:17 UTC*
+*Packages with verified BBS status: 267*
