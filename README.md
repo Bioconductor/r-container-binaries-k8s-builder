@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2062 (82%)
+- **Successfully Built:** 2066 (83%)
 - **Failed:** 23 (0%)
-- **In Progress:** 107
+- **In Progress:** 103
 - **Not Started:** 309
 
 **Progress:** 83%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2062)
+## Successfully Built Packages (2066)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2012 more ...*
+*... and 2016 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (107)
+## In Progress (103)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -123,7 +123,6 @@
 - ⏳ `GenomicInteractions`
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
-- ⏳ `Guitar`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
 - ⏳ `InPAS`
@@ -155,8 +154,9 @@
 - ⏳ `VCFArray`
 - ⏳ `VariantTools`
 - ⏳ `alabaster`
+- ⏳ `arrayMvout`
 
-... and 57 more ...
+... and 53 more ...
 
 ## Not Yet Started (309)
 - ⏸️ `AHMassBank`
@@ -213,5 +213,5 @@
 ... and 259 more ...
 
 ---
-*Last updated: 2026-12-23 02:08:11 UTC*
+*Last updated: 2026-12-23 02:09:11 UTC*
 *Packages with verified BBS status: 264*
