@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1845 (74%)
+- **Successfully Built:** 1846 (74%)
 - **Failed:** 20 (0%)
 - **In Progress:** 79
-- **Not Started:** 557
+- **Not Started:** 556
 
-**Progress:** 74%
+**Progress:** 75%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1845)
+## Successfully Built Packages (1846)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1795 more ...*
+*... and 1796 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -119,6 +119,7 @@
 - ⏳ `MEDIPS`
 - ⏳ `MMDiff2`
 - ⏳ `MethylSeekR`
+- ⏳ `MinimumDistance`
 - ⏳ `MotifDb`
 - ⏳ `PAST`
 - ⏳ `PMScanR`
@@ -151,11 +152,10 @@
 - ⏳ `groHMM`
 - ⏳ `hicVennDiagram`
 - ⏳ `mariner`
-- ⏳ `metagene2`
 
 ... and 29 more ...
 
-## Not Yet Started (557)
+## Not Yet Started (556)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `ChAMP`
 - ⏸️ `ChIPQC`
 
-... and 507 more ...
+... and 506 more ...
 
 ---
-*Last updated: 2026-12-23 00:44:50 UTC*
+*Last updated: 2026-12-23 00:45:37 UTC*
 *Packages with verified BBS status: 257*
