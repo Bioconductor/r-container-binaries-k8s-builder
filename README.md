@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2096 (84%)
+- **Successfully Built:** 2101 (84%)
 - **Failed:** 23 (0%)
-- **In Progress:** 84
-- **Not Started:** 298
+- **In Progress:** 82
+- **Not Started:** 295
 
 **Progress:** 85%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2096)
+## Successfully Built Packages (2101)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2046 more ...*
+*... and 2051 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (84)
+## In Progress (82)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -122,9 +122,9 @@
 - ⏳ `GenomicInteractions`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
-- ⏳ `IntEREst`
 - ⏳ `MAGAR`
 - ⏳ `MEAL`
+- ⏳ `MEAT`
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MethylAid`
@@ -132,7 +132,6 @@
 - ⏳ `OGRE`
 - ⏳ `PostChicago`
 - ⏳ `Pviz`
-- ⏳ `QuasR`
 - ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
 - ⏳ `SPLINTER`
@@ -140,10 +139,9 @@
 - ⏳ `TAPseq`
 - ⏳ `TVTB`
 - ⏳ `UMI4Cats`
-- ⏳ `VCFArray`
 - ⏳ `annotatr`
-- ⏳ `arrayMvout`
 - ⏳ `ballgown`
+- ⏳ `bigmelon`
 - ⏳ `bioCancer`
 - ⏳ `biomvRCNS`
 - ⏳ `cbaf`
@@ -154,11 +152,13 @@
 - ⏳ `crisprViz`
 - ⏳ `deconvR`
 - ⏳ `derfinder`
-- ⏳ `epidecodeR`
+- ⏳ `gDNAx`
+- ⏳ `iCheck`
+- ⏳ `karyoploteR`
 
-... and 34 more ...
+... and 32 more ...
 
-## Not Yet Started (298)
+## Not Yet Started (295)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 248 more ...
+... and 245 more ...
 
 ---
-*Last updated: 2026-12-23 02:20:02 UTC*
+*Last updated: 2026-12-23 02:21:33 UTC*
 *Packages with verified BBS status: 265*
