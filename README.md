@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1781 (71%)
+- **Successfully Built:** 1782 (71%)
 - **Failed:** 20 (0%)
 - **In Progress:** 32
-- **Not Started:** 668
+- **Not Started:** 667
 
 **Progress:** 72%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1781)
+## Successfully Built Packages (1782)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1731 more ...*
+*... and 1732 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -109,6 +109,7 @@
 - ⏳ `ChIPseqR`
 - ⏳ `DeMixT`
 - ⏳ `MDTS`
+- ⏳ `Rbec`
 - ⏳ `SpNeigh`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `VplotR`
@@ -128,14 +129,13 @@
 - ⏳ `scmap`
 - ⏳ `scry`
 - ⏳ `scuttle`
-- ⏳ `segmentSeq`
 - ⏳ `speckle`
 - ⏳ `switchde`
 - ⏳ `systemPipeR`
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (668)
+## Not Yet Started (667)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -187,8 +187,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 618 more ...
+... and 617 more ...
 
 ---
-*Last updated: 2026-12-23 00:22:04 UTC*
+*Last updated: 2026-12-23 00:22:33 UTC*
 *Packages with verified BBS status: 256*
