@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2191 (88%)
+- **Successfully Built:** 2193 (88%)
 - **Failed:** 26 (1%)
-- **In Progress:** 27
+- **In Progress:** 25
 - **Not Started:** 257
 
 **Progress:** 89%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2191)
+## Successfully Built Packages (2193)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2141 more ...*
+*... and 2143 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,12 +107,11 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (27)
+## In Progress (25)
 - ⏳ `BiocHail`
 - ⏳ `CAGEr`
 - ⏳ `CopyNumberPlots`
 - ⏳ `ENmix`
-- ⏳ `GeneStructureTools`
 - ⏳ `HelloRanges`
 - ⏳ `Pviz`
 - ⏳ `SOMNiBUS`
@@ -132,7 +131,6 @@
 - ⏳ `scuttle`
 - ⏳ `speckle`
 - ⏳ `switchde`
-- ⏳ `tidyomics`
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
@@ -191,5 +189,5 @@
 ... and 207 more ...
 
 ---
-*Last updated: 2026-12-23 02:51:52 UTC*
+*Last updated: 2026-12-23 02:52:17 UTC*
 *Packages with verified BBS status: 268*
