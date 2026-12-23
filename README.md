@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2021 (81%)
+- **Successfully Built:** 2024 (81%)
 - **Failed:** 23 (0%)
-- **In Progress:** 113
-- **Not Started:** 344
+- **In Progress:** 114
+- **Not Started:** 340
 
 **Progress:** 82%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2021)
+## Successfully Built Packages (2024)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1971 more ...*
+*... and 1974 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,10 +104,12 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (113)
+## In Progress (114)
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
+- ⏳ `ChIPexoQual`
 - ⏳ `ChIPseeker`
+- ⏳ `CircSeqAlignTk`
 - ⏳ `DMRcaller`
 - ⏳ `DNAfusion`
 - ⏳ `DaMiRseq`
@@ -120,6 +122,7 @@
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
+- ⏳ `Gviz`
 - ⏳ `HelloRanges`
 - ⏳ `INSPEcT`
 - ⏳ `IVAS`
@@ -140,6 +143,7 @@
 - ⏳ `REMP`
 - ⏳ `RUVSeq`
 - ⏳ `RiboCrypt`
+- ⏳ `Rqc`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
 - ⏳ `SpliceImpactR`
@@ -151,14 +155,10 @@
 - ⏳ `VCFArray`
 - ⏳ `VariantTools`
 - ⏳ `VplotR`
-- ⏳ `alabaster`
-- ⏳ `arrayMvout`
-- ⏳ `ballgown`
-- ⏳ `bedbaser`
 
-... and 63 more ...
+... and 64 more ...
 
-## Not Yet Started (344)
+## Not Yet Started (340)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -197,10 +197,8 @@
 - ⏸️ `CellNOptR`
 - ⏸️ `ChAMP`
 - ⏸️ `ChIPQC`
-- ⏸️ `ChIPexoQual`
 - ⏸️ `ChIPpeakAnno`
 - ⏸️ `ChromSCape`
-- ⏸️ `CircSeqAlignTk`
 - ⏸️ `CiteFuse`
 - ⏸️ `ClusterGVis`
 - ⏸️ `CompensAID`
@@ -209,9 +207,11 @@
 - ⏸️ `CyFj11`
 - ⏸️ `CySA`
 - ⏸️ `CyTOFpower`
+- ⏸️ `CytoDx`
+- ⏸️ `CytoMDS`
 
-... and 294 more ...
+... and 290 more ...
 
 ---
-*Last updated: 2026-12-23 01:52:46 UTC*
+*Last updated: 2026-12-23 01:53:53 UTC*
 *Packages with verified BBS status: 264*
