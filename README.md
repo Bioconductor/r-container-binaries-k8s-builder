@@ -8,8 +8,8 @@
 - **Total Packages:** 2488
 - **Successfully Built:** 2150 (86%)
 - **Failed:** 25 (1%)
-- **In Progress:** 54
-- **Not Started:** 272
+- **In Progress:** 55
+- **Not Started:** 271
 
 **Progress:** 87%
 ```
@@ -106,9 +106,10 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (54)
+## In Progress (55)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
+- ⏳ `CAGEr`
 - ⏳ `ChAMP`
 - ⏳ `ENmix`
 - ⏳ `GOTHiC`
@@ -156,11 +157,10 @@
 - ⏳ `speckle`
 - ⏳ `srnadiff`
 - ⏳ `switchde`
-- ⏳ `tRNAscanImport`
 
-... and 4 more ...
+... and 5 more ...
 
-## Not Yet Started (272)
+## Not Yet Started (271)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -180,7 +180,6 @@
 - ⏸️ `BiocPkgDash`
 - ⏸️ `BiocPkgTools`
 - ⏸️ `CAFE`
-- ⏸️ `CAGEr`
 - ⏸️ `CAMERA`
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
@@ -211,9 +210,10 @@
 - ⏸️ `CytoPipelineGUI`
 - ⏸️ `DEGraph`
 - ⏸️ `DEScan2`
+- ⏸️ `DESpace`
 
-... and 222 more ...
+... and 221 more ...
 
 ---
-*Last updated: 2026-12-23 02:39:20 UTC*
+*Last updated: 2026-12-23 02:39:59 UTC*
 *Packages with verified BBS status: 267*
