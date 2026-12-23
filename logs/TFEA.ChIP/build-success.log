@@ -1,0 +1,63 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'TFEA.ChIP\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'TFEA.ChIP'
+also installing the dependencies ‘metabook’, ‘meta’, ‘rcompanion’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/metabook_0.2-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/meta_9.0-0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/rcompanion_2.5.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/TFEA.ChIP_1.34.0.tar.gz'
+* installing *binary* package ‘metabook’ ...
+* package ‘metabook’ successfully unpacked and SHA256 sums checked
+* ‘metabook’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘metabook’ as ‘metabook_0.2-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (metabook)
+* installing *binary* package ‘rcompanion’ ...
+* package ‘rcompanion’ successfully unpacked and SHA256 sums checked
+* ‘rcompanion’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcompanion’ as ‘rcompanion_2.5.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcompanion)
+* installing *source* package ‘TFEA.ChIP’ ...
+** this is package ‘TFEA.ChIP’ version ‘1.34.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TFEA.ChIP’ as ‘TFEA.ChIP_1.34.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TFEA.ChIP)
+* installing *binary* package ‘meta’ ...
+* package ‘meta’ successfully unpacked and SHA256 sums checked
+* ‘meta’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘meta’ as ‘meta_9.0-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (meta)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpr0YErd/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m2.162s
+user	0m49.534s
+sys	0m4.703s
