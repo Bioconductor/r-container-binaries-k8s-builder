@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2050 (82%)
+- **Successfully Built:** 2056 (82%)
 - **Failed:** 23 (0%)
-- **In Progress:** 118
-- **Not Started:** 310
+- **In Progress:** 113
+- **Not Started:** 309
 
 **Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2050)
+## Successfully Built Packages (2056)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2000 more ...*
+*... and 2006 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (118)
+## In Progress (113)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -156,9 +156,9 @@
 - ⏳ `TAPseq`
 - ⏳ `TEKRABber`
 
-... and 68 more ...
+... and 63 more ...
 
-## Not Yet Started (310)
+## Not Yet Started (309)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 260 more ...
+... and 259 more ...
 
 ---
-*Last updated: 2026-12-23 02:04:32 UTC*
+*Last updated: 2026-12-23 02:06:13 UTC*
 *Packages with verified BBS status: 264*
