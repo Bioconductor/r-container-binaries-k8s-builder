@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2005 (80%)
+- **Successfully Built:** 2008 (80%)
 - **Failed:** 21 (0%)
-- **In Progress:** 99
-- **Not Started:** 376
+- **In Progress:** 124
+- **Not Started:** 348
 
 **Progress:** 81%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (2005)
+## Successfully Built Packages (2008)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1955 more ...*
+*... and 1958 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -102,20 +102,21 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (99)
+## In Progress (124)
+- ⏳ `BUSpaRse`
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
-- ⏳ `Cogito`
+- ⏳ `CleanUpRNAseq`
 - ⏳ `DMRcaller`
 - ⏳ `DNAfusion`
 - ⏳ `DegCre`
-- ⏳ `EDASeq`
 - ⏳ `ENmix`
 - ⏳ `EpiMix`
 - ⏳ `FRASER`
-- ⏳ `FindIT2`
 - ⏳ `GOTHiC`
+- ⏳ `GPlinksR`
+- ⏳ `GRaNIE`
 - ⏳ `GenVisR`
 - ⏳ `GenomicCoordinates`
 - ⏳ `GenomicPlot`
@@ -128,35 +129,34 @@
 - ⏳ `InPAS`
 - ⏳ `InTAD`
 - ⏳ `IntEREst`
+- ⏳ `IsoNetAnalyzeR`
 - ⏳ `MAGAR`
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
+- ⏳ `MetaPathNet`
+- ⏳ `MetaboSignal`
 - ⏳ `MethylAid`
 - ⏳ `MungeSumstats`
 - ⏳ `NoRCE`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
 - ⏳ `QuasR`
+- ⏳ `RAIDS`
 - ⏳ `RAMEN`
 - ⏳ `RBPEqBind`
 - ⏳ `REMP`
+- ⏳ `RTCGAToolbox`
+- ⏳ `Rhisat2`
 - ⏳ `RiboCrypt`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
 - ⏳ `SpliceImpactR`
 - ⏳ `SplicingGraphs`
 - ⏳ `TAPseq`
-- ⏳ `TEKRABber`
-- ⏳ `TFHAZ`
-- ⏳ `TFutils`
-- ⏳ `VCFArray`
-- ⏳ `VariantTools`
-- ⏳ `VplotR`
-- ⏳ `alabaster`
 
-... and 49 more ...
+... and 74 more ...
 
-## Not Yet Started (376)
+## Not Yet Started (348)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -166,7 +166,6 @@
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BUSpaRse`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
@@ -201,15 +200,16 @@
 - ⏸️ `ChromSCape`
 - ⏸️ `CircSeqAlignTk`
 - ⏸️ `CiteFuse`
-- ⏸️ `CleanUpRNAseq`
 - ⏸️ `ClusterGVis`
 - ⏸️ `CompensAID`
 - ⏸️ `CopyNumberPlots`
 - ⏸️ `Coralysis`
 - ⏸️ `CyFj11`
+- ⏸️ `CySA`
+- ⏸️ `CyTOFpower`
 
-... and 326 more ...
+... and 298 more ...
 
 ---
-*Last updated: 2026-12-23 01:39:06 UTC*
+*Last updated: 2026-12-23 01:41:04 UTC*
 *Packages with verified BBS status: 262*
