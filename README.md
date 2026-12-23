@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2138 (85%)
+- **Successfully Built:** 2140 (86%)
 - **Failed:** 24 (0%)
-- **In Progress:** 60
+- **In Progress:** 58
 - **Not Started:** 279
 
 **Progress:** 86%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2138)
+## Successfully Built Packages (2140)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2088 more ...*
+*... and 2090 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,15 +105,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (60)
+## In Progress (58)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
-- ⏳ `DMRcate`
 - ⏳ `ENmix`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
 - ⏳ `GeneTonic`
-- ⏳ `GenomicInteractions`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
@@ -156,8 +154,10 @@
 - ⏳ `schex`
 - ⏳ `scmap`
 - ⏳ `scry`
+- ⏳ `scuttle`
+- ⏳ `seqRdna`
 
-... and 10 more ...
+... and 8 more ...
 
 ## Not Yet Started (279)
 - ⏸️ `AHMassBank`
@@ -214,5 +214,5 @@
 ... and 229 more ...
 
 ---
-*Last updated: 2026-12-23 02:34:49 UTC*
+*Last updated: 2026-12-23 02:35:31 UTC*
 *Packages with verified BBS status: 266*
