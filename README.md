@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1720 (69%)
+- **Successfully Built:** 1723 (69%)
 - **Failed:** 19 (0%)
-- **In Progress:** 59
-- **Not Started:** 703
+- **In Progress:** 57
+- **Not Started:** 702
 
-**Progress:** 69%
+**Progress:** 70%
 ```
-██████████████████████████████████░░░░░░░░░░░░░░░░
+███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1720)
+## Successfully Built Packages (1723)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1670 more ...*
+*... and 1673 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (59)
+## In Progress (57)
 - ⏳ `BERT`
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
@@ -119,7 +119,6 @@
 - ⏳ `RMassBank`
 - ⏳ `RPBC`
 - ⏳ `RcisTarget`
-- ⏳ `SVP`
 - ⏳ `ShortRead`
 - ⏳ `SpNeigh`
 - ⏳ `SpotClean`
@@ -127,12 +126,10 @@
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCseq`
 - ⏳ `VplotR`
-- ⏳ `XeniumIO`
 - ⏳ `breakpointR`
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
-- ⏳ `hpar`
 - ⏳ `imcRtools`
 - ⏳ `mgcca`
 - ⏳ `miRSM`
@@ -144,6 +141,7 @@
 - ⏳ `qsmooth`
 - ⏳ `ramwas`
 - ⏳ `rtracklayer`
+- ⏳ `sampleClassifier`
 - ⏳ `scMET`
 - ⏳ `sccomp`
 - ⏳ `scds`
@@ -151,10 +149,12 @@
 - ⏳ `scmap`
 - ⏳ `scry`
 - ⏳ `scuttle`
+- ⏳ `simpleSeg`
+- ⏳ `speckle`
 
-... and 9 more ...
+... and 7 more ...
 
-## Not Yet Started (703)
+## Not Yet Started (702)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -206,8 +206,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 653 more ...
+... and 652 more ...
 
 ---
-*Last updated: 2026-12-23 00:05:31 UTC*
+*Last updated: 2026-12-23 00:06:15 UTC*
 *Packages with verified BBS status: 253*
