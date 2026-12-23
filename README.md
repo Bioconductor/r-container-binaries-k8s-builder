@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2172 (87%)
+- **Successfully Built:** 2173 (87%)
 - **Failed:** 26 (1%)
 - **In Progress:** 36
-- **Not Started:** 267
+- **Not Started:** 266
 
 **Progress:** 88%
 ```
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2172)
+## Successfully Built Packages (2173)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2122 more ...*
+*... and 2123 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -112,7 +112,6 @@
 - ⏳ `BiocHail`
 - ⏳ `CAGEr`
 - ⏳ `ENmix`
-- ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
 - ⏳ `HelloRanges`
 - ⏳ `MAGAR`
@@ -121,6 +120,7 @@
 - ⏳ `TAPseq`
 - ⏳ `TVTB`
 - ⏳ `UMI4Cats`
+- ⏳ `VaSP`
 - ⏳ `annotatr`
 - ⏳ `carnation`
 - ⏳ `chipenrich`
@@ -145,7 +145,7 @@
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (267)
+## Not Yet Started (266)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -197,8 +197,8 @@
 - ⏸️ `DEScan2`
 - ⏸️ `DESpace`
 
-... and 217 more ...
+... and 216 more ...
 
 ---
-*Last updated: 2026-12-23 02:46:00 UTC*
+*Last updated: 2026-12-23 02:46:33 UTC*
 *Packages with verified BBS status: 268*
