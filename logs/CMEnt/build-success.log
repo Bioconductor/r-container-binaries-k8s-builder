@@ -1,0 +1,96 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'CMEnt\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'CMEnt'
+also installing the dependencies ‘bedr’, ‘DMRsegaldata’, ‘IlluminaHumanMethylation27kanno.ilmn12.hg19’, ‘BSgenome.Hsapiens.UCSC.hs1’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/bedr_1.1.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/DMRsegaldata_1.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/IlluminaHumanMethylation27kanno.ilmn12.hg19_0.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/data/annotation/src/contrib/BSgenome.Hsapiens.UCSC.hs1_1.4.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/CMEnt_1.0.0.tar.gz'
+* installing *binary* package ‘bedr’ ...
+* package ‘bedr’ successfully unpacked and SHA256 sums checked
+* ‘bedr’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bedr’ as ‘bedr_1.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bedr)
+* installing *source* package ‘DMRsegaldata’ ...
+** this is package ‘DMRsegaldata’ version ‘1.2.0’
+** using staged installation
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DMRsegaldata’ as ‘DMRsegaldata_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DMRsegaldata)
+* installing *source* package ‘IlluminaHumanMethylation27kanno.ilmn12.hg19’ ...
+** this is package ‘IlluminaHumanMethylation27kanno.ilmn12.hg19’ version ‘0.6.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘IlluminaHumanMethylation27kanno.ilmn12.hg19’ as ‘IlluminaHumanMethylation27kanno.ilmn12.hg19_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (IlluminaHumanMethylation27kanno.ilmn12.hg19)
+* installing *source* package ‘BSgenome.Hsapiens.UCSC.hs1’ ...
+** this is package ‘BSgenome.Hsapiens.UCSC.hs1’ version ‘1.4.4’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Hsapiens.UCSC.hs1’ as ‘BSgenome.Hsapiens.UCSC.hs1_1.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Hsapiens.UCSC.hs1)
+* installing *source* package ‘CMEnt’ ...
+** this is package ‘CMEnt’ version ‘1.0.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CMEnt’ as ‘CMEnt_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CMEnt)
+
+The downloaded source packages are in
+	‘/tmp/RtmpgYHcKR/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	3m39.017s
+user	3m1.564s
+sys	0m17.422s

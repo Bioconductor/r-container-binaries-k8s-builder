@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1897 (76%)
+- **Successfully Built:** 1904 (76%)
 - **Failed:** 20 (0%)
-- **In Progress:** 90
-- **Not Started:** 494
+- **In Progress:** 86
+- **Not Started:** 491
 
 **Progress:** 77%
 ```
 ██████████████████████████████████████░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1897)
+## Successfully Built Packages (1904)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1847 more ...*
+*... and 1854 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,9 +101,8 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (90)
+## In Progress (86)
 - ⏳ `BiocHail`
-- ⏳ `CMEnt`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
 - ⏳ `Cogito`
@@ -123,6 +122,7 @@
 - ⏳ `InPAS`
 - ⏳ `InTAD`
 - ⏳ `MEDIPS`
+- ⏳ `MOSClip`
 - ⏳ `MotifDb`
 - ⏳ `NoRCE`
 - ⏳ `OutSplice`
@@ -140,7 +140,6 @@
 - ⏳ `TAPseq`
 - ⏳ `TCGAutils`
 - ⏳ `TEKRABber`
-- ⏳ `Ularcirc`
 - ⏳ `VariantAnnotation`
 - ⏳ `VplotR`
 - ⏳ `atena`
@@ -149,13 +148,14 @@
 - ⏳ `bedbaser`
 - ⏳ `bumphunter`
 - ⏳ `chipenrich`
+- ⏳ `clipper`
 - ⏳ `consensusRegions`
 - ⏳ `consensusSeekeR`
 - ⏳ `cpvSNP`
 
-... and 40 more ...
+... and 36 more ...
 
-## Not Yet Started (494)
+## Not Yet Started (491)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `CiteFuse`
 - ⏸️ `CleanUpRNAseq`
 
-... and 444 more ...
+... and 441 more ...
 
 ---
-*Last updated: 2026-12-23 01:00:37 UTC*
+*Last updated: 2026-12-23 01:02:07 UTC*
 *Packages with verified BBS status: 257*
