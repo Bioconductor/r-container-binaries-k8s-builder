@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1916 (77%)
+- **Successfully Built:** 1929 (77%)
 - **Failed:** 20 (0%)
-- **In Progress:** 98
-- **Not Started:** 467
+- **In Progress:** 134
+- **Not Started:** 418
 
-**Progress:** 77%
+**Progress:** 78%
 ```
-██████████████████████████████████████░░░░░░░░░░░░
+███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1916)
+## Successfully Built Packages (1929)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,13 +46,13 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1866 more ...*
+*... and 1879 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [vidger](https://bioconductor.org/packages/3.24/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.24/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/viper) |
 | [vissE](https://bioconductor.org/packages/3.24/bioc/html/vissE.html) | [log](logs/vissE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vissE) |
+| [vmrseq](https://bioconductor.org/packages/3.24/bioc/html/vmrseq.html) | [log](logs/vmrseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vmrseq) |
 | [vsclust](https://bioconductor.org/packages/3.24/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.24/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsn) |
 | [wSIR](https://bioconductor.org/packages/3.24/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wSIR) |
@@ -101,22 +101,31 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (98)
+## In Progress (134)
+- ⏳ `BadRegionFinder`
 - ⏳ `BiocHail`
+- ⏳ `CNVrd2`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
+- ⏳ `ClonalSim`
 - ⏳ `Cogito`
+- ⏳ `DAMEfinder`
 - ⏳ `DMRcaller`
 - ⏳ `DNAfusion`
 - ⏳ `DegCre`
+- ⏳ `DominoEffect`
 - ⏳ `EDASeq`
 - ⏳ `EpiMix`
-- ⏳ `EpiTxDb`
 - ⏳ `FindIT2`
+- ⏳ `G4SNVHunter`
+- ⏳ `GA4GHclient`
 - ⏳ `GOTHiC`
+- ⏳ `GenVisR`
 - ⏳ `GenomicCoordinates`
+- ⏳ `GenomicFiles`
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
+- ⏳ `HelloRanges`
 - ⏳ `HiLDA`
 - ⏳ `INSPEcT`
 - ⏳ `IVAS`
@@ -125,37 +134,28 @@
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MotifDb`
+- ⏳ `MungeSumstats`
+- ⏳ `MutSeqR`
+- ⏳ `MutationalPatterns`
 - ⏳ `NoRCE`
-- ⏳ `ORFik`
-- ⏳ `OUTRIDER`
 - ⏳ `OutSplice`
-- ⏳ `PAST`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
+- ⏳ `ProteoDisco`
+- ⏳ `PureCN`
+- ⏳ `R453Plus1Toolbox`
 - ⏳ `RBPEqBind`
-- ⏳ `RCAS`
+- ⏳ `RareVariantVis`
 - ⏳ `RiboDiPA`
 - ⏳ `Rmmquant`
 - ⏳ `SCANVIS`
+- ⏳ `SEMPLR`
 - ⏳ `SGSeq`
 - ⏳ `SMTrackR`
-- ⏳ `SPICEY`
-- ⏳ `SpliceImpactR`
-- ⏳ `SplicingGraphs`
-- ⏳ `TAPseq`
-- ⏳ `TCGAutils`
-- ⏳ `TEKRABber`
-- ⏳ `TSSr`
-- ⏳ `VplotR`
-- ⏳ `ballgown`
-- ⏳ `bedbaser`
-- ⏳ `casper`
-- ⏳ `chipenrich`
-- ⏳ `clipper`
 
-... and 48 more ...
+... and 84 more ...
 
-## Not Yet Started (467)
+## Not Yet Started (418)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -164,10 +164,8 @@
 - ⏸️ `AnnotationHubData`
 - ⏸️ `BASiCS`
 - ⏸️ `BASiCStan`
-- ⏸️ `BBCAnalyzer`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BUSpaRse`
-- ⏸️ `BadRegionFinder`
 - ⏸️ `BatchQC`
 - ⏸️ `BatchSVG`
 - ⏸️ `BayesSpace`
@@ -185,14 +183,12 @@
 - ⏸️ `CAMERA`
 - ⏸️ `CATALYST`
 - ⏸️ `CBN2Path`
-- ⏸️ `CCAFE`
 - ⏸️ `CHRONOS`
 - ⏸️ `CNORdt`
 - ⏸️ `CNORfeeder`
 - ⏸️ `CNORfuzzy`
 - ⏸️ `CNORode`
 - ⏸️ `CNVfilteR`
-- ⏸️ `CNVrd2`
 - ⏸️ `CONFESS`
 - ⏸️ `Category`
 - ⏸️ `CellMixS`
@@ -205,10 +201,14 @@
 - ⏸️ `CircSeqAlignTk`
 - ⏸️ `CiteFuse`
 - ⏸️ `CleanUpRNAseq`
-- ⏸️ `ClonalSim`
+- ⏸️ `ClusterGVis`
+- ⏸️ `CompensAID`
+- ⏸️ `CopyNumberPlots`
+- ⏸️ `Coralysis`
+- ⏸️ `CyFj11`
 
-... and 417 more ...
+... and 368 more ...
 
 ---
-*Last updated: 2026-12-23 01:06:26 UTC*
-*Packages with verified BBS status: 257*
+*Last updated: 2026-12-23 01:10:40 UTC*
+*Packages with verified BBS status: 258*
