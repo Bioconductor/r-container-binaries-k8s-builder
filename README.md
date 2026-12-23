@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1726 (69%)
+- **Successfully Built:** 1728 (69%)
 - **Failed:** 19 (0%)
-- **In Progress:** 54
+- **In Progress:** 52
 - **Not Started:** 702
 
 **Progress:** 70%
@@ -16,7 +16,7 @@
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1726)
+## Successfully Built Packages (1728)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1676 more ...*
+*... and 1678 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (54)
+## In Progress (52)
 - ⏳ `BERT`
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
@@ -129,7 +129,6 @@
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
-- ⏳ `imcRtools`
 - ⏳ `mgcca`
 - ⏳ `miRSM`
 - ⏳ `miRspongeR`
@@ -150,9 +149,10 @@
 - ⏳ `speckle`
 - ⏳ `switchde`
 - ⏳ `topdownr`
-- ⏳ `transcriptogramer`
+- ⏳ `waddR`
+- ⏳ `xcms`
 
-... and 4 more ...
+... and 2 more ...
 
 ## Not Yet Started (702)
 - ⏸️ `AHMassBank`
@@ -209,5 +209,5 @@
 ... and 652 more ...
 
 ---
-*Last updated: 2026-12-23 00:06:59 UTC*
+*Last updated: 2026-12-23 00:07:35 UTC*
 *Packages with verified BBS status: 253*
