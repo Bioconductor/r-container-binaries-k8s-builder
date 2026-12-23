@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2069 (83%)
+- **Successfully Built:** 2072 (83%)
 - **Failed:** 23 (0%)
-- **In Progress:** 104
-- **Not Started:** 305
+- **In Progress:** 105
+- **Not Started:** 301
 
 **Progress:** 84%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2069)
+## Successfully Built Packages (2072)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2019 more ...*
+*... and 2022 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (104)
+## In Progress (105)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -114,14 +114,12 @@
 - ⏳ `DaMiRseq`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
-- ⏳ `FRASER`
 - ⏳ `GNOSIS`
 - ⏳ `GOTHiC`
 - ⏳ `GenVisR`
 - ⏳ `GeneStructureTools`
 - ⏳ `GeneTonic`
 - ⏳ `GenomicInteractions`
-- ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
@@ -143,7 +141,6 @@
 - ⏳ `REMP`
 - ⏳ `RNAmodR`
 - ⏳ `RUVSeq`
-- ⏳ `RiboCrypt`
 - ⏳ `SPLINTER`
 - ⏳ `SpliceImpactR`
 - ⏳ `SplicingGraphs`
@@ -155,10 +152,13 @@
 - ⏳ `alabaster`
 - ⏳ `annotatr`
 - ⏳ `arrayMvout`
+- ⏳ `ballgown`
+- ⏳ `bioCancer`
+- ⏳ `biomvRCNS`
 
-... and 54 more ...
+... and 55 more ...
 
-## Not Yet Started (305)
+## Not Yet Started (301)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 255 more ...
+... and 251 more ...
 
 ---
-*Last updated: 2026-12-23 02:10:11 UTC*
+*Last updated: 2026-12-23 02:12:03 UTC*
 *Packages with verified BBS status: 264*
