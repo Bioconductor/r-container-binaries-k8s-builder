@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2200 (88%)
+- **Successfully Built:** 2202 (88%)
 - **Failed:** 27 (1%)
 - **In Progress:** 17
-- **Not Started:** 257
+- **Not Started:** 255
 
 **Progress:** 89%
 ```
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (2200)
+## Successfully Built Packages (2202)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2150 more ...*
+*... and 2152 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -110,11 +110,11 @@
 
 ## In Progress (17)
 - ⏳ `BiocHail`
+- ⏳ `CNVfilteR`
+- ⏳ `OMICsPCA`
 - ⏳ `decemedip`
-- ⏳ `epiRomics`
 - ⏳ `fourSynergy`
 - ⏳ `mgcca`
-- ⏳ `multicrispr`
 - ⏳ `scMET`
 - ⏳ `sccomp`
 - ⏳ `scds`
@@ -127,7 +127,7 @@
 - ⏳ `waddR`
 - ⏳ `zellkonverter`
 
-## Not Yet Started (257)
+## Not Yet Started (255)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -155,7 +155,6 @@
 - ⏸️ `CNORfeeder`
 - ⏸️ `CNORfuzzy`
 - ⏸️ `CNORode`
-- ⏸️ `CNVfilteR`
 - ⏸️ `CONFESS`
 - ⏸️ `Category`
 - ⏸️ `CellMixS`
@@ -178,9 +177,10 @@
 - ⏸️ `DEScan2`
 - ⏸️ `DESpace`
 - ⏸️ `DEsubs`
+- ⏸️ `DOtools`
 
-... and 207 more ...
+... and 205 more ...
 
 ---
-*Last updated: 2026-12-23 02:56:15 UTC*
+*Last updated: 2026-12-23 02:56:44 UTC*
 *Packages with verified BBS status: 269*
