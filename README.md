@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1982 (79%)
+- **Successfully Built:** 2005 (80%)
 - **Failed:** 21 (0%)
-- **In Progress:** 122
+- **In Progress:** 99
 - **Not Started:** 376
 
-**Progress:** 80%
+**Progress:** 81%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1982)
+## Successfully Built Packages (2005)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,15 +46,15 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1932 more ...*
+*... and 1955 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [vmrseq](https://bioconductor.org/packages/3.24/bioc/html/vmrseq.html) | [log](logs/vmrseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vmrseq) |
 | [vsclust](https://bioconductor.org/packages/3.24/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.24/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsn) |
 | [vtpnet](https://bioconductor.org/packages/3.24/bioc/html/vtpnet.html) | [log](logs/vtpnet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vtpnet) |
 | [wSIR](https://bioconductor.org/packages/3.24/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wSIR) |
+| [wavClusteR](https://bioconductor.org/packages/3.24/bioc/html/wavClusteR.html) | [log](logs/wavClusteR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wavClusteR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.24/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.24/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/weaver) |
 | [webbioc](https://bioconductor.org/packages/3.24/bioc/html/webbioc.html) | [log](logs/webbioc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/webbioc) |
@@ -102,7 +102,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (122)
+## In Progress (99)
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
@@ -132,29 +132,29 @@
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MethylAid`
-- ⏳ `MotifDb`
 - ⏳ `MungeSumstats`
 - ⏳ `NoRCE`
-- ⏳ `OutSplice`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
 - ⏳ `QuasR`
-- ⏳ `R453Plus1Toolbox`
 - ⏳ `RAMEN`
 - ⏳ `RBPEqBind`
 - ⏳ `REMP`
-- ⏳ `RESOLVE`
-- ⏳ `RareVariantVis`
 - ⏳ `RiboCrypt`
-- ⏳ `RiboDiPA`
-- ⏳ `Rmmquant`
 - ⏳ `SCANVIS`
-- ⏳ `SGSeq`
 - ⏳ `SMTrackR`
-- ⏳ `SPICEY`
 - ⏳ `SpliceImpactR`
+- ⏳ `SplicingGraphs`
+- ⏳ `TAPseq`
+- ⏳ `TEKRABber`
+- ⏳ `TFHAZ`
+- ⏳ `TFutils`
+- ⏳ `VCFArray`
+- ⏳ `VariantTools`
+- ⏳ `VplotR`
+- ⏳ `alabaster`
 
-... and 72 more ...
+... and 49 more ...
 
 ## Not Yet Started (376)
 - ⏸️ `AHMassBank`
@@ -211,5 +211,5 @@
 ... and 326 more ...
 
 ---
-*Last updated: 2026-12-23 01:31:56 UTC*
-*Packages with verified BBS status: 261*
+*Last updated: 2026-12-23 01:39:06 UTC*
+*Packages with verified BBS status: 262*
