@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2145 (86%)
+- **Successfully Built:** 2147 (86%)
 - **Failed:** 25 (1%)
-- **In Progress:** 56
-- **Not Started:** 275
+- **In Progress:** 57
+- **Not Started:** 272
 
 **Progress:** 87%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2145)
+## Successfully Built Packages (2147)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2095 more ...*
+*... and 2097 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (56)
+## In Progress (57)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
 - ⏳ `CAGEfightR`
@@ -116,19 +116,20 @@
 - ⏳ `GeneStructureTools`
 - ⏳ `GeneTonic`
 - ⏳ `HelloRanges`
-- ⏳ `HiCDCPlus`
 - ⏳ `HiCaptuRe`
 - ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
 - ⏳ `NoRCE`
 - ⏳ `Pviz`
+- ⏳ `RNAmodR.AlkAnilineSeq`
+- ⏳ `RNAmodR.ML`
+- ⏳ `RNAmodR.RiboMethSeq`
 - ⏳ `SpliceImpactR`
 - ⏳ `TAPseq`
 - ⏳ `TVTB`
 - ⏳ `UMI4Cats`
 - ⏳ `annotatr`
 - ⏳ `ballgown`
-- ⏳ `biomvRCNS`
 - ⏳ `chimeraviz`
 - ⏳ `chipenrich`
 - ⏳ `clipper`
@@ -156,11 +157,10 @@
 - ⏳ `scuttle`
 - ⏳ `seqRdna`
 - ⏳ `speckle`
-- ⏳ `srnadiff`
 
-... and 6 more ...
+... and 7 more ...
 
-## Not Yet Started (275)
+## Not Yet Started (272)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -212,8 +212,8 @@
 - ⏸️ `DEGraph`
 - ⏸️ `DEScan2`
 
-... and 225 more ...
+... and 222 more ...
 
 ---
-*Last updated: 2026-12-23 02:37:39 UTC*
+*Last updated: 2026-12-23 02:38:37 UTC*
 *Packages with verified BBS status: 267*
