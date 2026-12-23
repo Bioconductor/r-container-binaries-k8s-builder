@@ -1,0 +1,77 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'derfinder\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'derfinder'
+also installing the dependencies ‘derfinderData’, ‘derfinderPlot’
+
+trying URL 'https://bioconductor.org/packages/3.24/data/experiment/src/contrib/derfinderData_2.32.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/derfinderPlot_1.48.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/derfinder_1.48.4.tar.gz'
+* installing *source* package ‘derfinderData’ ...
+** this is package ‘derfinderData’ version ‘2.32.2’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘derfinderData’ as ‘derfinderData_2.32.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (derfinderData)
+* installing *source* package ‘derfinder’ ...
+** this is package ‘derfinder’ version ‘1.48.4’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘derfinder’ as ‘derfinder_1.48.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (derfinder)
+* installing *source* package ‘derfinderPlot’ ...
+** this is package ‘derfinderPlot’ version ‘1.48.4’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘derfinderPlot’ as ‘derfinderPlot_1.48.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (derfinderPlot)
+
+The downloaded source packages are in
+	‘/tmp/RtmpfiesYd/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m57.048s
+user	1m45.413s
+sys	0m9.471s

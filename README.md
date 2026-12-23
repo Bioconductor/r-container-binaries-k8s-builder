@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2108 (84%)
-- **Failed:** 23 (0%)
-- **In Progress:** 75
-- **Not Started:** 295
+- **Successfully Built:** 2110 (84%)
+- **Failed:** 24 (0%)
+- **In Progress:** 76
+- **Not Started:** 291
 
 **Progress:** 85%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2108)
+## Successfully Built Packages (2110)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2058 more ...*
+*... and 2060 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zinbwave](https://bioconductor.org/packages/3.24/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zinbwave) |
 | [zitools](https://bioconductor.org/packages/3.24/bioc/html/zitools.html) | [log](logs/zitools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/zitools) |
 
-## Failed Packages (23)
+## Failed Packages (24)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -84,6 +84,7 @@
 | [Cepo](https://bioconductor.org/packages/3.24/bioc/html/Cepo.html) | [log](logs/Cepo/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/Cepo) | Build failed with unknown error |
 | [EpiMix](https://bioconductor.org/packages/3.24/bioc/html/EpiMix.html) | [log](logs/EpiMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.24/bioc-LATEST/EpiMix) | Build failed with unknown error |
 | [HiLDA](https://bioconductor.org/packages/3.24/bioc/html/HiLDA.html) | [log](logs/HiLDA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/HiLDA) | Build failed with unknown error |
+| [MEAT](https://bioconductor.org/packages/3.24/bioc/html/MEAT.html) | [log](logs/MEAT/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MEAT) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.24/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RBGL](https://bioconductor.org/packages/3.24/bioc/html/RBGL.html) | [log](logs/RBGL/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBGL) | Build failed: Log file missing |
 | [RBioFormats](https://bioconductor.org/packages/3.24/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/RBioFormats) | Build failed with unknown error |
@@ -104,7 +105,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (75)
+## In Progress (76)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
@@ -123,7 +124,6 @@
 - ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
 - ⏳ `MEAL`
-- ⏳ `MEAT`
 - ⏳ `MEDIPS`
 - ⏳ `MOSClip`
 - ⏳ `MethylAid`
@@ -147,18 +147,19 @@
 - ⏳ `comapr`
 - ⏳ `crisprViz`
 - ⏳ `deconvR`
-- ⏳ `derfinder`
 - ⏳ `iCheck`
 - ⏳ `karyoploteR`
-- ⏳ `mariner`
 - ⏳ `maser`
 - ⏳ `metaseqR2`
 - ⏳ `methInheritSim`
 - ⏳ `methylInheritance`
+- ⏳ `methylPipe`
+- ⏳ `mgcca`
+- ⏳ `motifbreakR`
 
-... and 25 more ...
+... and 26 more ...
 
-## Not Yet Started (295)
+## Not Yet Started (291)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +211,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 245 more ...
+... and 241 more ...
 
 ---
-*Last updated: 2026-12-23 02:24:08 UTC*
-*Packages with verified BBS status: 265*
+*Last updated: 2026-12-23 02:25:03 UTC*
+*Packages with verified BBS status: 266*
