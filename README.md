@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1716 (68%)
+- **Successfully Built:** 1720 (69%)
 - **Failed:** 19 (0%)
-- **In Progress:** 62
-- **Not Started:** 704
+- **In Progress:** 59
+- **Not Started:** 703
 
 **Progress:** 69%
 ```
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1716)
+## Successfully Built Packages (1720)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1666 more ...*
+*... and 1670 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (62)
+## In Progress (59)
 - ⏳ `BERT`
 - ⏳ `BaalChIP`
 - ⏳ `BamScale`
@@ -113,7 +113,6 @@
 - ⏳ `DAssemble`
 - ⏳ `DeMixT`
 - ⏳ `MDTS`
-- ⏳ `MGFM`
 - ⏳ `OmaDB`
 - ⏳ `PICB`
 - ⏳ `ProteoMM`
@@ -124,18 +123,17 @@
 - ⏳ `ShortRead`
 - ⏳ `SpNeigh`
 - ⏳ `SpotClean`
-- ⏳ `Statial`
 - ⏳ `SynExtend`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCseq`
 - ⏳ `VplotR`
+- ⏳ `XeniumIO`
 - ⏳ `breakpointR`
 - ⏳ `consICA`
 - ⏳ `cytoviewer`
 - ⏳ `geneplotter`
 - ⏳ `hpar`
 - ⏳ `imcRtools`
-- ⏳ `ipdDb`
 - ⏳ `mgcca`
 - ⏳ `miRSM`
 - ⏳ `miRspongeR`
@@ -143,7 +141,6 @@
 - ⏳ `msmsTests`
 - ⏳ `prebs`
 - ⏳ `proBatch`
-- ⏳ `ptairMS`
 - ⏳ `qsmooth`
 - ⏳ `ramwas`
 - ⏳ `rtracklayer`
@@ -151,10 +148,13 @@
 - ⏳ `sccomp`
 - ⏳ `scds`
 - ⏳ `schex`
+- ⏳ `scmap`
+- ⏳ `scry`
+- ⏳ `scuttle`
 
-... and 12 more ...
+... and 9 more ...
 
-## Not Yet Started (704)
+## Not Yet Started (703)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -206,8 +206,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CONFESS`
 
-... and 654 more ...
+... and 653 more ...
 
 ---
-*Last updated: 2026-12-23 00:04:45 UTC*
+*Last updated: 2026-12-23 00:05:31 UTC*
 *Packages with verified BBS status: 253*
