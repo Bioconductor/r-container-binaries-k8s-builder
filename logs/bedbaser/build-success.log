@@ -1,0 +1,57 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'bedbaser\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'bedbaser'
+also installing the dependency ‘liftOver’
+
+trying URL 'https://bioconductor.org/packages/3.24/workflows/src/contrib/liftOver_1.38.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/bedbaser_1.6.0.tar.gz'
+* installing *source* package ‘liftOver’ ...
+** this is package ‘liftOver’ version ‘1.38.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+No man pages found in package  ‘liftOver’ 
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘liftOver’ as ‘liftOver_1.38.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (liftOver)
+* installing *source* package ‘bedbaser’ ...
+** this is package ‘bedbaser’ version ‘1.6.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Creating a generic function for ‘tags’ from package ‘AnVIL’ in package ‘bedbaser’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bedbaser’ as ‘bedbaser_1.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bedbaser)
+
+The downloaded source packages are in
+	‘/tmp/RtmpG2SYIt/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	0m59.217s
+user	0m46.006s
+sys	0m5.719s
