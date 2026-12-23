@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1961 (78%)
+- **Successfully Built:** 1965 (78%)
 - **Failed:** 20 (0%)
 - **In Progress:** 124
-- **Not Started:** 396
+- **Not Started:** 392
 
 **Progress:** 79%
 ```
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1961)
+## Successfully Built Packages (1965)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1911 more ...*
+*... and 1915 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -155,7 +155,7 @@
 
 ... and 74 more ...
 
-## Not Yet Started (396)
+## Not Yet Started (392)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `Coralysis`
 - ⏸️ `CyFj11`
 
-... and 346 more ...
+... and 342 more ...
 
 ---
-*Last updated: 2026-12-23 01:21:17 UTC*
+*Last updated: 2026-12-23 01:22:24 UTC*
 *Packages with verified BBS status: 259*
