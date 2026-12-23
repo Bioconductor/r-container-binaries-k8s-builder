@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2037 (81%)
+- **Successfully Built:** 2039 (81%)
 - **Failed:** 23 (0%)
 - **In Progress:** 128
-- **Not Started:** 313
+- **Not Started:** 311
 
 **Progress:** 82%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (2037)
+## Successfully Built Packages (2039)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1987 more ...*
+*... and 1989 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -122,12 +122,14 @@
 - ⏳ `GOTHiC`
 - ⏳ `GenVisR`
 - ⏳ `GeneStructureTools`
+- ⏳ `GeneTonic`
 - ⏳ `GenomicCoordinates`
 - ⏳ `GenomicInteractions`
 - ⏳ `GenomicPlot`
 - ⏳ `GreyListChIP`
 - ⏳ `Guitar`
 - ⏳ `HelloRanges`
+- ⏳ `HistoImagePlot`
 - ⏳ `INSPEcT`
 - ⏳ `IVAS`
 - ⏳ `InPAS`
@@ -153,12 +155,10 @@
 - ⏳ `RiboCrypt`
 - ⏳ `SCANVIS`
 - ⏳ `SMTrackR`
-- ⏳ `SPLINTER`
-- ⏳ `SpliceImpactR`
 
 ... and 78 more ...
 
-## Not Yet Started (313)
+## Not Yet Started (311)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -210,8 +210,8 @@
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
 
-... and 263 more ...
+... and 261 more ...
 
 ---
-*Last updated: 2026-12-23 01:59:19 UTC*
+*Last updated: 2026-12-23 02:00:31 UTC*
 *Packages with verified BBS status: 264*
