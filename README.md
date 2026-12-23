@@ -8,8 +8,8 @@
 - **Total Packages:** 2488
 - **Successfully Built:** 1982 (79%)
 - **Failed:** 21 (0%)
-- **In Progress:** 120
-- **Not Started:** 378
+- **In Progress:** 122
+- **Not Started:** 376
 
 **Progress:** 80%
 ```
@@ -102,7 +102,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (120)
+## In Progress (122)
 - ⏳ `BiocHail`
 - ⏳ `CexoR`
 - ⏳ `ChIPseeker`
@@ -143,6 +143,7 @@
 - ⏳ `RAMEN`
 - ⏳ `RBPEqBind`
 - ⏳ `REMP`
+- ⏳ `RESOLVE`
 - ⏳ `RareVariantVis`
 - ⏳ `RiboCrypt`
 - ⏳ `RiboDiPA`
@@ -152,11 +153,10 @@
 - ⏳ `SMTrackR`
 - ⏳ `SPICEY`
 - ⏳ `SpliceImpactR`
-- ⏳ `SplicingGraphs`
 
-... and 70 more ...
+... and 72 more ...
 
-## Not Yet Started (378)
+## Not Yet Started (376)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -208,8 +208,8 @@
 - ⏸️ `Coralysis`
 - ⏸️ `CyFj11`
 
-... and 328 more ...
+... and 326 more ...
 
 ---
-*Last updated: 2026-12-23 01:30:51 UTC*
+*Last updated: 2026-12-23 01:31:56 UTC*
 *Packages with verified BBS status: 261*
