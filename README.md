@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1841 (73%)
+- **Successfully Built:** 1845 (74%)
 - **Failed:** 20 (0%)
-- **In Progress:** 83
+- **In Progress:** 79
 - **Not Started:** 557
 
 **Progress:** 74%
@@ -16,7 +16,7 @@
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1841)
+## Successfully Built Packages (1845)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1791 more ...*
+*... and 1795 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (83)
+## In Progress (79)
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
@@ -118,7 +118,6 @@
 - ⏳ `InTAD`
 - ⏳ `MEDIPS`
 - ⏳ `MMDiff2`
-- ⏳ `MatrixRider`
 - ⏳ `MethylSeekR`
 - ⏳ `MotifDb`
 - ⏳ `PAST`
@@ -131,14 +130,11 @@
 - ⏳ `SpliceImpactR`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TEKRABber`
-- ⏳ `VanillaICE`
-- ⏳ `VarCon`
 - ⏳ `VplotR`
 - ⏳ `ballgown`
 - ⏳ `bedbaser`
 - ⏳ `biocGraph`
 - ⏳ `blacksheepr`
-- ⏳ `branchpointer`
 - ⏳ `bsseq`
 - ⏳ `cfDNAPro`
 - ⏳ `chipenrich`
@@ -152,8 +148,12 @@
 - ⏳ `extraChIPs`
 - ⏳ `fCCAC`
 - ⏳ `gVenn`
+- ⏳ `groHMM`
+- ⏳ `hicVennDiagram`
+- ⏳ `mariner`
+- ⏳ `metagene2`
 
-... and 33 more ...
+... and 29 more ...
 
 ## Not Yet Started (557)
 - ⏸️ `AHMassBank`
@@ -210,5 +210,5 @@
 ... and 507 more ...
 
 ---
-*Last updated: 2026-12-23 00:43:23 UTC*
+*Last updated: 2026-12-23 00:44:50 UTC*
 *Packages with verified BBS status: 257*
