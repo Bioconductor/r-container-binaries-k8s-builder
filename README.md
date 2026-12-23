@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1821 (73%)
+- **Successfully Built:** 1825 (73%)
 - **Failed:** 20 (0%)
-- **In Progress:** 92
-- **Not Started:** 568
+- **In Progress:** 89
+- **Not Started:** 567
 
-**Progress:** 73%
+**Progress:** 74%
 ```
-████████████████████████████████████░░░░░░░░░░░░░░
+█████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1821)
+## Successfully Built Packages (1825)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1771 more ...*
+*... and 1775 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (92)
+## In Progress (89)
 - ⏳ `BamScale`
 - ⏳ `BasicSTARRseq`
 - ⏳ `BiocHail`
@@ -119,7 +119,6 @@
 - ⏳ `MMDiff2`
 - ⏳ `MethylSeekR`
 - ⏳ `MotifDb`
-- ⏳ `MotifPeeker`
 - ⏳ `PAST`
 - ⏳ `PMScanR`
 - ⏳ `PostChicago`
@@ -152,10 +151,11 @@
 - ⏳ `consensusSeekeR`
 - ⏳ `crisprBowtie`
 - ⏳ `crisprBwa`
+- ⏳ `diffHic`
 
-... and 42 more ...
+... and 39 more ...
 
-## Not Yet Started (568)
+## Not Yet Started (567)
 - ⏸️ `AHMassBank`
 - ⏸️ `ASpli`
 - ⏸️ `ATACseqQC`
@@ -207,8 +207,8 @@
 - ⏸️ `CexoR`
 - ⏸️ `ChAMP`
 
-... and 518 more ...
+... and 517 more ...
 
 ---
-*Last updated: 2026-12-23 00:35:22 UTC*
+*Last updated: 2026-12-23 00:36:17 UTC*
 *Packages with verified BBS status: 257*
