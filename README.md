@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2113 (84%)
+- **Successfully Built:** 2118 (85%)
 - **Failed:** 24 (0%)
 - **In Progress:** 75
-- **Not Started:** 289
+- **Not Started:** 284
 
-**Progress:** 85%
+**Progress:** 86%
 ```
-██████████████████████████████████████████░░░░░░░░
+███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2113)
+## Successfully Built Packages (2118)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2063 more ...*
+*... and 2068 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -111,9 +111,9 @@
 - ⏳ `BiocHail`
 - ⏳ `DMRcate`
 - ⏳ `DNAfusion`
-- ⏳ `DaMiRseq`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
+- ⏳ `EpiCompare`
 - ⏳ `GNOSIS`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
@@ -145,21 +145,21 @@
 - ⏳ `comapr`
 - ⏳ `crisprViz`
 - ⏳ `deconvR`
+- ⏳ `esATAC`
 - ⏳ `iCheck`
 - ⏳ `karyoploteR`
 - ⏳ `maser`
+- ⏳ `mesa`
 - ⏳ `methInheritSim`
 - ⏳ `methylInheritance`
 - ⏳ `methylPipe`
 - ⏳ `mgcca`
 - ⏳ `motifbreakR`
-- ⏳ `octad`
 - ⏳ `orthoRibbon`
-- ⏳ `primirTSS`
 
 ... and 25 more ...
 
-## Not Yet Started (289)
+## Not Yet Started (284)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -211,8 +211,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 239 more ...
+... and 234 more ...
 
 ---
-*Last updated: 2026-12-23 02:26:04 UTC*
+*Last updated: 2026-12-23 02:27:08 UTC*
 *Packages with verified BBS status: 266*

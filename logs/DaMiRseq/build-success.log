@@ -1,0 +1,87 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DaMiRseq\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'DaMiRseq'
+also installing the dependencies ‘RWekajars’, ‘genalg’, ‘praznik’, ‘RWeka’, ‘plsVarSel’, ‘FSelector’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/RWekajars_3.9.3-2.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/genalg_0.2.1.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/praznik_13.0.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/RWeka_0.4-50.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/plsVarSel_0.10.0.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/FSelector_0.34.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/DaMiRseq_2.26.0.tar.gz'
+* installing *binary* package ‘RWekajars’ ...
+* package ‘RWekajars’ successfully unpacked and SHA256 sums checked
+* ‘RWekajars’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RWekajars’ as ‘RWekajars_3.9.3-2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RWekajars)
+* installing *binary* package ‘genalg’ ...
+* package ‘genalg’ successfully unpacked and SHA256 sums checked
+* ‘genalg’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘genalg’ as ‘genalg_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (genalg)
+* installing *binary* package ‘praznik’ ...
+* package ‘praznik’ successfully unpacked and SHA256 sums checked
+* ‘praznik’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘praznik’ as ‘praznik_13.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (praznik)
+* installing *binary* package ‘RWeka’ ...
+* package ‘RWeka’ successfully unpacked and SHA256 sums checked
+* ‘RWeka’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RWeka’ as ‘RWeka_0.4-50_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RWeka)
+* installing *binary* package ‘plsVarSel’ ...
+* package ‘plsVarSel’ successfully unpacked and SHA256 sums checked
+* ‘plsVarSel’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘plsVarSel’ as ‘plsVarSel_0.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (plsVarSel)
+* installing *binary* package ‘FSelector’ ...
+* package ‘FSelector’ successfully unpacked and SHA256 sums checked
+* ‘FSelector’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FSelector’ as ‘FSelector_0.34_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FSelector)
+* installing *source* package ‘DaMiRseq’ ...
+** this is package ‘DaMiRseq’ version ‘2.26.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DaMiRseq’ as ‘DaMiRseq_2.26.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DaMiRseq)
+
+The downloaded source packages are in
+	‘/tmp/RtmpYJLdtg/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+
+real	1m9.676s
+user	1m0.254s
+sys	0m6.677s
