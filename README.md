@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2141 (86%)
+- **Successfully Built:** 2143 (86%)
 - **Failed:** 25 (1%)
-- **In Progress:** 60
+- **In Progress:** 58
 - **Not Started:** 275
 
 **Progress:** 87%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2141)
+## Successfully Built Packages (2143)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2091 more ...*
+*... and 2093 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (60)
+## In Progress (58)
 - ⏳ `ASpli`
 - ⏳ `BiocHail`
 - ⏳ `CAGEfightR`
@@ -120,9 +120,7 @@
 - ⏳ `HiCaptuRe`
 - ⏳ `HistoImagePlot`
 - ⏳ `MAGAR`
-- ⏳ `MethylAid`
 - ⏳ `NoRCE`
-- ⏳ `OGRE`
 - ⏳ `Pviz`
 - ⏳ `RNAmodR`
 - ⏳ `SPLINTER`
@@ -157,8 +155,10 @@
 - ⏳ `schex`
 - ⏳ `scmap`
 - ⏳ `scry`
+- ⏳ `scuttle`
+- ⏳ `seqRdna`
 
-... and 10 more ...
+... and 8 more ...
 
 ## Not Yet Started (275)
 - ⏸️ `AHMassBank`
@@ -215,5 +215,5 @@
 ... and 225 more ...
 
 ---
-*Last updated: 2026-12-23 02:36:17 UTC*
+*Last updated: 2026-12-23 02:36:57 UTC*
 *Packages with verified BBS status: 267*
