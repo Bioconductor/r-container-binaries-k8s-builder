@@ -1,0 +1,72 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'musicatk\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://p3m.dev/cran/__linux__/resolute/latest
+Bioconductor version 3.24 (BiocManager 1.30.27), R 4.6.2 (2026-10-29)
+Installing package(s) 'musicatk'
+also installing the dependencies ‘topicmodels’, ‘lsei’, ‘TCGAbiolinks’
+
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/topicmodels_0.2-17.tar.gz'
+trying URL 'https://p3m.dev/cran/__linux__/resolute/latest/src/contrib/lsei_1.3-1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/TCGAbiolinks_2.42.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.24/bioc/src/contrib/musicatk_2.8.0.tar.gz'
+* installing *binary* package ‘topicmodels’ ...
+* package ‘topicmodels’ successfully unpacked and SHA256 sums checked
+* ‘topicmodels’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘topicmodels’ as ‘topicmodels_0.2-17_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (topicmodels)
+* installing *binary* package ‘lsei’ ...
+* package ‘lsei’ successfully unpacked and SHA256 sums checked
+* ‘lsei’ was already a binary package and will not be rebuilt
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lsei’ as ‘lsei_1.3-1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lsei)
+* installing *source* package ‘TCGAbiolinks’ ...
+** this is package ‘TCGAbiolinks’ version ‘2.42.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error in get(n, ns) : object '%>%' not found
+Calls: <Anonymous> ... withCallingHandlers -> loadNamespace -> namespaceImportFrom -> get
+Execution halted
+ERROR: lazy loading failed for package ‘TCGAbiolinks’
+* removing ‘/tmp/library/TCGAbiolinks’
+* installing *source* package ‘musicatk’ ...
+** this is package ‘musicatk’ version ‘2.8.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘musicatk’ as ‘musicatk_2.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (musicatk)
+
+The downloaded source packages are in
+	‘/tmp/RtmpJZK2Pj/downloaded_packages’
+Old packages: 'cellNexus', 'DuckDBDataFrame', 'enrichplot', 'epialleleR',
+  'MsBackendMetaboLights', 'OrganismDbi', 'orthogene', 'SpectraStash',
+  'SPOTlight', 'tximeta', 'BiocManager', 'shiny', 'xfun'
+Warning message:
+In install.packages(...) :
+  installation of package ‘TCGAbiolinks’ had non-zero exit status
+
+real	1m8.553s
+user	0m55.758s
+sys	0m5.478s

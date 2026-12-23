@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 1956 (78%)
+- **Successfully Built:** 1961 (78%)
 - **Failed:** 20 (0%)
-- **In Progress:** 129
+- **In Progress:** 124
 - **Not Started:** 396
 
 **Progress:** 79%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1956)
+## Successfully Built Packages (1961)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 1906 more ...*
+*... and 1911 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,7 +101,7 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (129)
+## In Progress (124)
 - ⏳ `BiocHail`
 - ⏳ `CNVrd2`
 - ⏳ `CexoR`
@@ -153,7 +153,7 @@
 - ⏳ `RareVariantVis`
 - ⏳ `RiboCrypt`
 
-... and 79 more ...
+... and 74 more ...
 
 ## Not Yet Started (396)
 - ⏸️ `AHMassBank`
@@ -210,5 +210,5 @@
 ... and 346 more ...
 
 ---
-*Last updated: 2026-12-23 01:20:22 UTC*
+*Last updated: 2026-12-23 01:21:17 UTC*
 *Packages with verified BBS status: 259*
