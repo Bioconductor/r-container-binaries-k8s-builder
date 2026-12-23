@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2092 (84%)
+- **Successfully Built:** 2096 (84%)
 - **Failed:** 23 (0%)
-- **In Progress:** 87
-- **Not Started:** 299
+- **In Progress:** 84
+- **Not Started:** 298
 
 **Progress:** 85%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (2092)
+## Successfully Built Packages (2096)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,14 +46,14 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2042 more ...*
+*... and 2046 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [vsclust](https://bioconductor.org/packages/3.24/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.24/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vsn) |
 | [vtpnet](https://bioconductor.org/packages/3.24/bioc/html/vtpnet.html) | [log](logs/vtpnet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/vtpnet) |
 | [wSIR](https://bioconductor.org/packages/3.24/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wSIR) |
+| [wateRmelon](https://bioconductor.org/packages/3.24/bioc/html/wateRmelon.html) | [log](logs/wateRmelon/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wateRmelon) |
 | [wavClusteR](https://bioconductor.org/packages/3.24/bioc/html/wavClusteR.html) | [log](logs/wavClusteR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wavClusteR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.24/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.24/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/weaver) |
@@ -104,10 +104,11 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (87)
+## In Progress (84)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
+- ⏳ `ChIPQC`
 - ⏳ `ChIPseeker`
 - ⏳ `DMRcate`
 - ⏳ `DNAfusion`
@@ -121,7 +122,6 @@
 - ⏳ `GenomicInteractions`
 - ⏳ `HelloRanges`
 - ⏳ `HistoImagePlot`
-- ⏳ `InTAD`
 - ⏳ `IntEREst`
 - ⏳ `MAGAR`
 - ⏳ `MEAL`
@@ -156,9 +156,9 @@
 - ⏳ `derfinder`
 - ⏳ `epidecodeR`
 
-... and 37 more ...
+... and 34 more ...
 
-## Not Yet Started (299)
+## Not Yet Started (298)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -194,7 +194,6 @@
 - ⏸️ `CellMixS`
 - ⏸️ `CellNOptR`
 - ⏸️ `ChAMP`
-- ⏸️ `ChIPQC`
 - ⏸️ `ChIPpeakAnno`
 - ⏸️ `ChromSCape`
 - ⏸️ `CiteFuse`
@@ -209,9 +208,10 @@
 - ⏸️ `CytoMDS`
 - ⏸️ `CytoML`
 - ⏸️ `CytoPipeline`
+- ⏸️ `CytoPipelineGUI`
 
-... and 249 more ...
+... and 248 more ...
 
 ---
-*Last updated: 2026-12-23 02:18:21 UTC*
-*Packages with verified BBS status: 264*
+*Last updated: 2026-12-23 02:20:02 UTC*
+*Packages with verified BBS status: 265*
