@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2488
-- **Successfully Built:** 2121 (85%)
+- **Successfully Built:** 2128 (85%)
 - **Failed:** 24 (0%)
-- **In Progress:** 73
-- **Not Started:** 283
+- **In Progress:** 69
+- **Not Started:** 280
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (2121)
+## Successfully Built Packages (2128)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASSIGN](https://bioconductor.org/packages/3.24/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.24/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ASURAT) |
 
-*... and 2071 more ...*
+*... and 2078 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -105,15 +105,13 @@
 | [ssPATHS](https://bioconductor.org/packages/3.24/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 | [synergyfinder](https://bioconductor.org/packages/3.24/bioc/html/synergyfinder.html) | [log](logs/synergyfinder/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.24/bioc-LATEST/synergyfinder) | Build failed with unknown error |
 
-## In Progress (73)
+## In Progress (69)
 - ⏳ `ASpli`
 - ⏳ `AllelicImbalance`
 - ⏳ `BiocHail`
 - ⏳ `DMRcate`
-- ⏳ `DNAfusion`
 - ⏳ `DuplexDiscovereR`
 - ⏳ `ENmix`
-- ⏳ `GARS`
 - ⏳ `GNOSIS`
 - ⏳ `GOTHiC`
 - ⏳ `GeneStructureTools`
@@ -128,7 +126,9 @@
 - ⏳ `NoRCE`
 - ⏳ `OGRE`
 - ⏳ `Pviz`
+- ⏳ `RNAAgeCalc`
 - ⏳ `RNAmodR`
+- ⏳ `RnaSeqSampleSize`
 - ⏳ `SPLINTER`
 - ⏳ `SpliceImpactR`
 - ⏳ `TAPseq`
@@ -145,7 +145,6 @@
 - ⏳ `comapr`
 - ⏳ `crisprViz`
 - ⏳ `deconvR`
-- ⏳ `esATAC`
 - ⏳ `iCheck`
 - ⏳ `karyoploteR`
 - ⏳ `maser`
@@ -156,10 +155,11 @@
 - ⏳ `motifbreakR`
 - ⏳ `orthoRibbon`
 - ⏳ `primirTSS`
+- ⏳ `psichomics`
 
-... and 23 more ...
+... and 19 more ...
 
-## Not Yet Started (283)
+## Not Yet Started (280)
 - ⏸️ `AHMassBank`
 - ⏸️ `ATACseqQC`
 - ⏸️ `AgiMicroRna`
@@ -211,8 +211,8 @@
 - ⏸️ `CytoPipeline`
 - ⏸️ `CytoPipelineGUI`
 
-... and 233 more ...
+... and 230 more ...
 
 ---
-*Last updated: 2026-12-23 02:28:44 UTC*
+*Last updated: 2026-12-23 02:30:13 UTC*
 *Packages with verified BBS status: 266*
