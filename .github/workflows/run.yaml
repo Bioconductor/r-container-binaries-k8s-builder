@@ -118,8 +118,9 @@ jobs:
           BUILD_ID_SHORT="${DATE_PART}-${CONTAINER_HINT}-${VERSION_SUFFIX}"
           PVC_NAME="pvc-${BUILD_ID_SHORT}"
           
-          # Dispatch jobs with xargs and delay
-          cat "ready_packages.txt" | xargs -i bash -c "bash ./.github/scripts/dispatch_k8s_job.sh {} ${CONTAINER} ${PVC_NAME} ${BUILD_ID} && sleep 1"
+          # Dispatch jobs with xargs and delay. A package whose job cannot be
+          # created stays ready for the next run and must not fail this one.
+          cat "ready_packages.txt" | xargs -i bash -c "bash ./.github/scripts/dispatch_k8s_job.sh {} ${CONTAINER} ${PVC_NAME} ${BUILD_ID} && sleep 1 || true"
 
           # Track if we had any new activity
           git add .
@@ -186,6 +187,18 @@ jobs:
             git commit -m "Build state update: ${{ github.run_id }}"
             git push || (git pull --rebase && git push)
             echo "pushed=true" >> $GITHUB_OUTPUT
+          fi
+
+      # Runs only if the push above succeeded. Jobs that are not deleted here
+      # are recorded again, harmlessly, by the next run.
+      - name: Delete recorded jobs
+        if: steps.cycle_check.outputs.skip != 'true'
+        run: |
+          BUILD_ID=$(echo "${GITHUB_REF#refs/heads/}" | sed 's|build/||' | tr '/' '-')
+          NAMESPACE="ns-$(echo "${BUILD_ID}" | tr '[:upper:]' '[:lower:]' | tr '.' '-' | tr -cd '[:alnum:]-')"
+          if [[ -s /tmp/handled-jobs.txt ]]; then
+            xargs -n 50 kubectl delete job -n "${NAMESPACE}" --wait=false --ignore-not-found < /tmp/handled-jobs.txt \
+              || echo "::warning::Some recorded jobs were not deleted; the next run will retry"
           fi
 
       - name: Check if cycle is ready to finish
