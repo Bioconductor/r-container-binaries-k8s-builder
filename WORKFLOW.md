@@ -58,6 +58,13 @@ This system uses GitHub Actions workflows running on the **main branch** to orch
    - Finds ready packages
    - Dispatches new build jobs
 3. Commits state changes (logs, counters, etc.)
+4. Deletes the processed jobs, only after the push succeeds, so a failed push
+   loses no results
+
+If the cluster API is unreachable, packages whose logs cannot be fetched or
+whose jobs cannot be created are left for the next run instead of being marked
+failed or dispatched. Logs over 10 MiB are truncated in the middle when
+committed, because GitHub rejects pushes with files over 100 MB.
 
 **Triggers**:
 - `workflow_dispatch`: Dispatched by `dispatch_builds.yaml` or manual

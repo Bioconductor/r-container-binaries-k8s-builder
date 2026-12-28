@@ -45,12 +45,8 @@ if ! [[ "${POD_DEADLINE_SECONDS}" =~ ^[1-9][0-9]*$ ]]; then
     exit 1
 fi
 
-# Record dispatched package
-mkdir -p "logs"
-echo "$PKG" >> "logs/dispatched-packages.txt"
-
 # Create Kubernetes Job manifest using heredoc
-cat << EOF | kubectl apply -n ${NAMESPACE} -f -
+if ! kubectl apply -n ${NAMESPACE} -f - << EOF
 apiVersion: batch/v1
 kind: Job
 metadata:
@@ -196,5 +192,14 @@ spec:
               - key: node-role.kubernetes.io/control-plane
                 operator: DoesNotExist
 EOF
+then
+    echo "::warning::Could not create the job for ${PKG}; it will be retried in the next run"
+    exit 1
+fi
+
+# Record the package only once its job exists; a recorded package is never
+# dispatched again.
+mkdir -p "logs"
+grep -qxF -- "$PKG" "logs/dispatched-packages.txt" 2>/dev/null || echo "$PKG" >> "logs/dispatched-packages.txt"
 
 echo "Dispatched job for package: ${PKG} with build-id: ${BUILD_ID_SHORT}"
