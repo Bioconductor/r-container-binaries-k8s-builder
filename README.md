@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 902 (42%)
+- **Successfully Built:** 914 (43%)
 - **Failed:** 7 (0%)
-- **In Progress:** 222
-- **Not Started:** 992
+- **In Progress:** 232
+- **Not Started:** 970
 
-**Progress:** 42%
+**Progress:** 43%
 ```
 █████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (902)
+## Successfully Built Packages (914)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 852 more ...*
+*... and 864 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (222)
+## In Progress (232)
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
@@ -97,7 +97,6 @@
 - ⏳ `CNORfeeder`
 - ⏳ `CNORfuzzy`
 - ⏳ `CNORode`
-- ⏳ `CNVMetrics`
 - ⏳ `CNViz`
 - ⏳ `CorNetto`
 - ⏳ `DAssemble`
@@ -117,6 +116,7 @@
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
+- ⏳ `MSA2dist`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
@@ -124,6 +124,14 @@
 - ⏳ `MetNet`
 - ⏳ `MethPed`
 - ⏳ `MicrobiotaProcess`
+- ⏳ `MsBackendMassbank`
+- ⏳ `MsBackendMetaboLights`
+- ⏳ `MsBackendMetabolomicsWorkbench`
+- ⏳ `MsBackendMgf`
+- ⏳ `MsBackendMsp`
+- ⏳ `MsBackendParquet`
+- ⏳ `MsBackendRawFileReader`
+- ⏳ `MsBackendSql`
 - ⏳ `MultiOmicsBridge`
 - ⏳ `MultimodalExperiment`
 - ⏳ `NADIA`
@@ -131,18 +139,10 @@
 - ⏳ `NanoStringNCTools`
 - ⏳ `OmniCorr`
 - ⏳ `PCAtools`
-- ⏳ `PWMEnrich`
-- ⏳ `Path2PPI`
-- ⏳ `PepSetTest`
-- ⏳ `PhyloProfile`
-- ⏳ `Pirat`
-- ⏳ `PlinkMatrix`
-- ⏳ `PolySTest`
-- ⏳ `ProteinBatcher`
 
-... and 172 more ...
+... and 182 more ...
 
-## Not Yet Started (992)
+## Not Yet Started (970)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 942 more ...
+... and 920 more ...
 
 ---
-*Last updated: 2026-12-29 22:08:42 UTC*
+*Last updated: 2026-12-29 22:11:47 UTC*
 *Packages with verified BBS status: 129*
