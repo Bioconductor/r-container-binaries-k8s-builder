@@ -1,0 +1,126 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'RNAdecay\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'RNAdecay'
+also installing the dependency ‘TMB’
+
+trying URL 'https://cloud.r-project.org/src/contrib/TMB_1.9.27.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/RNAdecay_1.35.0.tar.gz'
+* installing *source* package ‘TMB’ ...
+** this is package ‘TMB’ version ‘1.9.27’
+** package ‘TMB’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c external_metis.c -o external_metis.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ichol.cpp -o ichol.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c local_stubs.c -o local_stubs.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c solve_subset.c -o solve_subset.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/library/Matrix/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c utils.c -o utils.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o TMB.so external_metis.o ichol.o init.o local_stubs.o solve_subset.o utils.o -llapack -lblas -lgfortran -lm -lquadmath -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-TMB/00new/TMB/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TMB’ as ‘TMB_1.9.27_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TMB)
+* installing *source* package ‘RNAdecay’ ...
+** this is package ‘RNAdecay’ version ‘1.35.0’
+** using staged installation
+** libs
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_dExp_1sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_dExp_1sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_dExp_1sse.cpp -o general_dExp_1sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_dExp_1sse.so general_dExp_1sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_Exp_1sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_Exp_1sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_Exp_1sse.cpp -o general_Exp_1sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_Exp_1sse.so general_Exp_1sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_dExp_2sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_dExp_2sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_dExp_2sse.cpp -o general_dExp_2sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_dExp_2sse.so general_dExp_2sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_Exp_2sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_Exp_2sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_Exp_2sse.cpp -o general_Exp_2sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_Exp_2sse.so general_Exp_2sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_dExp_3sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_dExp_3sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_dExp_3sse.cpp -o general_dExp_3sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_dExp_3sse.so general_dExp_3sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_Exp_3sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_Exp_3sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_Exp_3sse.cpp -o general_Exp_3sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_Exp_3sse.so general_Exp_3sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_dExp_4sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_dExp_4sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_dExp_4sse.cpp -o general_dExp_4sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_dExp_4sse.so general_dExp_4sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+/usr/local/lib/R/bin/Rscript --vanilla -e "TMB::compile('general_Exp_4sse.cpp',safebounds=FALSE,safeunload=FALSE)"
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/tmp/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_general_Exp_4sse  -DCPPAD_FRAMEWORK  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c general_Exp_4sse.cpp -o general_Exp_4sse.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o general_Exp_4sse.so general_Exp_4sse.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/Rtmpelyacp/R.INSTALL952def0abe/RNAdecay/src'
+[1] 0
+installing to /tmp/library/00LOCK-RNAdecay/00new/RNAdecay/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RNAdecay’ as ‘RNAdecay_1.35.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RNAdecay)
+
+The downloaded source packages are in
+	‘/tmp/RtmpueyagU/downloaded_packages’
+
+real	7m42.998s
+user	7m4.332s
+sys	0m27.698s
