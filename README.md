@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 750 (35%)
+- **Successfully Built:** 760 (35%)
 - **Failed:** 6 (0%)
-- **In Progress:** 299
+- **In Progress:** 289
 - **Not Started:** 1068
 
-**Progress:** 35%
+**Progress:** 36%
 ```
-█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (750)
+## Successfully Built Packages (760)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 700 more ...*
+*... and 710 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,9 +87,8 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (299)
+## In Progress (289)
 - ⏳ `ACME`
-- ⏳ `Anaquin`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
@@ -110,18 +109,11 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `DECIPHER`
-- ⏳ `DEFormats`
-- ⏳ `DEGreport`
-- ⏳ `DELocal`
-- ⏳ `DEWSeq`
-- ⏳ `DEsubs`
 - ⏳ `DMRScan`
 - ⏳ `DNAshapeR`
 - ⏳ `DRIMSeq`
 - ⏳ `DelayedTensor`
 - ⏳ `DuckDBDataFrame`
-- ⏳ `EBSEA`
-- ⏳ `EGAD`
 - ⏳ `EnrichedHeatmap`
 - ⏳ `GMRP`
 - ⏳ `GeDi`
@@ -130,7 +122,6 @@
 - ⏳ `GenomicDataCommons`
 - ⏳ `GenomicDistributions`
 - ⏳ `GenomicTuples`
-- ⏳ `Glimma`
 - ⏳ `GrafGen`
 - ⏳ `HELP`
 - ⏳ `HTSFilter`
@@ -138,8 +129,17 @@
 - ⏳ `HybridExpress`
 - ⏳ `IgGeneUsage`
 - ⏳ `IntrinsicScan`
+- ⏳ `IsoBayes`
+- ⏳ `KEGGREST`
+- ⏳ `LACHESIS`
+- ⏳ `LRDE`
+- ⏳ `LimROTS`
+- ⏳ `LipidTrend`
+- ⏳ `MBASED`
+- ⏳ `MBQN`
+- ⏳ `MEDME`
 
-... and 249 more ...
+... and 239 more ...
 
 ## Not Yet Started (1068)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1018 more ...
 
 ---
-*Last updated: 2026-12-29 20:49:29 UTC*
+*Last updated: 2026-12-29 20:53:54 UTC*
 *Packages with verified BBS status: 125*
