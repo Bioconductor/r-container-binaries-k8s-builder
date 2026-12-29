@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 69 (3%)
+- **Successfully Built:** 77 (3%)
 - **Failed:** 0 (0%)
-- **In Progress:** 300
-- **Not Started:** 1754
+- **In Progress:** 311
+- **Not Started:** 1735
 
 **Progress:** 3%
 ```
 █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (69)
+## Successfully Built Packages (77)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -28,9 +28,12 @@
 | [ASGSCA](https://bioconductor.org/packages/3.25/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASGSCA) |
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
+| [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
+| [BANDITS](https://bioconductor.org/packages/3.25/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BANDITS) |
+| [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.25/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BaseSpaceR) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.25/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BeadDataPackR) |
@@ -42,11 +45,8 @@
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
 | [BufferedMatrix](https://bioconductor.org/packages/3.25/bioc/html/BufferedMatrix.html) | [log](logs/BufferedMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BufferedMatrix) |
-| [CARNIVAL](https://bioconductor.org/packages/3.25/bioc/html/CARNIVAL.html) | [log](logs/CARNIVAL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/CARNIVAL) |
-| [GIGSEA](https://bioconductor.org/packages/3.25/bioc/html/GIGSEA.html) | [log](logs/GIGSEA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GIGSEA) |
-| [GLAD](https://bioconductor.org/packages/3.25/bioc/html/GLAD.html) | [log](logs/GLAD/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GLAD) |
 
-*... and 19 more ...*
+*... and 27 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,12 +76,12 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (300)
-- ⏳ `AlphaBeta`
-- ⏳ `BANDITS`
-- ⏳ `BEclear`
+## In Progress (311)
+- ⏳ `AnVILAz`
+- ⏳ `AnnotationGx`
 - ⏳ `BenchHub`
 - ⏳ `BioCartaImage`
+- ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocWorkflowTools`
 - ⏳ `BufferedMatrixMethods`
@@ -98,23 +98,25 @@
 - ⏳ `CytoGLMM`
 - ⏳ `DART`
 - ⏳ `DCATS`
-- ⏳ `DEsingle`
+- ⏳ `DEGseq`
 - ⏳ `DNABarcodeCompatibility`
 - ⏳ `DNABarcodes`
 - ⏳ `DNAcopy`
 - ⏳ `DTA`
 - ⏳ `DeMAND`
-- ⏳ `DepInfeR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
 - ⏳ `DynDoc`
 - ⏳ `EBSeq`
+- ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
+- ⏳ `EnMCB`
 - ⏳ `EnhancedVolcano`
 - ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
 - ⏳ `FitHiC`
 - ⏳ `GAprediction`
+- ⏳ `GCPtools`
 - ⏳ `GEM`
 - ⏳ `GENIE3`
 - ⏳ `GEOfastq`
@@ -125,12 +127,10 @@
 - ⏳ `GSEAmining`
 - ⏳ `GSgalgoR`
 - ⏳ `GeneGA`
-- ⏳ `GeneOverlap`
-- ⏳ `GeneticsPed`
 
-... and 250 more ...
+... and 261 more ...
 
-## Not Yet Started (1754)
+## Not Yet Started (1735)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -156,7 +156,6 @@
 - ⏸️ `AffyRNADegradation`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AnVIL`
-- ⏸️ `AnVILAz`
 - ⏸️ `AnVILGCP`
 - ⏸️ `AnVILPublish`
 - ⏸️ `AnVILVRS`
@@ -165,7 +164,6 @@
 - ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationFilter`
 - ⏸️ `AnnotationForge`
-- ⏸️ `AnnotationGx`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
@@ -181,9 +179,11 @@
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUMHMM`
+- ⏸️ `BUS`
+- ⏸️ `BUScorrect`
 
-... and 1704 more ...
+... and 1685 more ...
 
 ---
-*Last updated: 2026-12-29 17:19:11 UTC*
-*Packages with verified BBS status: 61*
+*Last updated: 2026-12-29 17:22:16 UTC*
+*Packages with verified BBS status: 64*
