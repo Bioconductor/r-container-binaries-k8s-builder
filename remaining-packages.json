@@ -288,19 +288,9 @@
     "cigarillo",
     "BiocIO"
   ],
-  "AnVIL": [],
-  "AnVILGCP": [],
-  "AnVILPublish": [
-    "AnVIL",
-    "AnVILGCP"
-  ],
-  "AnVILVRS": [
-    "AnVILGCP"
-  ],
-  "AnVILWorkflow": [
-    "AnVILGCP",
-    "AnVIL"
-  ],
+  "AnVILPublish": [],
+  "AnVILVRS": [],
+  "AnVILWorkflow": [],
   "Anaquin": [
     "DESeq2",
     "S4Vectors",
@@ -708,7 +698,6 @@
     "GenomicFeatures",
     "Biostrings",
     "rtracklayer",
-    "rhdf5",
     "txdbmaker",
     "IRanges",
     "S4Vectors",
@@ -738,7 +727,6 @@
     "h5mread",
     "IRanges",
     "S4Arrays",
-    "rhdf5",
     "KEGGREST",
     "GenomicRanges",
     "XVector",
@@ -885,9 +873,7 @@
     "Biostrings"
   ],
   "BiocAzul": [
-    "AnVIL",
-    "AnVILPublish",
-    "AnVILGCP"
+    "AnVILPublish"
   ],
   "BiocBook": [],
   "BiocBuildReporter": [],
@@ -1226,7 +1212,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "CIMICE": [],
   "CLAMP": [
     "ComplexHeatmap",
     "IRanges",
@@ -1342,7 +1327,6 @@
     "bamsignals",
     "AnnotationDbi",
     "cn.mops",
-    "rhdf5",
     "XVector",
     "UCSC.utils",
     "SparseArray",
@@ -1375,9 +1359,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "CONCERTDR": [
-    "rhdf5"
-  ],
+  "CONCERTDR": [],
   "COTAN": [
     "BiocSingular",
     "ComplexHeatmap",
@@ -1458,7 +1440,6 @@
     "S4Vectors",
     "IRanges",
     "BSgenome",
-    "rhdf5",
     "XVector",
     "DelayedArray",
     "Seqinfo",
@@ -1860,7 +1841,6 @@
   ],
   "ChemmineOB": [],
   "ChemmineR": [],
-  "Chicago": [],
   "ChromHeatMap": [
     "annotate",
     "AnnotationDbi",
@@ -2037,7 +2017,6 @@
     "S4Vectors",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "rhdf5",
     "GenomicRanges",
     "DelayedArray",
     "IRanges",
@@ -2101,7 +2080,6 @@
     "GenomeInfoDb",
     "GenomicRanges",
     "cn.mops",
-    "rhdf5",
     "rtracklayer",
     "Seqinfo",
     "S4Vectors",
@@ -2623,7 +2601,6 @@
     "IRanges",
     "XVector",
     "h5mread",
-    "rhdf5",
     "ScaledMatrix",
     "beachmat"
   ],
@@ -2886,7 +2863,6 @@
     "Rgraphviz",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "SummarizedExperiment",
@@ -2947,7 +2923,6 @@
     "S4Vectors",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -3116,7 +3091,6 @@
     "Rsamtools",
     "S4Vectors",
     "IRanges",
-    "rhdf5",
     "BSgenome",
     "Biostrings",
     "AnnotationDbi",
@@ -3515,7 +3489,6 @@
   ],
   "GNOSIS": [
     "cBioPortalData",
-    "AnVIL",
     "MultiAssayExperiment",
     "Seqinfo",
     "GenomicRanges",
@@ -3782,7 +3755,6 @@
     "S4Vectors",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "IRanges",
@@ -4100,7 +4072,6 @@
     "Seqinfo",
     "GenomeInfoDb",
     "AnnotationHub",
-    "rhdf5",
     "DelayedArray",
     "HDF5Array",
     "XVector",
@@ -4303,7 +4274,6 @@
     "S4Vectors",
     "IRanges",
     "S4Arrays",
-    "rhdf5",
     "XVector"
   ],
   "HELP": [],
@@ -4381,7 +4351,6 @@
     "Biostrings"
   ],
   "HiCBricks": [
-    "rhdf5",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -4392,7 +4361,6 @@
     "GenomicRanges",
     "IRanges",
     "S4Vectors",
-    "rhdf5",
     "rtracklayer",
     "XVector",
     "Seqinfo",
@@ -4443,7 +4411,6 @@
     "MultiAssayExperiment",
     "RaggedExperiment",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "KEGGREST",
     "UCSC.utils",
@@ -4956,7 +4923,6 @@
     "S4Vectors",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "rhdf5",
     "BiocIO",
     "DelayedArray",
     "GenomicRanges",
@@ -5218,7 +5184,6 @@
     "maaslin3"
   ],
   "MOFA2": [
-    "rhdf5",
     "HDF5Array",
     "DelayedArray",
     "SparseArray",
@@ -5729,7 +5694,6 @@
   "MoleculeExperiment": [
     "SpatialExperiment",
     "EBImage",
-    "rhdf5",
     "S4Vectors",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -5901,7 +5865,6 @@
     "S4Vectors",
     "Spectra",
     "MsCoreUtils",
-    "rhdf5",
     "IRanges",
     "SummarizedExperiment",
     "QFeatures",
@@ -5954,7 +5917,6 @@
   ],
   "MuData": [
     "S4Vectors",
-    "rhdf5",
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -6592,7 +6554,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "PROcess": [],
   "PSMatch": [
     "S4Vectors",
     "Spectra",
@@ -6756,7 +6717,6 @@
     "GenomicRanges",
     "S4Vectors",
     "IRanges",
-    "Chicago",
     "rtracklayer",
     "Seqinfo",
     "XVector",
@@ -6846,7 +6806,6 @@
     "Rsamtools",
     "Biostrings",
     "rtracklayer",
-    "rhdf5",
     "XVector",
     "AnnotationDbi",
     "BSgenome",
@@ -7183,7 +7142,6 @@
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
-    "rhdf5",
     "HDF5Array",
     "SparseArray",
     "Biostrings",
@@ -7221,7 +7179,6 @@
     "SummarizedExperiment",
     "h5mread",
     "S4Arrays",
-    "rhdf5",
     "KEGGREST",
     "GenomicAlignments",
     "BiocIO",
@@ -7624,7 +7581,6 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationHub",
-    "rhdf5",
     "HDF5Array",
     "KEGGREST",
     "GenomicAlignments",
@@ -8258,7 +8214,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "SIMAT": [],
   "SMITE": [
     "GenomicRanges",
     "AnnotationDbi",
@@ -8845,8 +8800,7 @@
     "alabaster.base",
     "IRanges",
     "MsCoreUtils",
-    "MetaboCoreUtils",
-    "rhdf5"
+    "MetaboCoreUtils"
   ],
   "SpectriPy": [
     "Spectra",
@@ -8923,7 +8877,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "SpatialExperiment",
-    "rhdf5",
     "GenomicRanges",
     "IRanges",
     "Seqinfo",
@@ -9115,7 +9068,6 @@
     "GenomicRanges",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "GSEABase",
@@ -9272,7 +9224,6 @@
     "Seqinfo",
     "GenomicRanges",
     "HDF5Array",
-    "rhdf5",
     "S4Vectors",
     "DelayedArray",
     "IRanges",
@@ -9506,7 +9457,6 @@
     "BiocIO",
     "SparseArray"
   ],
-  "TargetDecoy": [],
   "TiDEomics": [
     "clusterProfiler",
     "ComplexHeatmap",
@@ -9870,7 +9820,6 @@
     "DelayedArray",
     "BiocIO",
     "AnnotationHub",
-    "rhdf5",
     "HDF5Array",
     "biomaRt",
     "ensembldb",
@@ -9940,7 +9889,6 @@
     "Seqinfo",
     "GenomicRanges",
     "HDF5Array",
-    "rhdf5",
     "DelayedArray",
     "IRanges",
     "S4Arrays",
@@ -10025,7 +9973,6 @@
     "Seqinfo",
     "GenomicRanges",
     "HDF5Array",
-    "rhdf5",
     "DelayedArray",
     "IRanges",
     "S4Arrays",
@@ -10283,7 +10230,6 @@
     "alabaster.bumpy",
     "alabaster.mae",
     "S4Vectors",
-    "rhdf5",
     "DelayedArray",
     "S4Arrays",
     "SparseArray",
@@ -10311,13 +10257,11 @@
     "cigarillo"
   ],
   "alabaster.base": [
-    "S4Vectors",
-    "rhdf5"
+    "S4Vectors"
   ],
   "alabaster.bumpy": [
     "BumpyMatrix",
     "alabaster.base",
-    "rhdf5",
     "S4Vectors",
     "IRanges"
   ],
@@ -10325,7 +10269,6 @@
     "alabaster.base",
     "S4Vectors",
     "Rsamtools",
-    "rhdf5",
     "Seqinfo",
     "GenomicRanges",
     "Biostrings",
@@ -10337,7 +10280,6 @@
     "alabaster.base",
     "alabaster.se",
     "S4Vectors",
-    "rhdf5",
     "SummarizedExperiment",
     "DelayedArray",
     "GenomicRanges",
@@ -10357,7 +10299,6 @@
     "DelayedArray",
     "S4Arrays",
     "SparseArray",
-    "rhdf5",
     "HDF5Array",
     "IRanges",
     "XVector",
@@ -10368,7 +10309,6 @@
     "alabaster.base",
     "IRanges",
     "Seqinfo",
-    "rhdf5",
     "S4Vectors"
   ],
   "alabaster.sce": [
@@ -10379,7 +10319,6 @@
     "S4Vectors",
     "GenomicRanges",
     "DelayedArray",
-    "rhdf5",
     "alabaster.ranges",
     "alabaster.matrix",
     "IRanges",
@@ -10401,7 +10340,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "rhdf5",
     "SparseArray",
     "HDF5Array",
     "XVector",
@@ -10412,7 +10350,6 @@
     "alabaster.base",
     "S4Vectors",
     "alabaster.sce",
-    "rhdf5",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "alabaster.se",
@@ -10434,8 +10371,7 @@
     "S4Vectors",
     "IRanges",
     "XVector",
-    "Seqinfo",
-    "rhdf5"
+    "Seqinfo"
   ],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
@@ -10447,7 +10383,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "IRanges",
-    "rhdf5",
     "alabaster.se",
     "XVector",
     "Seqinfo",
@@ -10467,7 +10402,6 @@
     "alabaster.se",
     "alabaster.string",
     "Rsamtools",
-    "rhdf5",
     "Seqinfo",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -10741,7 +10675,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "rhdf5",
     "SparseArray",
     "HDF5Array",
     "XVector",
@@ -10760,7 +10693,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "rhdf5",
     "SparseArray",
     "HDF5Array",
     "XVector",
@@ -10780,7 +10712,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "rhdf5",
     "SparseArray",
     "HDF5Array",
     "XVector",
@@ -10955,7 +10886,6 @@
     "h5mread",
     "S4Vectors",
     "IRanges",
-    "rhdf5",
     "XVector"
   ],
   "beachmat.tiledb": [
@@ -10979,7 +10909,6 @@
     "XVector"
   ],
   "bedbaser": [
-    "AnVIL",
     "GenomeInfoDb",
     "GenomicRanges",
     "rtracklayer",
@@ -11039,7 +10968,6 @@
     "DOSE",
     "clusterProfiler",
     "ReactomePA",
-    "AnVIL",
     "MultiAssayExperiment",
     "Seqinfo",
     "GenomicRanges",
@@ -11246,7 +11174,6 @@
     "SummarizedExperiment",
     "GenomicRanges",
     "IRanges",
-    "rhdf5",
     "Seqinfo",
     "S4Vectors",
     "sva",
@@ -11353,7 +11280,6 @@
     "cigarillo"
   ],
   "cBioPortalData": [
-    "AnVIL",
     "MultiAssayExperiment",
     "Seqinfo",
     "GenomicRanges",
@@ -11383,7 +11309,6 @@
   "cTRAP": [
     "AnnotationDbi",
     "AnnotationHub",
-    "rhdf5",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
@@ -11432,7 +11357,6 @@
     "GSEABase",
     "geNetClassifier",
     "phenoTest",
-    "AnVIL",
     "MultiAssayExperiment",
     "Seqinfo",
     "GenomicRanges",
@@ -11597,7 +11521,6 @@
   "cbaf": [
     "cBioPortalData",
     "genefilter",
-    "AnVIL",
     "MultiAssayExperiment",
     "Seqinfo",
     "GenomicRanges",
@@ -11688,7 +11611,6 @@
     "DelayedArray",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "XVector"
   ],
   "cellbaseR": [
@@ -11797,7 +11719,6 @@
   ],
   "chihaya": [
     "DelayedArray",
-    "rhdf5",
     "S4Arrays",
     "HDF5Array",
     "S4Vectors",
@@ -12276,7 +12197,6 @@
     "beachmat",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "XVector"
   ],
   "consICA": [
@@ -12301,7 +12221,6 @@
     "S4Vectors",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "IRanges",
@@ -12691,7 +12610,6 @@
     "KEGGREST",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "GSEABase",
@@ -13482,7 +13400,6 @@
     "Rsamtools",
     "csaw",
     "S4Vectors",
-    "rhdf5",
     "GreyListChIP",
     "S4Arrays",
     "DelayedArray",
@@ -14302,7 +14219,6 @@
   ],
   "gep2pep": [
     "GSEABase",
-    "rhdf5",
     "annotate",
     "graph",
     "AnnotationDbi",
@@ -14462,7 +14378,6 @@
     "IRanges",
     "XVector",
     "h5mread",
-    "rhdf5",
     "GenomicRanges",
     "Seqinfo"
   ],
@@ -14752,7 +14667,6 @@
     "cigarillo"
   ],
   "h5mread": [
-    "rhdf5",
     "SparseArray",
     "S4Vectors",
     "IRanges",
@@ -14760,7 +14674,6 @@
     "XVector"
   ],
   "h5vc": [
-    "rhdf5",
     "S4Vectors",
     "IRanges",
     "Biostrings",
@@ -15268,7 +15181,6 @@
     "MultiAssayExperiment",
     "RaggedExperiment",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "KEGGREST",
     "UCSC.utils",
@@ -15679,7 +15591,6 @@
     "beachmat",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "XVector"
   ],
   "levi": [
@@ -16224,7 +16135,6 @@
     "S4Arrays",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "XVector"
   ],
   "methylVCF": [
@@ -17426,7 +17336,6 @@
     "S4Vectors",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "IRanges",
@@ -17464,7 +17373,6 @@
     "AnnotationDbi",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "KEGGREST",
     "XVector",
     "Biostrings"
@@ -17732,7 +17640,6 @@
   ],
   "phantasus": [
     "GEOquery",
-    "rhdf5",
     "AnnotationDbi",
     "DESeq2",
     "apeglm",
@@ -17828,7 +17735,6 @@
     "S4Vectors",
     "S4Arrays",
     "HDF5Array",
-    "rhdf5",
     "SparseArray",
     "DelayedArray",
     "IRanges",
@@ -18044,7 +17950,6 @@
     "GenomeInfoDb",
     "BSgenome",
     "AnnotationHub",
-    "rhdf5",
     "DelayedArray",
     "HDF5Array",
     "biomaRt",
@@ -18753,7 +18658,6 @@
     "GenomeInfoDb",
     "cigarillo"
   ],
-  "rhdf5": [],
   "rhdf5client": [
     "DelayedArray",
     "S4Vectors",
@@ -18785,7 +18689,6 @@
     "XVector"
   ],
   "ribor": [
-    "rhdf5",
     "S4Vectors"
   ],
   "ribosomeProfilingQC": [
@@ -19285,9 +19188,7 @@
     "SparseArray",
     "XVector"
   ],
-  "scMitoMut": [
-    "rhdf5"
-  ],
+  "scMitoMut": [],
   "scMultiSim": [
     "SummarizedExperiment",
     "GenomicRanges",
@@ -19360,7 +19261,6 @@
     "GenomicRanges",
     "GenomeInfoDb",
     "IRanges",
-    "rhdf5",
     "Rsamtools",
     "rtracklayer",
     "S4Vectors",
@@ -19952,7 +19852,6 @@
     "AnnotationDbi",
     "ExperimentHub",
     "HDF5Array",
-    "rhdf5",
     "GSEABase",
     "DelayedArray",
     "DOSE",
@@ -20883,9 +20782,7 @@
     "SparseArray"
   ],
   "terraTCGAdata": [
-    "AnVILGCP",
     "MultiAssayExperiment",
-    "AnVIL",
     "GenomicRanges",
     "RaggedExperiment",
     "S4Vectors",
@@ -21173,7 +21070,6 @@
     "GenomicRanges",
     "Seqinfo",
     "h5mread",
-    "rhdf5",
     "XVector"
   ],
   "transite": [
@@ -21428,7 +21324,6 @@
     "S4Arrays",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "XVector",
     "Biostrings",
     "rtracklayer",
@@ -21630,7 +21525,6 @@
     "DelayedArray",
     "SparseArray",
     "h5mread",
-    "rhdf5",
     "BiocIO",
     "XVector"
   ],
