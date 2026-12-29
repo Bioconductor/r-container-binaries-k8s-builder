@@ -1,0 +1,171 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'OmicsMLRepoR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'OmicsMLRepoR'
+also installing the dependencies ‘RaggedExperiment’, ‘RTCGAToolbox’, ‘TCGAutils’, ‘data.tree’, ‘DiagrammeR’, ‘curatedMetagenomicData’, ‘cBioPortalData’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/RaggedExperiment_1.39.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/RTCGAToolbox_2.99.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/TCGAutils_1.35.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/data.tree_1.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/DiagrammeR_1.0.12.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/curatedMetagenomicData_3.23.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cBioPortalData_2.27.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/OmicsMLRepoR_1.9.0.tar.gz'
+* installing *source* package ‘RaggedExperiment’ ...
+** this is package ‘RaggedExperiment’ version ‘1.39.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RaggedExperiment’ as ‘RaggedExperiment_1.39.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RaggedExperiment)
+* installing *source* package ‘data.tree’ ...
+** this is package ‘data.tree’ version ‘1.2.0’
+** package ‘data.tree’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘data.tree’ as ‘data.tree_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (data.tree)
+* installing *source* package ‘DiagrammeR’ ...
+** this is package ‘DiagrammeR’ version ‘1.0.12’
+** package ‘DiagrammeR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DiagrammeR’ as ‘DiagrammeR_1.0.12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DiagrammeR)
+* installing *source* package ‘curatedMetagenomicData’ ...
+** this is package ‘curatedMetagenomicData’ version ‘3.23.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘curatedMetagenomicData’ as ‘curatedMetagenomicData_3.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (curatedMetagenomicData)
+* installing *source* package ‘TCGAutils’ ...
+** this is package ‘TCGAutils’ version ‘1.35.4’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TCGAutils’ as ‘TCGAutils_1.35.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TCGAutils)
+* installing *source* package ‘OmicsMLRepoR’ ...
+** this is package ‘OmicsMLRepoR’ version ‘1.9.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OmicsMLRepoR’ as ‘OmicsMLRepoR_1.9.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OmicsMLRepoR)
+* installing *source* package ‘RTCGAToolbox’ ...
+** this is package ‘RTCGAToolbox’ version ‘2.99.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RTCGAToolbox’ as ‘RTCGAToolbox_2.99.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RTCGAToolbox)
+* installing *source* package ‘cBioPortalData’ ...
+** this is package ‘cBioPortalData’ version ‘2.27.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cBioPortalData’ as ‘cBioPortalData_2.27.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cBioPortalData)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpzs6qiE/downloaded_packages’
+
+real	2m13.158s
+user	1m56.801s
+sys	0m14.784s
