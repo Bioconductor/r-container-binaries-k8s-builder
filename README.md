@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 719 (33%)
+- **Successfully Built:** 723 (34%)
 - **Failed:** 6 (0%)
-- **In Progress:** 128
-- **Not Started:** 1270
+- **In Progress:** 132
+- **Not Started:** 1262
 
 **Progress:** 34%
 ```
 █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (719)
+## Successfully Built Packages (723)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 
-*... and 669 more ...*
+*... and 673 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (128)
+## In Progress (132)
 - ⏳ `ACME`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -95,6 +95,8 @@
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
 - ⏳ `BiocBuildReporter`
+- ⏳ `BiocNeighbors`
+- ⏳ `BiocSingular`
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
@@ -118,6 +120,7 @@
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `MEDME`
+- ⏳ `MOFA2`
 - ⏳ `MOGAMUN`
 - ⏳ `MSstats`
 - ⏳ `MethPed`
@@ -135,13 +138,10 @@
 - ⏳ `RAMEN`
 - ⏳ `RLassoCox`
 - ⏳ `RcwlPipelines`
-- ⏳ `Rsamtools`
-- ⏳ `SELEX`
-- ⏳ `SeqArray`
 
-... and 78 more ...
+... and 82 more ...
 
-## Not Yet Started (1270)
+## Not Yet Started (1262)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BioGA`
 - ⏸️ `BioNAR`
 
-... and 1220 more ...
+... and 1212 more ...
 
 ---
-*Last updated: 2026-12-29 20:31:02 UTC*
+*Last updated: 2026-12-29 20:32:39 UTC*
 *Packages with verified BBS status: 124*
