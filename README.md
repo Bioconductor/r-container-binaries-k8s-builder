@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 89 (4%)
+- **Successfully Built:** 91 (4%)
 - **Failed:** 0 (0%)
-- **In Progress:** 299
+- **In Progress:** 297
 - **Not Started:** 1735
 
 **Progress:** 4%
@@ -16,7 +16,7 @@
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (89)
+## Successfully Built Packages (91)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
 
-*... and 39 more ...*
+*... and 41 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (299)
+## In Progress (297)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -128,7 +128,7 @@
 - ⏳ `GeneOverlap`
 - ⏳ `GeneticsPed`
 
-... and 249 more ...
+... and 247 more ...
 
 ## Not Yet Started (1735)
 - ⏸️ `ABSSeq`
@@ -185,5 +185,5 @@
 ... and 1685 more ...
 
 ---
-*Last updated: 2026-12-29 17:33:44 UTC*
+*Last updated: 2026-12-29 17:35:16 UTC*
 *Packages with verified BBS status: 65*
