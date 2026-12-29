@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 997 (46%)
+- **Successfully Built:** 999 (47%)
 - **Failed:** 7 (0%)
-- **In Progress:** 256
-- **Not Started:** 863
+- **In Progress:** 255
+- **Not Started:** 862
 
 **Progress:** 47%
 ```
 ███████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (997)
+## Successfully Built Packages (999)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 947 more ...*
+*... and 949 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (256)
+## In Progress (255)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
@@ -127,7 +127,6 @@
 - ⏳ `HiCBricks`
 - ⏳ `ILoReg`
 - ⏳ `IgGeneUsage`
-- ⏳ `IntegratedLearner`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
 - ⏳ `LinkHD`
@@ -139,10 +138,11 @@
 - ⏳ `MOMA`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
+- ⏳ `MSstatsTMT`
 
-... and 206 more ...
+... and 205 more ...
 
-## Not Yet Started (863)
+## Not Yet Started (862)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
 
-... and 813 more ...
+... and 812 more ...
 
 ---
-*Last updated: 2026-12-29 23:19:25 UTC*
+*Last updated: 2026-12-29 23:22:43 UTC*
 *Packages with verified BBS status: 131*
