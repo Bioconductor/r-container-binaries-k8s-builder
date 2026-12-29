@@ -1,0 +1,74 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'rcellminer\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'rcellminer'
+also installing the dependencies ‘rcellminerData’, ‘heatmaply’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/rcellminerData_2.37.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/heatmaply_1.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/rcellminer_2.37.0.tar.gz'
+* installing *source* package ‘rcellminerData’ ...
+** this is package ‘rcellminerData’ version ‘2.37.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcellminerData’ as ‘rcellminerData_2.37.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcellminerData)
+* installing *source* package ‘heatmaply’ ...
+** this is package ‘heatmaply’ version ‘1.6.0’
+** package ‘heatmaply’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘heatmaply’ as ‘heatmaply_1.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (heatmaply)
+* installing *source* package ‘rcellminer’ ...
+** this is package ‘rcellminer’ version ‘2.37.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcellminer’ as ‘rcellminer_2.37.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcellminer)
+
+The downloaded source packages are in
+	‘/tmp/RtmpFoJqV0/downloaded_packages’
+
+real	4m59.774s
+user	4m27.905s
+sys	0m13.665s

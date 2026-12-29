@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 615 (28%)
+- **Successfully Built:** 640 (30%)
 - **Failed:** 6 (0%)
-- **In Progress:** 98
+- **In Progress:** 73
 - **Not Started:** 1404
 
-**Progress:** 29%
+**Progress:** 30%
 ```
-██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (615)
+## Successfully Built Packages (640)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 565 more ...*
+*... and 590 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,50 +87,30 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (98)
+## In Progress (73)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
-- ⏳ `GSEAlm`
-- ⏳ `GWASTools`
-- ⏳ `GeneExpressionSignature`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
 - ⏳ `HELP`
-- ⏳ `HEM`
 - ⏳ `HMMcopy`
-- ⏳ `HybridMTest`
 - ⏳ `MOGAMUN`
 - ⏳ `MSstats`
 - ⏳ `MetaboCoreUtils`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
-- ⏳ `MiPP`
-- ⏳ `Mulcom`
 - ⏳ `NCIgraph`
 - ⏳ `NOISeq`
-- ⏳ `NanoStringDiff`
-- ⏳ `NanoTube`
-- ⏳ `OncoSimulR`
-- ⏳ `PLPE`
 - ⏳ `Path2PPI`
-- ⏳ `RIVER`
 - ⏳ `RLassoCox`
-- ⏳ `ROTS`
-- ⏳ `RTCA`
-- ⏳ `RUVcorr`
 - ⏳ `RcwlPipelines`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
-- ⏳ `S4Arrays`
 - ⏳ `SPEM`
-- ⏳ `STRprofilerR`
-- ⏳ `Seqinfo`
 - ⏳ `SpeCond`
 - ⏳ `TPP`
-- ⏳ `TRONCO`
-- ⏳ `XVector`
 - ⏳ `a4Core`
 - ⏳ `affxparser`
 - ⏳ `affycomp`
@@ -138,8 +118,28 @@
 - ⏳ `apbCatalogR`
 - ⏳ `biocViews`
 - ⏳ `cancerclass`
+- ⏳ `cellmig`
+- ⏳ `clippda`
+- ⏳ `clusterStab`
+- ⏳ `cogena`
+- ⏳ `convert`
+- ⏳ `copa`
+- ⏳ `ddCt`
+- ⏳ `diggit`
+- ⏳ `drugfindR`
+- ⏳ `dyebias`
+- ⏳ `epiNEM`
+- ⏳ `fabia`
+- ⏳ `factDesign`
+- ⏳ `geneClassifiers`
+- ⏳ `ggtreeDendro`
+- ⏳ `ggtreeExtra`
+- ⏳ `ggtreeSpace`
+- ⏳ `hypergraph`
+- ⏳ `iBMQ`
+- ⏳ `iterativeBMA`
 
-... and 48 more ...
+... and 23 more ...
 
 ## Not Yet Started (1404)
 - ⏸️ `ABarray`
@@ -196,5 +196,5 @@
 ... and 1354 more ...
 
 ---
-*Last updated: 2026-12-29 19:59:43 UTC*
+*Last updated: 2026-12-29 20:06:11 UTC*
 *Packages with verified BBS status: 120*
