@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 664 (31%)
+- **Successfully Built:** 675 (31%)
 - **Failed:** 6 (0%)
-- **In Progress:** 104
-- **Not Started:** 1349
+- **In Progress:** 96
+- **Not Started:** 1346
 
-**Progress:** 31%
+**Progress:** 32%
 ```
-███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (664)
+## Successfully Built Packages (675)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,17 +46,17 @@
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 
-*... and 614 more ...*
+*... and 625 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [timecourse](https://bioconductor.org/packages/3.25/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.25/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.25/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.25/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/toppgene) |
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
+| [trio](https://bioconductor.org/packages/3.25/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/trio) |
 | [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
 | [ttgsea](https://bioconductor.org/packages/3.25/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ttgsea) |
 | [tweeDEseq](https://bioconductor.org/packages/3.25/bioc/html/tweeDEseq.html) | [log](logs/tweeDEseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tweeDEseq) |
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (104)
+## In Progress (96)
 - ⏳ `ACME`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
@@ -98,7 +98,6 @@
 - ⏳ `DECIPHER`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
-- ⏳ `GenomicRanges`
 - ⏳ `HELP`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
@@ -131,17 +130,18 @@
 - ⏳ `apbCatalogR`
 - ⏳ `biocViews`
 - ⏳ `cancerclass`
-- ⏳ `cellmig`
 - ⏳ `cigarillo`
 - ⏳ `cleaver`
 - ⏳ `clippda`
 - ⏳ `clusterStab`
 - ⏳ `coRdon`
 - ⏳ `cogena`
+- ⏳ `cogeqc`
+- ⏳ `convert`
 
-... and 54 more ...
+... and 46 more ...
 
-## Not Yet Started (1349)
+## Not Yet Started (1346)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
 
-... and 1299 more ...
+... and 1296 more ...
 
 ---
-*Last updated: 2026-12-29 20:13:04 UTC*
-*Packages with verified BBS status: 121*
+*Last updated: 2026-12-29 20:15:30 UTC*
+*Packages with verified BBS status: 122*
