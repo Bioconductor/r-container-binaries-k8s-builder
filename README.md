@@ -6,21 +6,22 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 654 (30%)
+- **Successfully Built:** 664 (31%)
 - **Failed:** 6 (0%)
-- **In Progress:** 76
-- **Not Started:** 1387
+- **In Progress:** 104
+- **Not Started:** 1349
 
 **Progress:** 31%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (654)
+## Successfully Built Packages (664)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
 | [ABSSeq](https://bioconductor.org/packages/3.25/bioc/html/ABSSeq.html) | [log](logs/ABSSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ABSSeq) |
+| [ABarray](https://bioconductor.org/packages/3.25/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ABarray) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
 | [ANCOMBC](https://bioconductor.org/packages/3.25/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANCOMBC) |
@@ -44,9 +45,8 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
-| [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 604 more ...*
+*... and 614 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,61 +87,61 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (76)
-- ⏳ `ABarray`
+## In Progress (104)
 - ⏳ `ACME`
+- ⏳ `BCRANK`
+- ⏳ `BRAIN`
 - ⏳ `BiocBuildReporter`
+- ⏳ `CGRphylo2`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
+- ⏳ `DECIPHER`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
 - ⏳ `GenomicRanges`
 - ⏳ `HELP`
+- ⏳ `KEGGREST`
+- ⏳ `LACHESIS`
+- ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MSstats`
 - ⏳ `MethPed`
+- ⏳ `MultipleAlignment`
 - ⏳ `NCIgraph`
 - ⏳ `NOISeq`
-- ⏳ `NormqPCR`
-- ⏳ `OCplus`
+- ⏳ `NanoStringNCTools`
+- ⏳ `PWMEnrich`
 - ⏳ `Path2PPI`
+- ⏳ `PhyloProfile`
+- ⏳ `R4RNA`
 - ⏳ `RLassoCox`
-- ⏳ `RTopper`
 - ⏳ `Rarr`
 - ⏳ `RcwlPipelines`
+- ⏳ `SELEX`
 - ⏳ `SparseArray`
-- ⏳ `TMixClust`
+- ⏳ `Spectra`
+- ⏳ `Structstrings`
+- ⏳ `SynMut`
 - ⏳ `TPP`
 - ⏳ `a4Core`
-- ⏳ `aCGH`
 - ⏳ `affxparser`
 - ⏳ `affycomp`
+- ⏳ `alabaster.string`
 - ⏳ `annotationTools`
-- ⏳ `anota`
 - ⏳ `apbCatalogR`
 - ⏳ `biocViews`
 - ⏳ `cancerclass`
 - ⏳ `cellmig`
+- ⏳ `cigarillo`
+- ⏳ `cleaver`
 - ⏳ `clippda`
 - ⏳ `clusterStab`
+- ⏳ `coRdon`
 - ⏳ `cogena`
-- ⏳ `convert`
-- ⏳ `copa`
-- ⏳ `ddCt`
-- ⏳ `drugfindR`
-- ⏳ `dyebias`
-- ⏳ `epiNEM`
-- ⏳ `fabia`
-- ⏳ `factDesign`
-- ⏳ `geneClassifiers`
-- ⏳ `ggtreeDendro`
-- ⏳ `ggtreeSpace`
-- ⏳ `hypergraph`
-- ⏳ `iBMQ`
 
-... and 26 more ...
+... and 54 more ...
 
-## Not Yet Started (1387)
+## Not Yet Started (1349)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -167,12 +167,10 @@
 - ⏸️ `ArrayExpress`
 - ⏸️ `AssessORF`
 - ⏸️ `BBCAnalyzer`
-- ⏸️ `BCRANK`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
@@ -192,9 +190,11 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 - ⏸️ `BiSeq`
+- ⏸️ `BicARE`
+- ⏸️ `BindingSiteFinder`
 
-... and 1337 more ...
+... and 1299 more ...
 
 ---
-*Last updated: 2026-12-29 20:10:22 UTC*
-*Packages with verified BBS status: 120*
+*Last updated: 2026-12-29 20:13:04 UTC*
+*Packages with verified BBS status: 121*
