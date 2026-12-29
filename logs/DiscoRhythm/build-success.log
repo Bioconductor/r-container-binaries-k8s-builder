@@ -1,0 +1,259 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DiscoRhythm\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DiscoRhythm'
+also installing the dependencies ‘qvcalc’, ‘relimp’, ‘gnm’, ‘MetaCycle’, ‘ggExtra’
+
+trying URL 'https://cloud.r-project.org/src/contrib/qvcalc_1.0.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/relimp_1.0-5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/gnm_1.1-5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/MetaCycle_1.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggExtra_0.11.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DiscoRhythm_1.31.0.tar.gz'
+* installing *source* package ‘qvcalc’ ...
+** this is package ‘qvcalc’ version ‘1.0.4’
+** package ‘qvcalc’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘qvcalc’ as ‘qvcalc_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (qvcalc)
+* installing *source* package ‘relimp’ ...
+** this is package ‘relimp’ version ‘1.0-5’
+** package ‘relimp’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘relimp’ as ‘relimp_1.0-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (relimp)
+* installing *source* package ‘ggExtra’ ...
+** this is package ‘ggExtra’ version ‘0.11.0’
+** package ‘ggExtra’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggExtra’ as ‘ggExtra_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggExtra)
+* installing *source* package ‘gnm’ ...
+** this is package ‘gnm’ version ‘1.1-5’
+** package ‘gnm’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gnm.c -o gnm.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o gnm.so gnm.o -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-gnm/00new/gnm/libs
+** R
+** data
+*** moving datasets to lazyload DB
+Warning in structure(c(1L, 1L, 4L, 4L, 1L, 1L, 4L, 1L, 4L, 1L, 4L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(party = structure(c(1L, 1L, 4L, 4L, 1L, 1L, 4L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 4L, 4L, 1L, 1L, 4L, 1L, 4L, 1L, 4L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(party = structure(c(1L, 1L, 4L, 4L, 1L, 1L, 4L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(2L, 5L, 6L, 2L, 3L, 5L, 6L, 4L, 5L, 5L, 6L, 2L, 4L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(x1 = c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(2L, 5L, 6L, 2L, 3L, 5L, 6L, 4L, 5L, 5L, 6L, 2L, 4L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(x1 = c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 5L, 6L, 7L, 8L, 9L, 10L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(y = c(5e-04, 0, 0, 0.001, 0.0025, 5e-04, 0.005,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 5L, 6L, 7L, 8L, 9L, 10L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(y = c(5e-04, 0, 0, 0.001, 0.0025, 5e-04, 0.005,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 8L, 9L, 10L, 11L, 12L, 13L, 14L, 15L, 2L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(height = c(81, 72.3, 79.3, 88.5, 78.5, 89.3, 94.3,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 8L, 9L, 10L, 11L, 12L, 13L, 14L, 15L, 2L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(height = c(81, 72.3, 79.3, 88.5, 78.5, 89.3, 94.3,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(list(vote = c("1", "2"), class = c("1", "2", "3", "4",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(as.integer(c(37, 5, 19, 4, 30, 4, 22, 8, 38, 9, 38,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(vote = c("1", "2"), class = c("1", "2", "3", "4",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(as.integer(c(37, 5, 19, 4, 30, 4, 22, 8, 38, 9, 38,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(origin = c("I", "II", "III", "IVa", "IVb", "IVc",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(311, 161, 128, 88, 36, 43, 356, 150, 12, 130, 128,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(origin = c("I", "II", "III", "IVa", "IVb", "IVc",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(311, 161, 128, 88, 36, 43, 356, 150, 12, 130, 128,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(r = c("SM", "MPS", "OMO", "GMA", "PDM", "TPE",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(37, 11, 14, 20, 9, 13, 8, 16, 22, 8, 14, 1, 17, 7,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(r = c("SM", "MPS", "OMO", "GMA", "PDM", "TPE",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(37, 11, 14, 20, 9, 13, 8, 16, 22, 8, 14, 1, 17, 7,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 3L, 3L, 3L, 3L, 4L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 1L, 2L, 3L, 4L, 1L, 2L, 3L, 4L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(count = c(64L, 94L, 58L, 46L, 57L, 94L, 54L, 40L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 3L, 3L, 3L, 3L, 4L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 1L, 2L, 3L, 4L, 1L, 2L, 3L, 4L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(count = c(64L, 94L, 58L, 46L, 57L, 94L, 54L, 40L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 3L, 3L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 5L, 1L, 2L, 3L, 4L, 5L, 1L, 2L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(percentage = c(11, 22, 17, 13, 21, 13, 23, 0,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 3L, 3L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 2L, 3L, 4L, 5L, 1L, 2L, 3L, 4L, 5L, 1L, 2L, 3L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(percentage = c(11, 22, 17, 13, 21, 13, 23, 0,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 2L, 1L, 1L, 2L, 2L, 1L, 1L, 2L, 2L, 1L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 2L, 2L, 2L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(yield = c(8132L, 6691L, 7163L, 5632L, 5942L, 5164L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 2L, 1L, 1L, 2L, 2L, 1L, 1L, 2L, 2L, 1L, 1L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(2L, 2L, 2L, 2L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 1L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L,  :
+  Replacing special names ‘.Label’ is deprecated; use ‘levels’ instead.
+Warning in structure(list(yield = c(8132L, 6691L, 7163L, 5632L, 5942L, 5164L,  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(list(educ = c("1", "2", "3", "4", "5"), orig = c("1",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(7, 3, 16, 14, 135, 5, 9, 5, 9, 54, 13, 13, 18, 30,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+Warning in structure(list(educ = c("1", "2", "3", "4", "5"), orig = c("1",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(c(7, 3, 16, 14, 135, 5, 9, 5, 9, 54, 13, 13, 18, 30,  :
+  Replacing special names ‘.Dim’, ‘.Dimnames’ is deprecated; use ‘dim’, ‘dimnames’ instead.
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gnm’ as ‘gnm_1.1-5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gnm)
+* installing *source* package ‘MetaCycle’ ...
+** this is package ‘MetaCycle’ version ‘1.2.1’
+** package ‘MetaCycle’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MetaCycle’ as ‘MetaCycle_1.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MetaCycle)
+* installing *source* package ‘DiscoRhythm’ ...
+** this is package ‘DiscoRhythm’ version ‘1.31.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DiscoRhythm’ as ‘DiscoRhythm_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DiscoRhythm)
+
+The downloaded source packages are in
+	‘/tmp/RtmpArLdm1/downloaded_packages’
+
+real	0m46.619s
+user	0m41.231s
+sys	0m5.810s
