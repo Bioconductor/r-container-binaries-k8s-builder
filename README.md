@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 787 (37%)
+- **Successfully Built:** 788 (37%)
 - **Failed:** 6 (0%)
-- **In Progress:** 265
-- **Not Started:** 1065
+- **In Progress:** 287
+- **Not Started:** 1042
 
 **Progress:** 37%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (787)
+## Successfully Built Packages (788)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 737 more ...*
+*... and 738 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,8 +87,9 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (265)
+## In Progress (287)
 - ⏳ `ACME`
+- ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
@@ -108,6 +109,8 @@
 - ⏳ `CSOA`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
+- ⏳ `CorNetto`
+- ⏳ `DAssemble`
 - ⏳ `DECIPHER`
 - ⏳ `DMRScan`
 - ⏳ `DNAshapeR`
@@ -126,22 +129,19 @@
 - ⏳ `HELP`
 - ⏳ `HiCBricks`
 - ⏳ `IgGeneUsage`
+- ⏳ `IntegratedLearner`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `LRDE`
+- ⏳ `Lheuristic`
+- ⏳ `LinkHD`
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
-- ⏳ `MSstats`
-- ⏳ `MetNet`
-- ⏳ `MethPed`
-- ⏳ `MicrobiotaProcess`
-- ⏳ `Modstrings`
-- ⏳ `MultiDataSet`
-- ⏳ `MultipleAlignment`
+- ⏳ `MOMA`
 
-... and 215 more ...
+... and 237 more ...
 
-## Not Yet Started (1065)
+## Not Yet Started (1042)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -155,7 +155,6 @@
 - ⏸️ `ASURAT`
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
-- ⏸️ `AffiXcan`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationForge`
@@ -192,9 +191,10 @@
 - ⏸️ `Bioc.gff`
 - ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
+- ⏸️ `BiocPkgDash`
 
-... and 1015 more ...
+... and 992 more ...
 
 ---
-*Last updated: 2026-12-29 21:04:59 UTC*
+*Last updated: 2026-12-29 21:07:55 UTC*
 *Packages with verified BBS status: 126*
