@@ -5,7 +5,6 @@
   "ACE": [
     "QDNAseq",
     "GenomicRanges",
-    "CGHcall",
     "Seqinfo",
     "Rsamtools",
     "Biostrings",
@@ -912,7 +911,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "CCPlotR": [],
   "CDI": [
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -940,11 +938,7 @@
     "XVector",
     "SparseArray"
   ],
-  "CGHcall": [],
-  "CGHnormaliter": [
-    "CGHcall"
-  ],
-  "CGHregions": [],
+  "CGHnormaliter": [],
   "CGRphylo2": [
     "Biostrings",
     "XVector",
@@ -952,7 +946,6 @@
   ],
   "CHETAH": [
     "SingleCellExperiment",
-    "bioDist",
     "SummarizedExperiment",
     "GenomicRanges",
     "DelayedArray",
@@ -2162,7 +2155,6 @@
     "SparseArray",
     "XVector"
   ],
-  "DirichletMultinomial": [],
   "DiscoRhythm": [
     "SummarizedExperiment",
     "GenomicRanges",
@@ -2265,7 +2257,6 @@
     "SparseArray",
     "XVector"
   ],
-  "EBcoexpress": [],
   "ECLIPSE": [
     "scRepertoire",
     "VDJdive",
@@ -2408,7 +2399,6 @@
     "Biostrings"
   ],
   "EnMCB": [],
-  "EnrichDO": [],
   "EnrichedHeatmap": [
     "GenomicRanges",
     "Seqinfo"
@@ -2418,7 +2408,6 @@
     "AnnotationDbi",
     "GSEABase",
     "KEGGREST",
-    "SPIA",
     "graphite",
     "pathview",
     "safe",
@@ -3002,7 +2991,6 @@
     "DelayedArray",
     "KEGGREST",
     "GSEABase",
-    "SPIA",
     "graphite",
     "pathview",
     "safe",
@@ -3093,10 +3081,8 @@
     "S4Arrays",
     "XVector"
   ],
-  "GenProSeq": [],
   "GeneBreak": [
     "QDNAseq",
-    "CGHcall",
     "GenomicRanges",
     "Seqinfo",
     "Rsamtools",
@@ -3613,7 +3599,6 @@
     "SparseArray",
     "XVector"
   ],
-  "HubPub": [],
   "HybridExpress": [
     "DESeq2",
     "SummarizedExperiment",
@@ -4401,7 +4386,6 @@
     "Biostrings",
     "pwalign",
     "BSgenome",
-    "DirichletMultinomial",
     "Seqinfo",
     "GenomicRanges",
     "rtracklayer",
@@ -5406,7 +5390,6 @@
     "XVector"
   ],
   "PhyloProfile": [
-    "bioDist",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -5523,7 +5506,6 @@
     "AnnotationHub",
     "pwalign",
     "BSgenome",
-    "DirichletMultinomial",
     "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
@@ -5580,7 +5562,6 @@
     "SparseArray"
   ],
   "QDNAseq": [
-    "CGHcall",
     "Seqinfo",
     "GenomicRanges",
     "Rsamtools",
@@ -6020,7 +6001,6 @@
     "SparseArray",
     "XVector"
   ],
-  "RNAseqCovarImpute": [],
   "RNAshapeQC": [
     "GenomicRanges",
     "Rsamtools",
@@ -6745,7 +6725,6 @@
     "cigarillo"
   ],
   "SPEM": [],
-  "SPIA": [],
   "SPIAT": [
     "SpatialExperiment",
     "dittoSeq",
@@ -7564,7 +7543,6 @@
     "Biostrings",
     "pwalign",
     "BSgenome",
-    "DirichletMultinomial",
     "Seqinfo",
     "GenomicRanges",
     "rtracklayer",
@@ -8682,7 +8660,6 @@
     "TFBSTools",
     "GenomicAlignments",
     "pwalign",
-    "DirichletMultinomial",
     "cigarillo"
   ],
   "atacInferCnv": [
@@ -9013,7 +8990,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "bioDist": [],
   "bioassayR": [
     "ChemmineR"
   ],
@@ -9602,7 +9578,6 @@
     "Rsamtools",
     "Seqinfo",
     "UCSC.utils",
-    "CGHcall",
     "Biostrings",
     "XVector"
   ],
@@ -9698,7 +9673,6 @@
     "SummarizedExperiment",
     "BSgenome",
     "XVector",
-    "DirichletMultinomial",
     "rtracklayer",
     "S4Arrays",
     "DelayedArray",
@@ -10450,7 +10424,6 @@
     "KEGGREST",
     "pwalign",
     "BSgenome",
-    "DirichletMultinomial",
     "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
@@ -11067,7 +11040,6 @@
     "rtracklayer",
     "XVector",
     "pwalign",
-    "DirichletMultinomial",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -11107,7 +11079,6 @@
     "Rsamtools",
     "rtracklayer",
     "pwalign",
-    "DirichletMultinomial",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -11242,7 +11213,6 @@
     "GOSemSim",
     "KEGGREST",
     "cigarillo",
-    "DirichletMultinomial",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -12316,7 +12286,6 @@
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "DelayedArray",
-    "DirichletMultinomial",
     "scater",
     "MultiAssayExperiment",
     "Biostrings",
@@ -12818,7 +12787,6 @@
     "bluster",
     "DECIPHER",
     "DelayedMatrixStats",
-    "DirichletMultinomial",
     "scater",
     "SparseArray",
     "XVector",
@@ -13448,7 +13416,6 @@
     "DECIPHER",
     "DelayedArray",
     "DelayedMatrixStats",
-    "DirichletMultinomial",
     "scater",
     "GenomicRanges",
     "Seqinfo",
@@ -13479,7 +13446,6 @@
     "DECIPHER",
     "DelayedArray",
     "DelayedMatrixStats",
-    "DirichletMultinomial",
     "SparseArray",
     "beachmat",
     "BiocSingular",
@@ -13512,7 +13478,6 @@
     "DECIPHER",
     "DelayedArray",
     "DelayedMatrixStats",
-    "DirichletMultinomial",
     "scater",
     "GenomicRanges",
     "Seqinfo",
@@ -13530,7 +13495,6 @@
     "SummarizedExperiment",
     "TreeSummarizedExperiment",
     "DelayedArray",
-    "DirichletMultinomial",
     "ggtree",
     "scater",
     "SingleCellExperiment",
@@ -13720,7 +13684,6 @@
     "S4Arrays",
     "DelayedArray",
     "pwalign",
-    "DirichletMultinomial",
     "GenomicAlignments",
     "SparseArray",
     "cigarillo"
@@ -13774,7 +13737,6 @@
     "Seqinfo",
     "pwalign",
     "BSgenome",
-    "DirichletMultinomial",
     "GenomicRanges",
     "rtracklayer",
     "Rsamtools",
@@ -13815,7 +13777,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "DirichletMultinomial",
     "AnnotationFilter",
     "SparseArray"
   ],
@@ -13828,7 +13789,6 @@
     "Rsamtools",
     "Seqinfo",
     "pwalign",
-    "DirichletMultinomial",
     "rtracklayer",
     "XVector",
     "S4Arrays",
@@ -14347,7 +14307,6 @@
     "SummarizedExperiment",
     "Rsamtools",
     "pwalign",
-    "DirichletMultinomial",
     "rtracklayer",
     "XVector",
     "S4Arrays",
@@ -14804,7 +14763,6 @@
     "biovizBase",
     "cigarillo",
     "pwalign",
-    "DirichletMultinomial",
     "UCSC.utils",
     "S4Arrays",
     "SparseArray",
@@ -15432,8 +15390,7 @@
     "biomaRt",
     "UCSC.utils",
     "TFBSTools",
-    "pwalign",
-    "DirichletMultinomial"
+    "pwalign"
   ],
   "rifiComparative": [
     "rtracklayer",
@@ -17797,7 +17754,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "KEGGREST",
-    "SPIA",
     "graphite",
     "pathview",
     "safe",
