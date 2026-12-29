@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 277 (13%)
+- **Successfully Built:** 290 (13%)
 - **Failed:** 1 (0%)
-- **In Progress:** 167
-- **Not Started:** 1678
+- **In Progress:** 158
+- **Not Started:** 1674
 
 **Progress:** 13%
 ```
 ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (277)
+## Successfully Built Packages (290)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 
-*... and 227 more ...*
+*... and 240 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (167)
+## In Progress (158)
 - ⏳ `AnVILAz`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
@@ -125,8 +125,8 @@
 - ⏳ `INPower`
 - ⏳ `ISAnalytics`
 - ⏳ `Icens`
+- ⏳ `IntramiRExploreR`
 - ⏳ `KBoost`
-- ⏳ `LIPIDIFy`
 - ⏳ `MACSQuantifyR`
 - ⏳ `MPFE`
 - ⏳ `MSstatsConvert`
@@ -134,9 +134,9 @@
 - ⏳ `MiCARA`
 - ⏳ `OPWeight`
 
-... and 117 more ...
+... and 108 more ...
 
-## Not Yet Started (1678)
+## Not Yet Started (1674)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -188,8 +188,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1628 more ...
+... and 1624 more ...
 
 ---
-*Last updated: 2026-12-29 18:26:32 UTC*
+*Last updated: 2026-12-29 18:28:32 UTC*
 *Packages with verified BBS status: 76*
