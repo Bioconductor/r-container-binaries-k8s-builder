@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 327 (15%)
+- **Successfully Built:** 354 (16%)
 - **Failed:** 1 (0%)
-- **In Progress:** 123
-- **Not Started:** 1672
+- **In Progress:** 104
+- **Not Started:** 1664
 
-**Progress:** 15%
+**Progress:** 16%
 ```
-███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (327)
+## Successfully Built Packages (354)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 
-*... and 277 more ...*
+*... and 304 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,32 +82,19 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (123)
+## In Progress (104)
 - ⏳ `AnVILAz`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocWorkflowTools`
-- ⏳ `CFAssay`
-- ⏳ `CGEN`
-- ⏳ `CNAnorm`
-- ⏳ `CausalR`
 - ⏳ `Chicago`
-- ⏳ `Clomial`
 - ⏳ `ClusterJudge`
-- ⏳ `ComPrAn`
-- ⏳ `DART`
-- ⏳ `DCATS`
 - ⏳ `DEGseq`
 - ⏳ `DNABarcodeCompatibility`
-- ⏳ `DTA`
 - ⏳ `DeMAND`
-- ⏳ `DiffLogo`
 - ⏳ `DriverNet`
-- ⏳ `DynDoc`
-- ⏳ `EBSeq`
 - ⏳ `EMDomics`
-- ⏳ `EmpiricalBrownsMethod`
 - ⏳ `EnMCB`
 - ⏳ `FRGEpistasis`
 - ⏳ `GAprediction`
@@ -133,10 +120,23 @@
 - ⏳ `PTMods`
 - ⏳ `Path2PPI`
 - ⏳ `PathNet`
+- ⏳ `Polytect`
+- ⏳ `RLassoCox`
+- ⏳ `ROSeq`
+- ⏳ `RankProd`
+- ⏳ `Rbwa`
+- ⏳ `Rsubread`
+- ⏳ `S4Cartographer`
+- ⏳ `SCBN`
+- ⏳ `TIN`
+- ⏳ `VERSO`
+- ⏳ `affxparser`
+- ⏳ `anndataR`
+- ⏳ `antiProfiles`
 
-... and 73 more ...
+... and 54 more ...
 
-## Not Yet Started (1672)
+## Not Yet Started (1664)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -188,8 +188,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1622 more ...
+... and 1614 more ...
 
 ---
-*Last updated: 2026-12-29 18:36:31 UTC*
+*Last updated: 2026-12-29 18:39:24 UTC*
 *Packages with verified BBS status: 76*

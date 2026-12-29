@@ -1,0 +1,112 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ComPrAn\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ComPrAn'
+also installing the dependencies ‘writexl’, ‘rio’
+
+trying URL 'https://cloud.r-project.org/src/contrib/writexl_2.0.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rio_1.3.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ComPrAn_1.23.0.tar.gz'
+* installing *source* package ‘writexl’ ...
+** this is package ‘writexl’ version ‘2.0.1’
+** package ‘writexl’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c write_xlsx.c -o write_xlsx.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/app.c -o libxlsxwriter/src/app.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/format.c -o libxlsxwriter/src/format.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/theme.c -o libxlsxwriter/src/theme.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/chart.c -o libxlsxwriter/src/chart.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/hash_table.c -o libxlsxwriter/src/hash_table.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/utility.c -o libxlsxwriter/src/utility.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/content_types.c -o libxlsxwriter/src/content_types.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/packager.c -o libxlsxwriter/src/packager.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/workbook.c -o libxlsxwriter/src/workbook.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/core.c -o libxlsxwriter/src/core.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/relationships.c -o libxlsxwriter/src/relationships.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/worksheet.c -o libxlsxwriter/src/worksheet.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/custom.c -o libxlsxwriter/src/custom.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/shared_strings.c -o libxlsxwriter/src/shared_strings.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/xmlwriter.c -o libxlsxwriter/src/xmlwriter.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/drawing.c -o libxlsxwriter/src/drawing.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/styles.c -o libxlsxwriter/src/styles.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/third_party/tmpfileplus/tmpfileplus.c -o libxlsxwriter/third_party/tmpfileplus/tmpfileplus.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/chartsheet.c -o libxlsxwriter/src/chartsheet.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/third_party/minizip/ioapi.c -o libxlsxwriter/third_party/minizip/ioapi.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/third_party/minizip/zip.c -o libxlsxwriter/third_party/minizip/zip.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/metadata.c -o libxlsxwriter/src/metadata.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/comment.c -o libxlsxwriter/src/comment.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/vml.c -o libxlsxwriter/src/vml.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/third_party/md5/md5.c -o libxlsxwriter/third_party/md5/md5.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/table.c -o libxlsxwriter/src/table.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/rich_value.c -o libxlsxwriter/src/rich_value.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/rich_value_rel.c -o libxlsxwriter/src/rich_value_rel.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/rich_value_structure.c -o libxlsxwriter/src/rich_value_structure.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ilibxlsxwriter/include -DUSE_R_LANG  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libxlsxwriter/src/rich_value_types.c -o libxlsxwriter/src/rich_value_types.o
+ar -cr libxlsxwriter/src/libstatxlsxwriter.a libxlsxwriter/src/app.o libxlsxwriter/src/format.o libxlsxwriter/src/theme.o libxlsxwriter/src/chart.o libxlsxwriter/src/hash_table.o libxlsxwriter/src/utility.o libxlsxwriter/src/content_types.o libxlsxwriter/src/packager.o libxlsxwriter/src/workbook.o libxlsxwriter/src/core.o libxlsxwriter/src/relationships.o libxlsxwriter/src/worksheet.o libxlsxwriter/src/custom.o libxlsxwriter/src/shared_strings.o libxlsxwriter/src/xmlwriter.o libxlsxwriter/src/drawing.o libxlsxwriter/src/styles.o libxlsxwriter/third_party/tmpfileplus/tmpfileplus.o libxlsxwriter/src/chartsheet.o libxlsxwriter/third_party/minizip/ioapi.o libxlsxwriter/third_party/minizip/zip.o libxlsxwriter/src/metadata.o libxlsxwriter/src/comment.o libxlsxwriter/src/vml.o libxlsxwriter/third_party/md5/md5.o libxlsxwriter/src/table.o libxlsxwriter/src/rich_value.o libxlsxwriter/src/rich_value_rel.o libxlsxwriter/src/rich_value_structure.o libxlsxwriter/src/rich_value_types.o 
+ranlib libxlsxwriter/src/libstatxlsxwriter.a
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o writexl.so write_xlsx.o -Llibxlsxwriter/src -lstatxlsxwriter -lz -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-writexl/00new/writexl/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘writexl’ as ‘writexl_2.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (writexl)
+* installing *source* package ‘rio’ ...
+** this is package ‘rio’ version ‘1.3.1’
+** package ‘rio’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rio’ as ‘rio_1.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rio)
+* installing *source* package ‘ComPrAn’ ...
+** this is package ‘ComPrAn’ version ‘1.23.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ComPrAn’ as ‘ComPrAn_1.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ComPrAn)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp1KAtHz/downloaded_packages’
+
+real	0m30.357s
+user	0m25.685s
+sys	0m4.075s

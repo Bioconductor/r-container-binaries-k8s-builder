@@ -1,0 +1,66 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DART\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DART'
+also installing the dependencies ‘breastCancerVDX’, ‘breastCancerMAINZ’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/breastCancerVDX_1.53.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/breastCancerMAINZ_1.53.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DART_1.63.0.tar.gz'
+* installing *source* package ‘breastCancerVDX’ ...
+** this is package ‘breastCancerVDX’ version ‘1.53.0’
+** using staged installation
+** data
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘breastCancerVDX’ as ‘breastCancerVDX_1.53.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (breastCancerVDX)
+* installing *source* package ‘breastCancerMAINZ’ ...
+** this is package ‘breastCancerMAINZ’ version ‘1.53.0’
+** using staged installation
+** data
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘breastCancerMAINZ’ as ‘breastCancerMAINZ_1.53.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (breastCancerMAINZ)
+* installing *source* package ‘DART’ ...
+** this is package ‘DART’ version ‘1.63.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DART’ as ‘DART_1.63.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DART)
+
+The downloaded source packages are in
+	‘/tmp/RtmpefwJ5C/downloaded_packages’
+
+real	0m17.372s
+user	0m14.084s
+sys	0m2.325s
