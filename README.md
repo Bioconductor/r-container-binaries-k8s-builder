@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 825 (38%)
+- **Successfully Built:** 832 (39%)
 - **Failed:** 7 (0%)
-- **In Progress:** 258
-- **Not Started:** 1033
+- **In Progress:** 254
+- **Not Started:** 1030
 
 **Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (825)
+## Successfully Built Packages (832)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 775 more ...*
+*... and 782 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (258)
+## In Progress (254)
 - ⏳ `ACME`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
@@ -108,10 +108,7 @@
 - ⏳ `DECIPHER`
 - ⏳ `DelayedTensor`
 - ⏳ `DuckDBDataFrame`
-- ⏳ `EnrichedHeatmap`
-- ⏳ `GBScleanR`
-- ⏳ `GDSArray`
-- ⏳ `GMRP`
+- ⏳ `GENESIS`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
@@ -139,10 +136,13 @@
 - ⏳ `MultiOmicsBridge`
 - ⏳ `MultimodalExperiment`
 - ⏳ `MultipleAlignment`
+- ⏳ `NADIA`
+- ⏳ `NCIgraph`
+- ⏳ `NOISeq`
 
-... and 208 more ...
+... and 204 more ...
 
-## Not Yet Started (1033)
+## Not Yet Started (1030)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 983 more ...
+... and 980 more ...
 
 ---
-*Last updated: 2026-12-29 21:36:10 UTC*
+*Last updated: 2026-12-29 21:38:49 UTC*
 *Packages with verified BBS status: 128*
