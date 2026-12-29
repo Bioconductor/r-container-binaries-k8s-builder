@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 604 (28%)
-- **Failed:** 4 (0%)
-- **In Progress:** 111
+- **Failed:** 5 (0%)
+- **In Progress:** 110
 - **Not Started:** 1404
 
 **Progress:** 28%
@@ -76,16 +76,17 @@
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (4)
+## Failed Packages (5)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (111)
+## In Progress (110)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
@@ -137,7 +138,7 @@
 - ⏳ `XVector`
 - ⏳ `a4Core`
 
-... and 61 more ...
+... and 60 more ...
 
 ## Not Yet Started (1404)
 - ⏸️ `ABarray`
@@ -194,5 +195,5 @@
 ... and 1354 more ...
 
 ---
-*Last updated: 2026-12-29 19:49:38 UTC*
-*Packages with verified BBS status: 118*
+*Last updated: 2026-12-29 19:50:38 UTC*
+*Packages with verified BBS status: 119*
