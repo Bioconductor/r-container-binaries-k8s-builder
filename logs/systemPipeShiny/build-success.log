@@ -1,0 +1,477 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'systemPipeShiny\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'systemPipeShiny'
+also installing the dependencies ‘reactR’, ‘reactable’, ‘toastui’, ‘fresh’, ‘waiter’, ‘datamods’, ‘phosphoricons’, ‘shinybusy’, ‘spsUtil’, ‘spsComps’, ‘drawer’, ‘bsplus’, ‘shinyAce’, ‘shinydashboardPlus’, ‘shinyjqui’, ‘styler’, ‘systemPipeR’, ‘systemPipeRdata’, ‘rhandsontable’, ‘pushbar’, ‘glmpca’, ‘esquisse’, ‘cicerone’
+
+trying URL 'https://cloud.r-project.org/src/contrib/reactR_0.6.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/reactable_0.4.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/toastui_0.4.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/fresh_0.2.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/waiter_0.2.5.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/datamods_1.5.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/phosphoricons_0.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinybusy_0.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/spsUtil_0.2.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/spsComps_0.3.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/drawer_0.2.0.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/bsplus_0.1.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinyAce_0.4.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinydashboardPlus_2.0.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinyjqui_0.4.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/styler_1.11.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/systemPipeR_2.21.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/systemPipeRdata_2.19.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rhandsontable_0.3.8.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pushbar_0.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/glmpca_0.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/esquisse_2.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/cicerone_1.0.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/systemPipeShiny_1.25.0.tar.gz'
+* installing *source* package ‘reactR’ ...
+** this is package ‘reactR’ version ‘0.6.1’
+** package ‘reactR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘reactR’ as ‘reactR_0.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (reactR)
+* installing *source* package ‘fresh’ ...
+** this is package ‘fresh’ version ‘0.2.2’
+** package ‘fresh’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fresh’ as ‘fresh_0.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fresh)
+* installing *source* package ‘waiter’ ...
+** this is package ‘waiter’ version ‘0.2.5.1’
+** package ‘waiter’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘waiter’ as ‘waiter_0.2.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (waiter)
+* installing *source* package ‘phosphoricons’ ...
+** this is package ‘phosphoricons’ version ‘0.2.1’
+** package ‘phosphoricons’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘phosphoricons’ as ‘phosphoricons_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (phosphoricons)
+* installing *source* package ‘shinybusy’ ...
+** this is package ‘shinybusy’ version ‘0.4.0’
+** package ‘shinybusy’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinybusy’ as ‘shinybusy_0.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinybusy)
+* installing *source* package ‘spsUtil’ ...
+** this is package ‘spsUtil’ version ‘0.2.2.1’
+** package ‘spsUtil’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spsUtil’ as ‘spsUtil_0.2.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spsUtil)
+* installing *source* package ‘bsplus’ ...
+** this is package ‘bsplus’ version ‘0.1.5’
+** package ‘bsplus’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bsplus’ as ‘bsplus_0.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bsplus)
+* installing *source* package ‘shinyAce’ ...
+** this is package ‘shinyAce’ version ‘0.4.4’
+** package ‘shinyAce’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinyAce’ as ‘shinyAce_0.4.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinyAce)
+* installing *source* package ‘shinyjqui’ ...
+** this is package ‘shinyjqui’ version ‘0.4.1’
+** package ‘shinyjqui’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinyjqui’ as ‘shinyjqui_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinyjqui)
+* installing *source* package ‘styler’ ...
+** this is package ‘styler’ version ‘1.11.0’
+** package ‘styler’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘styler’ as ‘styler_1.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (styler)
+* installing *source* package ‘systemPipeR’ ...
+** this is package ‘systemPipeR’ version ‘2.21.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘systemPipeR’ as ‘systemPipeR_2.21.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (systemPipeR)
+* installing *source* package ‘systemPipeRdata’ ...
+** this is package ‘systemPipeRdata’ version ‘2.19.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘systemPipeRdata’ as ‘systemPipeRdata_2.19.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (systemPipeRdata)
+* installing *source* package ‘rhandsontable’ ...
+** this is package ‘rhandsontable’ version ‘0.3.8’
+** package ‘rhandsontable’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rhandsontable’ as ‘rhandsontable_0.3.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rhandsontable)
+* installing *source* package ‘pushbar’ ...
+** this is package ‘pushbar’ version ‘0.1.0’
+** package ‘pushbar’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pushbar’ as ‘pushbar_0.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pushbar)
+* installing *source* package ‘glmpca’ ...
+** this is package ‘glmpca’ version ‘0.2.0’
+** package ‘glmpca’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘glmpca’ as ‘glmpca_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (glmpca)
+* installing *source* package ‘cicerone’ ...
+** this is package ‘cicerone’ version ‘1.0.4’
+** package ‘cicerone’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cicerone’ as ‘cicerone_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cicerone)
+* installing *source* package ‘reactable’ ...
+** this is package ‘reactable’ version ‘0.4.5’
+** package ‘reactable’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘reactable’ as ‘reactable_0.4.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (reactable)
+* installing *source* package ‘toastui’ ...
+** this is package ‘toastui’ version ‘0.4.1’
+** package ‘toastui’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘toastui’ as ‘toastui_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (toastui)
+* installing *source* package ‘spsComps’ ...
+** this is package ‘spsComps’ version ‘0.3.4.0’
+** package ‘spsComps’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spsComps’ as ‘spsComps_0.3.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spsComps)
+* installing *source* package ‘drawer’ ...
+** this is package ‘drawer’ version ‘0.2.0.1’
+** package ‘drawer’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘drawer’ as ‘drawer_0.2.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (drawer)
+* installing *source* package ‘shinydashboardPlus’ ...
+** this is package ‘shinydashboardPlus’ version ‘2.0.6’
+** package ‘shinydashboardPlus’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinydashboardPlus’ as ‘shinydashboardPlus_2.0.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinydashboardPlus)
+* installing *source* package ‘datamods’ ...
+** this is package ‘datamods’ version ‘1.5.3’
+** package ‘datamods’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘datamods’ as ‘datamods_1.5.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (datamods)
+* installing *source* package ‘systemPipeShiny’ ...
+** this is package ‘systemPipeShiny’ version ‘1.25.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘systemPipeShiny’ as ‘systemPipeShiny_1.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (systemPipeShiny)
+* installing *source* package ‘esquisse’ ...
+** this is package ‘esquisse’ version ‘2.1.0’
+** package ‘esquisse’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘esquisse’ as ‘esquisse_2.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (esquisse)
+
+The downloaded source packages are in
+	‘/tmp/RtmphynQhV/downloaded_packages’
+
+real	2m21.011s
+user	2m7.369s
+sys	0m20.041s
