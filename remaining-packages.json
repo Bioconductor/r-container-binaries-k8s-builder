@@ -288,25 +288,18 @@
     "cigarillo",
     "BiocIO"
   ],
-  "AnVIL": [
-    "GCPtools"
-  ],
-  "AnVILGCP": [
-    "GCPtools"
-  ],
+  "AnVIL": [],
+  "AnVILGCP": [],
   "AnVILPublish": [
     "AnVIL",
-    "AnVILGCP",
-    "GCPtools"
+    "AnVILGCP"
   ],
   "AnVILVRS": [
-    "AnVILGCP",
-    "GCPtools"
+    "AnVILGCP"
   ],
   "AnVILWorkflow": [
     "AnVILGCP",
-    "AnVIL",
-    "GCPtools"
+    "AnVIL"
   ],
   "Anaquin": [
     "DESeq2",
@@ -684,7 +677,6 @@
   "BatchVaria": [
     "SummarizedExperiment",
     "S4Vectors",
-    "variancePartition",
     "sva",
     "GenomicRanges",
     "IRanges",
@@ -895,7 +887,6 @@
   "BiocAzul": [
     "AnVIL",
     "AnVILPublish",
-    "GCPtools",
     "AnVILGCP"
   ],
   "BiocBook": [],
@@ -2261,7 +2252,6 @@
     "SparseArray",
     "XVector"
   ],
-  "DEGseq": [],
   "DELocal": [
     "DESeq2",
     "SummarizedExperiment",
@@ -2933,7 +2923,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "EMDomics": [],
   "EMMA": [
     "AnnotationDbi",
     "IRanges",
@@ -3415,7 +3404,6 @@
     "Biostrings",
     "XVector"
   ],
-  "GCPtools": [],
   "GDCRNATools": [
     "DESeq2",
     "clusterProfiler",
@@ -3537,7 +3525,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "TCGAutils",
-    "GCPtools",
     "DelayedArray",
     "S4Arrays",
     "AnnotationDbi",
@@ -4346,7 +4333,6 @@
     "XVector"
   ],
   "HMMcopy": [],
-  "HPiP": [],
   "HTAN": [
     "MultiAssayExperiment",
     "S4Vectors",
@@ -4558,7 +4544,6 @@
   "IRanges": [
     "S4Vectors"
   ],
-  "ISAnalytics": [],
   "ISLET": [
     "SummarizedExperiment",
     "GenomicRanges",
@@ -4927,7 +4912,6 @@
   "LimROTS": [
     "SummarizedExperiment",
     "S4Vectors",
-    "variancePartition",
     "GenomicRanges",
     "IRanges",
     "Seqinfo",
@@ -6291,7 +6275,6 @@
     "DelayedArray",
     "SparseArray"
   ],
-  "OPWeight": [],
   "ORFhunteR": [
     "Biostrings",
     "rtracklayer",
@@ -11000,7 +10983,6 @@
     "GenomeInfoDb",
     "GenomicRanges",
     "rtracklayer",
-    "GCPtools",
     "S4Vectors",
     "IRanges",
     "Seqinfo",
@@ -11072,7 +11054,6 @@
     "GOSemSim",
     "enrichplot",
     "graphite",
-    "GCPtools",
     "DelayedArray",
     "S4Arrays",
     "GenomeInfoDb",
@@ -11382,7 +11363,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "TCGAutils",
-    "GCPtools",
     "DelayedArray",
     "S4Arrays",
     "AnnotationDbi",
@@ -11470,7 +11450,6 @@
     "hopach",
     "biomaRt",
     "genefilter",
-    "GCPtools",
     "DelayedArray",
     "S4Arrays",
     "GenomeInfoDb",
@@ -11630,7 +11609,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "annotate",
-    "GCPtools",
     "DelayedArray",
     "S4Arrays",
     "GenomeInfoDb",
@@ -12656,7 +12634,6 @@
     "XVector"
   ],
   "crumblr": [
-    "variancePartition",
     "SingleCellExperiment",
     "ggtree",
     "SummarizedExperiment",
@@ -20913,7 +20890,6 @@
     "RaggedExperiment",
     "S4Vectors",
     "TCGAutils",
-    "GCPtools",
     "SummarizedExperiment",
     "DelayedArray",
     "IRanges",
@@ -21395,7 +21371,6 @@
   "updateObject": [
     "S4Vectors"
   ],
-  "variancePartition": [],
   "velociraptor": [
     "SummarizedExperiment",
     "S4Vectors",
@@ -21695,7 +21670,6 @@
     "Seqinfo"
   ],
   "zenith": [
-    "variancePartition",
     "EnrichmentBrowser",
     "GSEABase",
     "SummarizedExperiment",
