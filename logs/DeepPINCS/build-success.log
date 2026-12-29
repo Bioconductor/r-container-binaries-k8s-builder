@@ -1,0 +1,179 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DeepPINCS\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DeepPINCS'
+also installing the dependencies ‘rcdklibs’, ‘fingerprint’, ‘hoardr’, ‘CatEncoders’, ‘matlab’, ‘rcdk’, ‘webchem’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rcdklibs_2.9.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/fingerprint_3.5.10.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/hoardr_0.5.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/CatEncoders_0.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/matlab_1.0.4.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rcdk_3.8.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/webchem_2.0.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DeepPINCS_1.23.0.tar.gz'
+* installing *source* package ‘rcdklibs’ ...
+** this is package ‘rcdklibs’ version ‘2.9’
+** package ‘rcdklibs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcdklibs’ as ‘rcdklibs_2.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcdklibs)
+* installing *source* package ‘fingerprint’ ...
+** this is package ‘fingerprint’ version ‘3.5.10’
+** package ‘fingerprint’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c fpdistance.c -o fpdistance.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c readfps.c -o readfps.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c registerDynamicSymbol.c -o registerDynamicSymbol.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o fingerprint.so fpdistance.o readfps.o registerDynamicSymbol.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-fingerprint/00new/fingerprint/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fingerprint’ as ‘fingerprint_3.5.10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fingerprint)
+* installing *source* package ‘hoardr’ ...
+** this is package ‘hoardr’ version ‘0.5.5’
+** package ‘hoardr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hoardr’ as ‘hoardr_0.5.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hoardr)
+* installing *source* package ‘CatEncoders’ ...
+** this is package ‘CatEncoders’ version ‘0.1.1’
+** package ‘CatEncoders’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CatEncoders’ as ‘CatEncoders_0.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CatEncoders)
+* installing *source* package ‘matlab’ ...
+** this is package ‘matlab’ version ‘1.0.4.1’
+** package ‘matlab’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘matlab’ as ‘matlab_1.0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (matlab)
+* installing *source* package ‘rcdk’ ...
+** this is package ‘rcdk’ version ‘3.8.2’
+** package ‘rcdk’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcdk’ as ‘rcdk_3.8.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcdk)
+* installing *source* package ‘webchem’ ...
+** this is package ‘webchem’ version ‘2.0.0’
+** package ‘webchem’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘webchem’ as ‘webchem_2.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (webchem)
+* installing *source* package ‘DeepPINCS’ ...
+** this is package ‘DeepPINCS’ version ‘1.23.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DeepPINCS’ as ‘DeepPINCS_1.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DeepPINCS)
+
+The downloaded source packages are in
+	‘/tmp/RtmpUhIS4u/downloaded_packages’
+
+real	0m42.512s
+user	0m38.027s
+sys	0m6.554s
