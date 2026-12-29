@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 760 (35%)
+- **Successfully Built:** 768 (36%)
 - **Failed:** 6 (0%)
-- **In Progress:** 289
-- **Not Started:** 1068
+- **In Progress:** 283
+- **Not Started:** 1066
 
 **Progress:** 36%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (760)
+## Successfully Built Packages (768)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 710 more ...*
+*... and 718 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (289)
+## In Progress (283)
 - ⏳ `ACME`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -124,9 +124,7 @@
 - ⏳ `GenomicTuples`
 - ⏳ `GrafGen`
 - ⏳ `HELP`
-- ⏳ `HTSFilter`
 - ⏳ `HiCBricks`
-- ⏳ `HybridExpress`
 - ⏳ `IgGeneUsage`
 - ⏳ `IntrinsicScan`
 - ⏳ `IsoBayes`
@@ -138,10 +136,12 @@
 - ⏳ `MBASED`
 - ⏳ `MBQN`
 - ⏳ `MEDME`
+- ⏳ `MOGAMUN`
+- ⏳ `MPRAnalyze`
 
-... and 239 more ...
+... and 233 more ...
 
-## Not Yet Started (1068)
+## Not Yet Started (1066)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
 
-... and 1018 more ...
+... and 1016 more ...
 
 ---
-*Last updated: 2026-12-29 20:53:54 UTC*
+*Last updated: 2026-12-29 20:56:25 UTC*
 *Packages with verified BBS status: 125*
