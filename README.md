@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 460 (21%)
+- **Successfully Built:** 468 (22%)
 - **Failed:** 2 (0%)
-- **In Progress:** 137
-- **Not Started:** 1524
+- **In Progress:** 131
+- **Not Started:** 1522
 
-**Progress:** 21%
+**Progress:** 22%
 ```
-██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (460)
+## Successfully Built Packages (468)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 
-*... and 410 more ...*
+*... and 418 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,23 +83,21 @@
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 
-## In Progress (137)
+## In Progress (131)
 - ⏳ `ACME`
 - ⏳ `AIMS`
 - ⏳ `ANF`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioQC`
+- ⏳ `BiocAzul`
 - ⏳ `BiocBook`
 - ⏳ `BiocBuildReporter`
-- ⏳ `BrowserViz`
 - ⏳ `CGHbase`
 - ⏳ `CMA`
-- ⏳ `CONCERTDR`
 - ⏳ `ChemmineOB`
 - ⏳ `ChemmineR`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DFP`
-- ⏳ `DriverNet`
 - ⏳ `EBImage`
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
@@ -117,7 +115,6 @@
 - ⏳ `Harman`
 - ⏳ `HybridMTest`
 - ⏳ `IHW`
-- ⏳ `MACSQuantifyR`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MiChip`
@@ -134,10 +131,13 @@
 - ⏳ `RLassoCox`
 - ⏳ `RNAseqCovarImpute`
 - ⏳ `ROTS`
+- ⏳ `RTCA`
+- ⏳ `RUVcorr`
+- ⏳ `RankProd`
 
-... and 87 more ...
+... and 81 more ...
 
-## Not Yet Started (1524)
+## Not Yet Started (1522)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -189,8 +189,8 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 
-... and 1474 more ...
+... and 1472 more ...
 
 ---
-*Last updated: 2026-12-29 19:16:42 UTC*
+*Last updated: 2026-12-29 19:18:21 UTC*
 *Packages with verified BBS status: 104*
