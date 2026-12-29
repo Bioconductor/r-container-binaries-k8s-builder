@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 410 (19%)
 - **Failed:** 1 (0%)
-- **In Progress:** 173
-- **Not Started:** 1539
+- **In Progress:** 175
+- **Not Started:** 1537
 
 **Progress:** 19%
 ```
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (173)
+## In Progress (175)
 - ⏳ `ACME`
 - ⏳ `AIMS`
 - ⏳ `ANF`
@@ -134,9 +134,9 @@
 - ⏳ `Mulcom`
 - ⏳ `NOISeq`
 
-... and 123 more ...
+... and 125 more ...
 
-## Not Yet Started (1539)
+## Not Yet Started (1537)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -188,8 +188,8 @@
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
 
-... and 1489 more ...
+... and 1487 more ...
 
 ---
-*Last updated: 2026-12-29 18:58:55 UTC*
+*Last updated: 2026-12-29 19:00:23 UTC*
 *Packages with verified BBS status: 93*
