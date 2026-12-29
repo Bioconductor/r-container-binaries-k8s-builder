@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 604 (28%)
-- **Failed:** 5 (0%)
-- **In Progress:** 110
+- **Successfully Built:** 615 (28%)
+- **Failed:** 6 (0%)
+- **In Progress:** 98
 - **Not Started:** 1404
 
-**Progress:** 28%
+**Progress:** 29%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (604)
+## Successfully Built Packages (615)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 554 more ...*
+*... and 565 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,23 +76,22 @@
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (5)
+## Failed Packages (6)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (98)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
-- ⏳ `CGHnormaliter`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
-- ⏳ `EnMCB`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
 - ⏳ `GeneExpressionSignature`
@@ -107,7 +106,6 @@
 - ⏳ `MetaboCoreUtils`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
-- ⏳ `MiChip`
 - ⏳ `MiPP`
 - ⏳ `Mulcom`
 - ⏳ `NCIgraph`
@@ -117,7 +115,6 @@
 - ⏳ `OncoSimulR`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
-- ⏳ `RBioFormats`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `ROTS`
@@ -126,10 +123,8 @@
 - ⏳ `RcwlPipelines`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
-- ⏳ `Rtpca`
 - ⏳ `S4Arrays`
 - ⏳ `SPEM`
-- ⏳ `STATegRa`
 - ⏳ `STRprofilerR`
 - ⏳ `Seqinfo`
 - ⏳ `SpeCond`
@@ -137,8 +132,14 @@
 - ⏳ `TRONCO`
 - ⏳ `XVector`
 - ⏳ `a4Core`
+- ⏳ `affxparser`
+- ⏳ `affycomp`
+- ⏳ `annotationTools`
+- ⏳ `apbCatalogR`
+- ⏳ `biocViews`
+- ⏳ `cancerclass`
 
-... and 60 more ...
+... and 48 more ...
 
 ## Not Yet Started (1404)
 - ⏸️ `ABarray`
@@ -195,5 +196,5 @@
 ... and 1354 more ...
 
 ---
-*Last updated: 2026-12-29 19:50:38 UTC*
-*Packages with verified BBS status: 119*
+*Last updated: 2026-12-29 19:58:03 UTC*
+*Packages with verified BBS status: 120*
