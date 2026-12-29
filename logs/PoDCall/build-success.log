@@ -1,0 +1,74 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'PoDCall\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'PoDCall'
+also installing the dependencies ‘rlist’, ‘LaplacesDemon’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rlist_0.4.6.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/LaplacesDemon_16.1.8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/PoDCall_1.23.0.tar.gz'
+* installing *source* package ‘rlist’ ...
+** this is package ‘rlist’ version ‘0.4.6.2’
+** package ‘rlist’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rlist’ as ‘rlist_0.4.6.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rlist)
+* installing *source* package ‘LaplacesDemon’ ...
+** this is package ‘LaplacesDemon’ version ‘16.1.8’
+** package ‘LaplacesDemon’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘LaplacesDemon’ as ‘LaplacesDemon_16.1.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (LaplacesDemon)
+* installing *source* package ‘PoDCall’ ...
+** this is package ‘PoDCall’ version ‘1.23.0’
+** using non-staged installation via StagedInstall field
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PoDCall’ as ‘PoDCall_1.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PoDCall)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp9tDO2T/downloaded_packages’
+
+real	0m39.939s
+user	0m36.418s
+sys	0m2.361s

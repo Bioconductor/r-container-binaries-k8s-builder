@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 224 (10%)
+- **Successfully Built:** 257 (12%)
 - **Failed:** 1 (0%)
-- **In Progress:** 203
+- **In Progress:** 170
 - **Not Started:** 1695
 
-**Progress:** 10%
+**Progress:** 12%
 ```
-█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (224)
+## Successfully Built Packages (257)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -32,6 +32,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
+| [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.25/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BANDITS) |
 | [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
@@ -44,13 +45,11 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
-| [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 
-*... and 174 more ...*
+*... and 207 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [semisup](https://bioconductor.org/packages/3.25/bioc/html/semisup.html) | [log](logs/semisup/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/semisup) |
 | [seq.hotSPOT](https://bioconductor.org/packages/3.25/bioc/html/seq.hotSPOT.html) | [log](logs/seq.hotSPOT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seq.hotSPOT) |
 | [seqLogo](https://bioconductor.org/packages/3.25/bioc/html/seqLogo.html) | [log](logs/seqLogo/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqLogo) |
 | [seqcombo](https://bioconductor.org/packages/3.25/bioc/html/seqcombo.html) | [log](logs/seqcombo/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqcombo) |
@@ -75,6 +74,7 @@
 | [timeOmics](https://bioconductor.org/packages/3.25/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timeOmics) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
+| [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
 
 ## Failed Packages (1)
 
@@ -82,18 +82,15 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (203)
+## In Progress (170)
 - ⏳ `AnVILAz`
-- ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
 - ⏳ `BiocWorkflowTools`
-- ⏳ `BufferedMatrixMethods`
 - ⏳ `CFAssay`
 - ⏳ `CGEN`
 - ⏳ `CNAnorm`
-- ⏳ `COSNet`
 - ⏳ `CausalR`
 - ⏳ `Chicago`
 - ⏳ `Clomial`
@@ -112,7 +109,6 @@
 - ⏳ `EMDomics`
 - ⏳ `EmpiricalBrownsMethod`
 - ⏳ `EnMCB`
-- ⏳ `EnhancedVolcano`
 - ⏳ `FGNet`
 - ⏳ `FRGEpistasis`
 - ⏳ `FitHiC`
@@ -126,15 +122,19 @@
 - ⏳ `HMMcopy`
 - ⏳ `HPiP`
 - ⏳ `Harman`
-- ⏳ `HuBMAPR`
 - ⏳ `IMPCdata`
 - ⏳ `INPower`
 - ⏳ `ISAnalytics`
 - ⏳ `Icens`
 - ⏳ `KBoost`
-- ⏳ `LBE`
+- ⏳ `MACSQuantifyR`
+- ⏳ `MPFE`
+- ⏳ `MSstatsConvert`
+- ⏳ `MeasurementError.cor`
+- ⏳ `MiCARA`
+- ⏳ `OPWeight`
 
-... and 153 more ...
+... and 120 more ...
 
 ## Not Yet Started (1695)
 - ⏸️ `ABarray`
@@ -191,5 +191,5 @@
 ... and 1645 more ...
 
 ---
-*Last updated: 2026-12-29 18:19:05 UTC*
-*Packages with verified BBS status: 70*
+*Last updated: 2026-12-29 18:22:56 UTC*
+*Packages with verified BBS status: 72*
