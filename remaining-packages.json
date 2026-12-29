@@ -154,7 +154,6 @@
     "BSgenome",
     "Rsamtools",
     "GenomicAlignments",
-    "pwalign",
     "rtracklayer"
   ],
   "BERT": [
@@ -254,7 +253,6 @@
     "SingleCellExperiment",
     "KEGGREST"
   ],
-  "BiFET": [],
   "BiSeq": [
     "rtracklayer",
     "globaltest",
@@ -404,7 +402,6 @@
     "KEGGREST"
   ],
   "CNEr": [
-    "pwalign",
     "rtracklayer",
     "GenomicAlignments",
     "annotate",
@@ -537,8 +534,7 @@
   "CellBarcode": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "CellBench": [
     "SingleCellExperiment"
@@ -595,14 +591,12 @@
   "ChIPseqR": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "ChIPsim": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "ChemmineR": [],
   "ChromHeatMap": [
@@ -613,16 +607,13 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "Chromatograms": [
-    "Spectra"
-  ],
+  "Chromatograms": [],
   "CircSeqAlignTk": [
     "ShortRead",
     "Rsamtools",
     "Rbowtie2",
     "Rhisat2",
     "GenomicAlignments",
-    "pwalign",
     "txdbmaker",
     "SGSeq",
     "GenomicFeatures",
@@ -697,8 +688,7 @@
   ],
   "CompoundDb": [
     "AnnotationFilter",
-    "ChemmineR",
-    "Spectra"
+    "ChemmineR"
   ],
   "CopyNumberPlots": [
     "karyoploteR",
@@ -805,7 +795,6 @@
     "GenomicFeatures",
     "genefilter",
     "GenomicAlignments",
-    "pwalign",
     "KEGGREST",
     "rtracklayer",
     "annotate"
@@ -857,15 +846,13 @@
     "GreyListChIP",
     "ShortRead",
     "BSgenome",
-    "rtracklayer",
-    "pwalign"
+    "rtracklayer"
   ],
   "DifferentialRegulation": [
     "SingleCellExperiment"
   ],
   "DominoEffect": [
     "biomaRt",
-    "pwalign",
     "VariantAnnotation",
     "AnnotationDbi",
     "Rsamtools",
@@ -908,7 +895,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicAlignments",
-    "pwalign",
     "KEGGREST",
     "rtracklayer"
   ],
@@ -1112,7 +1098,6 @@
     "GenomicFeatures",
     "genefilter",
     "GenomicAlignments",
-    "pwalign",
     "KEGGREST",
     "rtracklayer",
     "annotate"
@@ -1162,8 +1147,7 @@
     "Rsamtools",
     "ShortRead",
     "rtracklayer",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "GOaGO": [
     "AnnotationDbi",
@@ -1472,9 +1456,7 @@
   "ILoReg": [
     "SingleCellExperiment"
   ],
-  "IMMAN": [
-    "pwalign"
-  ],
+  "IMMAN": [],
   "INSPEcT": [
     "GenomicFeatures",
     "GenomicAlignments",
@@ -1560,7 +1542,6 @@
     "BSgenome",
     "rtracklayer",
     "tximeta",
-    "pwalign",
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
@@ -1700,9 +1681,7 @@
   "MRManalyzeR": [
     "struct"
   ],
-  "MSA2dist": [
-    "pwalign"
-  ],
+  "MSA2dist": [],
   "MSstatsBig": [],
   "MSstatsBioNet": [],
   "MSstatsLiP": [
@@ -1735,7 +1714,6 @@
   ],
   "MatrixRider": [
     "TFBSTools",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -1749,9 +1727,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "MetCirc": [
-    "Spectra"
-  ],
+  "MetCirc": [],
   "MetID": [
     "ChemmineR"
   ],
@@ -1779,7 +1755,6 @@
     "DOSE"
   ],
   "MetaboAnnotation": [
-    "Spectra",
     "QFeatures",
     "AnnotationHub",
     "CompoundDb",
@@ -1809,9 +1784,7 @@
     "GenomicAlignments"
   ],
   "MethPed": [],
-  "MethTargetedNGS": [
-    "pwalign"
-  ],
+  "MethTargetedNGS": [],
   "MethylMix": [],
   "MethylSeekR": [
     "rtracklayer",
@@ -1866,33 +1839,15 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "MsBackendMassIVE": [
-    "Spectra"
-  ],
-  "MsBackendMassbank": [
-    "Spectra"
-  ],
-  "MsBackendMetaboLights": [
-    "Spectra"
-  ],
-  "MsBackendMetabolomicsWorkbench": [
-    "Spectra"
-  ],
-  "MsBackendMgf": [
-    "Spectra"
-  ],
-  "MsBackendMsp": [
-    "Spectra"
-  ],
-  "MsBackendParquet": [
-    "Spectra"
-  ],
-  "MsBackendRawFileReader": [
-    "Spectra"
-  ],
-  "MsBackendSql": [
-    "Spectra"
-  ],
+  "MsBackendMassIVE": [],
+  "MsBackendMassbank": [],
+  "MsBackendMetaboLights": [],
+  "MsBackendMetabolomicsWorkbench": [],
+  "MsBackendMgf": [],
+  "MsBackendMsp": [],
+  "MsBackendParquet": [],
+  "MsBackendRawFileReader": [],
+  "MsBackendSql": [],
   "MsDataHub": [
     "ExperimentHub",
     "AnnotationHub",
@@ -1900,13 +1855,11 @@
     "KEGGREST"
   ],
   "MsExperiment": [
-    "Spectra",
     "QFeatures",
     "AnnotationFilter"
   ],
   "MsExperimentStash": [
     "MsExperiment",
-    "Spectra",
     "QFeatures",
     "AnnotationFilter"
   ],
@@ -1914,7 +1867,6 @@
     "Chromatograms",
     "MsDataHub",
     "MsExperiment",
-    "Spectra",
     "ExperimentHub",
     "QFeatures",
     "AnnotationHub",
@@ -2005,8 +1957,7 @@
   "OTUbase": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "OmaDB": [
     "topGO",
@@ -2106,7 +2057,6 @@
     "KEGGREST"
   ],
   "PSMatch": [
-    "Spectra",
     "QFeatures",
     "AnnotationFilter"
   ],
@@ -2166,7 +2116,6 @@
     "ExperimentHub",
     "TFBSTools",
     "AnnotationHub",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "AnnotationDbi",
@@ -2210,9 +2159,7 @@
     "SingleCellExperiment",
     "AnnotationFilter"
   ],
-  "QSutils": [
-    "pwalign"
-  ],
+  "QSutils": [],
   "QTLExperiment": [],
   "QuasR": [
     "BSgenome",
@@ -2225,7 +2172,6 @@
     "AnnotationDbi",
     "biomaRt",
     "GenomicAlignments",
-    "pwalign",
     "VariantAnnotation",
     "KEGGREST"
   ],
@@ -2246,7 +2192,6 @@
   ],
   "R453Plus1Toolbox": [
     "VariantAnnotation",
-    "pwalign",
     "biomaRt",
     "BSgenome",
     "Rsamtools",
@@ -2422,8 +2367,7 @@
   "RSVSim": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "RTCGAToolbox": [
     "RaggedExperiment",
@@ -2454,7 +2398,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicAlignments",
-    "pwalign",
     "KEGGREST",
     "rtracklayer"
   ],
@@ -2476,8 +2419,7 @@
     "dada2",
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "Rbowtie2": [
     "Rsamtools"
@@ -2595,7 +2537,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "GenomicFiles",
-    "pwalign",
     "GenomicFeatures",
     "AnnotationDbi",
     "VariantAnnotation",
@@ -2756,8 +2697,7 @@
   "Seqtometry": [],
   "ShortRead": [
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "SiPSiC": [
     "SingleCellExperiment"
@@ -2842,19 +2782,11 @@
   "SpatialExperiment": [
     "SingleCellExperiment"
   ],
-  "Spectra": [],
-  "SpectraQL": [
-    "Spectra"
-  ],
-  "SpectraStash": [
-    "Spectra"
-  ],
-  "SpectriPy": [
-    "Spectra"
-  ],
+  "SpectraQL": [],
+  "SpectraStash": [],
+  "SpectriPy": [],
   "SpliceImpactR": [
     "biomaRt",
-    "pwalign",
     "rtracklayer",
     "AnnotationDbi",
     "Rsamtools",
@@ -2894,7 +2826,6 @@
   "StructuralVariantAnnotation": [
     "rtracklayer",
     "VariantAnnotation",
-    "pwalign",
     "GenomicFeatures",
     "Rsamtools",
     "GenomicAlignments",
@@ -2985,7 +2916,6 @@
   ],
   "TFARM": [],
   "TFBSTools": [
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -3110,7 +3040,6 @@
     "GenomicAlignments",
     "annotate",
     "GenomicFeatures",
-    "pwalign",
     "rtracklayer",
     "AnnotationDbi",
     "KEGGREST"
@@ -3378,7 +3307,6 @@
     "GenomicAlignments"
   ],
   "amplican": [
-    "pwalign",
     "ShortRead",
     "Rsamtools",
     "GenomicAlignments"
@@ -3428,8 +3356,7 @@
     "rtracklayer",
     "Rsamtools",
     "TFBSTools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "atacInferCnv": [
     "infercnv",
@@ -3834,8 +3761,7 @@
   "chipseq": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "chromPlot": [
     "biomaRt",
@@ -3843,7 +3769,6 @@
     "KEGGREST"
   ],
   "chromVAR": [
-    "pwalign",
     "TFBSTools",
     "Rsamtools",
     "BSgenome",
@@ -4080,7 +4005,6 @@
     "crisprDesign",
     "crisprScore",
     "crisprViz",
-    "pwalign",
     "rtracklayer",
     "Rsamtools",
     "AnnotationDbi",
@@ -4187,8 +4111,7 @@
   "dada2": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "dagLogo": [
     "UniProt.ws",
@@ -4197,7 +4120,6 @@
     "AnnotationDbi",
     "TFBSTools",
     "KEGGREST",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -4372,7 +4294,6 @@
     "MSA2dist",
     "AnnotationDbi",
     "GenomicFeatures",
-    "pwalign",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -4463,7 +4384,6 @@
     "Rsamtools",
     "KEGGREST",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments"
   ],
   "epiregulon.extra": [
@@ -4485,7 +4405,6 @@
     "TFBSTools",
     "Rsamtools",
     "rtracklayer",
-    "pwalign",
     "GenomicAlignments"
   ],
   "epistack": [],
@@ -4553,7 +4472,6 @@
     "GenomicFeatures",
     "TFBSTools",
     "motifmatchr",
-    "pwalign",
     "enrichplot",
     "GOSemSim",
     "KEGGREST",
@@ -4711,7 +4629,6 @@
     "GenomicAlignments",
     "KEGGREST"
   ],
-  "geneClassifiers": [],
   "genefilter": [
     "AnnotationDbi",
     "annotate",
@@ -4762,9 +4679,7 @@
   "ggsc": [
     "SingleCellExperiment"
   ],
-  "ggseqalign": [
-    "pwalign"
-  ],
+  "ggseqalign": [],
   "ggspavis": [
     "SpatialExperiment",
     "SingleCellExperiment"
@@ -4910,7 +4825,6 @@
   ],
   "hdxmsqc": [
     "QFeatures",
-    "Spectra",
     "AnnotationFilter"
   ],
   "hoodscanR": [
@@ -5005,7 +4919,6 @@
     "VariantAnnotation",
     "csaw",
     "AnnotationDbi",
-    "pwalign",
     "BSgenome",
     "metapod",
     "KEGGREST"
@@ -5314,8 +5227,7 @@
   "metabinR": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "metabolomicsWorkbenchR": [
     "struct"
@@ -5369,9 +5281,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "methylscaper": [
-    "pwalign"
-  ],
+  "methylscaper": [],
   "mgcca": [],
   "miQC": [
     "SingleCellExperiment"
@@ -5528,7 +5438,6 @@
     "TFBSTools",
     "rtracklayer",
     "Rsamtools",
-    "pwalign",
     "GenomicAlignments"
   ],
   "monocle": [
@@ -5556,7 +5465,6 @@
   ],
   "motifStack": [
     "TFBSTools",
-    "pwalign",
     "BSgenome",
     "rtracklayer",
     "Rsamtools",
@@ -5569,7 +5477,6 @@
     "VariantAnnotation",
     "motifStack",
     "Gviz",
-    "pwalign",
     "biomaRt",
     "Rsamtools",
     "GenomicAlignments",
@@ -5585,7 +5492,6 @@
     "TFBSTools",
     "BSgenome",
     "Rsamtools",
-    "pwalign",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -5690,8 +5596,7 @@
   "nucleR": [
     "Rsamtools",
     "ShortRead",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "odseq": [
     "msa"
@@ -5757,7 +5662,6 @@
     "TFBSTools",
     "BSgenome",
     "Rsamtools",
-    "pwalign",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -5901,8 +5805,7 @@
   "posDemux": [
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "postNet": [
     "ExperimentHub",
@@ -5945,7 +5848,6 @@
     "GenomicFeatures",
     "ensembldb",
     "biovizBase",
-    "pwalign",
     "KEGGREST",
     "AnnotationFilter",
     "VariantAnnotation"
@@ -6013,7 +5915,6 @@
   "punKEGGer": [
     "KEGGREST"
   ],
-  "pwalign": [],
   "qmtools": [],
   "qpgraph": [
     "annotate",
@@ -6191,8 +6092,7 @@
   ],
   "rhinotypeR": [
     "MSA2dist",
-    "msa",
-    "pwalign"
+    "msa"
   ],
   "riboSeqR": [
     "Rsamtools",
@@ -6212,8 +6112,7 @@
     "KEGGREST",
     "ShortRead",
     "biomaRt",
-    "TFBSTools",
-    "pwalign"
+    "TFBSTools"
   ],
   "rifiComparative": [
     "rtracklayer",
@@ -6273,12 +6172,9 @@
   ],
   "sangeranalyseR": [
     "DECIPHER",
-    "sangerseqR",
-    "pwalign"
+    "sangerseqR"
   ],
-  "sangerseqR": [
-    "pwalign"
-  ],
+  "sangerseqR": [],
   "satuRn": [],
   "sbivar": [
     "smoppix",
@@ -6401,9 +6297,7 @@
   "scTypeEval": [
     "SingleR"
   ],
-  "scanMiR": [
-    "pwalign"
-  ],
+  "scanMiR": [],
   "scanMiRApp": [
     "scanMiR",
     "AnnotationDbi",
@@ -6413,7 +6307,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "txdbmaker",
-    "pwalign",
     "KEGGREST",
     "Rsamtools",
     "GenomicAlignments",
@@ -6464,7 +6357,6 @@
     "rtracklayer",
     "SingleCellExperiment",
     "biomaRt",
-    "pwalign",
     "KEGGREST",
     "biovizBase",
     "BSgenome",
@@ -6484,8 +6376,7 @@
     "baySeq",
     "ShortRead",
     "Rsamtools",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "segmenter": [
     "ChIPseeker",
@@ -6550,7 +6441,6 @@
     "biomaRt",
     "GenomicFeatures",
     "GenomicAlignments",
-    "pwalign",
     "rtracklayer"
   ],
   "sigFeature": [
@@ -6751,7 +6641,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicAlignments",
-    "pwalign",
     "KEGGREST",
     "rtracklayer"
   ],
@@ -6784,7 +6673,6 @@
     "VariantAnnotation",
     "StructuralVariantAnnotation",
     "GenomicFeatures",
-    "pwalign",
     "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -6799,7 +6687,6 @@
     "GenomicFeatures",
     "Rsamtools",
     "GenomicAlignments",
-    "pwalign",
     "BSgenome",
     "KEGGREST"
   ],
@@ -6809,8 +6696,7 @@
   "systemPipeR": [
     "Rsamtools",
     "ShortRead",
-    "GenomicAlignments",
-    "pwalign"
+    "GenomicAlignments"
   ],
   "tRNAdbImport": [],
   "tRNAscanImport": [
@@ -6944,7 +6830,6 @@
     "rtracklayer",
     "ShortRead",
     "AnnotationDbi",
-    "pwalign",
     "KEGGREST"
   ],
   "transcriptogramer": [

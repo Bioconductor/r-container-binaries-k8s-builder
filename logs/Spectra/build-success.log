@@ -1,0 +1,80 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'Spectra\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'Spectra'
+also installing the dependencies ‘msentropy’, ‘patrick’
+
+trying URL 'https://cloud.r-project.org/src/contrib/msentropy_0.1.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/patrick_0.3.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/Spectra_1.25.2.tar.gz'
+* installing *source* package ‘msentropy’ ...
+** this is package ‘msentropy’ version ‘0.1.4’
+** package ‘msentropy’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c CleanSpectrum.c -o CleanSpectrum.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c SpectralEntropy.c -o SpectralEntropy.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c entropy.cpp -o entropy.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o msentropy.so CleanSpectrum.o RcppExports.o SpectralEntropy.o entropy.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-msentropy/00new/msentropy/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘msentropy’ as ‘msentropy_0.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (msentropy)
+* installing *source* package ‘patrick’ ...
+** this is package ‘patrick’ version ‘0.3.1’
+** package ‘patrick’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘patrick’ as ‘patrick_0.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (patrick)
+* installing *source* package ‘Spectra’ ...
+** this is package ‘Spectra’ version ‘1.25.2’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Spectra’ as ‘Spectra_1.25.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Spectra)
+
+The downloaded source packages are in
+	‘/tmp/RtmpFJWdtX/downloaded_packages’
+
+real	0m29.405s
+user	0m25.450s
+sys	0m3.486s
