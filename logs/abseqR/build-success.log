@@ -1,0 +1,133 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'abseqR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'abseqR'
+also installing the dependencies ‘GlobalOptions’, ‘circlize’, ‘VennDiagram’, ‘flexdashboard’, ‘ggdendro’
+
+trying URL 'https://cloud.r-project.org/src/contrib/GlobalOptions_0.1.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/circlize_0.4.18.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/VennDiagram_1.8.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/flexdashboard_0.6.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggdendro_0.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/abseqR_1.33.0.tar.gz'
+* installing *source* package ‘GlobalOptions’ ...
+** this is package ‘GlobalOptions’ version ‘0.1.4’
+** package ‘GlobalOptions’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GlobalOptions’ as ‘GlobalOptions_0.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GlobalOptions)
+* installing *source* package ‘VennDiagram’ ...
+** this is package ‘VennDiagram’ version ‘1.8.2’
+** package ‘VennDiagram’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘VennDiagram’ as ‘VennDiagram_1.8.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (VennDiagram)
+* installing *source* package ‘flexdashboard’ ...
+** this is package ‘flexdashboard’ version ‘0.6.3’
+** package ‘flexdashboard’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘flexdashboard’ as ‘flexdashboard_0.6.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (flexdashboard)
+* installing *source* package ‘ggdendro’ ...
+** this is package ‘ggdendro’ version ‘0.2.0’
+** package ‘ggdendro’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggdendro’ as ‘ggdendro_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggdendro)
+* installing *source* package ‘circlize’ ...
+** this is package ‘circlize’ version ‘0.4.18’
+** package ‘circlize’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘circlize’ as ‘circlize_0.4.18_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (circlize)
+* installing *source* package ‘abseqR’ ...
+** this is package ‘abseqR’ version ‘1.33.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘abseqR’ as ‘abseqR_1.33.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (abseqR)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp6z60Xt/downloaded_packages’
+
+real	0m37.967s
+user	0m33.307s
+sys	0m4.541s

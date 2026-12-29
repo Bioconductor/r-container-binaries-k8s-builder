@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 82 (3%)
+- **Successfully Built:** 89 (4%)
 - **Failed:** 0 (0%)
-- **In Progress:** 306
+- **In Progress:** 299
 - **Not Started:** 1735
 
-**Progress:** 3%
+**Progress:** 4%
 ```
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (82)
+## Successfully Built Packages (89)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -37,6 +37,7 @@
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 | [BaseSpaceR](https://bioconductor.org/packages/3.25/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BaseSpaceR) |
 | [BeadDataPackR](https://bioconductor.org/packages/3.25/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BeadDataPackR) |
+| [BenchHub](https://bioconductor.org/packages/3.25/bioc/html/BenchHub.html) | [log](logs/BenchHub/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BenchHub) |
 | [BiocBaseUtils](https://bioconductor.org/packages/3.25/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocBaseUtils) |
 | [BiocFileCache](https://bioconductor.org/packages/3.25/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocFileCache) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
@@ -44,9 +45,8 @@
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
-| [BufferedMatrix](https://bioconductor.org/packages/3.25/bioc/html/BufferedMatrix.html) | [log](logs/BufferedMatrix/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BufferedMatrix) |
 
-*... and 32 more ...*
+*... and 39 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,10 +76,9 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (306)
+## In Progress (299)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
-- ⏳ `BenchHub`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
@@ -127,8 +126,9 @@
 - ⏳ `GSgalgoR`
 - ⏳ `GeneGA`
 - ⏳ `GeneOverlap`
+- ⏳ `GeneticsPed`
 
-... and 256 more ...
+... and 249 more ...
 
 ## Not Yet Started (1735)
 - ⏸️ `ABSSeq`
@@ -185,5 +185,5 @@
 ... and 1685 more ...
 
 ---
-*Last updated: 2026-12-29 17:29:52 UTC*
-*Packages with verified BBS status: 64*
+*Last updated: 2026-12-29 17:33:44 UTC*
+*Packages with verified BBS status: 65*
