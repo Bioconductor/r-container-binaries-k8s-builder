@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 525 (24%)
+- **Successfully Built:** 537 (25%)
 - **Failed:** 3 (0%)
-- **In Progress:** 116
-- **Not Started:** 1479
+- **In Progress:** 126
+- **Not Started:** 1457
 
-**Progress:** 24%
+**Progress:** 25%
 ```
 ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (525)
+## Successfully Built Packages (537)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,6 +24,7 @@
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
 | [ANCOMBC](https://bioconductor.org/packages/3.25/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANCOMBC) |
+| [ANF](https://bioconductor.org/packages/3.25/bioc/html/ANF.html) | [log](logs/ANF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANF) |
 | [ARRmNormalization](https://bioconductor.org/packages/3.25/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.25/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.25/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASEB) |
@@ -44,9 +45,8 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 | [BANDITS](https://bioconductor.org/packages/3.25/bioc/html/BANDITS.html) | [log](logs/BANDITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BANDITS) |
-| [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 
-*... and 475 more ...*
+*... and 487 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -84,29 +84,25 @@
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (126)
 - ⏳ `ACME`
-- ⏳ `ANF`
-- ⏳ `BayesKnockdown`
-- ⏳ `BioQC`
 - ⏳ `BiocAzul`
 - ⏳ `BiocBuildReporter`
-- ⏳ `CGHbase`
-- ⏳ `CMA`
 - ⏳ `CellMapper`
-- ⏳ `ConsensusClusterPlus`
-- ⏳ `DFP`
 - ⏳ `DFplyr`
-- ⏳ `EBarrays`
+- ⏳ `DirichletMultinomial`
 - ⏳ `EnMCB`
+- ⏳ `EnrichDO`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
+- ⏳ `GenProSeq`
 - ⏳ `GeneExpressionSignature`
 - ⏳ `GeneSelectMMD`
 - ⏳ `HELP`
 - ⏳ `HEM`
 - ⏳ `HMMcopy`
+- ⏳ `HubPub`
 - ⏳ `HybridMTest`
 - ⏳ `IHW`
 - ⏳ `MMUPHin`
@@ -119,6 +115,7 @@
 - ⏳ `NOISeq`
 - ⏳ `NanoStringDiff`
 - ⏳ `NanoTube`
+- ⏳ `OncoSimulR`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
 - ⏳ `Pedixplorer`
@@ -135,10 +132,13 @@
 - ⏳ `RUVcorr`
 - ⏳ `RbcBook1`
 - ⏳ `Rcwl`
+- ⏳ `ReadqPCR`
+- ⏳ `Rmagpie`
+- ⏳ `Rtpca`
 
-... and 66 more ...
+... and 76 more ...
 
-## Not Yet Started (1479)
+## Not Yet Started (1457)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -190,8 +190,8 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 
-... and 1429 more ...
+... and 1407 more ...
 
 ---
-*Last updated: 2026-12-29 19:29:50 UTC*
-*Packages with verified BBS status: 112*
+*Last updated: 2026-12-29 19:31:55 UTC*
+*Packages with verified BBS status: 113*

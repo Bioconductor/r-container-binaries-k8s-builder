@@ -1,0 +1,90 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ANF\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ANF'
+also installing the dependencies ‘prettyGraphs’, ‘ExPosition’, ‘SNFtool’
+
+trying URL 'https://cloud.r-project.org/src/contrib/prettyGraphs_2.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ExPosition_2.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/SNFtool_2.3.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ANF_1.37.0.tar.gz'
+* installing *source* package ‘prettyGraphs’ ...
+** this is package ‘prettyGraphs’ version ‘2.2.0’
+** package ‘prettyGraphs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prettyGraphs’ as ‘prettyGraphs_2.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prettyGraphs)
+* installing *source* package ‘ANF’ ...
+** this is package ‘ANF’ version ‘1.37.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ANF’ as ‘ANF_1.37.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ANF)
+* installing *source* package ‘ExPosition’ ...
+** this is package ‘ExPosition’ version ‘2.11.0’
+** package ‘ExPosition’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ExPosition’ as ‘ExPosition_2.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ExPosition)
+* installing *source* package ‘SNFtool’ ...
+** this is package ‘SNFtool’ version ‘2.3.1’
+** package ‘SNFtool’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SNFtool’ as ‘SNFtool_2.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SNFtool)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpmg3fDS/downloaded_packages’
+
+real	0m17.706s
+user	0m15.316s
+sys	0m2.768s
