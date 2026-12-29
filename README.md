@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 290 (13%)
+- **Successfully Built:** 299 (14%)
 - **Failed:** 1 (0%)
-- **In Progress:** 158
-- **Not Started:** 1674
+- **In Progress:** 151
+- **Not Started:** 1672
 
-**Progress:** 13%
+**Progress:** 14%
 ```
-██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (290)
+## Successfully Built Packages (299)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 | [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 
-*... and 240 more ...*
+*... and 249 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (158)
+## In Progress (151)
 - ⏳ `AnVILAz`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
@@ -125,7 +125,6 @@
 - ⏳ `INPower`
 - ⏳ `ISAnalytics`
 - ⏳ `Icens`
-- ⏳ `IntramiRExploreR`
 - ⏳ `KBoost`
 - ⏳ `MACSQuantifyR`
 - ⏳ `MPFE`
@@ -133,10 +132,11 @@
 - ⏳ `MeasurementError.cor`
 - ⏳ `MiCARA`
 - ⏳ `OPWeight`
+- ⏳ `OSTA.data`
 
-... and 108 more ...
+... and 101 more ...
 
-## Not Yet Started (1674)
+## Not Yet Started (1672)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -188,8 +188,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1624 more ...
+... and 1622 more ...
 
 ---
-*Last updated: 2026-12-29 18:28:32 UTC*
+*Last updated: 2026-12-29 18:30:55 UTC*
 *Packages with verified BBS status: 76*
