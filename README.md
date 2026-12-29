@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 580 (27%)
+- **Successfully Built:** 589 (27%)
 - **Failed:** 4 (0%)
-- **In Progress:** 115
+- **In Progress:** 106
 - **Not Started:** 1424
 
 **Progress:** 27%
@@ -16,7 +16,7 @@
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (580)
+## Successfully Built Packages (589)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 530 more ...*
+*... and 539 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,14 +85,12 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (115)
+## In Progress (106)
 - ⏳ `ACME`
-- ⏳ `BiocAzul`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
-- ⏳ `Doscheda`
 - ⏳ `EnMCB`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GSEAlm`
@@ -103,7 +101,6 @@
 - ⏳ `HEM`
 - ⏳ `HMMcopy`
 - ⏳ `HybridMTest`
-- ⏳ `IHW`
 - ⏳ `MMUPHin`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
@@ -121,14 +118,12 @@
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
 - ⏳ `RCy3`
-- ⏳ `RCyjs`
 - ⏳ `RGraph2js`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `ROTS`
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
-- ⏳ `RbcBook1`
 - ⏳ `Rcwl`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
@@ -136,8 +131,13 @@
 - ⏳ `S4Arrays`
 - ⏳ `SPEM`
 - ⏳ `SRAdb`
+- ⏳ `STATegRa`
+- ⏳ `STRprofilerR`
+- ⏳ `Seqinfo`
+- ⏳ `SpeCond`
+- ⏳ `TPP`
 
-... and 65 more ...
+... and 56 more ...
 
 ## Not Yet Started (1424)
 - ⏸️ `ABarray`
@@ -194,5 +194,5 @@
 ... and 1374 more ...
 
 ---
-*Last updated: 2026-12-29 19:39:35 UTC*
+*Last updated: 2026-12-29 19:40:43 UTC*
 *Packages with verified BBS status: 118*
