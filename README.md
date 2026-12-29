@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 774 (36%)
+- **Successfully Built:** 777 (36%)
 - **Failed:** 6 (0%)
-- **In Progress:** 278
+- **In Progress:** 275
 - **Not Started:** 1065
 
 **Progress:** 36%
@@ -16,7 +16,7 @@
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (774)
+## Successfully Built Packages (777)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 724 more ...*
+*... and 727 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (278)
+## In Progress (275)
 - ⏳ `ACME`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -126,8 +126,6 @@
 - ⏳ `HELP`
 - ⏳ `HiCBricks`
 - ⏳ `IgGeneUsage`
-- ⏳ `IntrinsicScan`
-- ⏳ `IsoBayes`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `LRDE`
@@ -138,8 +136,10 @@
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MPRAnalyze`
+- ⏳ `MRCCC`
+- ⏳ `MSstats`
 
-... and 228 more ...
+... and 225 more ...
 
 ## Not Yet Started (1065)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1015 more ...
 
 ---
-*Last updated: 2026-12-29 20:58:26 UTC*
+*Last updated: 2026-12-29 21:00:17 UTC*
 *Packages with verified BBS status: 126*
