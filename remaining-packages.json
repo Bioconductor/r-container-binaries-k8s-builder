@@ -1,5 +1,4 @@
 {
-  "ABSSeq": [],
   "ABarray": [
     "Biobase",
     "multtest",
@@ -17,7 +16,6 @@
     "IRanges",
     "Rsamtools",
     "S4Vectors",
-    "marray",
     "Biostrings",
     "XVector",
     "Rhtslib"
@@ -1505,29 +1503,25 @@
   "CGEN": [],
   "CGHbase": [
     "Biobase",
-    "marray",
     "BiocGenerics"
   ],
   "CGHcall": [
     "DNAcopy",
     "Biobase",
     "CGHbase",
-    "BiocGenerics",
-    "marray"
+    "BiocGenerics"
   ],
   "CGHnormaliter": [
     "CGHcall",
     "CGHbase",
     "Biobase",
     "DNAcopy",
-    "marray",
     "BiocGenerics"
   ],
   "CGHregions": [
     "Biobase",
     "CGHbase",
-    "BiocGenerics",
-    "marray"
+    "BiocGenerics"
   ],
   "CGRphylo2": [
     "Biostrings",
@@ -2950,7 +2944,6 @@
     "Rhtslib",
     "SparseArray"
   ],
-  "DEqMS": [],
   "DEsubs": [
     "graph",
     "RBGL",
@@ -4666,7 +4659,6 @@
     "SparseArray",
     "XVector"
   ],
-  "GSAR": [],
   "GSEABase": [
     "BiocGenerics",
     "Biobase",
@@ -4810,8 +4802,6 @@
     "Biostrings",
     "dir.expiry"
   ],
-  "GSgalgoR": [],
-  "GWAS.BAYES": [],
   "GWASTools": [
     "Biobase",
     "gdsfmt",
@@ -4864,7 +4854,6 @@
     "Seqinfo",
     "IRanges",
     "Rsamtools",
-    "marray",
     "S4Vectors",
     "Biostrings",
     "XVector",
@@ -4874,7 +4863,6 @@
     "Biobase",
     "BiocGenerics"
   ],
-  "GeneGA": [],
   "GeneMeta": [
     "Biobase",
     "genefilter",
@@ -4984,7 +4972,6 @@
     "Rhtslib",
     "cigarillo"
   ],
-  "GeneticsPed": [],
   "GenomAutomorphism": [
     "Biostrings",
     "MultipleAlignment",
@@ -5256,7 +5243,6 @@
     "XVector",
     "Seqinfo"
   ],
-  "GladiaTOX": [],
   "Glimma": [
     "edgeR",
     "DESeq2",
@@ -5335,7 +5321,6 @@
     "graph",
     "BiocGenerics"
   ],
-  "GraphAlignment": [],
   "GraphExperiment": [
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -5441,7 +5426,6 @@
     "biocmake",
     "dir.expiry"
   ],
-  "HDTD": [],
   "HELP": [
     "Biobase",
     "BiocGenerics"
@@ -5465,7 +5449,6 @@
     "multtest",
     "XVector"
   ],
-  "HGC": [],
   "HIBAG": [],
   "HIPPO": [
     "SingleCellExperiment",
@@ -5482,7 +5465,6 @@
     "SparseArray",
     "XVector"
   ],
-  "HIREewas": [],
   "HMMcopy": [],
   "HPiP": [],
   "HTAN": [
@@ -5547,7 +5529,6 @@
     "XVector",
     "Biostrings"
   ],
-  "Heatplus": [],
   "Herper": [],
   "HiCBricks": [
     "rhdf5",
@@ -6257,7 +6238,6 @@
     "SparseArray",
     "XVector"
   ],
-  "Linnorm": [],
   "LipidTrend": [
     "SummarizedExperiment",
     "MatrixGenerics",
@@ -6752,7 +6732,6 @@
   ],
   "MSstats": [
     "MSstatsConvert",
-    "marray",
     "matter",
     "BiocGenerics",
     "ProtGenerics"
@@ -6760,7 +6739,6 @@
   "MSstatsBig": [
     "MSstats",
     "MSstatsConvert",
-    "marray",
     "matter",
     "BiocGenerics",
     "ProtGenerics"
@@ -6768,7 +6746,6 @@
   "MSstatsBioNet": [
     "MSstats",
     "MSstatsConvert",
-    "marray",
     "matter",
     "BiocGenerics",
     "ProtGenerics"
@@ -6780,7 +6757,6 @@
     "MSstatsConvert",
     "Biostrings",
     "MSstatsPTM",
-    "marray",
     "matter",
     "BiocGenerics",
     "S4Vectors",
@@ -6795,7 +6771,6 @@
     "MSstatsConvert",
     "MSstats",
     "Biostrings",
-    "marray",
     "matter",
     "BiocGenerics",
     "S4Vectors",
@@ -6810,7 +6785,6 @@
     "MSstatsTMT",
     "MSstatsPTM",
     "MSstatsConvert",
-    "marray",
     "MSstatsBioNet",
     "matter",
     "Biostrings",
@@ -6824,7 +6798,6 @@
   "MSstatsTMT": [
     "MSstats",
     "MSstatsConvert",
-    "marray",
     "matter",
     "BiocGenerics",
     "ProtGenerics"
@@ -6854,7 +6827,6 @@
     "edgeR",
     "metagenomeSeq",
     "Biobase",
-    "Wrench",
     "BiocGenerics"
   ],
   "Macarron": [
@@ -6872,8 +6844,7 @@
     "SparseArray",
     "edgeR",
     "metagenomeSeq",
-    "XVector",
-    "Wrench"
+    "XVector"
   ],
   "MagellanNTK": [
     "S4Vectors",
@@ -8007,12 +7978,9 @@
     "DelayedArray",
     "SparseArray"
   ],
-  "OLIN": [
-    "marray"
-  ],
+  "OLIN": [],
   "OLINgui": [
     "OLIN",
-    "marray",
     "tkWidgets",
     "widgetTools",
     "DynDoc"
@@ -8820,7 +8788,6 @@
     "GenomicRanges",
     "IRanges",
     "Rsamtools",
-    "marray",
     "S4Vectors",
     "Biostrings",
     "XVector",
@@ -9049,14 +9016,11 @@
     "BiocGenerics",
     "Seqinfo"
   ],
-  "RAREsim": [],
   "RBGL": [
     "graph",
     "BiocGenerics"
   ],
-  "RBM": [
-    "marray"
-  ],
+  "RBM": [],
   "RBPEqBind": [
     "Biostrings",
     "GenomicRanges",
@@ -12042,7 +12006,6 @@
     "Biobase",
     "BiocGenerics"
   ],
-  "TPP2D": [],
   "TREG": [
     "SummarizedExperiment",
     "MatrixGenerics",
@@ -12249,7 +12212,6 @@
     "BiocGenerics"
   ],
   "TraianProt": [
-    "DEqMS",
     "DOSE",
     "enrichplot",
     "STRINGdb",
@@ -12338,7 +12300,6 @@
   ],
   "TurboNorm": [
     "convert",
-    "marray",
     "affy",
     "Biobase",
     "BiocGenerics",
@@ -12766,7 +12727,6 @@
     "BiocIO",
     "cigarillo"
   ],
-  "Wrench": [],
   "XAItest": [
     "SummarizedExperiment",
     "MatrixGenerics",
@@ -13632,9 +13592,7 @@
     "XVector"
   ],
   "aroma.light": [],
-  "arrayQuality": [
-    "marray"
-  ],
+  "arrayQuality": [],
   "arrayQualityMetrics": [
     "affy",
     "affyPLM",
@@ -13665,7 +13623,6 @@
     "S4Vectors",
     "KEGGREST",
     "MSstatsConvert",
-    "marray",
     "matter",
     "Biostrings",
     "ProtGenerics",
@@ -14498,7 +14455,6 @@
     "vsn",
     "RBGL",
     "minet",
-    "Linnorm",
     "BiocGenerics",
     "affyio",
     "genefilter",
@@ -14716,7 +14672,6 @@
     "AnnotationDbi",
     "EBarrays",
     "minet",
-    "Heatplus",
     "Category",
     "hopach",
     "biomaRt",
@@ -15143,8 +15098,7 @@
     "CGHcall",
     "Biostrings",
     "XVector",
-    "Rhtslib",
-    "marray"
+    "Rhtslib"
   ],
   "cghMCR": [
     "DNAcopy",
@@ -15676,7 +15630,6 @@
     "Rhtslib",
     "rtracklayer",
     "SummarizedExperiment",
-    "marray",
     "Gviz",
     "GenomicAlignments",
     "BiocIO",
@@ -15869,7 +15822,6 @@
   ],
   "convert": [
     "Biobase",
-    "marray",
     "BiocGenerics"
   ],
   "copa": [
@@ -17085,7 +17037,6 @@
     "Rsubread"
   ],
   "dyebias": [
-    "marray",
     "Biobase",
     "BiocGenerics"
   ],
@@ -17237,8 +17188,7 @@
     "mnem",
     "RBGL",
     "BiocGenerics",
-    "Rgraphviz",
-    "Linnorm"
+    "Rgraphviz"
   ],
   "epialleleR": [
     "BiocGenerics",
@@ -18168,7 +18118,6 @@
     "Rhtslib",
     "cigarillo"
   ],
-  "gcatest": [],
   "gcrma": [
     "affy",
     "Biobase",
@@ -20067,7 +20016,6 @@
     "XVector"
   ],
   "limmaGUI": [],
-  "limpa": [],
   "limpca": [
     "SummarizedExperiment",
     "S4Vectors",
@@ -20156,7 +20104,6 @@
     "SparseArray",
     "XVector"
   ],
-  "lmdme": [],
   "lncRna": [
     "S4Vectors",
     "GenomicRanges",
@@ -20343,7 +20290,6 @@
     "SparseArray",
     "XVector"
   ],
-  "marray": [],
   "martini": [
     "snpStats",
     "BiocGenerics"
@@ -20430,7 +20376,6 @@
   "mbQTL": [
     "metagenomeSeq",
     "Biobase",
-    "Wrench",
     "BiocGenerics"
   ],
   "mbkmeans": [
@@ -20620,7 +20565,6 @@
   ],
   "metagenomeSeq": [
     "Biobase",
-    "Wrench",
     "BiocGenerics"
   ],
   "metapod": [],
@@ -20710,7 +20654,6 @@
     "GenomicRanges",
     "SummarizedExperiment",
     "Rsamtools",
-    "marray",
     "IRanges",
     "BiocGenerics",
     "Gviz",
@@ -21155,7 +21098,6 @@
     "Biobase",
     "DESeq2",
     "biomformat",
-    "Wrench",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -21341,7 +21283,6 @@
   "mnem": [
     "graph",
     "Rgraphviz",
-    "Linnorm",
     "BiocGenerics"
   ],
   "mobileRNA": [
@@ -21869,7 +21810,6 @@
     "epiNEM",
     "graph",
     "Rgraphviz",
-    "Linnorm",
     "minet",
     "BiocGenerics",
     "RBGL"
@@ -21911,9 +21851,7 @@
     "SparseArray",
     "XVector"
   ],
-  "nnNorm": [
-    "marray"
-  ],
+  "nnNorm": [],
   "nnSVG": [
     "SpatialExperiment",
     "SingleCellExperiment",
@@ -22716,7 +22654,6 @@
   "phenoTest": [
     "Biobase",
     "annotate",
-    "Heatplus",
     "Category",
     "AnnotationDbi",
     "hopach",
@@ -22773,8 +22710,7 @@
   "phylobar": [],
   "piano": [
     "BiocGenerics",
-    "Biobase",
-    "marray"
+    "Biobase"
   ],
   "pickgene": [],
   "pipeFrame": [
@@ -23261,7 +23197,6 @@
     "SparseArray",
     "XVector"
   ],
-  "prolfqua": [],
   "protGear": [
     "vsn",
     "genefilter",
@@ -26191,9 +26126,7 @@
   "statTarget": [
     "ROC"
   ],
-  "stepNorm": [
-    "marray"
-  ],
+  "stepNorm": [],
   "strainspy": [
     "ggtree",
     "S4Vectors",
@@ -26467,7 +26400,6 @@
     "RankProd",
     "topGO",
     "GOSemSim",
-    "Heatplus",
     "Biobase",
     "multtest",
     "S4Vectors",
@@ -26837,7 +26769,6 @@
   "timeOmics": [],
   "timecourse": [
     "Biobase",
-    "marray",
     "BiocGenerics"
   ],
   "tkWidgets": [

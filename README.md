@@ -6,20 +6,21 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 125 (5%)
+- **Successfully Built:** 147 (6%)
 - **Failed:** 0 (0%)
-- **In Progress:** 274
-- **Not Started:** 1724
+- **In Progress:** 268
+- **Not Started:** 1708
 
-**Progress:** 5%
+**Progress:** 6%
 ```
-██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (125)
+## Successfully Built Packages (147)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
+| [ABSSeq](https://bioconductor.org/packages/3.25/bioc/html/ABSSeq.html) | [log](logs/ABSSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ABSSeq) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
 | [ANCOMBC](https://bioconductor.org/packages/3.25/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANCOMBC) |
 | [ARRmNormalization](https://bioconductor.org/packages/3.25/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ARRmNormalization) |
@@ -44,9 +45,8 @@
 | [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
-| [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
 
-*... and 75 more ...*
+*... and 97 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (274)
+## In Progress (268)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -122,16 +122,15 @@
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
-- ⏳ `GSAR`
-- ⏳ `GSgalgoR`
-- ⏳ `GeneGA`
 - ⏳ `GeneOverlap`
-- ⏳ `GeneticsPed`
+- ⏳ `HIBAG`
+- ⏳ `HMMcopy`
+- ⏳ `HPiP`
+- ⏳ `HVP`
 
-... and 224 more ...
+... and 218 more ...
 
-## Not Yet Started (1724)
-- ⏸️ `ABSSeq`
+## Not Yet Started (1708)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -181,9 +180,10 @@
 - ⏸️ `BUMHMM`
 - ⏸️ `BUS`
 - ⏸️ `BUScorrect`
+- ⏸️ `BUSseq`
 
-... and 1674 more ...
+... and 1658 more ...
 
 ---
-*Last updated: 2026-12-29 17:50:36 UTC*
-*Packages with verified BBS status: 66*
+*Last updated: 2026-12-29 17:56:26 UTC*
+*Packages with verified BBS status: 67*

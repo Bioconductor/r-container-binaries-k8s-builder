@@ -1,0 +1,162 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GSAR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GSAR'
+also installing the dependencies ‘SpatialExperiment’, ‘GSVAdata’, ‘ALL’, ‘tweeDEseqCountData’, ‘GSEABase’, ‘org.Hs.eg.db’, ‘hgu95av2.db’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/SpatialExperiment_1.25.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/GSVAdata_1.51.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/ALL_1.57.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/tweeDEseqCountData_1.53.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GSEABase_1.77.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/org.Hs.eg.db_3.24.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/hgu95av2.db_3.13.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GSAR_1.49.1.tar.gz'
+* installing *source* package ‘SpatialExperiment’ ...
+** this is package ‘SpatialExperiment’ version ‘1.25.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SpatialExperiment’ as ‘SpatialExperiment_1.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SpatialExperiment)
+* installing *source* package ‘ALL’ ...
+** this is package ‘ALL’ version ‘1.57.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ALL’ as ‘ALL_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ALL)
+* installing *source* package ‘tweeDEseqCountData’ ...
+** this is package ‘tweeDEseqCountData’ version ‘1.53.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tweeDEseqCountData’ as ‘tweeDEseqCountData_1.53.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tweeDEseqCountData)
+* installing *source* package ‘GSEABase’ ...
+** this is package ‘GSEABase’ version ‘1.77.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GSEABase’ as ‘GSEABase_1.77.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GSEABase)
+* installing *source* package ‘org.Hs.eg.db’ ...
+** this is package ‘org.Hs.eg.db’ version ‘3.24.6’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘org.Hs.eg.db’ as ‘org.Hs.eg.db_3.24.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (org.Hs.eg.db)
+* installing *source* package ‘GSAR’ ...
+** this is package ‘GSAR’ version ‘1.49.1’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GSAR’ as ‘GSAR_1.49.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GSAR)
+* installing *source* package ‘GSVAdata’ ...
+** this is package ‘GSVAdata’ version ‘1.51.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GSVAdata’ as ‘GSVAdata_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GSVAdata)
+* installing *source* package ‘hgu95av2.db’ ...
+** this is package ‘hgu95av2.db’ version ‘3.13.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hgu95av2.db’ as ‘hgu95av2.db_3.13.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hgu95av2.db)
+
+The downloaded source packages are in
+	‘/tmp/RtmpqgdT8w/downloaded_packages’
+
+real	5m39.673s
+user	5m18.708s
+sys	0m14.426s
