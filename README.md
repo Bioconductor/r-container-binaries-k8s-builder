@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 711 (33%)
+- **Successfully Built:** 712 (33%)
 - **Failed:** 6 (0%)
-- **In Progress:** 136
+- **In Progress:** 135
 - **Not Started:** 1270
 
 **Progress:** 33%
@@ -16,7 +16,7 @@
 ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (711)
+## Successfully Built Packages (712)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 
-*... and 661 more ...*
+*... and 662 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (136)
+## In Progress (135)
 - ⏳ `ACME`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -104,7 +104,6 @@
 - ⏳ `DMRScan`
 - ⏳ `DNAshapeR`
 - ⏳ `DRIMSeq`
-- ⏳ `DelayedRandomArray`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `EnrichedHeatmap`
 - ⏳ `GMRP`
@@ -138,8 +137,9 @@
 - ⏳ `RLassoCox`
 - ⏳ `RcwlPipelines`
 - ⏳ `ResidualMatrix`
+- ⏳ `Rsamtools`
 
-... and 86 more ...
+... and 85 more ...
 
 ## Not Yet Started (1270)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 1220 more ...
 
 ---
-*Last updated: 2026-12-29 20:25:28 UTC*
+*Last updated: 2026-12-29 20:26:45 UTC*
 *Packages with verified BBS status: 124*
