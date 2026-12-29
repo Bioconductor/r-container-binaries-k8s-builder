@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 604 (28%)
 - **Failed:** 4 (0%)
-- **In Progress:** 110
-- **Not Started:** 1405
+- **In Progress:** 111
+- **Not Started:** 1404
 
 **Progress:** 28%
 ```
@@ -85,7 +85,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (111)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
@@ -137,9 +137,9 @@
 - ⏳ `XVector`
 - ⏳ `a4Core`
 
-... and 60 more ...
+... and 61 more ...
 
-## Not Yet Started (1405)
+## Not Yet Started (1404)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1355 more ...
+... and 1354 more ...
 
 ---
-*Last updated: 2026-12-29 19:48:38 UTC*
+*Last updated: 2026-12-29 19:49:38 UTC*
 *Packages with verified BBS status: 118*
