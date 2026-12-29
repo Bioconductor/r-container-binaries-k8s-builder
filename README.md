@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 50 (2%)
+- **Successfully Built:** 58 (2%)
 - **Failed:** 0 (0%)
-- **In Progress:** 288
-- **Not Started:** 1785
+- **In Progress:** 282
+- **Not Started:** 1783
 
 **Progress:** 2%
 ```
 █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (50)
+## Successfully Built Packages (58)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -28,7 +28,11 @@
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
+| [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
+| [BaseSpaceR](https://bioconductor.org/packages/3.25/bioc/html/BaseSpaceR.html) | [log](logs/BaseSpaceR/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BaseSpaceR) |
+| [BeadDataPackR](https://bioconductor.org/packages/3.25/bioc/html/BeadDataPackR.html) | [log](logs/BeadDataPackR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BeadDataPackR) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
+| [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
@@ -41,11 +45,12 @@
 | [GSALightning](https://bioconductor.org/packages/3.25/bioc/html/GSALightning.html) | [log](logs/GSALightning/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GSALightning) |
 | [HPAanalyze](https://bioconductor.org/packages/3.25/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HPAanalyze) |
 | [TrajectoryGeometry](https://bioconductor.org/packages/3.25/bioc/html/TrajectoryGeometry.html) | [log](logs/TrajectoryGeometry/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/TrajectoryGeometry) |
-| [genomes](https://bioconductor.org/packages/3.25/bioc/html/genomes.html) | [log](logs/genomes/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/genomes) |
-| [globalSeq](https://bioconductor.org/packages/3.25/bioc/html/globalSeq.html) | [log](logs/globalSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/globalSeq) |
-| [gpls](https://bioconductor.org/packages/3.25/bioc/html/gpls.html) | [log](logs/gpls/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gpls) |
-| [graper](https://bioconductor.org/packages/3.25/bioc/html/graper.html) | [log](logs/graper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/graper) |
-| [hierGWAS](https://bioconductor.org/packages/3.25/bioc/html/hierGWAS.html) | [log](logs/hierGWAS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/hierGWAS) |
+
+*... and 8 more ...*
+
+| Package | Log | BBS Status |
+|---------|-----|------------|
+| [pmm](https://bioconductor.org/packages/3.25/bioc/html/pmm.html) | [log](logs/pmm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/pmm) |
 | [scatterHatch](https://bioconductor.org/packages/3.25/bioc/html/scatterHatch.html) | [log](logs/scatterHatch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/scatterHatch) |
 | [seahtrue](https://bioconductor.org/packages/3.25/bioc/html/seahtrue.html) | [log](logs/seahtrue/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seahtrue) |
 | [semisup](https://bioconductor.org/packages/3.25/bioc/html/semisup.html) | [log](logs/semisup/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/semisup) |
@@ -71,19 +76,17 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (288)
+## In Progress (282)
 - ⏳ `ANCOMBC`
 - ⏳ `AnVILBilling`
-- ⏳ `BADER`
 - ⏳ `BG2`
-- ⏳ `BaseSpaceR`
-- ⏳ `BeadDataPackR`
 - ⏳ `BenchHub`
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBaseUtils`
 - ⏳ `BiocFileCache`
 - ⏳ `BiocGenerics`
-- ⏳ `BiocParallel`
+- ⏳ `BiocWorkflowTools`
+- ⏳ `BufferedMatrixMethods`
 - ⏳ `CFAssay`
 - ⏳ `CGEN`
 - ⏳ `CONSTANd`
@@ -122,10 +125,12 @@
 - ⏳ `GSgalgoR`
 - ⏳ `GeneGA`
 - ⏳ `GeneOverlap`
+- ⏳ `GeneticsPed`
+- ⏳ `GladiaTOX`
 
-... and 238 more ...
+... and 232 more ...
 
-## Not Yet Started (1785)
+## Not Yet Started (1783)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -177,8 +182,8 @@
 - ⏸️ `BRAIN`
 - ⏸️ `BREW3R.r`
 
-... and 1735 more ...
+... and 1733 more ...
 
 ---
-*Last updated: 2026-12-29 17:11:25 UTC*
-*Packages with verified BBS status: 50*
+*Last updated: 2026-12-29 17:15:30 UTC*
+*Packages with verified BBS status: 55*
