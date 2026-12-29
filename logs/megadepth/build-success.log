@@ -1,0 +1,94 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'megadepth\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'megadepth'
+also installing the dependencies ‘bumphunter’, ‘cmdfun’, ‘derfinder’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/bumphunter_1.57.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/cmdfun_1.0.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/derfinder_1.49.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/megadepth_1.25.12.tar.gz'
+* installing *source* package ‘bumphunter’ ...
+** this is package ‘bumphunter’ version ‘1.57.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bumphunter’ as ‘bumphunter_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bumphunter)
+* installing *source* package ‘cmdfun’ ...
+** this is package ‘cmdfun’ version ‘1.0.2’
+** package ‘cmdfun’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cmdfun’ as ‘cmdfun_1.0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cmdfun)
+* installing *source* package ‘derfinder’ ...
+** this is package ‘derfinder’ version ‘1.49.5’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘derfinder’ as ‘derfinder_1.49.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (derfinder)
+* installing *source* package ‘megadepth’ ...
+** this is package ‘megadepth’ version ‘1.25.12’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘megadepth’ as ‘megadepth_1.25.12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (megadepth)
+
+The downloaded source packages are in
+	‘/tmp/RtmphVUfgK/downloaded_packages’
+
+real	1m10.788s
+user	1m1.046s
+sys	0m7.486s
