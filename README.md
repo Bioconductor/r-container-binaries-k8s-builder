@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 879 (41%)
+- **Successfully Built:** 886 (41%)
 - **Failed:** 7 (0%)
-- **In Progress:** 234
+- **In Progress:** 227
 - **Not Started:** 1003
 
-**Progress:** 41%
+**Progress:** 42%
 ```
-████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (879)
+## Successfully Built Packages (886)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 829 more ...*
+*... and 836 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (234)
+## In Progress (227)
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
@@ -112,7 +112,6 @@
 - ⏳ `IgGeneUsage`
 - ⏳ `IntegratedLearner`
 - ⏳ `KEGGREST`
-- ⏳ `LACHESIS`
 - ⏳ `LRDE`
 - ⏳ `Lheuristic`
 - ⏳ `LinkHD`
@@ -122,14 +121,12 @@
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
-- ⏳ `Maaslin2`
 - ⏳ `MagellanNTK`
 - ⏳ `MetNet`
 - ⏳ `MethPed`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MultiOmicsBridge`
 - ⏳ `MultimodalExperiment`
-- ⏳ `MultipleAlignment`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
 - ⏳ `NanoStringNCTools`
@@ -139,8 +136,11 @@
 - ⏳ `Path2PPI`
 - ⏳ `PepSetTest`
 - ⏳ `PhyloProfile`
+- ⏳ `Pirat`
+- ⏳ `PlinkMatrix`
+- ⏳ `PolySTest`
 
-... and 184 more ...
+... and 177 more ...
 
 ## Not Yet Started (1003)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 953 more ...
 
 ---
-*Last updated: 2026-12-29 22:00:49 UTC*
+*Last updated: 2026-12-29 22:02:47 UTC*
 *Packages with verified BBS status: 129*
