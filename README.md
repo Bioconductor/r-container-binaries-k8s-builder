@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 479 (22%)
+- **Successfully Built:** 491 (23%)
 - **Failed:** 2 (0%)
-- **In Progress:** 121
+- **In Progress:** 109
 - **Not Started:** 1521
 
-**Progress:** 22%
+**Progress:** 23%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (479)
+## Successfully Built Packages (491)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 
-*... and 429 more ...*
+*... and 441 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,7 +83,7 @@
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 
-## In Progress (121)
+## In Progress (109)
 - ⏳ `ACME`
 - ⏳ `AIMS`
 - ⏳ `ANF`
@@ -97,12 +97,9 @@
 - ⏳ `ChemmineR`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DFP`
-- ⏳ `EBImage`
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
 - ⏳ `FamAgg`
-- ⏳ `GEOmetadb`
-- ⏳ `GEWIST`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
 - ⏳ `GeneExpressionSignature`
@@ -122,20 +119,23 @@
 - ⏳ `NanoTube`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
-- ⏳ `PathNet`
-- ⏳ `RGSEA`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `RNAseqCovarImpute`
 - ⏳ `ROTS`
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
-- ⏳ `RankProd`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
 - ⏳ `Rtpca`
+- ⏳ `S4Vectors`
+- ⏳ `SPEM`
+- ⏳ `SpeCond`
+- ⏳ `TPP`
+- ⏳ `a4Core`
+- ⏳ `a4Preproc`
 
-... and 71 more ...
+... and 59 more ...
 
 ## Not Yet Started (1521)
 - ⏸️ `ABarray`
@@ -192,5 +192,5 @@
 ... and 1471 more ...
 
 ---
-*Last updated: 2026-12-29 19:21:03 UTC*
+*Last updated: 2026-12-29 19:22:32 UTC*
 *Packages with verified BBS status: 104*
