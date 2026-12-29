@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 597 (28%)
+- **Successfully Built:** 602 (28%)
 - **Failed:** 4 (0%)
-- **In Progress:** 110
-- **Not Started:** 1412
+- **In Progress:** 112
+- **Not Started:** 1405
 
 **Progress:** 28%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (597)
+## Successfully Built Packages (602)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 547 more ...*
+*... and 552 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,23 +85,25 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (112)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
 - ⏳ `CardinalIO`
 - ⏳ `CellMapper`
+- ⏳ `CellNOptR`
 - ⏳ `DFplyr`
 - ⏳ `EnMCB`
-- ⏳ `ExploreModelMatrix`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
 - ⏳ `GeneExpressionSignature`
+- ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
 - ⏳ `HELP`
 - ⏳ `HEM`
 - ⏳ `HMMcopy`
 - ⏳ `HybridMTest`
+- ⏳ `MOGAMUN`
 - ⏳ `MSstats`
 - ⏳ `MetaboCoreUtils`
 - ⏳ `MethPed`
@@ -109,6 +111,7 @@
 - ⏳ `MiChip`
 - ⏳ `MiPP`
 - ⏳ `Mulcom`
+- ⏳ `NCIgraph`
 - ⏳ `NOISeq`
 - ⏳ `NanoStringDiff`
 - ⏳ `NanoTube`
@@ -127,19 +130,16 @@
 - ⏳ `Rtpca`
 - ⏳ `S4Arrays`
 - ⏳ `SPEM`
-- ⏳ `SRAdb`
 - ⏳ `STATegRa`
 - ⏳ `STRprofilerR`
 - ⏳ `Seqinfo`
 - ⏳ `SpeCond`
 - ⏳ `TPP`
 - ⏳ `TRONCO`
-- ⏳ `TrIdent`
-- ⏳ `UCSC.utils`
 
-... and 60 more ...
+... and 62 more ...
 
-## Not Yet Started (1412)
+## Not Yet Started (1405)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1362 more ...
+... and 1355 more ...
 
 ---
-*Last updated: 2026-12-29 19:44:33 UTC*
+*Last updated: 2026-12-29 19:46:53 UTC*
 *Packages with verified BBS status: 118*
