@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 569 (26%)
+- **Successfully Built:** 580 (27%)
 - **Failed:** 4 (0%)
-- **In Progress:** 123
-- **Not Started:** 1427
+- **In Progress:** 115
+- **Not Started:** 1424
 
-**Progress:** 26%
+**Progress:** 27%
 ```
 █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (569)
+## Successfully Built Packages (580)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 519 more ...*
+*... and 530 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [timeOmics](https://bioconductor.org/packages/3.25/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timeOmics) |
 | [timecourse](https://bioconductor.org/packages/3.25/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.25/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tkWidgets) |
@@ -60,6 +59,7 @@
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
 | [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
 | [ttgsea](https://bioconductor.org/packages/3.25/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ttgsea) |
+| [tweeDEseq](https://bioconductor.org/packages/3.25/bioc/html/tweeDEseq.html) | [log](logs/tweeDEseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tweeDEseq) |
 | [twilight](https://bioconductor.org/packages/3.25/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twilight) |
 | [twoddpcr](https://bioconductor.org/packages/3.25/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
@@ -85,13 +85,14 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (123)
+## In Progress (115)
 - ⏳ `ACME`
 - ⏳ `BiocAzul`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
+- ⏳ `Doscheda`
 - ⏳ `EnMCB`
 - ⏳ `ExploreModelMatrix`
 - ⏳ `GSEAlm`
@@ -135,11 +136,10 @@
 - ⏳ `S4Arrays`
 - ⏳ `SPEM`
 - ⏳ `SRAdb`
-- ⏳ `STATegRa`
 
-... and 73 more ...
+... and 65 more ...
 
-## Not Yet Started (1427)
+## Not Yet Started (1424)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1377 more ...
+... and 1374 more ...
 
 ---
-*Last updated: 2026-12-29 19:38:05 UTC*
-*Packages with verified BBS status: 117*
+*Last updated: 2026-12-29 19:39:35 UTC*
+*Packages with verified BBS status: 118*
