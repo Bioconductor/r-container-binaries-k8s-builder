@@ -1,0 +1,54 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ScreenR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ScreenR'
+also installing the dependency ‘ggvenn’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ggvenn_0.1.19.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ScreenR_1.17.0.tar.gz'
+* installing *source* package ‘ggvenn’ ...
+** this is package ‘ggvenn’ version ‘0.1.19’
+** package ‘ggvenn’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggvenn’ as ‘ggvenn_0.1.19_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggvenn)
+* installing *source* package ‘ScreenR’ ...
+** this is package ‘ScreenR’ version ‘1.17.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ScreenR’ as ‘ScreenR_1.17.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ScreenR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpnTsNGt/downloaded_packages’
+
+real	0m14.732s
+user	0m12.743s
+sys	0m1.951s

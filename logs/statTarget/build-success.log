@@ -1,0 +1,91 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'statTarget\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'statTarget'
+also installing the dependencies ‘pdist’, ‘rrcov’
+
+trying URL 'https://cloud.r-project.org/src/contrib/pdist_1.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rrcov_1.7-7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/statTarget_1.45.0.tar.gz'
+* installing *source* package ‘pdist’ ...
+** this is package ‘pdist’ version ‘1.2.1’
+** package ‘pdist’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pdist.c -o pdist.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o pdist.so pdist.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-pdist/00new/pdist/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pdist’ as ‘pdist_1.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pdist)
+* installing *source* package ‘rrcov’ ...
+** this is package ‘rrcov’ version ‘1.7-7’
+** package ‘rrcov’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R-rng4ftn.c -o R-rng4ftn.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c covOPW.c -o covOPW.o
+gfortran  -fpic  -g -O2  -c ds11.f -o ds11.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c fast-mve.c -o fast-mve.o
+gfortran  -fpic  -g -O2  -c fsada.f -o fsada.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rrcov_init.c -o rrcov_init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c sest.c -o sest.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o rrcov.so R-rng4ftn.o covOPW.o ds11.o fast-mve.o fsada.o rrcov_init.o sest.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-rrcov/00new/rrcov/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rrcov’ as ‘rrcov_1.7-7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rrcov)
+* installing *source* package ‘statTarget’ ...
+** this is package ‘statTarget’ version ‘1.45.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘statTarget’ as ‘statTarget_1.45.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (statTarget)
+
+The downloaded source packages are in
+	‘/tmp/RtmpMvqUT2/downloaded_packages’
+
+real	0m23.660s
+user	0m20.673s
+sys	0m2.505s
