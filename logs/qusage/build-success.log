@@ -1,0 +1,78 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'qusage\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'qusage'
+also installing the dependency ‘fftw’
+
+trying URL 'https://cloud.r-project.org/src/contrib/fftw_1.0-9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/qusage_2.49.0.tar.gz'
+* installing *source* package ‘fftw’ ...
+** this is package ‘fftw’ version ‘1.0-9’
+** package ‘fftw’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking how to run the C preprocessor... gcc -E
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C11 features... (cached) none needed
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for FFTW... yes
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I/usr/local/include   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c fftw.c -o fftw.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o fftw.so fftw.o -lfftw3 -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-fftw/00new/fftw/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fftw’ as ‘fftw_1.0-9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fftw)
+* installing *source* package ‘qusage’ ...
+** this is package ‘qusage’ version ‘2.49.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘qusage’ as ‘qusage_2.49.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (qusage)
+
+The downloaded source packages are in
+	‘/tmp/RtmpIZ8ULi/downloaded_packages’
+
+real	0m18.242s
+user	0m14.778s
+sys	0m2.575s
