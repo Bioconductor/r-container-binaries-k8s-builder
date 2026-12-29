@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 989 (46%)
+- **Successfully Built:** 995 (46%)
 - **Failed:** 7 (0%)
-- **In Progress:** 264
+- **In Progress:** 258
 - **Not Started:** 863
 
-**Progress:** 46%
+**Progress:** 47%
 ```
 ███████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (989)
+## Successfully Built Packages (995)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 939 more ...*
+*... and 945 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (264)
+## In Progress (258)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
@@ -140,7 +140,7 @@
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
 
-... and 214 more ...
+... and 208 more ...
 
 ## Not Yet Started (863)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 813 more ...
 
 ---
-*Last updated: 2026-12-29 23:15:22 UTC*
+*Last updated: 2026-12-29 23:17:36 UTC*
 *Packages with verified BBS status: 131*
