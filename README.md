@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 640 (30%)
+- **Successfully Built:** 648 (30%)
 - **Failed:** 6 (0%)
-- **In Progress:** 73
-- **Not Started:** 1404
+- **In Progress:** 71
+- **Not Started:** 1398
 
 **Progress:** 30%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (640)
+## Successfully Built Packages (648)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 590 more ...*
+*... and 598 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,13 +87,16 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (73)
+## In Progress (71)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
+- ⏳ `Biostrings`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
+- ⏳ `GenomeInfoDb`
+- ⏳ `GenomicRanges`
 - ⏳ `HELP`
 - ⏳ `HMMcopy`
 - ⏳ `MOGAMUN`
@@ -105,11 +108,9 @@
 - ⏳ `NOISeq`
 - ⏳ `Path2PPI`
 - ⏳ `RLassoCox`
+- ⏳ `Rarr`
 - ⏳ `RcwlPipelines`
-- ⏳ `ReadqPCR`
-- ⏳ `Rmagpie`
-- ⏳ `SPEM`
-- ⏳ `SpeCond`
+- ⏳ `SparseArray`
 - ⏳ `TPP`
 - ⏳ `a4Core`
 - ⏳ `affxparser`
@@ -133,15 +134,14 @@
 - ⏳ `factDesign`
 - ⏳ `geneClassifiers`
 - ⏳ `ggtreeDendro`
-- ⏳ `ggtreeExtra`
 - ⏳ `ggtreeSpace`
 - ⏳ `hypergraph`
 - ⏳ `iBMQ`
 - ⏳ `iterativeBMA`
 
-... and 23 more ...
+... and 21 more ...
 
-## Not Yet Started (1404)
+## Not Yet Started (1398)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -193,8 +193,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1354 more ...
+... and 1348 more ...
 
 ---
-*Last updated: 2026-12-29 20:06:11 UTC*
+*Last updated: 2026-12-29 20:08:19 UTC*
 *Packages with verified BBS status: 120*
