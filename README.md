@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1018 (47%)
+- **Successfully Built:** 1024 (48%)
 - **Failed:** 7 (0%)
-- **In Progress:** 249
-- **Not Started:** 849
+- **In Progress:** 244
+- **Not Started:** 848
 
 **Progress:** 48%
 ```
 ████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1018)
+## Successfully Built Packages (1024)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -32,6 +32,7 @@
 | [ASAFE](https://bioconductor.org/packages/3.25/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.25/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASEB) |
 | [ASGSCA](https://bioconductor.org/packages/3.25/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASGSCA) |
+| [ASICS](https://bioconductor.org/packages/3.25/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
@@ -44,9 +45,8 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
-| [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 968 more ...*
+*... and 974 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,9 +88,8 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (249)
+## In Progress (244)
 - ⏳ `ADImpute`
-- ⏳ `ASICS`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
@@ -121,7 +120,6 @@
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneRegionScan`
-- ⏳ `GeomxTools`
 - ⏳ `GloScope`
 - ⏳ `GraphExperiment`
 - ⏳ `HIPPO`
@@ -139,10 +137,12 @@
 - ⏳ `MSstatsTMT`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
+- ⏳ `MsBackendParquet`
+- ⏳ `MuData`
 
-... and 199 more ...
+... and 194 more ...
 
-## Not Yet Started (849)
+## Not Yet Started (848)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 
-... and 799 more ...
+... and 798 more ...
 
 ---
-*Last updated: 2026-12-29 23:33:45 UTC*
-*Packages with verified BBS status: 131*
+*Last updated: 2026-12-29 23:35:42 UTC*
+*Packages with verified BBS status: 132*
