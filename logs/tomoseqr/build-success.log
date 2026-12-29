@@ -1,0 +1,57 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'tomoseqr\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'tomoseqr'
+also installing the dependency ‘animation’
+
+trying URL 'https://cloud.r-project.org/src/contrib/animation_2.8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/tomoseqr_1.19.0.tar.gz'
+* installing *source* package ‘animation’ ...
+** this is package ‘animation’ version ‘2.8’
+** package ‘animation’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘animation’ as ‘animation_2.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (animation)
+* installing *source* package ‘tomoseqr’ ...
+** this is package ‘tomoseqr’ version ‘1.19.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tomoseqr’ as ‘tomoseqr_1.19.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tomoseqr)
+
+The downloaded source packages are in
+	‘/tmp/RtmpXkWAc3/downloaded_packages’
+
+real	0m18.722s
+user	0m13.388s
+sys	0m2.102s

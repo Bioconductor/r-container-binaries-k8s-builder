@@ -1,0 +1,74 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'sights\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'sights'
+also installing the dependencies ‘xlsxjars’, ‘xlsx’
+
+trying URL 'https://cloud.r-project.org/src/contrib/xlsxjars_0.9.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/xlsx_0.6.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/sights_1.41.0.tar.gz'
+* installing *source* package ‘xlsxjars’ ...
+** this is package ‘xlsxjars’ version ‘0.9.0’
+** package ‘xlsxjars’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘xlsxjars’ as ‘xlsxjars_0.9.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (xlsxjars)
+* installing *source* package ‘sights’ ...
+** this is package ‘sights’ version ‘1.41.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sights’ as ‘sights_1.41.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sights)
+* installing *source* package ‘xlsx’ ...
+** this is package ‘xlsx’ version ‘0.6.5’
+** package ‘xlsx’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘xlsx’ as ‘xlsx_0.6.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (xlsx)
+
+The downloaded source packages are in
+	‘/tmp/RtmpxN8vHl/downloaded_packages’
+
+real	0m19.236s
+user	0m15.445s
+sys	0m2.772s

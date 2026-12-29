@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'cqn\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'cqn'
+also installing the dependency ‘nor1mix’
+
+trying URL 'https://cloud.r-project.org/src/contrib/nor1mix_1.3-3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cqn_1.61.0.tar.gz'
+* installing *source* package ‘nor1mix’ ...
+** this is package ‘nor1mix’ version ‘1.3-3’
+** package ‘nor1mix’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘nor1mix’ as ‘nor1mix_1.3-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (nor1mix)
+* installing *source* package ‘cqn’ ...
+** this is package ‘cqn’ version ‘1.61.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cqn’ as ‘cqn_1.61.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cqn)
+
+The downloaded source packages are in
+	‘/tmp/RtmpbRUNfo/downloaded_packages’
+
+real	0m10.468s
+user	0m9.118s
+sys	0m1.497s
