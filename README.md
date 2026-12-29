@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 354 (16%)
+- **Successfully Built:** 360 (16%)
 - **Failed:** 1 (0%)
-- **In Progress:** 104
-- **Not Started:** 1664
+- **In Progress:** 107
+- **Not Started:** 1655
 
-**Progress:** 16%
+**Progress:** 17%
 ```
 ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (354)
+## Successfully Built Packages (360)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -31,6 +31,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
+| [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
@@ -44,9 +45,8 @@
 | [BiocBaseUtils](https://bioconductor.org/packages/3.25/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocBaseUtils) |
 | [BiocFileCache](https://bioconductor.org/packages/3.25/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocFileCache) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
-| [BiocParallel](https://bioconductor.org/packages/3.25/bioc/html/BiocParallel.html) | [log](logs/BiocParallel/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocParallel) |
 
-*... and 304 more ...*
+*... and 310 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,16 +82,15 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (104)
-- ⏳ `AnVILAz`
+## In Progress (107)
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
-- ⏳ `BiocWorkflowTools`
 - ⏳ `Chicago`
 - ⏳ `ClusterJudge`
 - ⏳ `DEGseq`
 - ⏳ `DNABarcodeCompatibility`
+- ⏳ `DNAcycP2`
 - ⏳ `DeMAND`
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
@@ -116,27 +115,28 @@
 - ⏳ `OPWeight`
 - ⏳ `OSTA.data`
 - ⏳ `OpenStats`
+- ⏳ `Oscope`
 - ⏳ `PLSDAbatch`
 - ⏳ `PTMods`
 - ⏳ `Path2PPI`
 - ⏳ `PathNet`
-- ⏳ `Polytect`
 - ⏳ `RLassoCox`
 - ⏳ `ROSeq`
 - ⏳ `RankProd`
 - ⏳ `Rbwa`
+- ⏳ `Rhdf5lib`
+- ⏳ `Rigraphlib`
 - ⏳ `Rsubread`
 - ⏳ `S4Cartographer`
 - ⏳ `SCBN`
-- ⏳ `TIN`
+- ⏳ `SNPRelate`
 - ⏳ `VERSO`
 - ⏳ `affxparser`
 - ⏳ `anndataR`
-- ⏳ `antiProfiles`
 
-... and 54 more ...
+... and 57 more ...
 
-## Not Yet Started (1664)
+## Not Yet Started (1655)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -188,8 +188,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1614 more ...
+... and 1605 more ...
 
 ---
-*Last updated: 2026-12-29 18:39:24 UTC*
-*Packages with verified BBS status: 76*
+*Last updated: 2026-12-29 18:40:57 UTC*
+*Packages with verified BBS status: 77*
