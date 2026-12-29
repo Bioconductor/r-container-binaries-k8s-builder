@@ -1,0 +1,90 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'PhosR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'PhosR'
+also installing the dependencies ‘ClueR’, ‘directPA’, ‘org.Rn.eg.db’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ClueR_1.4.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/directPA_1.5.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/org.Rn.eg.db_3.24.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/PhosR_1.25.0.tar.gz'
+* installing *source* package ‘ClueR’ ...
+** this is package ‘ClueR’ version ‘1.4.2’
+** package ‘ClueR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ClueR’ as ‘ClueR_1.4.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ClueR)
+* installing *source* package ‘directPA’ ...
+** this is package ‘directPA’ version ‘1.5.1’
+** package ‘directPA’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘directPA’ as ‘directPA_1.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (directPA)
+* installing *source* package ‘org.Rn.eg.db’ ...
+** this is package ‘org.Rn.eg.db’ version ‘3.24.6’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘org.Rn.eg.db’ as ‘org.Rn.eg.db_3.24.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (org.Rn.eg.db)
+* installing *source* package ‘PhosR’ ...
+** this is package ‘PhosR’ version ‘1.25.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PhosR’ as ‘PhosR_1.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PhosR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpZa1gml/downloaded_packages’
+
+real	3m12.702s
+user	2m58.113s
+sys	0m7.761s
