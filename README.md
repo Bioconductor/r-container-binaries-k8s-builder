@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 792 (37%)
+- **Successfully Built:** 794 (37%)
 - **Failed:** 6 (0%)
-- **In Progress:** 284
+- **In Progress:** 282
 - **Not Started:** 1041
 
 **Progress:** 37%
@@ -16,7 +16,7 @@
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (792)
+## Successfully Built Packages (794)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 742 more ...*
+*... and 744 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (284)
+## In Progress (282)
 - ⏳ `ACME`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
@@ -101,7 +101,6 @@
 - ⏳ `BiocSklearn`
 - ⏳ `BreastSubtypeR`
 - ⏳ `BreedingExperiment`
-- ⏳ `CAEN`
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
@@ -138,8 +137,9 @@
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
+- ⏳ `MSstats`
 
-... and 234 more ...
+... and 232 more ...
 
 ## Not Yet Started (1041)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 991 more ...
 
 ---
-*Last updated: 2026-12-29 21:09:59 UTC*
+*Last updated: 2026-12-29 21:11:59 UTC*
 *Packages with verified BBS status: 126*
