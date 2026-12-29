@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 468 (22%)
+- **Successfully Built:** 479 (22%)
 - **Failed:** 2 (0%)
-- **In Progress:** 131
-- **Not Started:** 1522
+- **In Progress:** 121
+- **Not Started:** 1521
 
 **Progress:** 22%
 ```
 ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (468)
+## Successfully Built Packages (479)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 
-*... and 418 more ...*
+*... and 429 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -83,14 +83,13 @@
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 
-## In Progress (131)
+## In Progress (121)
 - ⏳ `ACME`
 - ⏳ `AIMS`
 - ⏳ `ANF`
 - ⏳ `BayesKnockdown`
 - ⏳ `BioQC`
 - ⏳ `BiocAzul`
-- ⏳ `BiocBook`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHbase`
 - ⏳ `CMA`
@@ -102,7 +101,6 @@
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
 - ⏳ `FamAgg`
-- ⏳ `GAprediction`
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GSEAlm`
@@ -112,7 +110,6 @@
 - ⏳ `HELP`
 - ⏳ `HEM`
 - ⏳ `HMMcopy`
-- ⏳ `Harman`
 - ⏳ `HybridMTest`
 - ⏳ `IHW`
 - ⏳ `MethPed`
@@ -134,10 +131,13 @@
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
 - ⏳ `RankProd`
+- ⏳ `ReadqPCR`
+- ⏳ `Rmagpie`
+- ⏳ `Rtpca`
 
-... and 81 more ...
+... and 71 more ...
 
-## Not Yet Started (1522)
+## Not Yet Started (1521)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -189,8 +189,8 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 
-... and 1472 more ...
+... and 1471 more ...
 
 ---
-*Last updated: 2026-12-29 19:18:21 UTC*
+*Last updated: 2026-12-29 19:21:03 UTC*
 *Packages with verified BBS status: 104*
