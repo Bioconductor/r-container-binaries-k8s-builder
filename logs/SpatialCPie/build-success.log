@@ -1,0 +1,37 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'SpatialCPie\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'SpatialCPie'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/SpatialCPie_1.31.0.tar.gz'
+Content type 'application/gzip' length 880324 bytes (859 KB)
+==================================================
+downloaded 859 KB
+
+* installing *source* package ‘SpatialCPie’ ...
+** this is package ‘SpatialCPie’ version ‘1.31.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SpatialCPie’ as ‘SpatialCPie_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SpatialCPie)
+
+The downloaded source packages are in
+	‘/tmp/RtmpuLHdq7/downloaded_packages’
+
+real	0m25.501s
+user	0m22.035s
+sys	0m2.656s
