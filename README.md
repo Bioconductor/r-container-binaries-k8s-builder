@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 91 (4%)
+- **Successfully Built:** 98 (4%)
 - **Failed:** 0 (0%)
-- **In Progress:** 297
+- **In Progress:** 290
 - **Not Started:** 1735
 
 **Progress:** 4%
@@ -16,7 +16,7 @@
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (91)
+## Successfully Built Packages (98)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
 
-*... and 41 more ...*
+*... and 48 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [qvalue](https://bioconductor.org/packages/3.25/bioc/html/qvalue.html) | [log](logs/qvalue/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/qvalue) |
 | [scatterHatch](https://bioconductor.org/packages/3.25/bioc/html/scatterHatch.html) | [log](logs/scatterHatch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/scatterHatch) |
 | [seahtrue](https://bioconductor.org/packages/3.25/bioc/html/seahtrue.html) | [log](logs/seahtrue/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seahtrue) |
 | [semisup](https://bioconductor.org/packages/3.25/bioc/html/semisup.html) | [log](logs/semisup/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/semisup) |
@@ -72,11 +71,12 @@
 | [survcomp](https://bioconductor.org/packages/3.25/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.25/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
+| [ternarynet](https://bioconductor.org/packages/3.25/bioc/html/ternarynet.html) | [log](logs/ternarynet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ternarynet) |
 | [tidysbml](https://bioconductor.org/packages/3.25/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (297)
+## In Progress (290)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -128,7 +128,7 @@
 - ⏳ `GeneOverlap`
 - ⏳ `GeneticsPed`
 
-... and 247 more ...
+... and 240 more ...
 
 ## Not Yet Started (1735)
 - ⏸️ `ABSSeq`
@@ -185,5 +185,5 @@
 ... and 1685 more ...
 
 ---
-*Last updated: 2026-12-29 17:35:16 UTC*
-*Packages with verified BBS status: 65*
+*Last updated: 2026-12-29 17:36:50 UTC*
+*Packages with verified BBS status: 66*
