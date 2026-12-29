@@ -103,7 +103,6 @@
     "AnnotationForge",
     "KEGGREST",
     "GSEABase",
-    "DESeq2",
     "ggbio",
     "genefilter",
     "biovizBase",
@@ -118,9 +117,7 @@
     "AnnotationFilter",
     "cigarillo"
   ],
-  "Anaquin": [
-    "DESeq2"
-  ],
+  "Anaquin": [],
   "AnnotationDbi": [
     "KEGGREST"
   ],
@@ -509,8 +506,7 @@
     "cigarillo"
   ],
   "COTAN": [
-    "SingleCellExperiment",
-    "GEOquery"
+    "SingleCellExperiment"
   ],
   "CPSM": [],
   "CPTACdata": [
@@ -595,7 +591,6 @@
   ],
   "CeTF": [
     "clusterProfiler",
-    "DESeq2",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
@@ -719,7 +714,6 @@
   "CleanUpRNAseq": [
     "AnnotationFilter",
     "BSgenome",
-    "DESeq2",
     "ensembldb",
     "qsmooth",
     "Rsamtools",
@@ -831,41 +825,28 @@
     "MultiAssayExperiment"
   ],
   "DECIPHER": [],
-  "DEFormats": [
-    "DESeq2"
-  ],
+  "DEFormats": [],
   "DEGraph": [
     "NCIgraph"
   ],
-  "DEGreport": [
-    "DESeq2"
-  ],
-  "DELocal": [
-    "DESeq2"
-  ],
-  "DESeq2": [],
+  "DEGreport": [],
+  "DELocal": [],
   "DESpace": [
     "SpatialExperiment",
     "scuttle",
     "SingleCellExperiment"
   ],
-  "DEWSeq": [
-    "DESeq2"
-  ],
+  "DEWSeq": [],
   "DEXSeq": [
     "AnnotationDbi",
-    "DESeq2",
     "genefilter",
     "geneplotter",
     "Rsamtools",
     "KEGGREST",
     "annotate"
   ],
-  "DEsubs": [
-    "DESeq2"
-  ],
+  "DEsubs": [],
   "DExMA": [
-    "GEOquery",
     "sva",
     "genefilter",
     "AnnotationDbi",
@@ -902,7 +883,6 @@
     "AnnotationDbi",
     "BSgenome",
     "txdbmaker",
-    "DESeq2",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
@@ -913,7 +893,6 @@
   ],
   "DRIMSeq": [],
   "DaMiRseq": [
-    "DESeq2",
     "EDASeq",
     "sva",
     "ShortRead",
@@ -942,8 +921,7 @@
     "KEGGREST"
   ],
   "DeeDeeExperiment": [
-    "SingleCellExperiment",
-    "DESeq2"
+    "SingleCellExperiment"
   ],
   "DeepTarget": [
     "ExperimentHub",
@@ -975,7 +953,6 @@
     "GenomicAlignments",
     "systemPipeR",
     "Rsamtools",
-    "DESeq2",
     "apeglm",
     "GreyListChIP",
     "cigarillo",
@@ -1003,7 +980,6 @@
   "DrugVsDisease": [
     "biomaRt",
     "ArrayExpress",
-    "GEOquery",
     "annotate",
     "AnnotationDbi",
     "oligo",
@@ -1021,9 +997,7 @@
   "DuckDBSpatial": [
     "DuckDBDataFrame"
   ],
-  "EBSEA": [
-    "DESeq2"
-  ],
+  "EBSEA": [],
   "ECLIPSE": [
     "scRepertoire",
     "VDJdive",
@@ -1043,9 +1017,7 @@
     "rtracklayer",
     "cigarillo"
   ],
-  "EGAD": [
-    "GEOquery"
-  ],
+  "EGAD": [],
   "EGSEA": [
     "gage",
     "AnnotationDbi",
@@ -1087,7 +1059,6 @@
     "KEGGREST"
   ],
   "ERSSA": [
-    "DESeq2",
     "apeglm"
   ],
   "EWCE": [
@@ -1218,7 +1189,6 @@
     "cigarillo",
     "KEGGREST"
   ],
-  "FuseSOM": [],
   "G4SNVHunter": [
     "VariantAnnotation",
     "Rsamtools",
@@ -1256,7 +1226,6 @@
   "GARS": [
     "DaMiRseq",
     "MLSeq",
-    "DESeq2",
     "EDASeq",
     "sva",
     "ShortRead",
@@ -1276,7 +1245,6 @@
     "SeqArray"
   ],
   "GDCRNATools": [
-    "DESeq2",
     "clusterProfiler",
     "DOSE",
     "biomaRt",
@@ -1297,14 +1265,11 @@
     "SeqArray",
     "SeqVarTools"
   ],
-  "GEOquery": [],
   "GExPipe": [
     "AnnotationDbi",
     "biomaRt",
     "clusterProfiler",
-    "DESeq2",
     "enrichplot",
-    "GEOquery",
     "oligo",
     "sva",
     "KEGGREST",
@@ -1393,7 +1358,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "GRmetrics": [],
   "GSEABase": [
     "annotate",
     "AnnotationDbi",
@@ -1414,7 +1378,6 @@
   "GSEAlens": [
     "enrichplot",
     "clusterProfiler",
-    "DESeq2",
     "DOSE",
     "GOSemSim",
     "AnnotationDbi",
@@ -1445,7 +1408,6 @@
     "annotate",
     "KEGGREST"
   ],
-  "GWENA": [],
   "GeDi": [],
   "GeneBreak": [
     "QDNAseq",
@@ -1480,7 +1442,6 @@
   ],
   "GeneTonic": [
     "AnnotationDbi",
-    "DESeq2",
     "mosdef",
     "KEGGREST",
     "topGO",
@@ -1571,19 +1532,15 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "GenomicSuperSignature": [],
   "GenomicTuples": [],
   "GeoDiff": [
     "GeomxTools",
     "NanoStringNCTools"
   ],
-  "GeoTcgaData": [],
   "GeomxTools": [
     "NanoStringNCTools"
   ],
-  "Glimma": [
-    "DESeq2"
-  ],
+  "Glimma": [],
   "GloScope": [
     "SingleCellExperiment"
   ],
@@ -1649,9 +1606,7 @@
     "SingleCellExperiment",
     "SpatialExperiment"
   ],
-  "HTSFilter": [
-    "DESeq2"
-  ],
+  "HTSFilter": [],
   "HarmonizR": [
     "sva",
     "genefilter",
@@ -1695,9 +1650,7 @@
     "TreeSummarizedExperiment",
     "SingleCellExperiment"
   ],
-  "HybridExpress": [
-    "DESeq2"
-  ],
+  "HybridExpress": [],
   "IFAA": [],
   "ILoReg": [
     "SingleCellExperiment"
@@ -1709,7 +1662,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "Rsamtools",
-    "DESeq2",
     "plgem",
     "rtracklayer",
     "AnnotationDbi",
@@ -1770,7 +1722,6 @@
     "txdbmaker",
     "GenomicAlignments",
     "DEXSeq",
-    "DESeq2",
     "rtracklayer",
     "VariantAnnotation",
     "AnnotationDbi",
@@ -1808,7 +1759,6 @@
     "tximeta",
     "pwalign",
     "AnnotationDbi",
-    "DESeq2",
     "genefilter",
     "geneplotter",
     "Rsamtools",
@@ -1949,9 +1899,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "MLSeq": [
-    "DESeq2"
-  ],
+  "MLSeq": [],
   "MOGAMUN": [],
   "MOMA": [
     "MultiAssayExperiment"
@@ -2245,9 +2193,7 @@
   "MultiOmicsBridge": [
     "MultiAssayExperiment"
   ],
-  "MultiRNAflow": [
-    "DESeq2"
-  ],
+  "MultiRNAflow": [],
   "MultimodalExperiment": [
     "MultiAssayExperiment"
   ],
@@ -2277,7 +2223,6 @@
   ],
   "NADIA": [],
   "NBAMSeq": [
-    "DESeq2",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -2289,9 +2234,7 @@
   "Nebulosa": [
     "SingleCellExperiment"
   ],
-  "NetActivity": [
-    "DESeq2"
-  ],
+  "NetActivity": [],
   "NetSAM": [
     "biomaRt",
     "AnnotationDbi",
@@ -2416,7 +2359,6 @@
     "cigarillo"
   ],
   "POMA": [
-    "DESeq2",
     "sva",
     "genefilter",
     "AnnotationDbi",
@@ -2672,7 +2614,6 @@
     "coseq",
     "AnnotationDbi",
     "clusterProfiler",
-    "DESeq2",
     "HTSFilter",
     "KEGGREST",
     "enrichplot",
@@ -2706,7 +2647,6 @@
     "recount",
     "AnnotationDbi",
     "derfinder",
-    "GEOquery",
     "rtracklayer",
     "KEGGREST",
     "bumphunter",
@@ -2903,7 +2843,6 @@
   "RegEnrich": [
     "BiocSet",
     "DOSE",
-    "DESeq2",
     "AnnotationDbi",
     "KEGGREST",
     "GOSemSim"
@@ -2920,7 +2859,6 @@
     "AnnotationDbi",
     "annotate",
     "GSEABase",
-    "DESeq2",
     "ggbio",
     "genefilter",
     "AnnotationForge",
@@ -2954,7 +2892,6 @@
     "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
-    "DESeq2",
     "txdbmaker",
     "AnnotationDbi",
     "rtracklayer",
@@ -2963,7 +2900,6 @@
     "KEGGREST"
   ],
   "Rmmquant": [
-    "DESeq2",
     "apeglm",
     "Rsamtools",
     "GenomicFeatures",
@@ -2980,7 +2916,6 @@
     "recount",
     "AnnotationDbi",
     "derfinder",
-    "GEOquery",
     "rtracklayer",
     "bumphunter",
     "GenomicAlignments",
@@ -3024,7 +2959,6 @@
   ],
   "SCAN.UPC": [
     "oligo",
-    "GEOquery",
     "sva",
     "oligoClasses",
     "affxparser",
@@ -3067,7 +3001,6 @@
   ],
   "SEtools": [
     "sechm",
-    "DESeq2",
     "sva",
     "genefilter",
     "AnnotationDbi",
@@ -3161,7 +3094,6 @@
   ],
   "SeqArray": [],
   "SeqGSEA": [
-    "DESeq2",
     "biomaRt",
     "AnnotationDbi",
     "KEGGREST"
@@ -3365,7 +3297,6 @@
   ],
   "TBSignatureProfiler": [
     "ASSIGN",
-    "DESeq2",
     "GSVA",
     "singscore",
     "sva",
@@ -3377,9 +3308,7 @@
     "genefilter",
     "KEGGREST"
   ],
-  "TCC": [
-    "DESeq2"
-  ],
+  "TCC": [],
   "TCGAbiolinks": [
     "biomaRt",
     "AnnotationDbi",
@@ -3410,7 +3339,6 @@
     "AnnotationHub",
     "apeglm",
     "biomaRt",
-    "DESeq2",
     "rtracklayer",
     "AnnotationDbi",
     "Rsamtools",
@@ -3572,7 +3500,6 @@
     "ShortRead",
     "regioneR",
     "BSgenome",
-    "DESeq2",
     "Rsamtools",
     "Rbowtie2",
     "GenomicAlignments",
@@ -3796,7 +3723,6 @@
     "AnnotationForge",
     "KEGGREST",
     "GSEABase",
-    "DESeq2",
     "ggbio",
     "genefilter",
     "biovizBase",
@@ -3908,7 +3834,6 @@
     "SingleCellExperiment"
   ],
   "animalcules": [
-    "DESeq2",
     "MultiAssayExperiment"
   ],
   "annaffy": [
@@ -3927,9 +3852,7 @@
     "KEGGREST"
   ],
   "annotationTools": [],
-  "anota2seq": [
-    "DESeq2"
-  ],
+  "anota2seq": [],
   "apComplex": [
     "AnnotationDbi",
     "KEGGREST"
@@ -4134,7 +4057,6 @@
   "blacksheepr": [
     "DEXSeq",
     "AnnotationDbi",
-    "DESeq2",
     "genefilter",
     "geneplotter",
     "Rsamtools",
@@ -4176,7 +4098,6 @@
   ],
   "broadSeq": [
     "DELocal",
-    "DESeq2",
     "NOISeq",
     "genefilter",
     "clusterProfiler",
@@ -4269,7 +4190,6 @@
     "cigarillo"
   ],
   "carnation": [
-    "DESeq2",
     "enrichplot",
     "GeneTonic",
     "DOSE",
@@ -4453,7 +4373,6 @@
   "cigarillo": [],
   "circRNAprofiler": [
     "rtracklayer",
-    "DESeq2",
     "AnnotationHub",
     "gwascat",
     "BSgenome",
@@ -4619,11 +4538,9 @@
     "SingleCellExperiment"
   ],
   "coseq": [
-    "DESeq2",
     "HTSFilter"
   ],
   "countsimQC": [
-    "DESeq2",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -4794,7 +4711,6 @@
   ],
   "cypress": [
     "TOAST",
-    "DESeq2",
     "EpiDISH",
     "genefilter",
     "AnnotationDbi",
@@ -4803,9 +4719,7 @@
   ],
   "cytoKernel": [],
   "cytolib": [],
-  "daVis": [
-    "DESeq2"
-  ],
+  "daVis": [],
   "dada2": [
     "ShortRead",
     "Rsamtools",
@@ -4868,7 +4782,6 @@
   "debrowser": [
     "annotate",
     "AnnotationDbi",
-    "DESeq2",
     "clusterProfiler",
     "sva",
     "KEGGREST",
@@ -4914,9 +4827,7 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "deltaCaptureC": [
-    "DESeq2"
-  ],
+  "deltaCaptureC": [],
   "demuxSNP": [
     "SingleCellExperiment",
     "VariantAnnotation",
@@ -4972,7 +4883,6 @@
     "rtracklayer",
     "ensembldb",
     "AnnotationDbi",
-    "DESeq2",
     "genefilter",
     "geneplotter",
     "Rsamtools",
@@ -5299,7 +5209,6 @@
   "fourSynergy": [
     "karyoploteR",
     "bamsignals",
-    "DESeq2",
     "AnnotationDbi",
     "regioneR",
     "Rsamtools",
@@ -5431,9 +5340,7 @@
   ],
   "getDEE2": [],
   "geyser": [],
-  "gg4way": [
-    "DESeq2"
-  ],
+  "gg4way": [],
   "ggbio": [
     "biovizBase",
     "Rsamtools",
@@ -5665,7 +5572,6 @@
   ],
   "iSEEde": [
     "iSEE",
-    "DESeq2",
     "SingleCellExperiment"
   ],
   "iSEEfier": [
@@ -5724,7 +5630,6 @@
     "rtracklayer",
     "VariantAnnotation",
     "csaw",
-    "DESeq2",
     "AnnotationDbi",
     "pwalign",
     "cigarillo",
@@ -5737,7 +5642,6 @@
   ],
   "ideal": [
     "topGO",
-    "DESeq2",
     "mosdef",
     "goseq",
     "GOstats",
@@ -5868,7 +5772,6 @@
   "isomiRs": [
     "AnnotationDbi",
     "DEGreport",
-    "DESeq2",
     "KEGGREST"
   ],
   "iterativeBMA": [],
@@ -5998,7 +5901,6 @@
     "GenomicFeatures",
     "Rsamtools",
     "AnnotationDbi",
-    "DESeq2",
     "TRESS",
     "GenomicAlignments",
     "KEGGREST",
@@ -6256,8 +6158,7 @@
   ],
   "microRNA": [],
   "microbiomeExplorer": [
-    "metagenomeSeq",
-    "DESeq2"
+    "metagenomeSeq"
   ],
   "midasHLA": [
     "MultiAssayExperiment"
@@ -6310,7 +6211,6 @@
     "DOSE"
   ],
   "mobileRNA": [
-    "DESeq2",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -6346,7 +6246,6 @@
     "topGO",
     "clusterProfiler",
     "goseq",
-    "DESeq2",
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
@@ -6596,7 +6495,6 @@
     "cigarillo"
   ],
   "pairedGSEA": [
-    "DESeq2",
     "DEXSeq",
     "sva",
     "AnnotationDbi",
@@ -6640,7 +6538,6 @@
     "KEGGREST"
   ],
   "pcaExplorer": [
-    "DESeq2",
     "mosdef",
     "genefilter",
     "topGO",
@@ -6689,9 +6586,7 @@
     "SeqArray"
   ],
   "phantasus": [
-    "GEOquery",
     "AnnotationDbi",
-    "DESeq2",
     "apeglm",
     "phantasusLite",
     "KEGGREST"
@@ -6772,7 +6667,6 @@
     "GSEABase",
     "clusterProfiler",
     "gage",
-    "DESeq2",
     "AnnotationDbi",
     "annotate",
     "enrichplot",
@@ -6818,7 +6712,6 @@
   ],
   "proActiv": [
     "AnnotationDbi",
-    "DESeq2",
     "GenomicFeatures",
     "GenomicAlignments",
     "txdbmaker",
@@ -6986,7 +6879,6 @@
   "rbsurv": [],
   "recount": [
     "derfinder",
-    "GEOquery",
     "rtracklayer",
     "AnnotationDbi",
     "bumphunter",
@@ -7019,7 +6911,6 @@
   "regionReport": [
     "derfinder",
     "DEFormats",
-    "DESeq2",
     "AnnotationDbi",
     "bumphunter",
     "GenomicAlignments",
@@ -7078,7 +6969,6 @@
     "Rsamtools"
   ],
   "rgsepd": [
-    "DESeq2",
     "goseq",
     "biomaRt",
     "AnnotationDbi",
@@ -7207,7 +7097,6 @@
   "scBFA": [
     "SingleCellExperiment",
     "zinbwave",
-    "DESeq2",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -7241,15 +7130,12 @@
     "SingleCellExperiment",
     "scuttle"
   ],
-  "scECODA": [
-    "DESeq2"
-  ],
+  "scECODA": [],
   "scFastDE": [
     "SingleCellExperiment"
   ],
   "scGPS": [
-    "SingleCellExperiment",
-    "DESeq2"
+    "SingleCellExperiment"
   ],
   "scGenePanel": [
     "SingleCellExperiment"
@@ -7274,7 +7160,6 @@
     "SingleCellExperiment"
   ],
   "scQTLtools": [
-    "DESeq2",
     "biomaRt",
     "SingleCellExperiment",
     "AnnotationDbi",
@@ -7677,7 +7562,6 @@
   "spqn": [],
   "srnadiff": [
     "rtracklayer",
-    "DESeq2",
     "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -7796,7 +7680,6 @@
     "cigarillo"
   ],
   "tRanslatome": [
-    "DESeq2",
     "topGO",
     "GOSemSim",
     "AnnotationDbi",
@@ -7804,7 +7687,6 @@
   ],
   "tTEscanR": [
     "MultiAssayExperiment",
-    "DESeq2",
     "tRNAscanImport",
     "biomaRt",
     "tRNA",
@@ -7841,7 +7723,6 @@
     "KEGGREST"
   ],
   "terapadog": [
-    "DESeq2",
     "KEGGREST",
     "biomaRt",
     "pathview",
@@ -8032,9 +7913,7 @@
     "scuttle",
     "SingleCellExperiment"
   ],
-  "vidger": [
-    "DESeq2"
-  ],
+  "vidger": [],
   "vissE": [
     "GSEABase",
     "annotate",

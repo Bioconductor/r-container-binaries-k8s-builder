@@ -1,0 +1,209 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'FuseSOM\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'FuseSOM'
+also installing the dependencies ‘profileModel’, ‘DataVisualizations’, ‘brglm’, ‘FCPS’, ‘analogue’, ‘coop’
+
+trying URL 'https://cloud.r-project.org/src/contrib/profileModel_0.6.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/DataVisualizations_1.5.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/brglm_0.7.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/FCPS_1.5.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/analogue_0.18.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/coop_0.6-3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/FuseSOM_1.17.0.tar.gz'
+* installing *source* package ‘profileModel’ ...
+** this is package ‘profileModel’ version ‘0.6.2’
+** package ‘profileModel’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘profileModel’ as ‘profileModel_0.6.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (profileModel)
+* installing *source* package ‘DataVisualizations’ ...
+** this is package ‘DataVisualizations’ version ‘1.5.0’
+** package ‘DataVisualizations’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c BimodalityAmplitudeCpp.cpp -o BimodalityAmplitudeCpp.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c PDE_Kernel.cpp -o PDE_Kernel.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c c_pde.cpp -o c_pde.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c c_pde_fast.cpp -o c_pde_fast.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c dist1d.cpp -o dist1d.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c get_edges.cpp -o get_edges.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c quantile4LargeVectors.cpp -o quantile4LargeVectors.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DRCPP_PARALLEL_USE_TBB=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include   -DRCPP_PARALLEL_USE_TBB=1 -DTBB_INTERFACE_NEW -I/mnt/library/RcppParallel/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c quantileDist1d.cpp -o quantileDist1d.o
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o DataVisualizations.so BimodalityAmplitudeCpp.o PDE_Kernel.o RcppExports.o c_pde.o c_pde_fast.o dist1d.o get_edges.o quantile4LargeVectors.o quantileDist1d.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-DataVisualizations/00new/DataVisualizations/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DataVisualizations’ as ‘DataVisualizations_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DataVisualizations)
+* installing *source* package ‘coop’ ...
+** this is package ‘coop’ version ‘0.6-3’
+** package ‘coop’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R_checks.c -o R_checks.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R_naomit.c -o R_naomit.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R_wrapper.c -o R_wrapper.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c coop_native.c -o coop_native.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c dense.c -o dense.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c dense_inplace.c -o dense_inplace.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c dense_pairwise.c -o dense_pairwise.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c scale.c -o scale.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c sparse.c -o sparse.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o coop.so R_checks.o R_naomit.o R_wrapper.o coop_native.o dense.o dense_inplace.o dense_pairwise.o scale.o sparse.o -llapack -lblas -lgfortran -lm -lquadmath -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-coop/00new/coop/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘coop’ as ‘coop_0.6-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (coop)
+* installing *source* package ‘brglm’ ...
+** this is package ‘brglm’ version ‘0.7.3’
+** package ‘brglm’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c brglm_init.c -o brglm_init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c hats.c -o hats.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o brglm.so brglm_init.o hats.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-brglm/00new/brglm/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘brglm’ as ‘brglm_0.7.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (brglm)
+* installing *source* package ‘FCPS’ ...
+** this is package ‘FCPS’ version ‘1.5.0’
+** package ‘FCPS’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FCPS’ as ‘FCPS_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FCPS)
+* installing *source* package ‘analogue’ ...
+** this is package ‘analogue’ version ‘0.18.1’
+** package ‘analogue’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c distx.c -o distx.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c distxy.c -o distxy.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c wastats.c -o wastats.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o analogue.so distx.o distxy.o init.o wastats.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-analogue/00new/analogue/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘analogue’ as ‘analogue_0.18.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (analogue)
+* installing *source* package ‘FuseSOM’ ...
+** this is package ‘FuseSOM’ version ‘1.17.0’
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c FuseSOM.c -o FuseSOM.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c bmu.c -o bmu.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c relational.c -o relational.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c som.c -o som.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o FuseSOM.so FuseSOM.o bmu.o relational.o som.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-FuseSOM/00new/FuseSOM/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FuseSOM’ as ‘FuseSOM_1.17.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FuseSOM)
+
+The downloaded source packages are in
+	‘/tmp/RtmpDOBGDb/downloaded_packages’
+
+real	1m32.952s
+user	1m21.122s
+sys	0m11.984s

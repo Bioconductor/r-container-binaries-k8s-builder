@@ -1,0 +1,97 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GeoTcgaData\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GeoTcgaData'
+Warning: dependencies ‘ChAMP’, ‘minfi’ are not available
+also installing the dependencies ‘TCGAbiolinksGUI.data’, ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’, ‘CATT’, ‘TCGAbiolinks’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/TCGAbiolinksGUI.data_1.35.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylation450kanno.ilmn12.hg19_0.6.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/CATT_2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/TCGAbiolinks_2.43.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GeoTcgaData_2.15.0.tar.gz'
+* installing *source* package ‘TCGAbiolinksGUI.data’ ...
+** this is package ‘TCGAbiolinksGUI.data’ version ‘1.35.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TCGAbiolinksGUI.data’ as ‘TCGAbiolinksGUI.data_1.35.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TCGAbiolinksGUI.data)
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylation450kanno.ilmn12.hg19’
+* installing *source* package ‘CATT’ ...
+** this is package ‘CATT’ version ‘2.0’
+** package ‘CATT’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CATT’ as ‘CATT_2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CATT)
+* installing *source* package ‘GeoTcgaData’ ...
+** this is package ‘GeoTcgaData’ version ‘2.15.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GeoTcgaData’ as ‘GeoTcgaData_2.15.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GeoTcgaData)
+* installing *source* package ‘TCGAbiolinks’ ...
+** this is package ‘TCGAbiolinks’ version ‘2.43.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error in get(n, ns) : object '%>%' not found
+Calls: <Anonymous> ... withCallingHandlers -> loadNamespace -> namespaceImportFrom -> get
+Execution halted
+ERROR: lazy loading failed for package ‘TCGAbiolinks’
+* removing ‘/tmp/library/TCGAbiolinks’
+
+The downloaded source packages are in
+	‘/tmp/RtmpdjMFDU/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘TCGAbiolinks’ had non-zero exit status
+
+real	1m4.635s
+user	0m53.063s
+sys	0m6.621s
