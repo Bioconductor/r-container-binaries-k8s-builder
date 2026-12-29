@@ -497,7 +497,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -1207,13 +1206,11 @@
     "DOSE",
     "biomaRt",
     "pathview",
-    "GenomicDataCommons",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
     "KEGGREST"
   ],
-  "GENESIS": [],
   "GExPipe": [
     "AnnotationDbi",
     "biomaRt",
@@ -1236,7 +1233,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -1410,8 +1406,6 @@
     "Rsamtools",
     "cigarillo"
   ],
-  "GenomicDataCommons": [],
-  "GenomicDistributions": [],
   "GenomicFeatures": [
     "AnnotationDbi",
     "rtracklayer",
@@ -1477,7 +1471,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "GenomicTuples": [],
   "GeoDiff": [
     "GeomxTools",
     "NanoStringNCTools"
@@ -1505,7 +1498,6 @@
     "annotate",
     "AnnotationForge"
   ],
-  "GrafGen": [],
   "GraphExperiment": [
     "SingleCellExperiment"
   ],
@@ -1577,7 +1569,6 @@
     "TENxIO",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -2449,7 +2440,6 @@
   ],
   "R4RNA": [],
   "RAIDS": [
-    "GENESIS",
     "Rsamtools",
     "ensembldb",
     "BSgenome",
@@ -2635,7 +2625,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -3181,7 +3170,6 @@
   "TCGAutils": [
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -3430,7 +3418,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "VariantExperiment": [],
   "VariantFiltering": [
     "VariantAnnotation",
     "AnnotationDbi",
@@ -3605,7 +3592,6 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.se",
     "alabaster.sce",
     "alabaster.spatial",
     "alabaster.string",
@@ -3626,31 +3612,24 @@
   "alabaster.files": [
     "Rsamtools"
   ],
-  "alabaster.mae": [
-    "alabaster.se"
-  ],
+  "alabaster.mae": [],
   "alabaster.sce": [
-    "SingleCellExperiment",
-    "alabaster.se"
+    "SingleCellExperiment"
   ],
-  "alabaster.se": [],
   "alabaster.spatial": [
     "SpatialExperiment",
     "alabaster.sce",
-    "SingleCellExperiment",
-    "alabaster.se"
+    "SingleCellExperiment"
   ],
   "alabaster.string": [],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
     "alabaster.sce",
     "alabaster.string",
-    "SingleCellExperiment",
-    "alabaster.se"
+    "SingleCellExperiment"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
-    "alabaster.se",
     "alabaster.string",
     "Rsamtools",
     "AnnotationDbi",
@@ -3747,17 +3726,13 @@
     "GSEABase",
     "genefilter"
   ],
-  "augere.de": [
-    "alabaster.se"
-  ],
+  "augere.de": [],
   "augere.gsea": [
-    "augere.de",
-    "alabaster.se"
+    "augere.de"
   ],
   "augere.screen": [
     "metapod",
-    "augere.de",
-    "alabaster.se"
+    "augere.de"
   ],
   "augere.solo": [
     "scater",
@@ -3828,7 +3803,6 @@
     "enrichplot",
     "graphite",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -3949,7 +3923,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -3994,7 +3967,6 @@
     "biomaRt",
     "genefilter",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -4065,7 +4037,6 @@
     "AnnotationDbi",
     "annotate",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -4248,7 +4219,6 @@
   "clusterSeq": [
     "baySeq"
   ],
-  "clusterStab": [],
   "clustifyr": [
     "SingleCellExperiment"
   ],
@@ -5181,7 +5151,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -5476,7 +5445,6 @@
     "TENxIO",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -5604,7 +5572,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "lantern": [],
   "leapR": [],
   "lefser": [
     "mia",
@@ -7434,7 +7401,6 @@
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
-    "GenomicDataCommons",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
