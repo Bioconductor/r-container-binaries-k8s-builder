@@ -52,7 +52,6 @@
   ],
   "ASICS": [
     "ropls",
-    "MultiAssayExperiment",
     "MultiDataSet"
   ],
   "ASSIGN": [
@@ -87,9 +86,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "AffiXcan": [
-    "MultiAssayExperiment"
-  ],
+  "AffiXcan": [],
   "AgiMicroRna": [
     "affycoretools",
     "GOstats",
@@ -507,7 +504,6 @@
   ],
   "CPSM": [],
   "CPTACdata": [
-    "MultiAssayExperiment",
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -702,7 +698,6 @@
     "KEGGREST"
   ],
   "ClassifyR": [
-    "MultiAssayExperiment",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -793,9 +788,7 @@
     "KEGGREST",
     "cigarillo"
   ],
-  "CorNetto": [
-    "MultiAssayExperiment"
-  ],
+  "CorNetto": [],
   "CoverageView": [
     "Rsamtools",
     "rtracklayer",
@@ -818,9 +811,7 @@
     "GenomicFeatures",
     "KEGGREST"
   ],
-  "DAssemble": [
-    "MultiAssayExperiment"
-  ],
+  "DAssemble": [],
   "DECIPHER": [],
   "DEGraph": [
     "NCIgraph"
@@ -902,8 +893,7 @@
   ],
   "DaparToolshed": [
     "QFeatures",
-    "AnnotationFilter",
-    "MultiAssayExperiment"
+    "AnnotationFilter"
   ],
   "DeMixT": [
     "sva",
@@ -1172,7 +1162,6 @@
   "FindIT2": [
     "rtracklayer",
     "GenomicFeatures",
-    "MultiAssayExperiment",
     "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -1272,7 +1261,6 @@
   "GMRP": [],
   "GNOSIS": [
     "cBioPortalData",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "RTCGAToolbox",
     "TCGAutils",
@@ -1321,7 +1309,6 @@
   ],
   "GOpro": [
     "AnnotationDbi",
-    "MultiAssayExperiment",
     "KEGGREST"
   ],
   "GOstats": [
@@ -1334,7 +1321,6 @@
     "KEGGREST"
   ],
   "GPlinksR": [
-    "MultiAssayExperiment",
     "ensembldb",
     "biomaRt",
     "SingleCellExperiment",
@@ -1589,7 +1575,6 @@
     "SingleCellExperiment"
   ],
   "HTAN": [
-    "MultiAssayExperiment",
     "SingleCellExperiment",
     "SpatialExperiment"
   ],
@@ -1623,7 +1608,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -1632,7 +1616,6 @@
     "cigarillo"
   ],
   "HoloFoodR": [
-    "MultiAssayExperiment",
     "TreeSummarizedExperiment",
     "SingleCellExperiment"
   ],
@@ -1692,7 +1675,6 @@
     "cigarillo"
   ],
   "InTAD": [
-    "MultiAssayExperiment",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -1716,9 +1698,7 @@
     "KEGGREST",
     "annotate"
   ],
-  "IntegratedLearner": [
-    "MultiAssayExperiment"
-  ],
+  "IntegratedLearner": [],
   "IsoNetAnalyzeR": [
     "AnnotationHub",
     "ensembldb",
@@ -1779,12 +1759,8 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "Lheuristic": [
-    "MultiAssayExperiment"
-  ],
-  "LinkHD": [
-    "MultiAssayExperiment"
-  ],
+  "Lheuristic": [],
+  "LinkHD": [],
   "LiquidAssociation": [
     "AnnotationDbi",
     "KEGGREST"
@@ -1855,7 +1831,6 @@
   ],
   "MGnifyR": [
     "TreeSummarizedExperiment",
-    "MultiAssayExperiment",
     "SingleCellExperiment"
   ],
   "MICSQTL": [
@@ -1877,11 +1852,8 @@
     "KEGGREST"
   ],
   "MOGAMUN": [],
-  "MOMA": [
-    "MultiAssayExperiment"
-  ],
+  "MOMA": [],
   "MOSClip": [
-    "MultiAssayExperiment",
     "graphite",
     "AnnotationDbi",
     "qpgraph",
@@ -1936,9 +1908,7 @@
     "Maaslin2",
     "metagenomeSeq"
   ],
-  "MagellanNTK": [
-    "MultiAssayExperiment"
-  ],
+  "MagellanNTK": [],
   "MatrixQCvis": [
     "ExperimentHub",
     "pcaMethods",
@@ -2002,7 +1972,6 @@
     "QFeatures",
     "AnnotationHub",
     "CompoundDb",
-    "MultiAssayExperiment",
     "AnnotationFilter",
     "AnnotationDbi",
     "ChemmineR",
@@ -2128,17 +2097,14 @@
   "MsExperiment": [
     "Spectra",
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "MsExperimentStash": [
     "MsExperiment",
     "Spectra",
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
-  "MsFeatures": [],
   "MsQuality": [
     "Chromatograms",
     "MsDataHub",
@@ -2147,29 +2113,21 @@
     "ExperimentHub",
     "QFeatures",
     "AnnotationHub",
-    "MultiAssayExperiment",
     "AnnotationFilter",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "MuData": [
-    "MultiAssayExperiment",
     "SingleCellExperiment"
   ],
-  "MultiAssayExperiment": [],
   "MultiBaC": [
-    "MultiAssayExperiment",
     "ropls",
     "pcaMethods",
     "MultiDataSet"
   ],
   "MultiDataSet": [],
-  "MultiOmicsBridge": [
-    "MultiAssayExperiment"
-  ],
-  "MultimodalExperiment": [
-    "MultiAssayExperiment"
-  ],
+  "MultiOmicsBridge": [],
+  "MultimodalExperiment": [],
   "MultipleAlignment": [],
   "MungeSumstats": [
     "BSgenome",
@@ -2367,7 +2325,6 @@
   "PSMatch": [
     "Spectra",
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "PWMEnrich": [],
@@ -2473,12 +2430,10 @@
     "Rsamtools"
   ],
   "QFeatures": [
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "QFeaturesGUI": [
     "QFeatures",
-    "MultiAssayExperiment",
     "SingleCellExperiment",
     "AnnotationFilter"
   ],
@@ -2582,7 +2537,6 @@
     "SingleCellExperiment"
   ],
   "RFLOMICS": [
-    "MultiAssayExperiment",
     "coseq",
     "AnnotationDbi",
     "clusterProfiler",
@@ -2729,7 +2683,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
-    "MultiAssayExperiment",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -3284,7 +3237,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -3314,7 +3266,6 @@
   ],
   "TENET": [
     "TCGAbiolinks",
-    "MultiAssayExperiment",
     "sesame",
     "AnnotationHub",
     "ExperimentHub",
@@ -3384,7 +3335,6 @@
   ],
   "TOP": [
     "ClassifyR",
-    "MultiAssayExperiment",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -3728,7 +3678,6 @@
     "SpatialExperiment",
     "VariantAnnotation",
     "Rsamtools",
-    "MultiAssayExperiment",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -3741,7 +3690,6 @@
     "Rsamtools"
   ],
   "alabaster.mae": [
-    "MultiAssayExperiment",
     "alabaster.se",
     "alabaster.ranges"
   ],
@@ -3797,9 +3745,7 @@
   "anglemania": [
     "SingleCellExperiment"
   ],
-  "animalcules": [
-    "MultiAssayExperiment"
-  ],
+  "animalcules": [],
   "annaffy": [
     "AnnotationDbi",
     "KEGGREST"
@@ -3950,7 +3896,6 @@
     "DOSE",
     "clusterProfiler",
     "ReactomePA",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "RTCGAToolbox",
     "TCGAutils",
@@ -3996,7 +3941,6 @@
     "VariantAnnotation"
   ],
   "biosigner": [
-    "MultiAssayExperiment",
     "MultiDataSet",
     "ropls"
   ],
@@ -4077,7 +4021,6 @@
     "cigarillo"
   ],
   "cBioPortalData": [
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "RTCGAToolbox",
     "TCGAutils",
@@ -4119,7 +4062,6 @@
     "cBioPortalData",
     "GSEABase",
     "phenoTest",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "RTCGAToolbox",
     "TCGAutils",
@@ -4194,7 +4136,6 @@
   "cbaf": [
     "cBioPortalData",
     "genefilter",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "RTCGAToolbox",
     "TCGAutils",
@@ -4489,7 +4430,6 @@
   "convert": [],
   "copa": [],
   "corral": [
-    "MultiAssayExperiment",
     "SingleCellExperiment"
   ],
   "coseq": [],
@@ -5093,9 +5033,7 @@
   "eudysbiome": [
     "Rsamtools"
   ],
-  "evaluomeR": [
-    "MultiAssayExperiment"
-  ],
+  "evaluomeR": [],
   "fCCAC": [
     "genomation",
     "BSgenome",
@@ -5197,28 +5135,22 @@
   "gDR": [
     "gDRcore",
     "gDRimport",
-    "gDRutils",
-    "MultiAssayExperiment"
+    "gDRutils"
   ],
   "gDRcore": [
-    "gDRutils",
-    "MultiAssayExperiment"
+    "gDRutils"
   ],
   "gDRimport": [
-    "gDRutils",
-    "MultiAssayExperiment"
+    "gDRutils"
   ],
   "gDRplots": [
-    "gDRutils",
-    "MultiAssayExperiment"
+    "gDRutils"
   ],
   "gDRstyle": [
     "BiocCheck",
     "biocViews"
   ],
-  "gDRutils": [
-    "MultiAssayExperiment"
-  ],
+  "gDRutils": [],
   "gVenn": [
     "rtracklayer",
     "Rsamtools",
@@ -5330,7 +5262,6 @@
   ],
   "glmSparseNet": [
     "biomaRt",
-    "MultiAssayExperiment",
     "TCGAutils",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -5461,7 +5392,6 @@
   ],
   "hcocena": [
     "clusterProfiler",
-    "MultiAssayExperiment",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
@@ -5471,12 +5401,9 @@
   "hdxmsqc": [
     "QFeatures",
     "Spectra",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
-  "hipathia": [
-    "MultiAssayExperiment"
-  ],
+  "hipathia": [],
   "hoodscanR": [
     "SpatialExperiment",
     "SingleCellExperiment"
@@ -5557,7 +5484,6 @@
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "scater",
-    "MultiAssayExperiment",
     "DECIPHER",
     "scuttle"
   ],
@@ -5582,9 +5508,7 @@
     "metapod",
     "KEGGREST"
   ],
-  "iconic": [
-    "MultiAssayExperiment"
-  ],
+  "iconic": [],
   "ideal": [
     "topGO",
     "mosdef",
@@ -5638,7 +5562,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicDataCommons",
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "KEGGREST",
     "rtracklayer",
@@ -5756,7 +5679,6 @@
     "cigarillo",
     "KEGGREST"
   ],
-  "kebabs": [],
   "keggorthology": [
     "AnnotationDbi",
     "KEGGREST"
@@ -5775,7 +5697,6 @@
   "leapR": [],
   "lefser": [
     "mia",
-    "MultiAssayExperiment",
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "DECIPHER",
@@ -5802,7 +5723,6 @@
   "lionessR": [],
   "lipidr": [
     "ropls",
-    "MultiAssayExperiment",
     "MultiDataSet",
     "pcaMethods"
   ],
@@ -5927,7 +5847,6 @@
     "cigarillo"
   ],
   "metabolomicsWorkbenchR": [
-    "MultiAssayExperiment",
     "struct"
   ],
   "metabom8": [
@@ -6051,7 +5970,6 @@
     "KEGGREST"
   ],
   "mia": [
-    "MultiAssayExperiment",
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "DECIPHER",
@@ -6067,7 +5985,6 @@
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
     "miaViz",
-    "MultiAssayExperiment",
     "DECIPHER"
   ],
   "miaSim": [
@@ -6078,7 +5995,6 @@
     "mia",
     "SingleCellExperiment",
     "TreeSummarizedExperiment",
-    "MultiAssayExperiment",
     "DECIPHER",
     "scater",
     "scuttle"
@@ -6088,7 +6004,6 @@
     "TreeSummarizedExperiment",
     "scater",
     "SingleCellExperiment",
-    "MultiAssayExperiment",
     "DECIPHER",
     "scuttle"
   ],
@@ -6096,9 +6011,7 @@
   "microbiomeExplorer": [
     "metagenomeSeq"
   ],
-  "midasHLA": [
-    "MultiAssayExperiment"
-  ],
+  "midasHLA": [],
   "miloR": [
     "SingleCellExperiment"
   ],
@@ -6114,9 +6027,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "missRows": [
-    "MultiAssayExperiment"
-  ],
+  "missRows": [],
   "mist": [
     "rtracklayer",
     "SingleCellExperiment",
@@ -6242,13 +6153,11 @@
   ],
   "mspms": [
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter",
     "pcaMethods"
   ],
   "msqrob2": [
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "multiGSEA": [
@@ -6315,9 +6224,7 @@
     "epiNEM"
   ],
   "ngsReports": [],
-  "nipalsMCIA": [
-    "MultiAssayExperiment"
-  ],
+  "nipalsMCIA": [],
   "nnSVG": [
     "SpatialExperiment",
     "SingleCellExperiment"
@@ -6353,7 +6260,6 @@
   ],
   "odseq": [
     "msa",
-    "kebabs",
     "MultipleAlignment"
   ],
   "oligo": [
@@ -6381,11 +6287,9 @@
     "scuttle",
     "scater",
     "QFeatures",
-    "MultiAssayExperiment",
     "AnnotationFilter"
   ],
   "omicsPrint": [
-    "MultiAssayExperiment",
     "RaggedExperiment"
   ],
   "omicsViewer": [],
@@ -6416,9 +6320,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "padma": [
-    "MultiAssayExperiment"
-  ],
+  "padma": [],
   "pageRank": [
     "motifmatchr",
     "TFBSTools",
@@ -6537,7 +6439,6 @@
     "KEGGREST"
   ],
   "phenomis": [
-    "MultiAssayExperiment",
     "ropls",
     "MultiDataSet"
   ],
@@ -6664,7 +6565,6 @@
     "cigarillo"
   ],
   "proBatch": [
-    "MultiAssayExperiment",
     "QFeatures",
     "sva",
     "AnnotationFilter",
@@ -6674,9 +6574,7 @@
     "KEGGREST"
   ],
   "proDA": [],
-  "procoil": [
-    "kebabs"
-  ],
+  "procoil": [],
   "profileplyr": [
     "ChIPseeker",
     "GenomicFeatures",
@@ -6970,7 +6868,6 @@
   ],
   "roastgsa": [],
   "ropls": [
-    "MultiAssayExperiment",
     "MultiDataSet"
   ],
   "rprimer": [
@@ -6978,7 +6875,6 @@
   ],
   "rqt": [
     "ropls",
-    "MultiAssayExperiment",
     "MultiDataSet"
   ],
   "rrvgo": [
@@ -7019,7 +6915,6 @@
   ],
   "satuRn": [],
   "sbivar": [
-    "MultiAssayExperiment",
     "smoppix",
     "SpatialExperiment",
     "SingleCellExperiment"
@@ -7068,7 +6963,6 @@
     "SingleCellExperiment"
   ],
   "scGraphVerse": [
-    "MultiAssayExperiment",
     "SingleCellExperiment"
   ],
   "scHOT": [
@@ -7196,7 +7090,6 @@
   "scp": [
     "QFeatures",
     "metapod",
-    "MultiAssayExperiment",
     "SingleCellExperiment",
     "AnnotationFilter"
   ],
@@ -7536,9 +7429,7 @@
     "MultipleAlignment",
     "KEGGREST"
   ],
-  "survClust": [
-    "MultiAssayExperiment"
-  ],
+  "survClust": [],
   "survtype": [],
   "sva": [
     "genefilter",
@@ -7608,7 +7499,6 @@
     "KEGGREST"
   ],
   "tTEscanR": [
-    "MultiAssayExperiment",
     "tRNAscanImport",
     "biomaRt",
     "tRNA",
@@ -7651,7 +7541,6 @@
     "AnnotationDbi"
   ],
   "terraTCGAdata": [
-    "MultiAssayExperiment",
     "RaggedExperiment",
     "TCGAutils",
     "AnnotationDbi",
@@ -7684,7 +7573,6 @@
   ],
   "tidybulk": [],
   "tidyexposomics": [
-    "MultiAssayExperiment",
     "tidybulk"
   ],
   "tidyomics": [
@@ -7854,7 +7742,6 @@
     "cigarillo"
   ],
   "vsclust": [
-    "MultiAssayExperiment",
     "clusterProfiler",
     "DOSE",
     "AnnotationDbi",
@@ -7900,9 +7787,7 @@
     "KEGGREST"
   ],
   "weitrix": [],
-  "woven": [
-    "MultiAssayExperiment"
-  ],
+  "woven": [],
   "wpm": [],
   "xCell2": [
     "SingleCellExperiment",
@@ -7913,9 +7798,7 @@
     "annotate",
     "KEGGREST"
   ],
-  "xcore": [
-    "MultiAssayExperiment"
-  ],
+  "xcore": [],
   "xenLite": [
     "SpatialExperiment",
     "SingleCellExperiment",
