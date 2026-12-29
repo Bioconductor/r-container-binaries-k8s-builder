@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 360 (16%)
+- **Successfully Built:** 365 (17%)
 - **Failed:** 1 (0%)
-- **In Progress:** 107
+- **In Progress:** 102
 - **Not Started:** 1655
 
 **Progress:** 17%
@@ -16,7 +16,7 @@
 ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (360)
+## Successfully Built Packages (365)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocFileCache](https://bioconductor.org/packages/3.25/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocFileCache) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 
-*... and 310 more ...*
+*... and 315 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (107)
+## In Progress (102)
 - ⏳ `BioCartaImage`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BiocGenerics`
@@ -90,8 +90,6 @@
 - ⏳ `ClusterJudge`
 - ⏳ `DEGseq`
 - ⏳ `DNABarcodeCompatibility`
-- ⏳ `DNAcycP2`
-- ⏳ `DeMAND`
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EnMCB`
@@ -110,14 +108,12 @@
 - ⏳ `MACSQuantifyR`
 - ⏳ `MPFE`
 - ⏳ `MSstatsConvert`
-- ⏳ `MeasurementError.cor`
 - ⏳ `MiCARA`
 - ⏳ `OPWeight`
 - ⏳ `OSTA.data`
 - ⏳ `OpenStats`
 - ⏳ `Oscope`
 - ⏳ `PLSDAbatch`
-- ⏳ `PTMods`
 - ⏳ `Path2PPI`
 - ⏳ `PathNet`
 - ⏳ `RLassoCox`
@@ -132,9 +128,13 @@
 - ⏳ `SNPRelate`
 - ⏳ `VERSO`
 - ⏳ `affxparser`
-- ⏳ `anndataR`
+- ⏳ `antiProfiles`
+- ⏳ `biocthis`
+- ⏳ `brendaDb`
+- ⏳ `bugsigdbr`
+- ⏳ `cbpManager`
 
-... and 57 more ...
+... and 52 more ...
 
 ## Not Yet Started (1655)
 - ⏸️ `ABarray`
@@ -191,5 +191,5 @@
 ... and 1605 more ...
 
 ---
-*Last updated: 2026-12-29 18:40:57 UTC*
+*Last updated: 2026-12-29 18:42:26 UTC*
 *Packages with verified BBS status: 77*
