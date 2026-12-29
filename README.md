@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1027 (48%)
 - **Failed:** 7 (0%)
-- **In Progress:** 243
-- **Not Started:** 846
+- **In Progress:** 244
+- **Not Started:** 845
 
 **Progress:** 48%
 ```
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (243)
+## In Progress (244)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
@@ -140,9 +140,9 @@
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendParquet`
 
-... and 193 more ...
+... and 194 more ...
 
-## Not Yet Started (846)
+## Not Yet Started (845)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 
-... and 796 more ...
+... and 795 more ...
 
 ---
-*Last updated: 2026-12-29 23:37:44 UTC*
+*Last updated: 2026-12-29 23:39:24 UTC*
 *Packages with verified BBS status: 132*
