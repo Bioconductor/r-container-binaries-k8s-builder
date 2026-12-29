@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 595 (28%)
+- **Successfully Built:** 597 (28%)
 - **Failed:** 4 (0%)
 - **In Progress:** 110
-- **Not Started:** 1414
+- **Not Started:** 1412
 
 **Progress:** 28%
 ```
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (595)
+## Successfully Built Packages (597)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 545 more ...*
+*... and 547 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,6 +103,7 @@
 - ⏳ `HMMcopy`
 - ⏳ `HybridMTest`
 - ⏳ `MSstats`
+- ⏳ `MetaboCoreUtils`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MiChip`
@@ -114,14 +115,13 @@
 - ⏳ `OncoSimulR`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
-- ⏳ `RBGL`
 - ⏳ `RBioFormats`
-- ⏳ `RCy3`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `ROTS`
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
+- ⏳ `RcwlPipelines`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
 - ⏳ `Rtpca`
@@ -139,7 +139,7 @@
 
 ... and 60 more ...
 
-## Not Yet Started (1414)
+## Not Yet Started (1412)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1364 more ...
+... and 1362 more ...
 
 ---
-*Last updated: 2026-12-29 19:43:15 UTC*
+*Last updated: 2026-12-29 19:44:33 UTC*
 *Packages with verified BBS status: 118*
