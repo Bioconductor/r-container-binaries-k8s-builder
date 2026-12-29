@@ -1,0 +1,54 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'seqPattern\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'seqPattern'
+Warning: dependency ‘CAGEr’ is not available
+also installing the dependency ‘BSgenome.Drerio.UCSC.danRer7’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/BSgenome.Drerio.UCSC.danRer7_1.4.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/seqPattern_1.47.0.tar.gz'
+* installing *source* package ‘BSgenome.Drerio.UCSC.danRer7’ ...
+** this is package ‘BSgenome.Drerio.UCSC.danRer7’ version ‘1.4.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Drerio.UCSC.danRer7’ as ‘BSgenome.Drerio.UCSC.danRer7_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Drerio.UCSC.danRer7)
+* installing *source* package ‘seqPattern’ ...
+** this is package ‘seqPattern’ version ‘1.47.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘seqPattern’ as ‘seqPattern_1.47.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (seqPattern)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp3pa4Az/downloaded_packages’
+
+real	1m11.837s
+user	0m56.332s
+sys	0m6.459s

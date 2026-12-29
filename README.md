@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 675 (31%)
+- **Successfully Built:** 693 (32%)
 - **Failed:** 6 (0%)
-- **In Progress:** 96
-- **Not Started:** 1346
+- **In Progress:** 134
+- **Not Started:** 1290
 
 **Progress:** 32%
 ```
 ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (675)
+## Successfully Built Packages (693)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 
-*... and 625 more ...*
+*... and 643 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [tkWidgets](https://bioconductor.org/packages/3.25/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tkWidgets) |
 | [tomoseqr](https://bioconductor.org/packages/3.25/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
@@ -64,6 +63,7 @@
 | [twoddpcr](https://bioconductor.org/packages/3.25/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
+| [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
@@ -87,61 +87,61 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (96)
+## In Progress (134)
 - ⏳ `ACME`
+- ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
+- ⏳ `BREW3R.r`
+- ⏳ `BiFET`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGRphylo2`
+- ⏳ `CNVMetrics`
+- ⏳ `CNViz`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `DECIPHER`
+- ⏳ `DMRScan`
+- ⏳ `DNAshapeR`
+- ⏳ `DRIMSeq`
+- ⏳ `EnrichedHeatmap`
+- ⏳ `GMRP`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
+- ⏳ `GenomicDataCommons`
+- ⏳ `GenomicDistributions`
+- ⏳ `GenomicTuples`
+- ⏳ `GrafGen`
 - ⏳ `HELP`
+- ⏳ `HiCBricks`
 - ⏳ `KEGGREST`
 - ⏳ `LACHESIS`
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MSstats`
 - ⏳ `MethPed`
+- ⏳ `Modstrings`
 - ⏳ `MultipleAlignment`
 - ⏳ `NCIgraph`
 - ⏳ `NOISeq`
 - ⏳ `NanoStringNCTools`
+- ⏳ `OmicCircos`
 - ⏳ `PWMEnrich`
 - ⏳ `Path2PPI`
 - ⏳ `PhyloProfile`
+- ⏳ `Qtlizer`
 - ⏳ `R4RNA`
+- ⏳ `RAMEN`
 - ⏳ `RLassoCox`
-- ⏳ `Rarr`
 - ⏳ `RcwlPipelines`
+- ⏳ `Rsamtools`
 - ⏳ `SELEX`
-- ⏳ `SparseArray`
-- ⏳ `Spectra`
-- ⏳ `Structstrings`
-- ⏳ `SynMut`
-- ⏳ `TPP`
-- ⏳ `a4Core`
-- ⏳ `affxparser`
-- ⏳ `affycomp`
-- ⏳ `alabaster.string`
-- ⏳ `annotationTools`
-- ⏳ `apbCatalogR`
-- ⏳ `biocViews`
-- ⏳ `cancerclass`
-- ⏳ `cigarillo`
-- ⏳ `cleaver`
-- ⏳ `clippda`
-- ⏳ `clusterStab`
-- ⏳ `coRdon`
-- ⏳ `cogena`
-- ⏳ `cogeqc`
-- ⏳ `convert`
+- ⏳ `SeqArray`
+- ⏳ `Site2Target`
 
-... and 46 more ...
+... and 84 more ...
 
-## Not Yet Started (1346)
+## Not Yet Started (1290)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -160,7 +160,6 @@
 - ⏸️ `AgiMicroRna`
 - ⏸️ `Anaquin`
 - ⏸️ `AnnotationDbi`
-- ⏸️ `AnnotationFilter`
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
@@ -171,7 +170,6 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BREW3R.r`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `BUMHMM`
@@ -188,13 +186,15 @@
 - ⏸️ `Battlefield`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
-- ⏸️ `BiFET`
 - ⏸️ `BiSeq`
 - ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
+- ⏸️ `BioCor`
+- ⏸️ `BioGA`
+- ⏸️ `BioNAR`
 
-... and 1296 more ...
+... and 1240 more ...
 
 ---
-*Last updated: 2026-12-29 20:15:30 UTC*
-*Packages with verified BBS status: 122*
+*Last updated: 2026-12-29 20:20:10 UTC*
+*Packages with verified BBS status: 123*
