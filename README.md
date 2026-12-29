@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 602 (28%)
+- **Successfully Built:** 604 (28%)
 - **Failed:** 4 (0%)
-- **In Progress:** 112
+- **In Progress:** 110
 - **Not Started:** 1405
 
 **Progress:** 28%
@@ -16,7 +16,7 @@
 ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (602)
+## Successfully Built Packages (604)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 552 more ...*
+*... and 554 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,14 +85,12 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (112)
+## In Progress (110)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
 - ⏳ `CardinalIO`
-- ⏳ `CellMapper`
 - ⏳ `CellNOptR`
-- ⏳ `DFplyr`
 - ⏳ `EnMCB`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
@@ -136,8 +134,10 @@
 - ⏳ `SpeCond`
 - ⏳ `TPP`
 - ⏳ `TRONCO`
+- ⏳ `XVector`
+- ⏳ `a4Core`
 
-... and 62 more ...
+... and 60 more ...
 
 ## Not Yet Started (1405)
 - ⏸️ `ABarray`
@@ -194,5 +194,5 @@
 ... and 1355 more ...
 
 ---
-*Last updated: 2026-12-29 19:46:53 UTC*
+*Last updated: 2026-12-29 19:48:38 UTC*
 *Packages with verified BBS status: 118*
