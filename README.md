@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 207 (9%)
+- **Successfully Built:** 212 (9%)
 - **Failed:** 1 (0%)
-- **In Progress:** 220
+- **In Progress:** 215
 - **Not Started:** 1695
 
-**Progress:** 9%
+**Progress:** 10%
 ```
-████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (207)
+## Successfully Built Packages (212)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 
-*... and 157 more ...*
+*... and 162 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (220)
+## In Progress (215)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -93,7 +93,6 @@
 - ⏳ `CFAssay`
 - ⏳ `CGEN`
 - ⏳ `CNAnorm`
-- ⏳ `CONSTANd`
 - ⏳ `COSNet`
 - ⏳ `CausalR`
 - ⏳ `Chicago`
@@ -133,8 +132,9 @@
 - ⏳ `INPower`
 - ⏳ `ISAnalytics`
 - ⏳ `Icens`
+- ⏳ `KBoost`
 
-... and 170 more ...
+... and 165 more ...
 
 ## Not Yet Started (1695)
 - ⏸️ `ABarray`
@@ -191,5 +191,5 @@
 ... and 1645 more ...
 
 ---
-*Last updated: 2026-12-29 18:13:17 UTC*
+*Last updated: 2026-12-29 18:15:20 UTC*
 *Packages with verified BBS status: 70*
