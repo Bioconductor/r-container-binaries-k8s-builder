@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 648 (30%)
+- **Successfully Built:** 654 (30%)
 - **Failed:** 6 (0%)
-- **In Progress:** 71
-- **Not Started:** 1398
+- **In Progress:** 76
+- **Not Started:** 1387
 
-**Progress:** 30%
+**Progress:** 31%
 ```
 ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (648)
+## Successfully Built Packages (654)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 598 more ...*
+*... and 604 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,35 +87,37 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (71)
+## In Progress (76)
+- ⏳ `ABarray`
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
-- ⏳ `Biostrings`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneSelectMMD`
-- ⏳ `GenomeInfoDb`
 - ⏳ `GenomicRanges`
 - ⏳ `HELP`
-- ⏳ `HMMcopy`
 - ⏳ `MOGAMUN`
 - ⏳ `MSstats`
-- ⏳ `MetaboCoreUtils`
 - ⏳ `MethPed`
-- ⏳ `MiCARA`
 - ⏳ `NCIgraph`
 - ⏳ `NOISeq`
+- ⏳ `NormqPCR`
+- ⏳ `OCplus`
 - ⏳ `Path2PPI`
 - ⏳ `RLassoCox`
+- ⏳ `RTopper`
 - ⏳ `Rarr`
 - ⏳ `RcwlPipelines`
 - ⏳ `SparseArray`
+- ⏳ `TMixClust`
 - ⏳ `TPP`
 - ⏳ `a4Core`
+- ⏳ `aCGH`
 - ⏳ `affxparser`
 - ⏳ `affycomp`
 - ⏳ `annotationTools`
+- ⏳ `anota`
 - ⏳ `apbCatalogR`
 - ⏳ `biocViews`
 - ⏳ `cancerclass`
@@ -126,7 +128,6 @@
 - ⏳ `convert`
 - ⏳ `copa`
 - ⏳ `ddCt`
-- ⏳ `diggit`
 - ⏳ `drugfindR`
 - ⏳ `dyebias`
 - ⏳ `epiNEM`
@@ -137,12 +138,10 @@
 - ⏳ `ggtreeSpace`
 - ⏳ `hypergraph`
 - ⏳ `iBMQ`
-- ⏳ `iterativeBMA`
 
-... and 21 more ...
+... and 26 more ...
 
-## Not Yet Started (1398)
-- ⏸️ `ABarray`
+## Not Yet Started (1387)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -192,9 +191,10 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
+- ⏸️ `BiSeq`
 
-... and 1348 more ...
+... and 1337 more ...
 
 ---
-*Last updated: 2026-12-29 20:08:19 UTC*
+*Last updated: 2026-12-29 20:10:22 UTC*
 *Packages with verified BBS status: 120*
