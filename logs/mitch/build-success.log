@@ -1,0 +1,153 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'mitch\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'mitch'
+Warning: dependency ‘minfi’ is not available
+also installing the dependencies ‘ggstats’, ‘splitstackshape’, ‘GGally’, ‘echarts4r’, ‘HGNChelper’, ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’, ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ggstats_0.14.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/splitstackshape_1.4.8.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/GGally_2.5.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/echarts4r_0.6.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/HGNChelper_0.8.16.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylation450kanno.ilmn12.hg19_0.6.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/mitch_1.27.0.tar.gz'
+* installing *source* package ‘ggstats’ ...
+** this is package ‘ggstats’ version ‘0.14.0’
+** package ‘ggstats’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggstats’ as ‘ggstats_0.14.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggstats)
+* installing *source* package ‘splitstackshape’ ...
+** this is package ‘splitstackshape’ version ‘1.4.8.1’
+** package ‘splitstackshape’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘splitstackshape’ as ‘splitstackshape_1.4.8.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (splitstackshape)
+* installing *source* package ‘echarts4r’ ...
+** this is package ‘echarts4r’ version ‘0.6.0’
+** package ‘echarts4r’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘echarts4r’ as ‘echarts4r_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (echarts4r)
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylation450kanno.ilmn12.hg19’
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylationEPICanno.ilm10b4.hg19’
+* installing *source* package ‘GGally’ ...
+** this is package ‘GGally’ version ‘2.5.0’
+** package ‘GGally’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GGally’ as ‘GGally_2.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GGally)
+* installing *source* package ‘HGNChelper’ ...
+** this is package ‘HGNChelper’ version ‘0.8.16’
+** package ‘HGNChelper’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘HGNChelper’ as ‘HGNChelper_0.8.16_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (HGNChelper)
+* installing *source* package ‘mitch’ ...
+** this is package ‘mitch’ version ‘1.27.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mitch’ as ‘mitch_1.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mitch)
+
+The downloaded source packages are in
+	‘/tmp/RtmptE9wWU/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylationEPICanno.ilm10b4.hg19’ had non-zero exit status
+
+real	0m53.795s
+user	0m42.879s
+sys	0m6.130s
