@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 948 (44%)
+- **Successfully Built:** 953 (44%)
 - **Failed:** 7 (0%)
-- **In Progress:** 301
-- **Not Started:** 867
+- **In Progress:** 297
+- **Not Started:** 866
 
-**Progress:** 44%
+**Progress:** 45%
 ```
 ██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (948)
+## Successfully Built Packages (953)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 898 more ...*
+*... and 903 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (301)
+## In Progress (297)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
@@ -118,6 +118,7 @@
 - ⏳ `DelayedTensor`
 - ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
+- ⏳ `ERSSA`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneRegionScan`
@@ -138,11 +139,10 @@
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
-- ⏳ `MSstatsBig`
 
-... and 251 more ...
+... and 247 more ...
 
-## Not Yet Started (867)
+## Not Yet Started (866)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
 
-... and 817 more ...
+... and 816 more ...
 
 ---
-*Last updated: 2026-12-29 22:29:35 UTC*
+*Last updated: 2026-12-29 22:33:55 UTC*
 *Packages with verified BBS status: 129*

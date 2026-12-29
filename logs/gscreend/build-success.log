@@ -1,0 +1,103 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'gscreend\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'gscreend'
+also installing the dependencies ‘gbutils’, ‘cvar’, ‘fGarch’
+
+trying URL 'https://cloud.r-project.org/src/contrib/gbutils_0.5.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/cvar_0.6.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/fGarch_4052.93.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/gscreend_1.29.0.tar.gz'
+* installing *source* package ‘gbutils’ ...
+** this is package ‘gbutils’ version ‘0.5.1’
+** package ‘gbutils’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gbutils’ as ‘gbutils_0.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gbutils)
+* installing *source* package ‘cvar’ ...
+** this is package ‘cvar’ version ‘0.6.1’
+** package ‘cvar’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cvar’ as ‘cvar_0.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cvar)
+* installing *source* package ‘fGarch’ ...
+** this is package ‘fGarch’ version ‘4052.93’
+** package ‘fGarch’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fpic  -g -O2  -c dist.f -o dist.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gfortran  -fpic  -g -O2  -c llhGarch.f -o llhGarch.o
+gfortran  -fpic  -g -O2  -c math.f -o math.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o fGarch.so dist.o init.o llhGarch.o math.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-fGarch/00new/fGarch/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fGarch’ as ‘fGarch_4052.93_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fGarch)
+* installing *source* package ‘gscreend’ ...
+** this is package ‘gscreend’ version ‘1.29.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gscreend’ as ‘gscreend_1.29.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gscreend)
+
+The downloaded source packages are in
+	‘/tmp/RtmpMf9gEg/downloaded_packages’
+
+real	0m32.922s
+user	0m28.115s
+sys	0m4.936s
