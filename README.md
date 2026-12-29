@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1011 (47%)
+- **Successfully Built:** 1018 (47%)
 - **Failed:** 7 (0%)
-- **In Progress:** 248
-- **Not Started:** 857
+- **In Progress:** 249
+- **Not Started:** 849
 
-**Progress:** 47%
+**Progress:** 48%
 ```
-███████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1011)
+## Successfully Built Packages (1018)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 961 more ...*
+*... and 968 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,8 +88,9 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (248)
+## In Progress (249)
 - ⏳ `ADImpute`
+- ⏳ `ASICS`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
@@ -120,10 +121,10 @@
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneRegionScan`
+- ⏳ `GeomxTools`
 - ⏳ `GloScope`
 - ⏳ `GraphExperiment`
 - ⏳ `HIPPO`
-- ⏳ `HiCBricks`
 - ⏳ `ILoReg`
 - ⏳ `IgGeneUsage`
 - ⏳ `KEGGREST`
@@ -138,11 +139,10 @@
 - ⏳ `MSstatsTMT`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
-- ⏳ `MsBackendParquet`
 
-... and 198 more ...
+... and 199 more ...
 
-## Not Yet Started (857)
+## Not Yet Started (849)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -150,7 +150,6 @@
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `APL`
-- ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
@@ -193,9 +192,10 @@
 - ⏸️ `BiocSet`
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
+- ⏸️ `CAFE`
 
-... and 807 more ...
+... and 799 more ...
 
 ---
-*Last updated: 2026-12-29 23:29:23 UTC*
+*Last updated: 2026-12-29 23:33:45 UTC*
 *Packages with verified BBS status: 131*
