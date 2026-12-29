@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 876 (41%)
+- **Successfully Built:** 879 (41%)
 - **Failed:** 7 (0%)
-- **In Progress:** 233
-- **Not Started:** 1007
+- **In Progress:** 234
+- **Not Started:** 1003
 
 **Progress:** 41%
 ```
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (876)
+## Successfully Built Packages (879)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 826 more ...*
+*... and 829 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,15 +88,16 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (233)
+## In Progress (234)
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
-- ⏳ `BCRANK`
-- ⏳ `BRAIN`
 - ⏳ `BREW3R.r`
 - ⏳ `BiFET`
 - ⏳ `BreastSubtypeR`
-- ⏳ `CGRphylo2`
+- ⏳ `CNORdt`
+- ⏳ `CNORfeeder`
+- ⏳ `CNORfuzzy`
+- ⏳ `CNORode`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
 - ⏳ `CorNetto`
@@ -138,11 +139,10 @@
 - ⏳ `Path2PPI`
 - ⏳ `PepSetTest`
 - ⏳ `PhyloProfile`
-- ⏳ `Pirat`
 
-... and 183 more ...
+... and 184 more ...
 
-## Not Yet Started (1007)
+## Not Yet Started (1003)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 957 more ...
+... and 953 more ...
 
 ---
-*Last updated: 2026-12-29 21:57:45 UTC*
+*Last updated: 2026-12-29 22:00:49 UTC*
 *Packages with verified BBS status: 129*
