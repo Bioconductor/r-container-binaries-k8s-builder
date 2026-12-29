@@ -1,0 +1,92 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'PCAN\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'PCAN'
+also installing the dependencies ‘plotrix’, ‘reactome.db’, ‘STRINGdb’
+
+trying URL 'https://cloud.r-project.org/src/contrib/plotrix_3.8-16.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/reactome.db_1.96.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/STRINGdb_2.27.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/PCAN_1.43.0.tar.gz'
+* installing *source* package ‘plotrix’ ...
+** this is package ‘plotrix’ version ‘3.8-16’
+** package ‘plotrix’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘plotrix’ as ‘plotrix_3.8-16_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (plotrix)
+* installing *source* package ‘reactome.db’ ...
+** this is package ‘reactome.db’ version ‘1.96.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘reactome.db’ as ‘reactome.db_1.96.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (reactome.db)
+* installing *source* package ‘PCAN’ ...
+** this is package ‘PCAN’ version ‘1.43.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PCAN’ as ‘PCAN_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PCAN)
+* installing *source* package ‘STRINGdb’ ...
+** this is package ‘STRINGdb’ version ‘2.27.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘STRINGdb’ as ‘STRINGdb_2.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (STRINGdb)
+
+The downloaded source packages are in
+	‘/tmp/RtmpJ67squ/downloaded_packages’
+
+real	7m57.706s
+user	7m30.370s
+sys	0m13.668s
