@@ -44,7 +44,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "XVector",
     "SparseArray"
   ],
@@ -63,7 +62,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "XVector",
     "SparseArray"
   ],
@@ -93,7 +91,6 @@
     "multtest",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "limma",
     "MatrixGenerics",
     "AnnotationDbi",
@@ -101,7 +98,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -116,7 +112,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -141,8 +136,6 @@
     "GenomeInfoDb",
     "OrganismDbi",
     "AnnotationForge",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "XVector",
     "Rhtslib",
     "GenomicAlignments",
@@ -171,7 +164,6 @@
     "SparseArray",
     "XVector"
   ],
-  "ANCOMBC": [],
   "ANF": [
     "Biobase",
     "BiocGenerics"
@@ -193,7 +185,6 @@
     "AnnotationDbi",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -212,7 +203,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "limma",
     "SparseArray",
     "XVector"
@@ -230,7 +220,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -265,7 +254,6 @@
     "Rsamtools",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "XVector",
     "Biostrings",
@@ -278,7 +266,6 @@
     "GenomeInfoDb",
     "Rhtslib",
     "BiocIO",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -309,7 +296,6 @@
     "Seqinfo",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "AWFisher": [
@@ -337,7 +323,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -345,14 +330,12 @@
     "affy",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "AgiMicroRna": [
     "Biobase",
     "limma",
     "affy",
-    "preprocessCore",
     "affycoretools",
     "BiocGenerics",
     "affyio",
@@ -374,7 +357,6 @@
     "Biostrings",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "SummarizedExperiment",
     "GSEABase",
@@ -405,37 +387,27 @@
   ],
   "AlphaBeta": [],
   "AnVIL": [
-    "GCPtools",
-    "BiocBaseUtils"
+    "GCPtools"
   ],
-  "AnVILAz": [
-    "BiocBaseUtils"
-  ],
-  "AnVILBilling": [],
+  "AnVILAz": [],
   "AnVILGCP": [
-    "BiocBaseUtils",
     "GCPtools"
   ],
   "AnVILPublish": [
     "AnVIL",
     "AnVILGCP",
-    "BiocBaseUtils",
     "GCPtools"
   ],
   "AnVILVRS": [
     "AnVILGCP",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "GCPtools"
   ],
   "AnVILWorkflow": [
     "AnVILGCP",
     "AnVIL",
-    "GCPtools",
-    "BiocBaseUtils"
+    "GCPtools"
   ],
   "Anaquin": [
-    "qvalue",
     "DESeq2",
     "S4Vectors",
     "IRanges",
@@ -456,7 +428,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -475,20 +446,15 @@
     "S4Vectors",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
-  "AnnotationGx": [
-    "BiocFileCache"
-  ],
+  "AnnotationGx": [],
   "AnnotationHub": [
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -515,8 +481,6 @@
     "GenomeInfoDb",
     "OrganismDbi",
     "AnnotationForge",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "XVector",
     "Rhtslib",
     "GenomicAlignments",
@@ -535,7 +499,6 @@
     "Biostrings",
     "affyio",
     "affxparser",
-    "preprocessCore",
     "IRanges",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -580,7 +543,6 @@
     "Rhtslib",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
@@ -610,8 +572,7 @@
     "Rhtslib",
     "BiocIO",
     "rtracklayer",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "BERT": [
     "limma",
@@ -632,12 +593,10 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
   "BEclear": [],
-  "BG2": [],
   "BLMA": [
     "ROntoTools",
     "PADOG",
@@ -652,7 +611,6 @@
     "Biostrings",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo"
   ],
@@ -691,7 +649,6 @@
     "RBGL",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "BRAIN": [
@@ -720,7 +677,6 @@
     "rtracklayer",
     "XVector",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -740,7 +696,6 @@
     "UCSC.utils",
     "XVector",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -830,7 +785,6 @@
     "S4Vectors",
     "MatrixGenerics",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "Biobase",
@@ -854,8 +808,7 @@
     "BSgenome",
     "Rhtslib",
     "BiocIO",
-    "rtracklayer",
-    "BiocBaseUtils"
+    "rtracklayer"
   ],
   "BasicSTARRseq": [
     "GenomicRanges",
@@ -933,7 +886,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "Battlefield": [
@@ -968,7 +920,6 @@
     "Biobase",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "GenomicRanges",
     "XVector",
@@ -983,7 +934,6 @@
     "Rhtslib",
     "cigarillo",
     "biocmake",
-    "BiocFileCache",
     "dir.expiry"
   ],
   "BgeeDB": [
@@ -1005,7 +955,6 @@
     "S4Arrays",
     "rhdf5",
     "KEGGREST",
-    "BiocBaseUtils",
     "dir.expiry",
     "MatrixGenerics",
     "GenomicRanges",
@@ -1046,7 +995,6 @@
     "SparseArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "BicARE": [
@@ -1060,7 +1008,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1084,7 +1031,6 @@
     "AnnotationDbi",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST"
   ],
@@ -1099,7 +1045,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1136,10 +1081,8 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "impute",
-    "preprocessCore",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1151,7 +1094,6 @@
     "GENIE3",
     "SummarizedExperiment",
     "impute",
-    "preprocessCore",
     "genefilter",
     "limma",
     "edgeR",
@@ -1168,7 +1110,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -1181,7 +1122,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1196,7 +1136,6 @@
     "BiocGenerics"
   ],
   "Bioc.gff": [
-    "BiocBaseUtils",
     "BiocGenerics",
     "BiocIO",
     "GenomicRanges",
@@ -1212,19 +1151,13 @@
     "AnVIL",
     "AnVILPublish",
     "GCPtools",
-    "BiocBaseUtils",
     "AnVILGCP"
   ],
-  "BiocBaseUtils": [],
   "BiocBook": [
     "BiocGenerics"
   ],
-  "BiocBuildReporter": [
-    "BiocFileCache"
-  ],
+  "BiocBuildReporter": [],
   "BiocCheck": [
-    "BiocBaseUtils",
-    "BiocFileCache",
     "biocViews",
     "graph",
     "Biobase",
@@ -1233,19 +1166,15 @@
   ],
   "BiocFHIR": [
     "graph",
-    "BiocBaseUtils",
     "BiocGenerics"
   ],
-  "BiocFileCache": [],
   "BiocGenerics": [],
   "BiocHubsShiny": [
     "AnnotationHub",
     "ExperimentHub",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -1254,7 +1183,6 @@
     "Seqinfo"
   ],
   "BiocIO": [
-    "BiocBaseUtils",
     "BiocGenerics",
     "S4Vectors"
   ],
@@ -1271,9 +1199,7 @@
     "XVector"
   ],
   "BiocPkgDash": [
-    "BiocBaseUtils",
     "BiocPkgTools",
-    "BiocFileCache",
     "biocViews",
     "RBGL",
     "graph",
@@ -1281,7 +1207,6 @@
     "BiocGenerics"
   ],
   "BiocPkgTools": [
-    "BiocFileCache",
     "biocViews",
     "RBGL",
     "graph",
@@ -1294,7 +1219,6 @@
     "AnnotationDbi",
     "KEGGREST",
     "BiocGenerics",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "Biostrings",
@@ -1342,7 +1266,6 @@
     "SummarizedExperiment",
     "ExperimentHub",
     "ComplexHeatmap",
-    "preprocessCore",
     "limma",
     "MatrixGenerics",
     "GenomicRanges",
@@ -1354,10 +1277,8 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationHub",
-    "BiocFileCache",
     "SparseArray",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "XVector",
     "KEGGREST",
     "Biostrings"
@@ -1398,7 +1319,6 @@
   ],
   "BufferedMatrixMethods": [],
   "BulkSignalR": [
-    "BiocFileCache",
     "multtest",
     "orthogene",
     "ComplexHeatmap",
@@ -1463,7 +1383,6 @@
     "rtracklayer",
     "OrganismDbi",
     "affyio",
-    "preprocessCore",
     "UCSC.utils",
     "MatrixGenerics",
     "S4Arrays",
@@ -1472,7 +1391,6 @@
     "Rhtslib",
     "cigarillo",
     "KEGGREST",
-    "BiocBaseUtils",
     "ProtGenerics",
     "BiocIO",
     "graph",
@@ -1492,7 +1410,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -1501,12 +1418,10 @@
     "clusterProfiler",
     "enrichplot",
     "ExperimentHub",
-    "BiocFileCache",
     "AnnotationDbi",
     "graph",
     "dir.expiry",
     "GOSemSim",
-    "qvalue",
     "DOSE",
     "ggtree",
     "AnnotationHub",
@@ -1515,7 +1430,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "treeio",
     "Biostrings",
@@ -1548,7 +1462,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -1565,7 +1478,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1595,17 +1507,14 @@
     "clusterProfiler",
     "fgsea",
     "impute",
-    "preprocessCore",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -1683,12 +1592,10 @@
     "biomaRt",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1729,8 +1636,7 @@
     "BiocIO",
     "AnnotationDbi",
     "Biobase",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "CNORdt": [
     "CellNOptR",
@@ -1770,7 +1676,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -1811,7 +1716,6 @@
     "gdsfmt",
     "limma",
     "Seqinfo",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "DelayedArray",
     "SeqArray",
@@ -1857,7 +1761,6 @@
     "ensembldb",
     "AnnotationFilter",
     "KEGGREST",
-    "BiocBaseUtils",
     "rhdf5filters",
     "Rhdf5lib",
     "cigarillo",
@@ -1887,7 +1790,6 @@
     "BSgenome",
     "BiocIO",
     "rtracklayer",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -1918,13 +1820,11 @@
     "Biobase",
     "Seqinfo",
     "S4Arrays",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
   "CPSM": [
     "SummarizedExperiment",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -1938,7 +1838,6 @@
     "XVector"
   ],
   "CPTACdata": [
-    "BiocBaseUtils",
     "MultiAssayExperiment",
     "S4Vectors",
     "SummarizedExperiment",
@@ -2016,7 +1915,6 @@
     "SparseArray",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "biocmake",
@@ -2067,22 +1965,18 @@
     "AnnotationDbi",
     "Rhtslib",
     "SparseArray",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "CTDquerier": [
     "S4Vectors",
-    "BiocFileCache",
     "BiocGenerics"
   ],
   "CTSV": [
-    "qvalue",
     "SpatialExperiment",
     "SummarizedExperiment",
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -2097,10 +1991,8 @@
     "ExperimentHub",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -2124,10 +2016,8 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationHub",
-    "BiocFileCache",
     "SparseArray",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "XVector",
     "KEGGREST",
     "Biostrings"
@@ -2153,7 +2043,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "Biostrings",
     "IRanges",
     "ComplexHeatmap",
@@ -2163,7 +2052,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -2230,7 +2118,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Biostrings",
     "XVector",
@@ -2245,7 +2132,6 @@
     "BiocGenerics",
     "GenomicRanges",
     "DelayedArray",
-    "BiocFileCache",
     "MatrixGenerics",
     "Biobase",
     "IRanges",
@@ -2266,7 +2152,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "GenomicRanges",
     "BiocGenerics",
     "Biobase",
@@ -2277,7 +2162,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "SparseArray",
@@ -2304,7 +2188,6 @@
   "CellBench": [
     "SingleCellExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "SummarizedExperiment",
     "S4Vectors",
     "GenomicRanges",
@@ -2399,8 +2282,7 @@
     "BSgenome",
     "impute",
     "seqPattern",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "ChIPanalyser": [
     "GenomicRanges",
@@ -2417,7 +2299,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "UCSC.utils",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -2448,7 +2329,6 @@
     "DelayedArray",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "BSgenome",
     "ProtGenerics",
     "SparseArray",
@@ -2466,7 +2346,6 @@
     "S4Vectors",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "GOSemSim",
@@ -2536,7 +2415,6 @@
     "GenomicRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo",
     "Biostrings",
@@ -2583,8 +2461,6 @@
     "biomaRt",
     "SummarizedExperiment",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
@@ -2598,7 +2474,6 @@
     "BiocGenerics",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -2643,7 +2518,6 @@
     "Rhtslib",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "UCSC.utils",
     "KEGGREST",
@@ -2674,7 +2548,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -2695,8 +2568,7 @@
     "IRanges",
     "S4Vectors",
     "XVector",
-    "Seqinfo",
-    "BiocFileCache"
+    "Seqinfo"
   ],
   "ClusterFoldSimilarity": [
     "SingleCellExperiment",
@@ -2740,7 +2612,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -2773,12 +2644,10 @@
     "annotationTools",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -2796,7 +2665,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -2862,7 +2730,6 @@
     "ensembldb",
     "AnnotationFilter",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "biocmake",
     "cigarillo",
@@ -2874,7 +2741,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -2890,8 +2756,7 @@
     "limma",
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "CoverageView": [
     "Rsamtools",
@@ -2906,8 +2771,7 @@
     "XVector",
     "Rhtslib",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "CrcBiomeScreen": [
     "TreeSummarizedExperiment",
@@ -2968,7 +2832,6 @@
     "Rhtslib",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO"
   ],
   "DART": [],
@@ -2976,7 +2839,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -3042,9 +2904,7 @@
     "SparseArray",
     "XVector"
   ],
-  "DEGseq": [
-    "qvalue"
-  ],
+  "DEGseq": [],
   "DELocal": [
     "DESeq2",
     "limma",
@@ -3084,7 +2944,6 @@
     "BiocGenerics",
     "scuttle",
     "SingleCellExperiment",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -3125,7 +2984,6 @@
     "Rsamtools",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Seqinfo",
     "S4Arrays",
@@ -3148,7 +3006,6 @@
     "EBSeq",
     "DESeq2",
     "BiocGenerics",
-    "qvalue",
     "S4Vectors",
     "IRanges",
     "GenomicRanges",
@@ -3171,7 +3028,6 @@
     "BiocGenerics",
     "SummarizedExperiment",
     "S4Vectors",
-    "BiocFileCache",
     "genefilter",
     "edgeR",
     "MatrixGenerics",
@@ -3184,7 +3040,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -3215,8 +3070,7 @@
     "BiocIO",
     "SparseArray",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "DMCHMM": [
     "SummarizedExperiment",
@@ -3237,8 +3091,7 @@
     "BiocIO",
     "SparseArray",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "DMRScan": [
     "GenomicRanges",
@@ -3280,7 +3133,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "dir.expiry",
     "SparseArray",
@@ -3295,7 +3147,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "Biostrings",
     "MatrixGenerics",
@@ -3324,7 +3175,6 @@
     "SummarizedExperiment",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo",
     "BiocIO",
@@ -3335,7 +3185,6 @@
     "Rhtslib",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "SparseArray"
   ],
   "DRIMSeq": [
@@ -3377,9 +3226,7 @@
     "pwalign",
     "XVector",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "annotate",
     "cigarillo",
@@ -3393,7 +3240,6 @@
     "MsCoreUtils",
     "AnnotationFilter",
     "graph",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -3404,10 +3250,8 @@
     "MultiAssayExperiment",
     "ProtGenerics",
     "multtest",
-    "qvalue",
     "limma",
     "SparseArray",
-    "BiocBaseUtils",
     "XVector"
   ],
   "DeMAND": [],
@@ -3431,7 +3275,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "DeeDeeExperiment": [
@@ -3459,11 +3302,9 @@
     "fgsea",
     "ExperimentHub",
     "AnnotationHub",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -3492,9 +3333,7 @@
     "biomaRt",
     "Rhtslib",
     "cigarillo",
-    "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache"
+    "KEGGREST"
   ],
   "DelayedArray": [
     "BiocGenerics",
@@ -3566,7 +3405,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "Biobase",
     "IRanges",
@@ -3625,8 +3463,7 @@
     "rtracklayer",
     "SparseArray",
     "pwalign",
-    "BiocIO",
-    "BiocBaseUtils"
+    "BiocIO"
   ],
   "DiffLogo": [],
   "DifferentialRegulation": [
@@ -3675,7 +3512,6 @@
     "Seqinfo",
     "IRanges",
     "GenomicRanges",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "XVector",
@@ -3689,7 +3525,6 @@
     "GenomicFeatures",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "GenomicAlignments",
     "BiocIO",
@@ -3701,8 +3536,7 @@
     "limma",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "DriverNet": [],
   "DrugVsDisease": [
@@ -3711,20 +3545,16 @@
     "biomaRt",
     "ArrayExpress",
     "GEOquery",
-    "qvalue",
     "annotate",
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
-    "BiocFileCache",
     "oligo",
     "SummarizedExperiment",
     "S4Vectors",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "oligoClasses",
     "Biostrings",
     "affxparser",
@@ -3863,9 +3693,7 @@
     "pwalign",
     "XVector",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "cigarillo",
     "BiocIO"
@@ -3878,7 +3706,6 @@
     "BiocGenerics",
     "SummarizedExperiment",
     "S4Vectors",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "IRanges",
@@ -3905,7 +3732,6 @@
     "KEGGREST",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "KEGGgraph",
     "Rgraphviz",
     "MatrixGenerics",
@@ -3928,7 +3754,6 @@
     "XVector",
     "GenomicRanges",
     "Seqinfo",
-    "BiocFileCache",
     "multtest",
     "biocmake",
     "dir.expiry"
@@ -3952,16 +3777,12 @@
     "BiocIO",
     "biomaRt",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
-  "EMDomics": [
-    "preprocessCore"
-  ],
+  "EMDomics": [],
   "EMMA": [
     "AnnotationDbi",
     "BiocGenerics",
@@ -3969,7 +3790,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -4000,12 +3820,10 @@
     "GenomicRanges",
     "Seqinfo",
     "KEGGREST",
-    "BiocBaseUtils",
     "h5mread",
     "rhdf5filters",
     "Rhdf5lib",
     "XVector",
-    "BiocFileCache",
     "Biostrings",
     "biocmake",
     "dir.expiry"
@@ -4046,18 +3864,14 @@
     "SparseArray",
     "ggtree",
     "AnnotationHub",
-    "BiocFileCache",
     "XVector",
     "treeio",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "KEGGREST",
     "Biostrings"
   ],
   "EmpiricalBrownsMethod": [],
-  "EnMCB": [
-    "BiocFileCache"
-  ],
+  "EnMCB": [],
   "EnhancedVolcano": [],
   "EnrichDO": [
     "BiocGenerics",
@@ -4077,7 +3891,6 @@
     "SummarizedExperiment",
     "graph",
     "AnnotationDbi",
-    "BiocFileCache",
     "GSEABase",
     "KEGGREST",
     "KEGGgraph",
@@ -4097,7 +3910,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "annotate",
     "Biostrings",
     "dir.expiry",
@@ -4114,10 +3926,8 @@
     "GenomeInfoDb",
     "rtracklayer",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
     "S4Vectors",
-    "BiocBaseUtils",
     "enrichplot",
     "GenomicFeatures",
     "Biostrings",
@@ -4153,7 +3963,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -4166,14 +3975,12 @@
     "GenomicRanges",
     "Seqinfo",
     "BiocGenerics",
-    "BiocFileCache",
     "S4Vectors",
     "IRanges",
     "Biostrings",
     "tRNAdbImport",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "rtracklayer",
     "UCSC.utils",
@@ -4191,10 +3998,8 @@
     "ExperimentHub",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -4216,7 +4021,6 @@
     "Rsamtools",
     "S4Vectors",
     "IRanges",
-    "qvalue",
     "rhdf5",
     "BSgenome",
     "Biostrings",
@@ -4241,9 +4045,7 @@
     "rhdf5filters",
     "Rhdf5lib",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
-    "BiocFileCache",
     "biocmake",
     "dir.expiry"
   ],
@@ -4261,24 +4063,20 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "ExiMiR": [
     "Biobase",
     "affy",
     "limma",
     "affyio",
-    "preprocessCore",
     "BiocGenerics"
   ],
   "ExperimentHub": [
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -4307,8 +4105,6 @@
     "GenomeInfoDb",
     "OrganismDbi",
     "AnnotationForge",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "XVector",
     "Rhtslib",
     "GenomicAlignments",
@@ -4332,7 +4128,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "Biostrings",
     "treeio",
     "SparseArray",
@@ -4428,7 +4223,6 @@
     "rtracklayer",
     "S4Vectors",
     "GenomicFeatures",
-    "qvalue",
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "IRanges",
@@ -4442,7 +4236,6 @@
     "Biobase",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo",
     "KEGGREST",
@@ -4485,7 +4278,6 @@
     "Rhtslib",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
@@ -4511,7 +4303,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -4531,7 +4322,6 @@
     "VariantAnnotation",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "XVector",
     "rtracklayer",
@@ -4579,9 +4369,7 @@
     "pwalign",
     "XVector",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "annotate",
     "cigarillo",
@@ -4599,9 +4387,7 @@
     "BiocGenerics",
     "XVector"
   ],
-  "GCPtools": [
-    "BiocBaseUtils"
-  ],
+  "GCPtools": [],
   "GDCRNATools": [
     "limma",
     "edgeR",
@@ -4621,8 +4407,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
-    "BiocFileCache",
     "KEGGgraph",
     "Rgraphviz",
     "graph",
@@ -4630,7 +4414,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "ggtree",
     "Biostrings",
     "SparseArray",
@@ -4689,7 +4472,6 @@
     "Biobase",
     "SummarizedExperiment",
     "S4Vectors",
-    "BiocFileCache",
     "BiocGenerics",
     "MatrixGenerics",
     "GenomicRanges",
@@ -4704,8 +4486,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "GEWIST": [],
   "GExPipe": [
@@ -4725,14 +4506,10 @@
     "SummarizedExperiment",
     "sva",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "GOSemSim",
-    "qvalue",
     "GenomicRanges",
     "MatrixGenerics",
     "DOSE",
@@ -4765,8 +4542,6 @@
     "DNAcopy",
     "AnVIL",
     "MultiAssayExperiment",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -4803,7 +4578,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -4825,7 +4599,6 @@
     "GenomicAlignments",
     "Biobase",
     "pwalign",
-    "BiocBaseUtils",
     "cigarillo"
   ],
   "GOaGO": [
@@ -4835,12 +4608,10 @@
     "DOSE",
     "GenomeInfoDb",
     "GenomicRanges",
-    "qvalue",
     "S4Vectors",
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "enrichplot",
     "GOSemSim",
     "Seqinfo",
@@ -4860,11 +4631,9 @@
     "biomaRt",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -4876,7 +4645,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -4890,7 +4658,6 @@
     "Seqinfo",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector"
   ],
@@ -4902,7 +4669,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DelayedArray",
     "GenomicRanges",
@@ -4928,14 +4694,12 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
   "GPlinksR": [
-    "BiocFileCache",
     "GenomicRanges",
     "GenomeInfoDb",
     "IRanges",
@@ -4949,7 +4713,6 @@
     "Seqinfo",
     "UCSC.utils",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "MatrixGenerics",
     "GenomicFeatures",
@@ -4992,7 +4755,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -5002,7 +4764,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "AnnotationHub",
-    "BiocFileCache",
     "edgeR",
     "EnrichmentBrowser",
     "ExperimentHub",
@@ -5015,7 +4776,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "limma",
     "graph",
     "GSEABase",
@@ -5045,7 +4805,6 @@
     "GOSemSim",
     "IRanges",
     "AnnotationDbi",
-    "qvalue",
     "GenomicRanges",
     "BiocGenerics",
     "Biobase",
@@ -5055,7 +4814,6 @@
     "DelayedArray",
     "treeio",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -5078,7 +4836,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -5097,7 +4854,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "RBGL",
     "Rsamtools",
@@ -5132,9 +4888,7 @@
     "GenomicRanges",
     "Seqinfo",
     "graph",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "biocmake",
     "Biostrings",
     "dir.expiry"
@@ -5153,7 +4907,6 @@
   "GWENA": [
     "SummarizedExperiment",
     "impute",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -5170,7 +4923,6 @@
     "STRINGdb",
     "ComplexHeatmap",
     "BiocNeighbors",
-    "BiocFileCache",
     "simona",
     "IRanges",
     "assorthead",
@@ -5221,7 +4973,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -5270,9 +5021,7 @@
     "cigarillo",
     "GenomeInfoDb",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -5295,7 +5044,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "MatrixGenerics",
     "topGO",
@@ -5308,7 +5056,6 @@
     "graph",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "rtracklayer",
     "GenomicFeatures",
     "SparseArray",
@@ -5324,8 +5071,7 @@
     "GenomeInfoDb",
     "biomaRt",
     "Rhtslib",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "GeneticsPed": [],
   "GenomAutomorphism": [
@@ -5387,7 +5133,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -5401,7 +5146,6 @@
     "Rsamtools",
     "rtracklayer",
     "SummarizedExperiment",
-    "BiocBaseUtils",
     "GenomeInfoDb",
     "GenomicAlignments",
     "IRanges",
@@ -5435,7 +5179,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings",
     "rtracklayer",
@@ -5454,7 +5197,6 @@
     "Seqinfo",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "biovizBase",
     "Biobase",
     "GenomeInfoDb",
@@ -5470,7 +5212,6 @@
     "ensembldb",
     "AnnotationFilter",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "MatrixGenerics",
     "S4Arrays",
@@ -5514,9 +5255,7 @@
     "UCSC.utils",
     "Biobase",
     "biomaRt",
-    "BiocBaseUtils",
-    "KEGGREST",
-    "BiocFileCache"
+    "KEGGREST"
   ],
   "GenomicRanges": [
     "BiocGenerics",
@@ -5529,7 +5268,6 @@
     "GenomicRanges",
     "BiocGenerics",
     "Biobase",
-    "BiocFileCache",
     "IRanges",
     "Biostrings",
     "Seqinfo",
@@ -5541,7 +5279,6 @@
     "XVector",
     "UCSC.utils",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "rhdf5filters",
     "Rhdf5lib",
     "MatrixGenerics",
@@ -5557,7 +5294,6 @@
     "ComplexHeatmap",
     "S4Vectors",
     "Biobase",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "BiocGenerics",
@@ -5654,7 +5390,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "Biostrings",
     "XVector",
@@ -5670,7 +5405,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "RBGL",
     "genefilter",
@@ -5678,7 +5412,6 @@
     "AnnotationForge",
     "Rgraphviz",
     "impute",
-    "preprocessCore",
     "Biostrings",
     "MatrixGenerics",
     "XVector",
@@ -5699,7 +5432,6 @@
   "GraphExperiment": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocBaseUtils",
     "S4Vectors",
     "BiocGenerics",
     "GenomicRanges",
@@ -5732,7 +5464,6 @@
     "Biobase",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "Guitar": [
@@ -5751,7 +5482,6 @@
     "BiocIO",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -5776,9 +5506,7 @@
     "GenomeInfoDb",
     "BiocGenerics",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -5852,14 +5580,12 @@
   "HMMcopy": [],
   "HPiP": [],
   "HTAN": [
-    "BiocFileCache",
     "MultiAssayExperiment",
     "S4Vectors",
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -5892,8 +5618,7 @@
     "limma",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "HVP": [],
   "Harman": [],
@@ -5916,7 +5641,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -5952,7 +5676,6 @@
     "biocmake",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "dir.expiry"
   ],
   "HiTC": [
@@ -5969,8 +5692,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "HilbertCurve": [
     "IRanges",
@@ -5981,12 +5703,10 @@
   ],
   "HilbertVis": [],
   "HistoImagePlot": [
-    "BiocBaseUtils",
     "imageFeatureTCGA",
     "S4Vectors",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "BiocFileCache",
     "BiocIO",
     "BumpyMatrix",
     "IRanges",
@@ -6030,7 +5750,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -6138,7 +5857,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "INTACT": [],
@@ -6170,7 +5888,6 @@
     "Biobase",
     "Biostrings",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "GenomicRanges",
@@ -6195,7 +5912,6 @@
     "Biostrings",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -6247,8 +5963,7 @@
     "BiocIO",
     "UCSC.utils",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "IgGeneUsage": [
     "SummarizedExperiment",
@@ -6276,12 +5991,10 @@
     "IRanges",
     "limma",
     "plyranges",
-    "preprocessCore",
     "Seqinfo",
     "S4Vectors",
     "BiocGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "BiocIO",
     "rtracklayer",
@@ -6300,9 +6013,7 @@
     "BiocGenerics",
     "Biobase",
     "rtracklayer",
-    "qvalue",
     "Seqinfo",
-    "BiocBaseUtils",
     "DelayedArray",
     "MatrixGenerics",
     "S4Arrays",
@@ -6340,7 +6051,6 @@
     "DelayedArray",
     "limma",
     "rtracklayer",
-    "BiocBaseUtils",
     "GenomeInfoDb",
     "VariantAnnotation",
     "AnnotationDbi",
@@ -6353,7 +6063,6 @@
     "SparseArray",
     "BSgenome",
     "KEGGREST",
-    "BiocFileCache",
     "annotate"
   ],
   "IntegratedLearner": [
@@ -6368,7 +6077,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -6419,9 +6127,7 @@
     "AnnotationHub",
     "ensembldb",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "GenomicRanges",
     "GenomicFeatures",
     "AnnotationFilter",
@@ -6472,13 +6178,11 @@
     "GenomicFeatures",
     "txdbmaker",
     "ensembldb",
-    "BiocFileCache",
     "AnnotationHub",
     "MatrixGenerics",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "Rhtslib",
     "cigarillo",
@@ -6505,7 +6209,6 @@
     "Seqinfo"
   ],
   "KEGGemUP": [
-    "BiocFileCache",
     "KEGGREST",
     "Biostrings",
     "BiocGenerics",
@@ -6527,7 +6230,6 @@
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "graph",
     "Rgraphviz",
     "Biostrings",
@@ -6548,10 +6250,8 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationDbi",
-    "BiocFileCache",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -6585,7 +6285,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -6608,10 +6307,8 @@
     "ExperimentHub",
     "AnnotationHub",
     "BiocGenerics",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -6624,7 +6321,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -6639,7 +6335,6 @@
   "LimROTS": [
     "SummarizedExperiment",
     "limma",
-    "qvalue",
     "S4Vectors",
     "variancePartition",
     "MatrixGenerics",
@@ -6657,7 +6352,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -6693,7 +6387,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -6715,7 +6408,6 @@
     "S4Arrays",
     "rhdf5filters",
     "Rhdf5lib",
-    "BiocBaseUtils",
     "SparseArray",
     "h5mread",
     "biocmake",
@@ -6765,9 +6457,7 @@
     "AnnotationHub",
     "BiocGenerics",
     "dir.expiry",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -6821,14 +6511,10 @@
     "XVector"
   ],
   "MBAmethyl": [],
-  "MBCB": [
-    "preprocessCore"
-  ],
+  "MBCB": [],
   "MBQN": [
     "limma",
     "SummarizedExperiment",
-    "preprocessCore",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -6849,9 +6535,7 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "impute",
-    "preprocessCore",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -6904,7 +6588,6 @@
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "BiocGenerics",
     "S4Vectors",
     "Seqinfo",
@@ -6913,9 +6596,7 @@
     "Rhtslib",
     "limma",
     "AnnotationDbi",
-    "BiocFileCache",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST",
     "cigarillo"
@@ -6944,7 +6625,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -6953,13 +6633,11 @@
     "biomaRt",
     "annotate",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -6975,7 +6653,6 @@
     "IRanges",
     "treeio",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "MatrixGenerics",
@@ -7004,7 +6681,6 @@
     "AnnotationDbi",
     "annotate",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "MLInterfaces": [
@@ -7022,7 +6698,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -7034,7 +6709,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -7062,8 +6736,7 @@
     "BiocGenerics"
   ],
   "MODA": [
-    "impute",
-    "preprocessCore"
+    "impute"
   ],
   "MOFA2": [
     "rhdf5",
@@ -7091,12 +6764,10 @@
   "MOMA": [
     "ComplexHeatmap",
     "MultiAssayExperiment",
-    "qvalue",
     "IRanges",
     "limma",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -7117,7 +6788,6 @@
     "qpgraph",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -7201,7 +6871,6 @@
   "MSstats": [
     "MSstatsConvert",
     "limma",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7211,7 +6880,6 @@
     "MSstats",
     "MSstatsConvert",
     "limma",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7221,7 +6889,6 @@
     "MSstats",
     "MSstatsConvert",
     "limma",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7235,7 +6902,6 @@
     "Biostrings",
     "MSstatsPTM",
     "limma",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7252,7 +6918,6 @@
     "MSstats",
     "Biostrings",
     "limma",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7273,7 +6938,6 @@
     "MSstatsBioNet",
     "MSstatsResponse",
     "limma",
-    "preprocessCore",
     "matter",
     "Biostrings",
     "BiocGenerics",
@@ -7287,7 +6951,6 @@
     "limma",
     "MSstats",
     "MSstatsConvert",
-    "preprocessCore",
     "marray",
     "matter",
     "BiocGenerics",
@@ -7295,7 +6958,6 @@
   ],
   "MVCClass": [],
   "MWASTools": [
-    "qvalue",
     "SummarizedExperiment",
     "KEGGgraph",
     "KEGGREST",
@@ -7337,7 +6999,6 @@
     "S4Arrays",
     "SparseArray",
     "impute",
-    "preprocessCore",
     "edgeR",
     "metagenomeSeq",
     "XVector",
@@ -7350,7 +7011,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -7384,16 +7044,13 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationHub",
-    "BiocFileCache",
     "genefilter",
     "edgeR",
     "affy",
     "SparseArray",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "annotate",
     "affyio",
-    "preprocessCore",
     "XVector",
     "KEGGREST",
     "Biostrings"
@@ -7415,7 +7072,6 @@
     "BiocIO",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -7427,7 +7083,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -7444,8 +7099,7 @@
     "XVector",
     "Seqinfo",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "MetCirc": [
     "Spectra",
@@ -7517,10 +7171,8 @@
     "Biobase",
     "BiocIO",
     "biomaRt",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
@@ -7530,14 +7182,12 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "BiocGenerics",
     "graph",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -7571,9 +7221,7 @@
     "DelayedArray",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "ChemmineR",
     "SparseArray",
     "KEGGREST",
@@ -7616,13 +7264,10 @@
     "ExperimentHub",
     "Biostrings",
     "ensembldb",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
-    "qvalue",
     "SummarizedExperiment",
     "ComplexHeatmap",
     "GenomicFeatures",
@@ -7684,7 +7329,6 @@
     "UCSC.utils",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "Mfuzz": [
@@ -7694,9 +7338,7 @@
     "widgetTools",
     "DynDoc"
   ],
-  "MiCARA": [
-    "ANCOMBC"
-  ],
+  "MiCARA": [],
   "MiChip": [
     "Biobase",
     "BiocGenerics"
@@ -7712,7 +7354,6 @@
     "AnnotationDbi",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -7743,7 +7384,6 @@
     "enrichplot",
     "AnnotationDbi",
     "GOSemSim",
-    "qvalue",
     "S4Vectors",
     "SummarizedExperiment",
     "DOSE",
@@ -7752,7 +7392,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "Seqinfo",
@@ -7799,7 +7438,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "rhdf5filters",
     "Rhdf5lib",
     "GenomicRanges",
@@ -7832,7 +7470,6 @@
     "UCSC.utils",
     "cigarillo",
     "limma",
-    "BiocBaseUtils",
     "Rhtslib"
   ],
   "MotifDb": [
@@ -7848,11 +7485,9 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "MotifPeeker": [
-    "BiocFileCache",
     "universalmotif",
     "GenomicRanges",
     "IRanges",
@@ -7874,7 +7509,6 @@
     "DelayedArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "MouseFM": [
@@ -7885,17 +7519,14 @@
     "BiocGenerics",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector"
   ],
   "MsBackendMassIVE": [
     "Spectra",
     "ProtGenerics",
-    "BiocFileCache",
     "S4Vectors",
     "MsCoreUtils",
     "IRanges",
@@ -7914,7 +7545,6 @@
   "MsBackendMetaboLights": [
     "Spectra",
     "ProtGenerics",
-    "BiocFileCache",
     "S4Vectors",
     "MsCoreUtils",
     "IRanges",
@@ -7924,7 +7554,6 @@
   "MsBackendMetabolomicsWorkbench": [
     "Spectra",
     "ProtGenerics",
-    "BiocFileCache",
     "S4Vectors",
     "MsCoreUtils",
     "IRanges",
@@ -7985,10 +7614,8 @@
     "ExperimentHub",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -8015,7 +7642,6 @@
     "MultiAssayExperiment",
     "AnnotationFilter",
     "SparseArray",
-    "BiocBaseUtils",
     "XVector"
   ],
   "MsExperimentStash": [
@@ -8047,7 +7673,6 @@
     "AnnotationFilter",
     "dir.expiry",
     "SparseArray",
-    "BiocBaseUtils",
     "XVector"
   ],
   "MsFeatures": [
@@ -8081,7 +7706,6 @@
     "QFeatures",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -8091,7 +7715,6 @@
     "MultiAssayExperiment",
     "AnnotationFilter",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "SparseArray",
     "KEGGREST",
     "XVector",
@@ -8111,7 +7734,6 @@
     "rhdf5filters",
     "Rhdf5lib",
     "Biobase",
-    "BiocBaseUtils",
     "GenomicRanges",
     "IRanges",
     "MatrixGenerics",
@@ -8129,7 +7751,6 @@
   "MultiAssayExperiment": [
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -8147,7 +7768,6 @@
     "pcaMethods",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -8192,7 +7812,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -8223,7 +7842,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "MatrixGenerics",
@@ -8262,7 +7880,6 @@
     "GenomicFeatures",
     "Rhtslib",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
@@ -8292,7 +7909,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "Rhtslib",
-    "BiocBaseUtils",
     "cigarillo",
     "SparseArray",
     "KEGGREST"
@@ -8330,7 +7946,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -8404,14 +8019,11 @@
     "biomaRt",
     "AnnotationDbi",
     "impute",
-    "preprocessCore",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8454,19 +8066,16 @@
     "Biobase",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "XVector",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
-    "BiocBaseUtils",
     "SparseArray",
     "Rhtslib",
     "cigarillo"
   ],
   "NormalyzerDE": [
     "vsn",
-    "preprocessCore",
     "limma",
     "SummarizedExperiment",
     "Biobase",
@@ -8533,8 +8142,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "cigarillo",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "UCSC.utils",
     "BiocIO",
     "KEGGREST",
@@ -8560,9 +8167,7 @@
     "limma",
     "DynDoc"
   ],
-  "OPWeight": [
-    "qvalue"
-  ],
+  "OPWeight": [],
   "ORFhunteR": [
     "Biostrings",
     "rtracklayer",
@@ -8579,13 +8184,10 @@
     "BSgenome",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "UCSC.utils"
   ],
   "OSAT": [],
-  "OSTA.data": [
-    "BiocFileCache"
-  ],
+  "OSTA.data": [],
   "OTUbase": [
     "S4Vectors",
     "IRanges",
@@ -8629,8 +8231,7 @@
     "graph",
     "Biobase",
     "AnnotationDbi",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "OmicCircos": [
     "GenomicRanges",
@@ -8641,7 +8242,6 @@
   ],
   "OmicsMLRepoR": [
     "rols",
-    "BiocFileCache",
     "Biobase",
     "BiocGenerics"
   ],
@@ -8659,7 +8259,6 @@
     "S4Arrays",
     "DelayedArray",
     "impute",
-    "preprocessCore",
     "SparseArray",
     "XVector"
   ],
@@ -8667,13 +8266,11 @@
   "OncoScore": [
     "biomaRt",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8701,7 +8298,6 @@
     "IRanges",
     "GenomicRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings",
     "rtracklayer",
@@ -8723,7 +8319,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "XVector",
     "Biostrings",
@@ -8747,7 +8342,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8758,7 +8352,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -8777,7 +8370,6 @@
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8800,7 +8392,6 @@
     "RedeR"
   ],
   "PAST": [
-    "qvalue",
     "rtracklayer",
     "GenomicRanges",
     "S4Vectors",
@@ -8813,8 +8404,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "PCAN": [],
   "PCAtools": [
@@ -8838,7 +8428,6 @@
     "limma",
     "affy",
     "genefilter",
-    "preprocessCore",
     "Biobase",
     "BiocGenerics",
     "affyio",
@@ -8848,7 +8437,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "aroma.light",
     "DNAcopy",
     "Biostrings",
@@ -8892,7 +8480,6 @@
   ],
   "PMScanR": [
     "rtracklayer",
-    "BiocFileCache",
     "GenomicRanges",
     "BiocGenerics",
     "S4Vectors",
@@ -8904,8 +8491,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "POMA": [
     "ComplexHeatmap",
@@ -8933,7 +8519,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "POWSC": [
@@ -8958,14 +8543,12 @@
     "fgsea",
     "STRINGdb",
     "AnnotationDbi",
-    "BiocFileCache",
     "graph",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8979,7 +8562,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -8994,7 +8576,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -9016,7 +8597,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -9039,7 +8619,6 @@
     "AnnotationFilter",
     "Biobase",
     "MatrixGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "Seqinfo",
@@ -9060,11 +8639,9 @@
     "clusterProfiler",
     "GSEABase",
     "limma",
-    "preprocessCore",
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "BiocGenerics",
     "Biobase",
     "annotate",
@@ -9072,7 +8649,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -9111,7 +8687,6 @@
   "PepsNMR": [],
   "PhIPData": [
     "SummarizedExperiment",
-    "BiocFileCache",
     "BiocGenerics",
     "GenomicRanges",
     "IRanges",
@@ -9130,7 +8705,6 @@
   "PhosR": [
     "limma",
     "pcaMethods",
-    "preprocessCore",
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
@@ -9158,7 +8732,6 @@
     "graph",
     "Rgraphviz",
     "impute",
-    "preprocessCore",
     "clusterProfiler",
     "ReactomePA",
     "DOSE",
@@ -9166,13 +8739,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "graphite",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "ggtree",
     "dir.expiry",
@@ -9188,13 +8759,11 @@
   ],
   "PinPath": [
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "KEGGREST",
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -9218,7 +8787,6 @@
   "PlinkMatrix": [
     "DelayedArray",
     "SummarizedExperiment",
-    "BiocFileCache",
     "GenomicRanges",
     "IRanges",
     "BiocGenerics",
@@ -9233,7 +8801,6 @@
   "PoDCall": [],
   "PolySTest": [
     "limma",
-    "qvalue",
     "SummarizedExperiment",
     "S4Vectors",
     "MatrixGenerics",
@@ -9255,7 +8822,6 @@
     "S4Vectors",
     "IRanges",
     "Chicago",
-    "BiocFileCache",
     "rtracklayer",
     "BiocGenerics",
     "Seqinfo",
@@ -9265,8 +8831,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "ProtGenerics": [],
   "ProteinBatcher": [
@@ -9306,7 +8871,6 @@
     "BSgenome",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "S4Arrays",
@@ -9317,19 +8881,16 @@
   "ProteoMM": [
     "biomaRt",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
   "PscanR": [
-    "BiocFileCache",
     "BiocGenerics",
     "Biostrings",
     "ExperimentHub",
@@ -9347,7 +8908,6 @@
     "GenomicRanges",
     "rtracklayer",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "BiocIO",
     "Rsamtools",
     "GenomicAlignments",
@@ -9384,7 +8944,6 @@
     "rhdf5filters",
     "Rhdf5lib",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "cigarillo",
     "biocmake",
@@ -9415,9 +8974,7 @@
     "VariantAnnotation",
     "AnnotationFilter",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "ProtGenerics",
     "Rhtslib",
     "UCSC.utils",
@@ -9455,7 +9012,6 @@
     "Biobase",
     "MsCoreUtils",
     "MatrixGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "Seqinfo",
@@ -9481,7 +9037,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -9544,10 +9099,8 @@
     "pwalign",
     "MatrixGenerics",
     "SummarizedExperiment",
-    "BiocBaseUtils",
     "VariantAnnotation",
     "KEGGREST",
-    "BiocFileCache",
     "cigarillo",
     "S4Arrays",
     "DelayedArray",
@@ -9588,7 +9141,6 @@
     "RBGL",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "R453Plus1Toolbox": [
@@ -9614,11 +9166,9 @@
     "Rhtslib",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "BiocIO",
     "GenomicAlignments",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "cigarillo"
   ],
@@ -9659,7 +9209,6 @@
     "ProtGenerics",
     "BiocIO",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DNAcopy",
     "quantsmooth",
@@ -9705,7 +9254,6 @@
     "DelayedArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "RBPSpecificity": [
@@ -9722,7 +9270,6 @@
     "rtracklayer",
     "Rsamtools",
     "UCSC.utils",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -9755,11 +9302,9 @@
     "biomaRt",
     "impute",
     "seqPattern",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo",
-    "KEGGREST",
-    "BiocFileCache"
+    "KEGGREST"
   ],
   "RCASPAR": [],
   "RCSL": [
@@ -9809,13 +9354,11 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "DESeq2",
     "HTSFilter",
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "rhdf5",
     "HDF5Array",
     "basilisk",
@@ -9870,7 +9413,6 @@
     "S4Arrays",
     "rhdf5",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "UCSC.utils",
@@ -9901,8 +9443,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "RLMM": [],
   "RLassoCox": [],
@@ -9921,7 +9462,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Seqinfo",
     "S4Arrays",
@@ -9931,9 +9471,7 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "qvalue",
     "Rsamtools",
-    "BiocFileCache",
     "UCSC.utils",
     "XVector",
     "Biostrings",
@@ -9974,8 +9512,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -10012,9 +9548,7 @@
     "UCSC.utils",
     "BiocIO",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -10052,8 +9586,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -10090,9 +9622,7 @@
     "UCSC.utils",
     "BiocIO",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -10103,7 +9633,6 @@
     "SparseArray"
   ],
   "RNAsense": [
-    "qvalue",
     "SummarizedExperiment",
     "MatrixGenerics",
     "GenomicRanges",
@@ -10184,7 +9713,6 @@
     "BiocGenerics",
     "GenomicRanges",
     "DelayedArray",
-    "BiocFileCache",
     "MatrixGenerics",
     "Biobase",
     "IRanges",
@@ -10217,7 +9745,6 @@
     "BiocGenerics"
   ],
   "RTCGAToolbox": [
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -10347,9 +9874,7 @@
     "pwalign",
     "XVector",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "cigarillo",
     "BiocIO"
@@ -10368,7 +9893,6 @@
   ],
   "RaggedExperiment": [
     "GenomicRanges",
-    "BiocBaseUtils",
     "BiocGenerics",
     "Seqinfo",
     "IRanges",
@@ -10420,12 +9944,10 @@
     "BiocIO",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "AnnotationHub",
     "rhdf5",
     "HDF5Array",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "SparseArray",
     "rhdf5filters",
@@ -10498,7 +10020,6 @@
     "SparseArray",
     "sparseMatrixStats",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -10513,8 +10034,7 @@
     "Seqinfo",
     "AnnotationDbi",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "Rcwl": [
     "S4Vectors",
@@ -10524,7 +10044,6 @@
   ],
   "RcwlPipelines": [
     "Rcwl",
-    "BiocFileCache",
     "S4Vectors",
     "basilisk",
     "BiocGenerics",
@@ -10534,7 +10053,6 @@
   "ReUseData": [
     "Rcwl",
     "RcwlPipelines",
-    "BiocFileCache",
     "S4Vectors",
     "basilisk",
     "BiocGenerics",
@@ -10567,7 +10085,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "GOSemSim",
@@ -10595,7 +10112,6 @@
     "BiocSet",
     "SummarizedExperiment",
     "fgsea",
-    "qvalue",
     "DOSE",
     "DESeq2",
     "limma",
@@ -10612,8 +10128,6 @@
     "DelayedArray",
     "GOSemSim",
     "impute",
-    "preprocessCore",
-    "BiocBaseUtils",
     "Biostrings",
     "SparseArray",
     "XVector"
@@ -10631,10 +10145,8 @@
     "XVector",
     "Rhtslib",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "ReportingTools": [
     "Biobase",
@@ -10656,7 +10168,6 @@
     "Rgraphviz",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "SummarizedExperiment",
     "MatrixGenerics",
@@ -10726,8 +10237,6 @@
     "GenomicAlignments",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Rhtslib",
     "MatrixGenerics",
     "S4Arrays",
@@ -10757,9 +10266,7 @@
     "S4Vectors",
     "IRanges",
     "GenomicRanges",
-    "qvalue",
     "DESeq2",
-    "BiocFileCache",
     "BiocGenerics",
     "txdbmaker",
     "Seqinfo",
@@ -10777,7 +10284,6 @@
     "BiocIO",
     "biomaRt",
     "KEGGREST",
-    "BiocBaseUtils",
     "S4Arrays",
     "DelayedArray",
     "SparseArray"
@@ -10812,14 +10318,12 @@
     "Rhtslib",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
   ],
   "RmzTabM": [
     "SummarizedExperiment",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -10839,7 +10343,6 @@
     "recount",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "BiocFileCache",
     "limma",
     "Biostrings",
     "derfinder",
@@ -10855,14 +10358,12 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "XVector",
     "bumphunter",
     "derfinderHelper",
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "qvalue",
     "Rsamtools",
     "UCSC.utils",
     "BiocIO",
@@ -10875,7 +10376,6 @@
   "RolDE": [
     "ROTS",
     "SummarizedExperiment",
-    "qvalue",
     "Biobase",
     "MatrixGenerics",
     "GenomicRanges",
@@ -10914,7 +10414,6 @@
     "cigarillo",
     "MatrixGenerics",
     "rtracklayer",
-    "BiocBaseUtils",
     "UCSC.utils",
     "S4Arrays",
     "DelayedArray",
@@ -10948,9 +10447,7 @@
     "S4Vectors",
     "IRanges"
   ],
-  "S4Cartographer": [
-    "BiocBaseUtils"
-  ],
+  "S4Cartographer": [],
   "S4Vectors": [
     "BiocGenerics"
   ],
@@ -10997,7 +10494,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "Biostrings",
     "SparseArray",
     "XVector"
@@ -11030,12 +10526,10 @@
     "BiocGenerics",
     "oligoClasses",
     "affxparser",
-    "preprocessCore",
     "S4Vectors",
     "XVector",
     "Seqinfo",
     "SummarizedExperiment",
-    "BiocFileCache",
     "genefilter",
     "limma",
     "edgeR",
@@ -11046,8 +10540,7 @@
     "AnnotationDbi",
     "annotate",
     "SparseArray",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "SCANVIS": [
     "IRanges",
@@ -11062,8 +10555,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "SCArray": [
     "gdsfmt",
@@ -11128,7 +10620,6 @@
     "UCSC.utils",
     "BiocIO",
     "rtracklayer",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -11149,7 +10640,6 @@
   ],
   "SDAMS": [
     "SummarizedExperiment",
-    "qvalue",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -11191,7 +10681,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -11225,7 +10714,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "SGSeq": [
@@ -11249,7 +10737,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo",
     "UCSC.utils",
     "BiocIO",
@@ -11276,7 +10763,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -11309,7 +10795,6 @@
     "S4Vectors",
     "BiocGenerics",
     "Seqinfo",
-    "BiocBaseUtils",
     "Biostrings",
     "graph",
     "RBGL",
@@ -11324,13 +10809,11 @@
     "GenomeInfoDb",
     "biomaRt",
     "Rhtslib",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "SMTrackR": [
     "GenomicRanges",
     "rtracklayer",
-    "BiocFileCache",
     "S4Vectors",
     "BiocGenerics",
     "IRanges",
@@ -11341,8 +10824,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "SNAGEE": [],
   "SNPRelate": [
@@ -11365,7 +10847,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -11390,7 +10871,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "Rsamtools",
     "GenomicAlignments",
@@ -11404,11 +10884,9 @@
     "ComplexHeatmap",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -11440,7 +10918,6 @@
     "GenomeInfoDb",
     "rtracklayer",
     "plyranges",
-    "BiocFileCache",
     "BiocGenerics",
     "Seqinfo",
     "UCSC.utils",
@@ -11450,8 +10927,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "STATegRa": [
     "Biobase",
@@ -11459,8 +10935,7 @@
     "limma",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "STRINGdb": [],
   "STRprofilerR": [
@@ -11485,7 +10960,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "sparseMatrixStats",
     "SparseArray",
     "assorthead",
@@ -11496,13 +10970,11 @@
   "SWATH2stats": [
     "biomaRt",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -11562,7 +11034,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -11588,12 +11059,10 @@
     "SummarizedExperiment",
     "MatrixGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -11621,10 +11090,8 @@
     "S4Vectors",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "Seqinfo",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST",
     "Biostrings",
@@ -11712,7 +11179,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -11741,7 +11207,6 @@
     "GenomicAlignments",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "KEGGREST",
     "cigarillo",
     "SparseArray"
@@ -11803,7 +11268,6 @@
   "SingleCellSignalR": [
     "BulkSignalR",
     "ComplexHeatmap",
-    "BiocFileCache",
     "multtest",
     "orthogene",
     "SpatialExperiment",
@@ -11877,7 +11341,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO",
     "UCSC.utils",
     "cigarillo",
@@ -11895,7 +11358,6 @@
     "BiocGenerics",
     "GenomicRanges",
     "DelayedArray",
-    "BiocFileCache",
     "MatrixGenerics",
     "Biobase",
     "IRanges",
@@ -11905,7 +11367,6 @@
     "XVector"
   ],
   "SpaMTP": [
-    "BiocFileCache",
     "bluster",
     "Cardinal",
     "DelayedArray",
@@ -11938,7 +11399,6 @@
     "XVector",
     "biocmake",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "dir.expiry",
     "KEGGREST",
     "Biostrings"
@@ -11948,9 +11408,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "S4Vectors",
-    "qvalue",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -11984,7 +11442,6 @@
     "rtracklayer",
     "Rsamtools",
     "UCSC.utils",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -11996,7 +11453,6 @@
     "scuttle",
     "SingleCellExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -12039,7 +11495,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -12099,7 +11554,6 @@
     "MetaboCoreUtils"
   ],
   "SpliceImpactR": [
-    "BiocFileCache",
     "Biostrings",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -12121,7 +11575,6 @@
     "BiocIO",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -12158,7 +11611,6 @@
     "Rhtslib",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO"
   ],
   "SplineDV": [
@@ -12194,7 +11646,6 @@
     "S4Arrays",
     "DelayedArray",
     "SingleCellExperiment",
-    "BiocFileCache",
     "rhdf5filters",
     "Rhdf5lib",
     "SparseArray",
@@ -12210,7 +11661,6 @@
     "SingleCellExperiment",
     "escheR",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -12282,7 +11732,6 @@
     "IRanges",
     "Seqinfo",
     "S4Arrays",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -12320,7 +11769,6 @@
     "DelayedArray",
     "UCSC.utils",
     "cigarillo",
-    "BiocBaseUtils",
     "KEGGREST",
     "SparseArray"
   ],
@@ -12331,7 +11779,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -12418,7 +11865,6 @@
     "XVector",
     "AnnotationDbi",
     "Rhtslib",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST"
   ],
@@ -12457,9 +11903,7 @@
     "Rhdf5lib",
     "XVector",
     "graph",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "biocmake",
     "Biostrings",
     "dir.expiry"
@@ -12489,7 +11933,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "Seqinfo",
     "MatrixGenerics",
@@ -12497,7 +11940,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -12505,7 +11947,6 @@
   "TCGAutils": [
     "AnnotationDbi",
     "BiocGenerics",
-    "BiocBaseUtils",
     "GenomeInfoDb",
     "GenomicFeatures",
     "GenomicRanges",
@@ -12577,10 +12018,8 @@
     "rtracklayer",
     "SCBN",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
     "S4Vectors",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "GenomicRanges",
     "IRanges",
@@ -12619,12 +12058,9 @@
     "XVector",
     "biomaRt",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "MatrixGenerics",
     "S4Arrays",
-    "preprocessCore",
-    "BiocFileCache",
     "AnnotationDbi",
     "Rsamtools",
     "GenomicAlignments",
@@ -12638,7 +12074,6 @@
   "TENxIO": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocBaseUtils",
     "BiocGenerics",
     "BiocIO",
     "Seqinfo",
@@ -12694,7 +12129,6 @@
     "BiocIO",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -12708,14 +12142,12 @@
     "S4Vectors",
     "Seqinfo",
     "AnnotationDbi",
-    "BiocFileCache",
     "XVector",
     "Biostrings",
     "rtracklayer",
     "AnnotationHub",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -12725,7 +12157,6 @@
   "TFutils": [
     "Rsamtools",
     "GSEABase",
-    "BiocFileCache",
     "AnnotationDbi",
     "GenomicFiles",
     "SummarizedExperiment",
@@ -12741,7 +12172,6 @@
     "annotate",
     "graph",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "rtracklayer",
     "GenomeInfoDb",
@@ -12758,7 +12188,6 @@
   ],
   "TIN": [
     "impute",
-    "preprocessCore",
     "aroma.light",
     "DNAcopy"
   ],
@@ -12774,7 +12203,6 @@
     "AnnotationDbi",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -12802,7 +12230,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -12816,7 +12243,6 @@
     "BiocGenerics",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -12869,7 +12295,6 @@
     "Rhtslib",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo"
   ],
   "TRONCO": [
@@ -12953,9 +12378,7 @@
     "DelayedArray",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO",
-    "BiocFileCache",
     "SparseArray"
   ],
   "TargetDecoy": [
@@ -12981,7 +12404,6 @@
     "Trendy",
     "AnnotationDbi",
     "GOSemSim",
-    "qvalue",
     "IRanges",
     "DOSE",
     "ggtree",
@@ -12998,9 +12420,7 @@
     "Seqinfo",
     "S4Arrays",
     "impute",
-    "preprocessCore",
     "KEGGREST",
-    "BiocBaseUtils",
     "treeio",
     "sparseMatrixStats",
     "SparseArray",
@@ -13035,7 +12455,6 @@
     "AnnotationDbi",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -13064,7 +12483,6 @@
     "AnnotationDbi",
     "GOSemSim",
     "ggtree",
-    "qvalue",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -13075,7 +12493,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "treeio",
     "SparseArray",
     "Biostrings",
@@ -13151,8 +12568,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "UCSC.utils": [
     "S4Vectors",
@@ -13192,7 +12608,6 @@
     "GenomicAlignments",
     "annotate",
     "GenomicFeatures",
-    "BiocFileCache",
     "BiocGenerics",
     "MatrixGenerics",
     "Biobase",
@@ -13208,7 +12623,6 @@
     "cigarillo",
     "AnnotationDbi",
     "SparseArray",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "UNDO": [
@@ -13238,7 +12652,6 @@
     "DelayedArray",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -13246,8 +12659,6 @@
   ],
   "UniProt.ws": [
     "AnnotationDbi",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "BiocGenerics",
     "Biobase",
     "IRanges",
@@ -13278,7 +12689,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -13349,7 +12759,6 @@
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "VarCon": [
@@ -13364,7 +12773,6 @@
     "BiocIO",
     "rtracklayer",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -13389,7 +12797,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -13439,12 +12846,10 @@
     "rtracklayer",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "S4Arrays",
     "DelayedArray",
     "BiocIO",
-    "BiocFileCache",
     "AnnotationHub",
     "rhdf5",
     "HDF5Array",
@@ -13487,7 +12892,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo",
     "SparseArray"
   ],
@@ -13495,12 +12899,10 @@
     "biomaRt",
     "Biobase",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -13519,16 +12921,13 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
-    "BiocFileCache",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
   "VisiumIO": [
     "TENxIO",
-    "BiocBaseUtils",
     "BiocGenerics",
     "BiocIO",
     "S4Vectors",
@@ -13541,7 +12940,6 @@
     "MatrixGenerics",
     "rhdf5",
     "DelayedArray",
-    "BiocFileCache",
     "Biobase",
     "IRanges",
     "S4Arrays",
@@ -13592,7 +12990,6 @@
     "Rhtslib",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
@@ -13628,7 +13025,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -13643,7 +13039,6 @@
   ],
   "XeniumIO": [
     "TENxIO",
-    "BiocBaseUtils",
     "BiocGenerics",
     "BiocIO",
     "S4Vectors",
@@ -13657,7 +13052,6 @@
     "MatrixGenerics",
     "rhdf5",
     "DelayedArray",
-    "BiocFileCache",
     "Biobase",
     "IRanges",
     "S4Arrays",
@@ -13701,7 +13095,6 @@
     "AnnotationFilter",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "BiocIO",
     "UCSC.utils",
     "cigarillo",
@@ -13745,7 +13138,6 @@
     "S4Arrays",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO"
   ],
   "a4": [
@@ -13766,7 +13158,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -13786,7 +13177,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -13821,7 +13211,6 @@
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -13840,15 +13229,13 @@
   "affy": [
     "BiocGenerics",
     "Biobase",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyContam": [
     "Biobase",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "affyILM": [
     "gcrma",
@@ -13859,7 +13246,6 @@
     "XVector",
     "Biostrings",
     "BiocGenerics",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "Seqinfo"
@@ -13869,7 +13255,6 @@
     "affy",
     "Biobase",
     "gcrma",
-    "preprocessCore",
     "affyio",
     "XVector",
     "Biostrings",
@@ -13895,7 +13280,6 @@
     "BiocGenerics",
     "Glimma",
     "affyio",
-    "preprocessCore",
     "Category",
     "graph",
     "RBGL",
@@ -13906,7 +13290,6 @@
     "Biostrings",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "SummarizedExperiment",
     "GSEABase",
@@ -13945,13 +13328,11 @@
     "BiocGenerics",
     "AnnotationDbi",
     "Biobase",
-    "preprocessCore",
     "XVector",
     "Biostrings",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo"
   ],
   "aggregateBioVar": [
@@ -14032,13 +13413,11 @@
     "XVector",
     "h5mread",
     "Biobase",
-    "BiocFileCache",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
     "GenomicFeatures",
     "Rhtslib",
-    "BiocBaseUtils",
     "dir.expiry",
     "KEGGREST",
     "GenomicAlignments",
@@ -14097,7 +13476,6 @@
     "rhdf5",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -14217,7 +13595,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "alabaster.schemas",
     "assorthead",
     "Rhdf5lib",
@@ -14320,7 +13697,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -14341,7 +13717,6 @@
     "Biostrings",
     "hypergraph",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "XVector",
     "Seqinfo",
@@ -14389,7 +13764,6 @@
     "BiocGenerics",
     "Biobase",
     "MatrixGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "Seqinfo",
     "S4Arrays",
@@ -14403,7 +13777,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -14424,8 +13797,7 @@
     "MatrixGenerics",
     "AnnotationDbi",
     "annotate",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "annotate": [
     "AnnotationDbi",
@@ -14434,7 +13806,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -14444,14 +13815,12 @@
     "BiocGenerics"
   ],
   "anota": [
-    "qvalue",
     "multtest",
     "BiocGenerics",
     "Biobase"
   ],
   "anota2seq": [
     "multtest",
-    "qvalue",
     "limma",
     "DESeq2",
     "edgeR",
@@ -14479,7 +13848,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -14516,7 +13884,6 @@
     "vsn",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "gcrma",
     "AnnotationDbi",
     "GenomicRanges",
@@ -14527,7 +13894,6 @@
     "Biostrings",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo"
   ],
   "artMS": [
@@ -14539,9 +13905,7 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "MSstatsConvert",
-    "preprocessCore",
     "marray",
     "matter",
     "Biostrings",
@@ -14568,7 +13932,6 @@
   ],
   "atSNP": [
     "BSgenome",
-    "BiocFileCache",
     "motifStack",
     "BiocGenerics",
     "S4Vectors",
@@ -14581,7 +13944,6 @@
     "XVector",
     "Rsamtools",
     "TFBSTools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "Biobase",
@@ -14637,8 +13999,6 @@
     "rtracklayer",
     "Rhtslib",
     "UCSC.utils",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "SparseArray",
     "KEGGREST",
     "BiocIO"
@@ -14652,7 +14012,6 @@
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Category",
     "graph",
     "RBGL",
@@ -14843,7 +14202,6 @@
     "annotate",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "bambu": [
@@ -14871,7 +14229,6 @@
     "AnnotationDbi",
     "Rhtslib",
     "SparseArray",
-    "BiocBaseUtils",
     "KEGGREST"
   ],
   "bamsignals": [
@@ -15019,19 +14376,16 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "Biostrings",
     "XVector"
   ],
   "bedbaser": [
     "AnVIL",
-    "BiocFileCache",
     "GenomeInfoDb",
     "GenomicRanges",
     "rtracklayer",
     "GCPtools",
-    "BiocBaseUtils",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -15105,8 +14459,6 @@
     "ReactomePA",
     "AnVIL",
     "MultiAssayExperiment",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -15121,7 +14473,6 @@
     "minet",
     "GOSemSim",
     "enrichplot",
-    "qvalue",
     "graphite",
     "GCPtools",
     "DelayedArray",
@@ -15164,7 +14515,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -15183,13 +14533,11 @@
   "biodb": [],
   "biomaRt": [
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -15217,9 +14565,7 @@
     "cigarillo",
     "GenomeInfoDb",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -15238,7 +14584,6 @@
     "ropls",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -15291,7 +14636,6 @@
     "cigarillo",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "BSgenome",
     "ProtGenerics",
     "SparseArray",
@@ -15318,7 +14662,6 @@
     "Rsamtools",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "Biostrings",
     "Rhtslib"
@@ -15355,7 +14698,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "Biostrings",
     "XVector"
@@ -15381,7 +14723,6 @@
     "rhdf5",
     "Seqinfo",
     "S4Vectors",
-    "preprocessCore",
     "sva",
     "EBImage",
     "MatrixGenerics",
@@ -15400,7 +14741,6 @@
     "XVector",
     "dir.expiry",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "bnem": [
@@ -15419,7 +14759,6 @@
     "Linnorm",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "genefilter",
     "edgeR",
     "MatrixGenerics",
@@ -15428,7 +14767,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -15450,8 +14788,7 @@
     "DelayedArray",
     "affy",
     "SparseArray",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "breakpointR": [
     "GenomicRanges",
@@ -15468,9 +14805,7 @@
     "Rhtslib",
     "cigarillo"
   ],
-  "brendaDb": [
-    "BiocFileCache"
-  ],
+  "brendaDb": [],
   "broadSeq": [
     "SummarizedExperiment",
     "DELocal",
@@ -15495,20 +14830,16 @@
     "annotate",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "ComplexHeatmap",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "XVector",
     "Biostrings",
     "treeio"
   ],
-  "bugsigdbr": [
-    "BiocFileCache"
-  ],
+  "bugsigdbr": [],
   "bumphunter": [
     "S4Vectors",
     "IRanges",
@@ -15523,7 +14854,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -15533,8 +14863,6 @@
   "cBioPortalData": [
     "AnVIL",
     "MultiAssayExperiment",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -15576,8 +14904,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "rhdf5filters",
     "Rhdf5lib",
     "Biostrings",
@@ -15625,9 +14951,7 @@
     "RBGL",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "impute",
-    "preprocessCore",
     "genefilter",
     "limma",
     "edgeR",
@@ -15643,8 +14967,6 @@
     "phenoTest",
     "AnVIL",
     "MultiAssayExperiment",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -15715,7 +15037,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -15743,14 +15064,12 @@
     "DelayedArray",
     "treeio",
     "KEGGREST",
-    "BiocBaseUtils",
     "topGO",
     "clusterProfiler",
     "goseq",
     "SparseArray",
     "Biostrings",
     "graph",
-    "qvalue",
     "rtracklayer",
     "GenomicFeatures",
     "XVector",
@@ -15762,8 +15081,7 @@
     "GenomeInfoDb",
     "biomaRt",
     "Rhtslib",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "cascadeR": [
     "basilisk",
@@ -15806,9 +15124,7 @@
     "GenomeInfoDb",
     "biomaRt",
     "KEGGREST",
-    "BiocBaseUtils",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "categoryCompare": [
     "Biobase",
@@ -15823,7 +15139,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "RBGL",
     "genefilter",
     "AnnotationForge",
@@ -15848,12 +15163,10 @@
     "XVector"
   ],
   "cbaf": [
-    "BiocFileCache",
     "cBioPortalData",
     "genefilter",
     "AnVIL",
     "MultiAssayExperiment",
-    "BiocBaseUtils",
     "Seqinfo",
     "GenomicRanges",
     "IRanges",
@@ -16011,7 +15324,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "Biostrings",
     "XVector",
@@ -16063,8 +15375,7 @@
     "XVector",
     "Rhtslib",
     "BSgenome",
-    "BiocIO",
-    "BiocBaseUtils"
+    "BiocIO"
   ],
   "cfTools": [
     "GenomicRanges",
@@ -16076,9 +15387,7 @@
     "dir.expiry",
     "ExperimentHub",
     "AnnotationHub",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST",
     "Biostrings",
@@ -16119,7 +15428,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -16169,9 +15477,7 @@
     "Rhtslib",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO",
-    "BiocFileCache",
     "SummarizedExperiment",
     "VariantAnnotation",
     "MatrixGenerics",
@@ -16189,7 +15495,6 @@
     "S4Vectors",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomeInfoDb",
     "XVector",
     "Biostrings",
@@ -16228,14 +15533,12 @@
     "biomaRt",
     "GenomicRanges",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
     "Seqinfo",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector"
   ],
@@ -16262,7 +15565,6 @@
     "BiocIO",
     "GenomicAlignments",
     "SparseArray",
-    "BiocBaseUtils",
     "cigarillo"
   ],
   "cicero": [
@@ -16292,9 +15594,7 @@
     "graph",
     "RBGL",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -16338,9 +15638,7 @@
     "MatrixGenerics",
     "limma",
     "UCSC.utils",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "GenomicFeatures",
     "snpStats",
     "VariantAnnotation",
@@ -16377,7 +15675,6 @@
     "rtracklayer",
     "XVector",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -16405,8 +15702,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "clippda": [
     "limma",
@@ -16428,7 +15724,6 @@
     "GenomicFeatures",
     "Rgraphviz",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings",
     "rtracklayer",
@@ -16456,7 +15751,6 @@
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "assorthead",
     "beachmat",
     "DelayedArray",
@@ -16475,13 +15769,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -16531,7 +15823,6 @@
     "affxparser",
     "oligo",
     "DNAcopy",
-    "preprocessCore",
     "BiocGenerics",
     "IRanges",
     "GenomicRanges",
@@ -16584,7 +15875,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -16638,9 +15928,7 @@
     "cigarillo",
     "SparseArray",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "VariantAnnotation",
@@ -16662,7 +15950,6 @@
     "graph",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rhtslib",
     "rtracklayer",
     "SummarizedExperiment",
@@ -16681,7 +15968,6 @@
     "cigarillo",
     "GenomeInfoDb",
     "SparseArray",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "VariantAnnotation",
@@ -16709,7 +15995,6 @@
     "S4Arrays",
     "SparseArray",
     "GenomicRanges",
-    "BiocFileCache",
     "Biobase",
     "Seqinfo",
     "XVector"
@@ -16785,7 +16070,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -16823,9 +16107,7 @@
     "GenomicRanges",
     "Seqinfo",
     "graph",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "biocmake",
     "Biostrings",
     "dir.expiry"
@@ -16851,7 +16133,6 @@
     "S4Arrays",
     "DelayedArray",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "consensusSeekeR": [
@@ -16867,8 +16148,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "convert": [
     "Biobase",
@@ -16885,7 +16165,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -16934,7 +16213,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -16952,7 +16230,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -16973,7 +16250,6 @@
     "annotate",
     "graph",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -17004,7 +16280,6 @@
     "BiocIO",
     "rtracklayer",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -17023,7 +16298,6 @@
     "rtracklayer",
     "XVector",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -17048,7 +16322,6 @@
     "VariantAnnotation",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "BiocIO",
     "Rsamtools",
@@ -17061,7 +16334,6 @@
     "ExperimentHub",
     "AnnotationHub",
     "cigarillo",
-    "BiocFileCache",
     "S4Arrays",
     "DelayedArray",
     "SparseArray"
@@ -17075,9 +16347,7 @@
     "AnnotationHub",
     "S4Vectors",
     "Seqinfo",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST"
   ],
@@ -17106,7 +16376,6 @@
     "txdbmaker",
     "VariantAnnotation",
     "Gviz",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "Biobase",
@@ -17120,7 +16389,6 @@
     "ensembldb",
     "biovizBase",
     "cigarillo",
-    "BiocFileCache",
     "S4Arrays",
     "DelayedArray",
     "AnnotationFilter",
@@ -17154,8 +16422,6 @@
     "Gviz",
     "BiocIO",
     "Rsamtools",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST",
     "UCSC.utils",
@@ -17203,11 +16469,9 @@
     "cigarillo",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rbowtie",
     "SummarizedExperiment",
     "Rhtslib",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "ExperimentHub",
@@ -17254,7 +16518,6 @@
     "bamsignals",
     "Rsamtools",
     "GenomicRanges",
-    "preprocessCore",
     "rtracklayer",
     "Seqinfo",
     "S4Vectors",
@@ -17273,7 +16536,6 @@
     "Biobase",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "KEGGREST",
     "SparseArray"
   ],
@@ -17298,8 +16560,7 @@
     "SparseArray"
   ],
   "csdR": [
-    "impute",
-    "preprocessCore"
+    "impute"
   ],
   "ctc": [],
   "ctdR": [
@@ -17308,14 +16569,12 @@
     "limma",
     "GSVA",
     "BiocIO",
-    "BiocFileCache",
     "S4Vectors",
     "SummarizedExperiment",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "S4Arrays",
     "HDF5Array",
@@ -17345,11 +16604,9 @@
   "customCMPdb": [
     "AnnotationHub",
     "ChemmineR",
-    "BiocFileCache",
     "BiocGenerics",
     "AnnotationDbi",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -17367,7 +16624,6 @@
   ],
   "cypress": [
     "TOAST",
-    "preprocessCore",
     "SummarizedExperiment",
     "PROPER",
     "edgeR",
@@ -17389,7 +16645,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "cytoKernel": [
@@ -17463,8 +16718,6 @@
     "XVector",
     "Seqinfo",
     "AnnotationDbi",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "TFBSTools",
     "Biobase",
     "KEGGREST",
@@ -17494,9 +16747,7 @@
     "igvShiny",
     "ComplexHeatmap",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "GenomicFeatures",
     "AnnotationFilter",
     "Biobase",
@@ -17510,7 +16761,6 @@
     "BiocIO",
     "biomaRt",
     "GOSemSim",
-    "qvalue",
     "DOSE",
     "ggtree",
     "KEGGREST",
@@ -17556,7 +16806,6 @@
     "VariantAnnotation",
     "GenomicRanges",
     "IRanges",
-    "BiocBaseUtils",
     "BiocGenerics",
     "S4Vectors",
     "XVector",
@@ -17598,14 +16847,12 @@
     "Biobase",
     "BiocGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "genefilter",
     "Biostrings",
     "SparseArray",
@@ -17629,7 +16876,6 @@
     "DNAcopy",
     "biomaRt",
     "rtracklayer",
-    "preprocessCore",
     "MatrixGenerics",
     "Biobase",
     "S4Arrays",
@@ -17639,10 +16885,8 @@
     "Rhtslib",
     "limma",
     "AnnotationDbi",
-    "BiocFileCache",
     "GenomicAlignments",
     "SparseArray",
-    "BiocBaseUtils",
     "KEGGREST",
     "cigarillo"
   ],
@@ -17669,7 +16913,6 @@
     "DelayedArray",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -17720,7 +16963,6 @@
     "GenomicFeatures",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
@@ -17769,7 +17011,6 @@
     "S4Arrays",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "UCSC.utils",
@@ -17792,13 +17033,11 @@
     "GenomicFiles",
     "GenomicRanges",
     "IRanges",
-    "qvalue",
     "Rsamtools",
     "rtracklayer",
     "S4Vectors",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "limma",
     "UCSC.utils",
     "Biostrings",
@@ -17835,7 +17074,6 @@
     "derfinderHelper",
     "GenomicAlignments",
     "GenomicFiles",
-    "qvalue",
     "Rsamtools",
     "rtracklayer",
     "UCSC.utils",
@@ -17850,7 +17088,6 @@
     "ensembldb",
     "AnnotationFilter",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo",
     "MatrixGenerics",
     "Rhtslib",
@@ -17913,7 +17150,6 @@
     "ProtGenerics",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "Rhtslib",
     "cigarillo"
@@ -17922,7 +17158,6 @@
     "SummarizedExperiment",
     "BiocGenerics",
     "impute",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -18031,7 +17266,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "SparseArray",
     "Biostrings",
@@ -18055,13 +17289,11 @@
     "biomaRt",
     "ComplexHeatmap",
     "AnnotationDbi",
-    "BiocFileCache",
     "IRanges",
     "BiocGenerics",
     "Biobase",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -18086,7 +17318,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -18122,7 +17353,6 @@
     "pwalign",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -18135,11 +17365,9 @@
     "UniProt.ws",
     "biomaRt",
     "ensembldb",
-    "BiocFileCache",
     "AnnotationFilter",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "BiocGenerics",
     "GenomicRanges",
     "GenomicFeatures",
@@ -18175,7 +17403,6 @@
   ],
   "easylift": [
     "GenomicRanges",
-    "BiocFileCache",
     "rtracklayer",
     "GenomeInfoDb",
     "BiocGenerics",
@@ -18189,8 +17416,7 @@
     "BiocIO",
     "UCSC.utils",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "easyreporting": [],
   "ecolitk": [
@@ -18200,7 +17426,6 @@
   "edge": [
     "Biobase",
     "sva",
-    "qvalue",
     "BiocGenerics",
     "genefilter",
     "limma",
@@ -18211,7 +17436,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -18255,7 +17479,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "Seqinfo",
@@ -18266,11 +17489,9 @@
     "XVector"
   ],
   "enrichmet": [
-    "BiocFileCache",
     "ComplexHeatmap",
     "fgsea",
     "limma",
-    "qvalue",
     "SummarizedExperiment",
     "IRanges",
     "MatrixGenerics",
@@ -18296,7 +17517,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "Seqinfo",
@@ -18324,7 +17544,6 @@
     "XVector",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
@@ -18361,8 +17580,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "epigenomix": [
     "Biobase",
@@ -18385,8 +17603,7 @@
     "limma",
     "AnnotationDbi",
     "SparseArray",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "epigraHMM": [
     "SummarizedExperiment",
@@ -18418,7 +17635,6 @@
     "BSgenome",
     "SparseArray",
     "cigarillo",
-    "BiocBaseUtils",
     "dir.expiry"
   ],
   "epiregulon": [
@@ -18435,9 +17651,7 @@
     "metapod",
     "BiocGenerics",
     "DelayedArray",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Biobase",
     "Seqinfo",
@@ -18483,7 +17697,6 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "scuttle",
     "SparseArray",
     "beachmat",
@@ -18496,13 +17709,11 @@
     "scrapper",
     "metapod",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "assorthead",
     "XVector",
     "ScaledMatrix",
-    "BiocFileCache",
     "UCSC.utils",
     "BSgenome",
     "TFBSTools",
@@ -18565,7 +17776,6 @@
     "Rsamtools",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "GenomicAlignments",
     "BiocIO",
@@ -18600,7 +17810,6 @@
     "ProtGenerics",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "UCSC.utils",
@@ -18634,7 +17843,6 @@
     "ProtGenerics",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "UCSC.utils",
@@ -18665,7 +17873,6 @@
     "limma",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -18682,8 +17889,7 @@
   ],
   "erccdashboard": [
     "edgeR",
-    "limma",
-    "qvalue"
+    "limma"
   ],
   "esATAC": [
     "Rsamtools",
@@ -18713,9 +17919,7 @@
     "enrichplot",
     "GenomeInfoDb",
     "GOSemSim",
-    "qvalue",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo",
     "DirichletMultinomial",
     "SummarizedExperiment",
@@ -18748,7 +17952,6 @@
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -18767,7 +17970,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -18795,7 +17997,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -18817,8 +18018,7 @@
     "XVector",
     "BiocIO",
     "cigarillo",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "fCI": [],
   "fRagmentomics": [
@@ -18844,7 +18044,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -18868,7 +18067,6 @@
     "Biostrings",
     "AnnotationDbi",
     "GOSemSim",
-    "qvalue",
     "graphite",
     "DOSE",
     "ggtree",
@@ -18878,7 +18076,6 @@
     "XVector",
     "Seqinfo",
     "Biobase",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "graph",
     "dir.expiry",
@@ -18892,14 +18089,12 @@
   "fastLiquidAssociation": [
     "LiquidAssociation",
     "impute",
-    "preprocessCore",
     "Biobase",
     "AnnotationDbi",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -18945,18 +18140,14 @@
     "GenomicAlignments",
     "BiocIO",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "cigarillo"
   ],
   "fdrame": [],
-  "fenr": [
-    "BiocFileCache"
-  ],
+  "fenr": [],
   "fgga": [
     "RBGL",
     "graph",
-    "BiocFileCache",
     "BiocGenerics"
   ],
   "fgsea": [],
@@ -18991,7 +18182,6 @@
     "XVector"
   ],
   "fishpond": [
-    "qvalue",
     "S4Vectors",
     "IRanges",
     "SummarizedExperiment",
@@ -19042,7 +18232,6 @@
     "MatrixGenerics",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "BSgenome",
     "Biostrings",
     "XVector",
@@ -19070,7 +18259,6 @@
     "affy",
     "oligo",
     "oligoClasses",
-    "preprocessCore",
     "BiocGenerics",
     "affyio",
     "Biostrings",
@@ -19089,7 +18277,6 @@
   "frmaTools": [
     "affy",
     "Biobase",
-    "preprocessCore",
     "BiocGenerics",
     "affyio"
   ],
@@ -19102,7 +18289,6 @@
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo"
   ],
@@ -19141,11 +18327,9 @@
     "UCSC.utils",
     "MatrixGenerics",
     "rtracklayer",
-    "BiocBaseUtils",
     "VariantAnnotation",
     "cigarillo",
     "Rhtslib",
-    "BiocFileCache",
     "Biobase",
     "KEGGREST",
     "S4Arrays",
@@ -19164,7 +18348,6 @@
     "SummarizedExperiment",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19182,7 +18365,6 @@
     "SummarizedExperiment",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19200,7 +18382,6 @@
     "SummarizedExperiment",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19218,10 +18399,8 @@
     "S4Vectors",
     "SummarizedExperiment",
     "impute",
-    "preprocessCore",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19233,8 +18412,6 @@
   ],
   "gDRstyle": [
     "BiocCheck",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "biocViews",
     "graph",
     "Biobase",
@@ -19248,7 +18425,6 @@
     "SummarizedExperiment",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19274,8 +18450,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "gaga": [
     "Biobase",
@@ -19291,7 +18466,6 @@
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo"
   ],
@@ -19306,7 +18480,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19325,8 +18498,7 @@
     "BiocIO",
     "rtracklayer",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "gcatest": [
     "lfa"
@@ -19338,7 +18510,6 @@
     "XVector",
     "Biostrings",
     "BiocGenerics",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "Seqinfo"
@@ -19385,7 +18556,6 @@
     "BiocIO",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -19416,7 +18586,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19427,13 +18596,11 @@
     "impute",
     "limma",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19447,7 +18614,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19483,8 +18649,7 @@
     "XVector",
     "BiocIO",
     "cigarillo",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "genomicInstability": [
     "SummarizedExperiment",
@@ -19513,7 +18678,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "biocmake",
     "Biostrings",
     "dir.expiry",
@@ -19602,12 +18766,9 @@
     "RBGL",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
-  "ggkegg": [
-    "BiocFileCache"
-  ],
+  "ggkegg": [],
   "ggmanh": [
     "gdsfmt",
     "SeqArray",
@@ -19660,7 +18821,6 @@
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -19691,8 +18851,6 @@
     "UniProt.ws",
     "Biostrings",
     "AnnotationDbi",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -19732,9 +18890,7 @@
     "SummarizedExperiment",
     "TCGAutils",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -19767,7 +18923,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19807,7 +18962,6 @@
     "MatrixGenerics",
     "SummarizedExperiment",
     "cigarillo",
-    "BiocBaseUtils",
     "KEGGREST",
     "S4Arrays",
     "DelayedArray",
@@ -19831,8 +18985,7 @@
     "AnnotationDbi",
     "BiocIO",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "goProfiles": [
     "Biobase",
@@ -19841,7 +18994,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19852,13 +19004,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "Biobase",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -19879,7 +19029,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -19897,10 +19046,8 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "GOSemSim",
     "ggtree",
-    "qvalue",
     "Biostrings",
     "SummarizedExperiment",
     "treeio",
@@ -19923,7 +19070,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "XVector",
     "Biostrings",
@@ -19934,8 +19080,7 @@
     "GenomeInfoDb",
     "biomaRt",
     "Rhtslib",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "graph": [
     "BiocGenerics"
@@ -19949,14 +19094,12 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
   "grayleafspotr": [
     "basilisk",
-    "BiocFileCache",
     "EBImage",
     "dir.expiry",
     "BiocGenerics"
@@ -19974,11 +19117,9 @@
     "cigarillo",
     "XVector",
     "BiocIO",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "growkar": [
-    "BiocBaseUtils",
     "S4Vectors",
     "SummarizedExperiment",
     "tidySummarizedExperiment",
@@ -20015,14 +19156,12 @@
     "biomaRt",
     "STRINGdb",
     "AnnotationDbi",
-    "BiocFileCache",
     "graph",
     "BiocGenerics",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -20043,7 +19182,6 @@
     "GenomicFeatures",
     "Biostrings",
     "AnnotationDbi",
-    "BiocFileCache",
     "snpStats",
     "VariantAnnotation",
     "AnnotationHub",
@@ -20053,7 +19191,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "SummarizedExperiment",
     "Rsamtools",
@@ -20092,7 +19229,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -20160,10 +19296,8 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -20192,7 +19326,6 @@
     "Biobase",
     "MatrixGenerics",
     "MetaboCoreUtils",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "Seqinfo",
@@ -20205,11 +19338,9 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "limma",
-    "preprocessCore",
     "DelayedArray",
     "S4Vectors",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "GenomicRanges",
     "IRanges",
@@ -20226,7 +19357,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -20245,10 +19375,8 @@
     "ExperimentHub",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -20272,7 +19400,6 @@
     "VarCon",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "BiocIO",
     "GenomicAlignments",
@@ -20330,7 +19457,6 @@
     "BSgenome",
     "BiocIO",
     "rtracklayer",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -20384,7 +19510,6 @@
     "iSEEu",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocBaseUtils",
     "BiocGenerics",
     "S4Vectors",
     "ComplexHeatmap",
@@ -20431,9 +19556,7 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "ComplexHeatmap",
     "SparseArray",
     "KEGGREST",
@@ -20460,7 +19583,6 @@
   "iSEEindex": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocFileCache",
     "iSEE",
     "MatrixGenerics",
     "GenomicRanges",
@@ -20524,7 +19646,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "BiocBaseUtils",
     "XVector",
     "assorthead",
     "sparseMatrixStats",
@@ -20595,7 +19716,6 @@
     "BSgenome",
     "metapod",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "iconic": [
@@ -20607,7 +19727,6 @@
     "BiocGenerics",
     "Seqinfo",
     "Biobase",
-    "BiocBaseUtils",
     "DelayedArray",
     "MatrixGenerics",
     "S4Arrays",
@@ -20644,11 +19763,9 @@
     "AnnotationForge",
     "Rgraphviz",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "txdbmaker",
     "XVector",
     "Biostrings",
@@ -20664,8 +19781,7 @@
     "biomaRt",
     "Rhtslib",
     "cigarillo",
-    "treeio",
-    "BiocFileCache"
+    "treeio"
   ],
   "idiogram": [
     "Biobase",
@@ -20675,7 +19791,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -20733,7 +19848,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO",
     "SparseArray"
   ],
@@ -20748,8 +19862,6 @@
   ],
   "illuminaio": [],
   "imageFeatureTCGA": [
-    "BiocBaseUtils",
-    "BiocFileCache",
     "BiocIO",
     "BumpyMatrix",
     "IRanges",
@@ -20792,13 +19904,11 @@
   ],
   "imageTCGA": [],
   "imageTCGAutils": [
-    "BiocBaseUtils",
     "S4Vectors",
     "SpatialExperiment",
     "SummarizedExperiment",
     "BiocGenerics",
     "SingleCellExperiment",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -20876,8 +19986,6 @@
   "immunogenViewer": [
     "UniProt.ws",
     "AnnotationDbi",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "BiocGenerics",
     "Biobase",
     "IRanges",
@@ -20910,7 +20018,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -20967,7 +20074,6 @@
     "RBGL",
     "ProtGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "interacCircos": [],
@@ -20981,8 +20087,6 @@
     "Biobase",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "XVector",
     "Seqinfo"
   ],
@@ -21000,11 +20104,9 @@
     "biomaRt",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -21025,7 +20127,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "ComplexHeatmap",
     "ConsensusClusterPlus",
     "edgeR",
@@ -21040,7 +20141,6 @@
   "iterativeBMAsurv": [],
   "ivygapSE": [
     "SummarizedExperiment",
-    "BiocFileCache",
     "S4Vectors",
     "MatrixGenerics",
     "GenomicRanges",
@@ -21061,7 +20161,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -21130,7 +20229,6 @@
     "AnnotationFilter",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "cigarillo",
     "S4Arrays",
@@ -21163,7 +20261,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "GenomicFeatures",
-    "BiocBaseUtils",
     "cigarillo",
     "S4Arrays",
     "DelayedArray",
@@ -21186,7 +20283,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -21213,9 +20309,7 @@
     "S4Vectors",
     "Seqinfo",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "KEGGREST",
     "Biostrings",
@@ -21243,7 +20337,6 @@
   ],
   "leapR": [
     "SummarizedExperiment",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -21281,7 +20374,6 @@
     "DirichletMultinomial",
     "scater",
     "SparseArray",
-    "BiocBaseUtils",
     "XVector",
     "BiocNeighbors",
     "assorthead",
@@ -21380,7 +20472,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -21419,7 +20510,6 @@
     "pcaMethods",
     "impute",
     "SparseArray",
-    "BiocBaseUtils",
     "XVector"
   ],
   "lisaClust": [
@@ -21430,7 +20520,6 @@
     "SummarizedExperiment",
     "GenomicRanges",
     "DelayedArray",
-    "BiocFileCache",
     "MatrixGenerics",
     "Biobase",
     "IRanges",
@@ -21474,7 +20563,6 @@
   "looking4clusters": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -21509,10 +20597,8 @@
     "GenomicAlignments",
     "BiocIO",
     "AnnotationHub",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "AnnotationDbi",
     "Biobase",
     "KEGGREST"
@@ -21548,13 +20634,11 @@
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "XVector",
     "Biostrings",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo"
   ],
   "maSigPro": [
@@ -21601,7 +20685,6 @@
     "Rhtslib",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "MatrixGenerics",
     "cigarillo",
@@ -21614,8 +20697,7 @@
     "affyio",
     "Biobase",
     "affy",
-    "BiocGenerics",
-    "preprocessCore"
+    "BiocGenerics"
   ],
   "mapscape": [],
   "markeR": [
@@ -21671,8 +20753,6 @@
     "cigarillo",
     "GenomeInfoDb",
     "Rhtslib",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "KEGGREST",
     "AnnotationFilter",
     "ProtGenerics",
@@ -21692,7 +20772,6 @@
     "XVector",
     "Biostrings",
     "BiocGenerics",
-    "preprocessCore",
     "S4Vectors",
     "IRanges",
     "Seqinfo"
@@ -21713,7 +20792,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "graph",
     "ExperimentHub",
@@ -21724,7 +20802,6 @@
     "Seqinfo",
     "S4Arrays",
     "Biostrings",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -21812,9 +20889,7 @@
     "XVector",
     "BiocIO",
     "Rhtslib",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "GOSemSim",
@@ -21832,8 +20907,6 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Seqinfo",
@@ -21857,7 +20930,6 @@
     "annotate",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Biostrings",
     "XVector",
@@ -21895,7 +20967,6 @@
     "struct",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -21932,8 +21003,7 @@
     "BiocIO",
     "cigarillo",
     "UCSC.utils",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "metagenomeSeq": [
     "Biobase",
@@ -21952,7 +21022,6 @@
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
-    "qvalue",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -21963,8 +21032,7 @@
     "Biobase",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "methimpute": [
     "GenomicRanges",
@@ -21997,7 +21065,6 @@
     "IRanges",
     "S4Vectors",
     "Seqinfo",
-    "qvalue",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -22009,15 +21076,13 @@
     "Biobase",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "methylKit": [
     "GenomicRanges",
     "IRanges",
     "S4Vectors",
     "Seqinfo",
-    "qvalue",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -22029,8 +21094,7 @@
     "Biobase",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "methylMnM": [
     "edgeR",
@@ -22066,9 +21130,7 @@
     "GenomeInfoDb",
     "SparseArray",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "VariantAnnotation",
@@ -22113,16 +21175,13 @@
     "SparseArray"
   ],
   "methylclock": [
-    "preprocessCore",
     "ExperimentHub",
     "Rhdf5lib",
     "BiocGenerics",
     "AnnotationHub",
-    "BiocFileCache",
     "S4Vectors",
     "biocmake",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "dir.expiry",
     "Biobase",
     "IRanges",
@@ -22190,11 +21249,9 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "S4Vectors",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -22234,10 +21291,8 @@
     "annotate",
     "AnnotationForge",
     "Rgraphviz",
-    "BiocFileCache",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -22248,7 +21303,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -22261,7 +21315,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -22276,7 +21329,6 @@
     "ReactomePA",
     "DOSE",
     "impute",
-    "preprocessCore",
     "multtest",
     "BiocGenerics",
     "MatrixGenerics",
@@ -22291,11 +21343,9 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "graphite",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "ggtree",
     "dir.expiry",
     "XVector",
@@ -22317,14 +21367,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "graphite",
     "BiocGenerics",
-    "BiocFileCache",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "ggtree",
     "graph",
@@ -22357,7 +21404,6 @@
     "S4Vectors",
     "scater",
     "Biobase",
-    "BiocBaseUtils",
     "GenomicRanges",
     "Seqinfo",
     "S4Arrays",
@@ -22406,7 +21452,6 @@
     "Biobase",
     "Seqinfo",
     "treeio",
-    "BiocBaseUtils",
     "XVector",
     "sparseMatrixStats",
     "ScaledMatrix"
@@ -22452,7 +21497,6 @@
     "Seqinfo",
     "S4Arrays",
     "treeio",
-    "BiocBaseUtils",
     "XVector",
     "BiocNeighbors",
     "assorthead",
@@ -22492,7 +21536,6 @@
     "beachmat",
     "BiocNeighbors",
     "BiocSingular",
-    "BiocBaseUtils",
     "XVector",
     "assorthead",
     "sparseMatrixStats",
@@ -22530,7 +21573,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -22567,7 +21609,6 @@
     "Biobase",
     "BiocGenerics",
     "S4Vectors",
-    "preprocessCore",
     "affy",
     "affyPLM",
     "oligo",
@@ -22599,7 +21640,6 @@
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -22610,7 +21650,6 @@
     "S4Vectors",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -22641,7 +21680,6 @@
     "DelayedArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "mistyR": [],
@@ -22669,7 +21707,6 @@
     "GenomicFeatures",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "cigarillo"
@@ -22685,10 +21722,8 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "treeio",
     "graphite",
     "Biostrings",
@@ -22736,7 +21771,6 @@
     "DelayedArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "mogsa": [
@@ -22753,7 +21787,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -22779,7 +21812,6 @@
     "DelayedArray",
     "pwalign",
     "DirichletMultinomial",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "SparseArray",
@@ -22818,11 +21850,9 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "graph",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "rtracklayer",
     "GenomicFeatures",
     "Seqinfo",
@@ -22844,8 +21874,7 @@
     "GenomeInfoDb",
     "biomaRt",
     "Rhtslib",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "motifStack": [
     "Biostrings",
@@ -22864,7 +21893,6 @@
     "BiocIO",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -22894,7 +21922,6 @@
     "Gviz",
     "SummarizedExperiment",
     "pwalign",
-    "BiocFileCache",
     "biomaRt",
     "Seqinfo",
     "UCSC.utils",
@@ -22913,7 +21940,6 @@
     "cigarillo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "KEGGREST",
     "DirichletMultinomial",
     "AnnotationFilter",
@@ -22942,7 +21968,6 @@
     "DelayedArray",
     "Rhtslib",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "SparseArray",
     "cigarillo"
   ],
@@ -22978,7 +22003,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -23002,7 +22026,6 @@
     "DelayedArray",
     "pcaMethods",
     "impute",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -23023,7 +22046,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -23041,10 +22063,8 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationHub",
     "Biostrings",
-    "BiocFileCache",
     "multtest",
     "XVector",
     "Seqinfo"
@@ -23056,7 +22076,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -23065,7 +22084,6 @@
     "dcanr",
     "SummarizedExperiment",
     "impute",
-    "preprocessCore",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -23106,7 +22124,6 @@
     "S4Arrays",
     "DelayedArray",
     "SingleCellExperiment",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -23163,7 +22180,6 @@
     "DNAcopy",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -23206,10 +22222,8 @@
     "BiocIO",
     "biomaRt",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
@@ -23236,7 +22250,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -23275,8 +22288,7 @@
     "RBGL"
   ],
   "netboost": [
-    "impute",
-    "preprocessCore"
+    "impute"
   ],
   "nethet": [
     "limma",
@@ -23289,7 +22301,6 @@
     "Rgraphviz",
     "minet",
     "graph",
-    "qvalue",
     "BiocGenerics"
   ],
   "ngsReports": [
@@ -23307,7 +22318,6 @@
     "SummarizedExperiment",
     "IRanges",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -23328,7 +22338,6 @@
     "SummarizedExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -23345,8 +22354,7 @@
     "HTqPCR",
     "BiocGenerics",
     "affy",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "normScore": [],
   "normalize450K": [
@@ -23358,7 +22366,6 @@
     "GenomeInfoDb",
     "GenomicRanges",
     "IRanges",
-    "qvalue",
     "bamsignals",
     "rtracklayer",
     "BiocGenerics",
@@ -23371,8 +22378,7 @@
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "notame": [
     "SummarizedExperiment",
@@ -23430,7 +22436,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -23476,7 +22481,6 @@
     "Biostrings",
     "affyio",
     "affxparser",
-    "preprocessCore",
     "IRanges",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -23520,7 +22524,6 @@
     "made4",
     "GenomicRanges",
     "IRanges",
-    "qvalue",
     "MatrixGenerics",
     "Seqinfo",
     "S4Arrays",
@@ -23531,7 +22534,6 @@
     "annotate",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ],
@@ -23591,8 +22593,7 @@
     "ProtGenerics",
     "AnnotationFilter",
     "MsCoreUtils",
-    "XVector",
-    "BiocBaseUtils"
+    "XVector"
   ],
   "omicsPrint": [
     "SummarizedExperiment",
@@ -23607,7 +22608,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -23652,7 +22652,6 @@
   "ontoProc": [
     "Biobase",
     "S4Vectors",
-    "BiocFileCache",
     "graph",
     "Rgraphviz",
     "AnnotationHub",
@@ -23661,7 +22660,6 @@
     "RBGL",
     "BiocGenerics",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "IRanges",
@@ -23675,7 +22673,6 @@
     "XVector"
   ],
   "ontoProc2": [
-    "BiocFileCache",
     "graph",
     "Rgraphviz",
     "BiocGenerics"
@@ -23693,12 +22690,10 @@
     "Biobase",
     "graph",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -23725,14 +22720,12 @@
     "SpatialExperiment",
     "sparseMatrixStats",
     "KEGGREST",
-    "BiocBaseUtils",
     "h5mread",
     "rhdf5filters",
     "Rhdf5lib",
     "XVector",
     "GenomicRanges",
     "Seqinfo",
-    "BiocFileCache",
     "Biostrings",
     "biocmake",
     "dir.expiry"
@@ -23764,9 +22757,7 @@
     "IRanges",
     "Seqinfo",
     "S4Arrays",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "dir.expiry",
     "SparseArray",
     "h5mread",
@@ -23799,7 +22790,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "SparseArray",
     "XVector"
   ],
@@ -23826,7 +22816,6 @@
     "DelayedArray",
     "Rhtslib",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "SparseArray",
     "cigarillo"
   ],
@@ -23857,7 +22846,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "annotate",
     "Biostrings",
     "XVector",
@@ -23894,7 +22882,6 @@
     "S4Arrays",
     "DelayedArray",
     "SingleCellExperiment",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -23902,8 +22889,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "panpathAudit": [
     "S4Vectors",
@@ -23932,7 +22918,6 @@
     "DelayedArray",
     "UCSC.utils",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -23953,13 +22938,11 @@
     "AnnotationDbi",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "IRanges",
     "BiocGenerics",
     "Biobase",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "SummarizedExperiment",
     "DOSE",
     "ggtree",
@@ -23983,7 +22966,6 @@
     "Biobase",
     "IRanges",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -24017,12 +22999,9 @@
     "AnnotationForge",
     "Rgraphviz",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "SparseArray",
     "enrichplot",
     "GOSemSim",
-    "qvalue",
     "rtracklayer",
     "GenomicFeatures",
     "GSEABase",
@@ -24054,7 +23033,6 @@
     "oligoClasses",
     "S4Vectors",
     "affyio",
-    "preprocessCore",
     "XVector",
     "Seqinfo",
     "GenomicRanges",
@@ -24110,7 +23088,6 @@
     "BiocIO",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -24142,12 +23119,10 @@
     "BiocGenerics",
     "SummarizedExperiment",
     "S4Vectors",
-    "BiocFileCache",
     "rhdf5filters",
     "Rhdf5lib",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicRanges",
     "MatrixGenerics",
     "DelayedArray",
@@ -24188,8 +23163,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "MatrixGenerics",
     "Biostrings",
     "XVector",
@@ -24209,7 +23182,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "MultiDataSet",
     "SparseArray",
     "XVector"
@@ -24254,7 +23226,6 @@
     "rtracklayer",
     "XVector",
     "Rsamtools",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "Rhtslib",
     "cigarillo"
@@ -24290,8 +23261,6 @@
     "Rhdf5lib",
     "XVector",
     "graph",
-    "BiocFileCache",
-    "BiocBaseUtils",
     "Biostrings",
     "biocmake",
     "dir.expiry"
@@ -24311,7 +23280,6 @@
     "DelayedArray",
     "SparseArray"
   ],
-  "plasmut": [],
   "plgem": [
     "Biobase",
     "BiocGenerics"
@@ -24320,10 +23288,8 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
-  "plotGrouper": [],
   "plyranges": [
     "BiocGenerics",
     "IRanges",
@@ -24337,8 +23303,7 @@
     "Biostrings",
     "BiocIO",
     "cigarillo",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "plyxp": [
     "SummarizedExperiment",
@@ -24384,7 +23349,6 @@
     "XVector",
     "BiocIO",
     "rtracklayer",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "cigarillo"
   ],
@@ -24407,7 +23371,6 @@
     "ontoProc",
     "BiocGenerics",
     "Biobase",
-    "BiocFileCache",
     "graph",
     "Rgraphviz",
     "AnnotationHub",
@@ -24415,7 +23378,6 @@
     "basilisk",
     "RBGL",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "IRanges",
@@ -24456,20 +23418,17 @@
     "fgsea",
     "clusterProfiler",
     "gage",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "XVector",
     "Seqinfo",
     "multtest",
-    "qvalue",
     "limma",
     "DESeq2",
     "edgeR",
     "SummarizedExperiment",
     "universalmotif",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "Biobase",
     "annotate",
     "graph",
@@ -24484,7 +23443,6 @@
     "SparseArray",
     "treeio"
   ],
-  "powerTCR": [],
   "ppcseq": [
     "edgeR",
     "limma"
@@ -24511,8 +23469,7 @@
     "cigarillo",
     "XVector",
     "BiocIO",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "preciseTAD": [
     "S4Vectors",
@@ -24529,12 +23486,10 @@
     "aCGH",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "XVector",
     "Biostrings",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "multtest",
     "Rsamtools",
     "GenomicAlignments",
@@ -24542,7 +23497,6 @@
     "Rhtslib",
     "cigarillo"
   ],
-  "preprocessCore": [],
   "primirTSS": [
     "GenomicRanges",
     "S4Vectors",
@@ -24561,7 +23515,6 @@
     "GenomeInfoDb",
     "BSgenome",
     "Biobase",
-    "BiocFileCache",
     "AnnotationHub",
     "rhdf5",
     "DelayedArray",
@@ -24575,7 +23528,6 @@
     "pwalign",
     "DirichletMultinomial",
     "Rhtslib",
-    "BiocBaseUtils",
     "UCSC.utils",
     "rhdf5filters",
     "Rhdf5lib",
@@ -24605,7 +23557,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Seqinfo",
     "XVector",
@@ -24619,8 +23570,7 @@
     "BiocIO",
     "biomaRt",
     "Rhtslib",
-    "SparseArray",
-    "BiocFileCache"
+    "SparseArray"
   ],
   "proBAMr": [
     "IRanges",
@@ -24634,7 +23584,6 @@
     "S4Vectors",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "XVector",
     "UCSC.utils",
@@ -24643,7 +23592,6 @@
     "biomaRt",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
@@ -24654,11 +23602,9 @@
     "SummarizedExperiment",
     "S4Vectors",
     "limma",
-    "preprocessCore",
     "pvca",
     "sva",
     "BiocGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -24740,11 +23686,9 @@
     "cigarillo",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "GOSemSim",
-    "BiocFileCache",
     "treeio"
   ],
   "projectR": [
@@ -24778,16 +23722,13 @@
     "annotate",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
-  "proteinProfiles": [],
   "puma": [
     "oligo",
     "oligoClasses",
@@ -24797,7 +23738,6 @@
     "BiocGenerics",
     "Biostrings",
     "affxparser",
-    "preprocessCore",
     "IRanges",
     "GenomicRanges",
     "SummarizedExperiment",
@@ -24822,8 +23762,7 @@
     "affy",
     "Biobase",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pvca": [
     "Biobase",
@@ -24831,8 +23770,7 @@
     "BiocGenerics",
     "affy",
     "limma",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "pwalign": [
     "BiocGenerics",
@@ -24868,8 +23806,7 @@
     "limma",
     "affy",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "qpgraph": [
     "annotate",
@@ -24884,7 +23821,6 @@
     "Rgraphviz",
     "BiocGenerics",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings",
     "rtracklayer",
@@ -24910,8 +23846,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "qsmooth": [
     "SummarizedExperiment",
@@ -24933,7 +23868,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "qsvaR": [
@@ -24956,7 +23890,6 @@
     "annotate",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "quantMSImageR": [
@@ -24972,7 +23905,6 @@
   ],
   "quantiseqr": [
     "Biobase",
-    "preprocessCore",
     "SummarizedExperiment",
     "BiocGenerics",
     "MatrixGenerics",
@@ -24999,12 +23931,10 @@
     "Biobase",
     "BiocGenerics"
   ],
-  "qvalue": [],
   "r3Cseq": [
     "GenomicRanges",
     "Rsamtools",
     "rtracklayer",
-    "qvalue",
     "Seqinfo",
     "IRanges",
     "Biostrings",
@@ -25014,12 +23944,10 @@
     "Rhtslib",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "rBLAST": [
     "Biostrings",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -25040,13 +23968,11 @@
     "BiocGenerics",
     "Biobase",
     "affyio",
-    "preprocessCore",
     "S4Vectors",
     "XVector",
     "Biostrings",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "multtest",
     "Rsamtools",
     "GenomicAlignments",
@@ -25068,7 +23994,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "Rsamtools",
     "GenomicAlignments",
@@ -25079,10 +24004,8 @@
   "rGenomeTracks": [
     "AnnotationHub",
     "BiocGenerics",
-    "BiocFileCache",
     "AnnotationDbi",
     "S4Vectors",
-    "BiocBaseUtils",
     "Biobase",
     "IRanges",
     "KEGGREST",
@@ -25119,7 +24042,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -25136,7 +24058,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "XVector",
     "Rsamtools",
@@ -25171,7 +24092,6 @@
     "UCSC.utils",
     "cigarillo",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "SparseArray",
     "KEGGREST"
   ],
@@ -25229,16 +24149,13 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "qvalue",
     "Rsamtools",
-    "BiocFileCache",
     "UCSC.utils",
     "XVector",
     "Biostrings",
     "BiocIO",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "limma",
     "cigarillo",
     "VariantAnnotation",
@@ -25247,7 +24164,6 @@
   ],
   "recount3": [
     "SummarizedExperiment",
-    "BiocFileCache",
     "GenomicRanges",
     "rtracklayer",
     "S4Vectors",
@@ -25265,8 +24181,7 @@
     "BiocIO",
     "SparseArray",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "recoup": [
     "GenomicRanges",
@@ -25284,15 +24199,13 @@
     "txdbmaker",
     "cigarillo",
     "AnnotationDbi",
-    "BiocFileCache",
     "XVector",
     "Rhtslib",
     "BiocIO",
     "UCSC.utils",
     "GenomeInfoDb",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "regionReport": [
     "derfinder",
@@ -25311,7 +24224,6 @@
     "GenomicFeatures",
     "GenomicFiles",
     "IRanges",
-    "qvalue",
     "Rsamtools",
     "rtracklayer",
     "edgeR",
@@ -25321,7 +24233,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "limma",
     "Biostrings",
     "cigarillo",
@@ -25366,7 +24277,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "UCSC.utils",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -25386,7 +24296,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "UCSC.utils",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -25430,11 +24339,9 @@
     "IRanges",
     "RCy3",
     "S4Vectors",
-    "BiocFileCache",
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Seqinfo",
     "rtracklayer",
@@ -25495,11 +24402,9 @@
     "rtracklayer",
     "GenomicFeatures",
     "Seqinfo",
-    "BiocFileCache",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "txdbmaker",
     "XVector",
     "Biostrings",
@@ -25592,7 +24497,6 @@
     "txdbmaker",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO",
     "ShortRead",
     "aroma.light",
@@ -25602,7 +24506,6 @@
     "Rhtslib",
     "edgeR",
     "pwalign",
-    "BiocFileCache",
     "DirichletMultinomial",
     "limma"
   ],
@@ -25626,7 +24529,6 @@
     "DelayedArray",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "rigvf": [
@@ -25650,8 +24552,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "rnaEditr": [
     "GenomicRanges",
@@ -25668,7 +24569,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
     "BiocIO",
@@ -25711,8 +24611,7 @@
     "BiocIO",
     "UCSC.utils",
     "SparseArray",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "roastgsa": [
     "limma",
@@ -25729,7 +24628,6 @@
     "MultiDataSet",
     "SummarizedExperiment",
     "BiocGenerics",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "IRanges",
@@ -25750,9 +24648,7 @@
     "XVector",
     "Seqinfo"
   ],
-  "rpx": [
-    "BiocFileCache"
-  ],
+  "rpx": [],
   "rqt": [
     "SummarizedExperiment",
     "ropls",
@@ -25768,7 +24664,6 @@
     "MultiAssayExperiment",
     "MultiDataSet",
     "SparseArray",
-    "BiocBaseUtils",
     "limma",
     "multtest",
     "XVector"
@@ -25781,7 +24676,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -25803,8 +24697,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "sRACIPE": [
     "SummarizedExperiment",
@@ -25838,7 +24731,6 @@
     "DelayedArray",
     "limma",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -25851,7 +24743,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -25868,8 +24759,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -25923,7 +24812,6 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -25931,7 +24819,6 @@
     "MatrixGenerics",
     "S4Vectors",
     "SingleCellExperiment",
-    "BiocFileCache",
     "Seqinfo",
     "S4Arrays",
     "SparseArray",
@@ -25959,7 +24846,6 @@
     "limma",
     "XVector",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings"
   ],
   "scBatchQC": [
@@ -26178,7 +25064,6 @@
     "XVector"
   ],
   "scGraphVerse": [
-    "BiocBaseUtils",
     "GENIE3",
     "MultiAssayExperiment",
     "SingleCellExperiment",
@@ -26311,12 +25196,10 @@
     "Biobase",
     "MatrixGenerics",
     "AnnotationDbi",
-    "BiocFileCache",
     "DelayedArray",
     "Seqinfo",
     "S4Arrays",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -26347,7 +25230,6 @@
     "DelayedArray",
     "biocmake",
     "cigarillo",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "Biobase",
     "S4Arrays",
@@ -26422,7 +25304,6 @@
     "Seqinfo",
     "S4Arrays",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -26445,13 +25326,11 @@
     "Biobase",
     "IRanges",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "GenomicRanges",
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "graph",
     "RBGL",
     "GSEABase",
@@ -26522,8 +25401,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "XVector",
     "Rsamtools",
     "ProtGenerics",
@@ -26644,7 +25521,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "BiocIO",
     "SparseArray",
@@ -26674,7 +25550,6 @@
     "Biobase",
     "MatrixGenerics",
     "lpsymphony",
-    "BiocBaseUtils",
     "DelayedArray",
     "GenomicRanges",
     "Seqinfo",
@@ -26740,7 +25615,6 @@
     "Rhtslib",
     "pwalign",
     "KEGGREST",
-    "BiocBaseUtils",
     "biovizBase",
     "BSgenome",
     "VariantAnnotation",
@@ -26750,7 +25624,6 @@
     "DelayedArray",
     "MatrixGenerics",
     "S4Arrays",
-    "BiocFileCache",
     "graph",
     "RBGL",
     "ProtGenerics",
@@ -26847,7 +25720,6 @@
     "DelayedArray",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "DOSE",
     "ggtree",
     "GOSemSim",
@@ -26880,16 +25752,13 @@
     "biomaRt",
     "GenomicRanges",
     "impute",
-    "preprocessCore",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
     "Seqinfo",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector"
   ],
@@ -26918,7 +25787,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo",
     "SparseArray"
   ],
@@ -26937,7 +25805,6 @@
     "IRanges",
     "S4Vectors",
     "Seqinfo",
-    "qvalue",
     "Rsamtools",
     "fastseg",
     "rtracklayer",
@@ -26949,8 +25816,7 @@
     "Biobase",
     "GenomicAlignments",
     "BiocIO",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "seqsetvis": [
     "Seqinfo",
@@ -26968,15 +25834,12 @@
     "cigarillo",
     "XVector",
     "Rhtslib",
-    "BiocIO",
-    "BiocBaseUtils"
+    "BiocIO"
   ],
   "sesame": [
     "GenomicRanges",
     "IRanges",
-    "preprocessCore",
     "S4Vectors",
-    "BiocFileCache",
     "Seqinfo",
     "SummarizedExperiment",
     "ExperimentHub",
@@ -26987,7 +25850,6 @@
     "S4Arrays",
     "DelayedArray",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "SparseArray",
     "KEGGREST",
     "XVector",
@@ -27019,9 +25881,7 @@
     "SingleCellExperiment",
     "standR",
     "SummarizedExperiment",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "IRanges",
     "scuttle",
     "MatrixGenerics",
@@ -27076,16 +25936,13 @@
     "multtest",
     "BiocGenerics"
   ],
-  "sights": [
-    "qvalue"
-  ],
+  "sights": [],
   "signatureSearch": [
     "SummarizedExperiment",
     "AnnotationDbi",
     "ExperimentHub",
     "HDF5Array",
     "fgsea",
-    "qvalue",
     "rhdf5",
     "GSEABase",
     "DelayedArray",
@@ -27100,8 +25957,6 @@
     "Seqinfo",
     "S4Arrays",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "SparseArray",
     "h5mread",
     "rhdf5filters",
@@ -27120,7 +25975,6 @@
     "GenomeInfoDb",
     "GenomicRanges",
     "IRanges",
-    "BiocFileCache",
     "rtracklayer",
     "BSgenome",
     "VariantAnnotation",
@@ -27138,7 +25992,6 @@
     "GenomicFeatures",
     "Rhtslib",
     "cigarillo",
-    "BiocBaseUtils",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
@@ -27167,7 +26020,6 @@
     "GenomicAlignments",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rhtslib",
     "cigarillo"
   ],
@@ -27208,7 +26060,6 @@
     "BiocGenerics",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -27231,7 +26082,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -27250,7 +26100,6 @@
     "S4Vectors",
     "txdbmaker",
     "AnnotationDbi",
-    "BiocFileCache",
     "XVector",
     "Rhtslib",
     "GenomicAlignments",
@@ -27258,7 +26107,6 @@
     "UCSC.utils",
     "GenomeInfoDb",
     "KEGGREST",
-    "BiocBaseUtils",
     "cigarillo"
   ],
   "sitePath": [
@@ -27295,7 +26143,6 @@
     "Seqinfo",
     "S4Arrays",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -27338,7 +26185,6 @@
     "BiocNeighbors",
     "SingleCellExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27364,7 +26210,6 @@
     "S4Arrays",
     "DelayedArray",
     "SingleCellExperiment",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -27396,7 +26241,6 @@
     "EBImage",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "GenomicRanges",
     "DelayedArray",
     "MatrixGenerics",
@@ -27413,7 +26257,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27430,7 +26273,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27442,7 +26284,6 @@
     "XVector"
   ],
   "spacexr": [
-    "BiocFileCache",
     "SummarizedExperiment",
     "SpatialExperiment",
     "MatrixGenerics",
@@ -27466,7 +26307,6 @@
     "impute",
     "IRanges",
     "leapR",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27498,7 +26338,6 @@
     "Biobase",
     "annotate",
     "graph",
-    "BiocBaseUtils",
     "Biostrings",
     "S4Arrays",
     "XVector",
@@ -27515,7 +26354,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27533,7 +26371,6 @@
     "S4Vectors",
     "SingleCellExperiment",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27544,7 +26381,6 @@
     "AnnotationHub",
     "SparseArray",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "XVector",
     "KEGGREST",
     "Biostrings"
@@ -27567,7 +26403,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -27578,7 +26413,6 @@
     "SummarizedExperiment",
     "BiocGenerics",
     "SingleCellExperiment",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27595,7 +26429,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27663,8 +26496,7 @@
     "cigarillo",
     "UCSC.utils",
     "BiocIO",
-    "rtracklayer",
-    "BiocBaseUtils"
+    "rtracklayer"
   ],
   "spkTools": [
     "Biobase",
@@ -27709,8 +26541,7 @@
     "Biostrings",
     "BiocIO",
     "cigarillo",
-    "Rhtslib",
-    "BiocBaseUtils"
+    "Rhtslib"
   ],
   "splineTimeR": [
     "Biobase",
@@ -27723,7 +26554,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -27736,7 +26566,6 @@
     "SingleCellExperiment",
     "S4Vectors",
     "BiocGenerics",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -27793,10 +26622,8 @@
     "BSgenome",
     "biovizBase",
     "GenomeInfoDb",
-    "BiocBaseUtils",
     "SparseArray",
     "KEGGREST",
-    "BiocFileCache",
     "AnnotationFilter",
     "ProtGenerics",
     "VariantAnnotation",
@@ -27845,7 +26672,6 @@
     "Biobase",
     "BiocGenerics",
     "RUVSeq",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "IRanges",
@@ -27866,7 +26692,6 @@
     "pwalign",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "rtracklayer",
     "cigarillo",
     "BiocIO"
@@ -27912,7 +26737,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "BiocIO"
   ],
   "struct": [
@@ -27930,7 +26754,6 @@
     "XVector"
   ],
   "subSeq": [
-    "qvalue",
     "Biobase",
     "BiocGenerics"
   ],
@@ -27939,7 +26762,6 @@
     "Biostrings",
     "msa",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "S4Vectors",
     "IRanges",
@@ -27947,14 +26769,12 @@
     "Seqinfo",
     "MultipleAlignment",
     "Biobase",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "survClust": [
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -27992,7 +26812,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -28022,7 +26841,6 @@
     "Rhtslib",
     "UCSC.utils",
     "cigarillo",
-    "BiocBaseUtils",
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
@@ -28052,7 +26870,6 @@
     "BSgenome",
     "Rhtslib",
     "KEGGREST",
-    "BiocBaseUtils",
     "UCSC.utils",
     "cigarillo",
     "S4Arrays",
@@ -28152,8 +26969,7 @@
     "GenomicAlignments",
     "BiocIO",
     "Rhtslib",
-    "cigarillo",
-    "BiocBaseUtils"
+    "cigarillo"
   ],
   "tRanslatome": [
     "limma",
@@ -28165,7 +26981,6 @@
     "GOSemSim",
     "Heatplus",
     "Biobase",
-    "qvalue",
     "multtest",
     "S4Vectors",
     "IRanges",
@@ -28179,7 +26994,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "SparseArray",
     "Biostrings",
     "XVector"
@@ -28202,7 +27016,6 @@
     "S4Arrays",
     "DelayedArray",
     "XVector",
-    "BiocBaseUtils",
     "tRNA",
     "Structstrings",
     "rtracklayer",
@@ -28211,7 +27024,6 @@
     "GenomeInfoDb",
     "sparseMatrixStats",
     "AnnotationDbi",
-    "BiocFileCache",
     "SparseArray",
     "Modstrings",
     "GenomicAlignments",
@@ -28247,9 +27059,7 @@
     "Rhtslib",
     "SummarizedExperiment",
     "BiocIO",
-    "BiocFileCache",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "UCSC.utils",
@@ -28272,7 +27082,6 @@
     "ontoProc",
     "SummarizedExperiment",
     "AnnotationDbi",
-    "BiocFileCache",
     "Biobase",
     "S4Vectors",
     "graph",
@@ -28288,7 +27097,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "dir.expiry",
     "SparseArray",
     "Biostrings",
@@ -28308,7 +27116,6 @@
     "MatrixGenerics",
     "Biostrings",
     "AnnotationDbi",
-    "BiocFileCache",
     "KEGGgraph",
     "Rgraphviz",
     "graph",
@@ -28316,7 +27123,6 @@
     "S4Arrays",
     "DelayedArray",
     "XVector",
-    "BiocBaseUtils",
     "SparseArray"
   ],
   "ternarynet": [],
@@ -28324,12 +27130,10 @@
     "AnVILGCP",
     "MultiAssayExperiment",
     "AnVIL",
-    "BiocFileCache",
     "GenomicRanges",
     "RaggedExperiment",
     "S4Vectors",
     "TCGAutils",
-    "BiocBaseUtils",
     "GCPtools",
     "SummarizedExperiment",
     "Biobase",
@@ -28384,7 +27188,6 @@
     "S4Arrays",
     "DelayedArray",
     "UCSC.utils",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings",
     "Rsamtools",
@@ -28415,7 +27218,6 @@
     "SingleCellExperiment",
     "BiocGenerics",
     "S4Vectors",
-    "BiocFileCache",
     "MatrixGenerics",
     "GenomicRanges",
     "Biobase",
@@ -28458,14 +27260,12 @@
   ],
   "tidyexposomics": [
     "MultiAssayExperiment",
-    "BiocFileCache",
     "fenr",
     "limma",
     "S4Vectors",
     "SummarizedExperiment",
     "tidybulk",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -28498,14 +27298,12 @@
     "Biobase",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "XVector",
     "Biostrings",
     "BiocIO",
     "cigarillo",
     "Rhtslib",
-    "SparseArray",
-    "BiocBaseUtils"
+    "SparseArray"
   ],
   "tidyprint": [
     "S4Vectors",
@@ -28529,7 +27327,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -28541,7 +27338,6 @@
     "genefilter",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "limma",
     "MatrixGenerics",
     "AnnotationDbi",
@@ -28549,7 +27345,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -28581,9 +27376,7 @@
     "SparseArray",
     "XVector"
   ],
-  "tomoseqr": [
-    "BiocFileCache"
-  ],
+  "tomoseqr": [],
   "topGO": [
     "BiocGenerics",
     "graph",
@@ -28592,13 +27385,11 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
   ],
   "toppgene": [
-    "BiocFileCache",
     "IRanges",
     "S4Vectors",
     "BiocGenerics"
@@ -28616,7 +27407,6 @@
     "IRanges",
     "Seqinfo",
     "S4Arrays",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
@@ -28672,8 +27462,7 @@
     "BiocIO",
     "Biobase",
     "pwalign",
-    "KEGGREST",
-    "BiocBaseUtils"
+    "KEGGREST"
   ],
   "transcriptogramer": [
     "biomaRt",
@@ -28681,14 +27470,12 @@
     "RedeR",
     "topGO",
     "AnnotationDbi",
-    "BiocFileCache",
     "BiocGenerics",
     "graph",
     "Biobase",
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -28750,7 +27537,6 @@
     "S4Arrays",
     "DelayedArray",
     "Rhtslib",
-    "BiocBaseUtils",
     "GenomicAlignments",
     "KEGGREST",
     "SparseArray",
@@ -28780,7 +27566,6 @@
     "DelayedArray",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "scuttle",
     "MatrixGenerics",
     "SparseArray",
@@ -28836,7 +27621,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo",
     "XVector",
     "UCSC.utils",
@@ -28845,7 +27629,6 @@
     "biomaRt",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
@@ -28866,10 +27649,8 @@
     "XVector",
     "Biostrings",
     "KEGGREST",
-    "BiocBaseUtils",
     "Rsamtools",
     "GenomicAlignments",
-    "BiocFileCache",
     "Rhtslib",
     "cigarillo"
   ],
@@ -28883,7 +27664,6 @@
     "GenomicFeatures",
     "txdbmaker",
     "ensembldb",
-    "BiocFileCache",
     "AnnotationHub",
     "Biostrings",
     "Seqinfo",
@@ -28893,7 +27673,6 @@
     "S4Arrays",
     "DelayedArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "rtracklayer",
     "UCSC.utils",
@@ -28920,7 +27699,6 @@
   ],
   "uncoverappLib": [
     "Gviz",
-    "BiocFileCache",
     "S4Vectors",
     "OrganismDbi",
     "Rsamtools",
@@ -28946,7 +27724,6 @@
     "Rhtslib",
     "BiocIO",
     "KEGGREST",
-    "BiocBaseUtils",
     "AnnotationFilter",
     "ProtGenerics",
     "SummarizedExperiment",
@@ -29037,8 +27814,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
-    "BiocFileCache",
     "Biostrings",
     "XVector",
     "Seqinfo"
@@ -29066,7 +27841,6 @@
     "Biostrings",
     "rtracklayer",
     "KEGGREST",
-    "BiocBaseUtils",
     "rhdf5filters",
     "Rhdf5lib",
     "Rsamtools",
@@ -29079,13 +27853,11 @@
   ],
   "vsclust": [
     "limma",
-    "qvalue",
     "MultiAssayExperiment",
     "clusterProfiler",
     "DOSE",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -29109,8 +27881,7 @@
     "affy",
     "limma",
     "BiocGenerics",
-    "affyio",
-    "preprocessCore"
+    "affyio"
   ],
   "vtpnet": [
     "graph",
@@ -29124,7 +27895,6 @@
     "GenomicFeatures",
     "Biostrings",
     "AnnotationDbi",
-    "BiocFileCache",
     "snpStats",
     "VariantAnnotation",
     "AnnotationHub",
@@ -29133,7 +27903,6 @@
     "rtracklayer",
     "Biobase",
     "KEGGREST",
-    "BiocBaseUtils",
     "MatrixGenerics",
     "SummarizedExperiment",
     "Rsamtools",
@@ -29159,12 +27928,10 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocFileCache",
     "SparseArray",
     "XVector"
   ],
   "waddR": [
-    "BiocFileCache",
     "SingleCellExperiment",
     "SummarizedExperiment",
     "S4Vectors",
@@ -29200,9 +27967,7 @@
     "Biobase",
     "biomaRt",
     "KEGGREST",
-    "BiocBaseUtils",
-    "cigarillo",
-    "BiocFileCache"
+    "cigarillo"
   ],
   "wavFeatExt": [
     "DNAcopy"
@@ -29215,10 +27980,8 @@
     "annaffy",
     "vsn",
     "gcrma",
-    "qvalue",
     "BiocGenerics",
     "affyio",
-    "preprocessCore",
     "AnnotationDbi",
     "limma",
     "XVector",
@@ -29226,7 +27989,6 @@
     "IRanges",
     "S4Vectors",
     "KEGGREST",
-    "BiocBaseUtils",
     "Seqinfo"
   ],
   "weitrix": [
@@ -29252,7 +28014,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "BiocGenerics",
     "DelayedArray",
     "GenomicRanges",
@@ -29296,9 +28057,7 @@
     "DelayedArray",
     "GSEABase",
     "edgeR",
-    "BiocFileCache",
     "AnnotationDbi",
-    "BiocBaseUtils",
     "SparseArray",
     "annotate",
     "graph",
@@ -29322,12 +28081,10 @@
     "Seqinfo",
     "SummarizedExperiment",
     "Biobase",
-    "BiocBaseUtils",
     "XVector"
   ],
   "xenLite": [
     "SpatialExperiment",
-    "BiocFileCache",
     "S4Vectors",
     "SummarizedExperiment",
     "EBImage",
@@ -29345,7 +28102,6 @@
     "SparseArray",
     "h5mread",
     "rhdf5",
-    "BiocBaseUtils",
     "BiocIO",
     "XVector",
     "rhdf5filters",
@@ -29415,7 +28171,6 @@
     "SummarizedExperiment",
     "graph",
     "AnnotationDbi",
-    "BiocFileCache",
     "KEGGREST",
     "KEGGgraph",
     "Rgraphviz",
@@ -29433,7 +28188,6 @@
     "Seqinfo",
     "S4Arrays",
     "DelayedArray",
-    "BiocBaseUtils",
     "Biostrings",
     "dir.expiry",
     "SparseArray",
@@ -29458,7 +28212,6 @@
     "limma",
     "SparseArray",
     "KEGGREST",
-    "BiocBaseUtils",
     "XVector",
     "Biostrings"
   ]
