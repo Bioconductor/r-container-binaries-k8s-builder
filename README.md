@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 860 (40%)
 - **Failed:** 7 (0%)
-- **In Progress:** 243
-- **Not Started:** 1013
+- **In Progress:** 245
+- **Not Started:** 1011
 
 **Progress:** 40%
 ```
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (243)
+## In Progress (245)
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -107,6 +107,7 @@
 - ⏳ `DuckDBDataFrame`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
+- ⏳ `GeneRegionScan`
 - ⏳ `HiCBricks`
 - ⏳ `IgGeneUsage`
 - ⏳ `IntegratedLearner`
@@ -138,11 +139,10 @@
 - ⏳ `PepSetTest`
 - ⏳ `PhosR`
 - ⏳ `PhyloProfile`
-- ⏳ `Pirat`
 
-... and 193 more ...
+... and 195 more ...
 
-## Not Yet Started (1013)
+## Not Yet Started (1011)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 963 more ...
+... and 961 more ...
 
 ---
-*Last updated: 2026-12-29 21:46:57 UTC*
+*Last updated: 2026-12-29 21:49:00 UTC*
 *Packages with verified BBS status: 129*
