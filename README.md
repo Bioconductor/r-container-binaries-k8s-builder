@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 365 (17%)
+- **Successfully Built:** 366 (17%)
 - **Failed:** 1 (0%)
 - **In Progress:** 102
-- **Not Started:** 1655
+- **Not Started:** 1654
 
 **Progress:** 17%
 ```
 ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (365)
+## Successfully Built Packages (366)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocFileCache](https://bioconductor.org/packages/3.25/bioc/html/BiocFileCache.html) | [log](logs/BiocFileCache/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocFileCache) |
 | [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 
-*... and 315 more ...*
+*... and 316 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -89,7 +89,6 @@
 - ⏳ `Chicago`
 - ⏳ `ClusterJudge`
 - ⏳ `DEGseq`
-- ⏳ `DNABarcodeCompatibility`
 - ⏳ `DriverNet`
 - ⏳ `EMDomics`
 - ⏳ `EnMCB`
@@ -129,6 +128,7 @@
 - ⏳ `VERSO`
 - ⏳ `affxparser`
 - ⏳ `antiProfiles`
+- ⏳ `apbCatalogR`
 - ⏳ `biocthis`
 - ⏳ `brendaDb`
 - ⏳ `bugsigdbr`
@@ -136,7 +136,7 @@
 
 ... and 52 more ...
 
-## Not Yet Started (1655)
+## Not Yet Started (1654)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -188,8 +188,8 @@
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 
-... and 1605 more ...
+... and 1604 more ...
 
 ---
-*Last updated: 2026-12-29 18:42:26 UTC*
+*Last updated: 2026-12-29 18:43:38 UTC*
 *Packages with verified BBS status: 77*
