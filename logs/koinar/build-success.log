@@ -1,0 +1,75 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'koinar\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'koinar'
+also installing the dependencies ‘httptest’, ‘OrgMassSpecR’
+
+trying URL 'https://cloud.r-project.org/src/contrib/httptest_4.2.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/OrgMassSpecR_0.5-4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/koinar_1.9.0.tar.gz'
+* installing *source* package ‘httptest’ ...
+** this is package ‘httptest’ version ‘4.2.4’
+** package ‘httptest’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘httptest’ as ‘httptest_4.2.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (httptest)
+* installing *source* package ‘OrgMassSpecR’ ...
+** this is package ‘OrgMassSpecR’ version ‘0.5-4’
+** package ‘OrgMassSpecR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OrgMassSpecR’ as ‘OrgMassSpecR_0.5-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OrgMassSpecR)
+* installing *source* package ‘koinar’ ...
+** this is package ‘koinar’ version ‘1.9.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘koinar’ as ‘koinar_1.9.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (koinar)
+
+The downloaded source packages are in
+	‘/tmp/RtmphhH0j8/downloaded_packages’
+
+real	0m11.450s
+user	0m9.575s
+sys	0m1.837s
