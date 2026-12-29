@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 147 (6%)
-- **Failed:** 0 (0%)
-- **In Progress:** 268
-- **Not Started:** 1708
+- **Successfully Built:** 166 (7%)
+- **Failed:** 1 (0%)
+- **In Progress:** 253
+- **Not Started:** 1703
 
-**Progress:** 6%
+**Progress:** 7%
 ```
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (147)
+## Successfully Built Packages (166)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 
-*... and 97 more ...*
+*... and 116 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [scatterHatch](https://bioconductor.org/packages/3.25/bioc/html/scatterHatch.html) | [log](logs/scatterHatch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/scatterHatch) |
 | [seahtrue](https://bioconductor.org/packages/3.25/bioc/html/seahtrue.html) | [log](logs/seahtrue/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seahtrue) |
 | [semisup](https://bioconductor.org/packages/3.25/bioc/html/semisup.html) | [log](logs/semisup/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/semisup) |
 | [seq.hotSPOT](https://bioconductor.org/packages/3.25/bioc/html/seq.hotSPOT.html) | [log](logs/seq.hotSPOT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seq.hotSPOT) |
@@ -68,6 +67,7 @@
 | [splots](https://bioconductor.org/packages/3.25/bioc/html/splots.html) | [log](logs/splots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/splots) |
 | [ssize](https://bioconductor.org/packages/3.25/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssize) |
 | [ssrch](https://bioconductor.org/packages/3.25/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssrch) |
+| [stepNorm](https://bioconductor.org/packages/3.25/bioc/html/stepNorm.html) | [log](logs/stepNorm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/stepNorm) |
 | [survcomp](https://bioconductor.org/packages/3.25/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.25/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
@@ -76,7 +76,13 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (268)
+## Failed Packages (1)
+
+| Package | Log | BBS Status | Failure Reasons |
+|---------|-----|------------|------------------|
+| [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+
+## In Progress (253)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -128,9 +134,9 @@
 - ⏳ `HPiP`
 - ⏳ `HVP`
 
-... and 218 more ...
+... and 203 more ...
 
-## Not Yet Started (1708)
+## Not Yet Started (1703)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ACME`
@@ -182,8 +188,8 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSseq`
 
-... and 1658 more ...
+... and 1653 more ...
 
 ---
-*Last updated: 2026-12-29 17:56:26 UTC*
-*Packages with verified BBS status: 67*
+*Last updated: 2026-12-29 17:59:23 UTC*
+*Packages with verified BBS status: 69*

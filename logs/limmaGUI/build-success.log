@@ -1,0 +1,91 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'limmaGUI\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'limmaGUI'
+also installing the dependencies ‘R2HTML’, ‘tkrplot’
+
+trying URL 'https://cloud.r-project.org/src/contrib/R2HTML_2.3.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tkrplot_0.0-32.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/limmaGUI_1.91.0.tar.gz'
+* installing *source* package ‘R2HTML’ ...
+** this is package ‘R2HTML’ version ‘2.3.4’
+** package ‘R2HTML’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘R2HTML’ as ‘R2HTML_2.3.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (R2HTML)
+* installing *source* package ‘tkrplot’ ...
+** this is package ‘tkrplot’ version ‘0.0-32’
+** package ‘tkrplot’ successfully unpacked and MD5 sums checked
+** using staged installation
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I/usr/include/tcl8.6 -I/usr/include/tcl8.6  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c tcltkimg.c -o tcltkimg.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o tkrplot.so tcltkimg.o -L/usr/lib/x86_64-linux-gnu -ltcl8.6 -L/usr/lib/x86_64-linux-gnu -ltk8.6 -lX11 -lXss -lXext -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-tkrplot/00new/tkrplot/libs
+** R
+** byte-compile and prepare package for lazy loading
+Warning message:
+no DISPLAY variable so Tk is not available 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: no DISPLAY variable so Tk is not available
+Warning: loading Rplot failed
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+Warning: no DISPLAY variable so Tk is not available
+Warning: loading Rplot failed
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tkrplot’ as ‘tkrplot_0.0-32_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tkrplot)
+* installing *source* package ‘limmaGUI’ ...
+** this is package ‘limmaGUI’ version ‘1.91.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: no DISPLAY variable so Tk is not available
+Warning: loading Rplot failed
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: no DISPLAY variable so Tk is not available
+Warning: loading Rplot failed
+** testing if installed package can be loaded from final location
+Warning: no DISPLAY variable so Tk is not available
+Warning: loading Rplot failed
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘limmaGUI’ as ‘limmaGUI_1.91.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (limmaGUI)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4mROd0/downloaded_packages’
+
+real	0m32.779s
+user	0m23.701s
+sys	0m7.269s

@@ -1,0 +1,95 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'iCOBRA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'iCOBRA'
+also installing the dependencies ‘ROCR’, ‘prompter’, ‘SimpleUpset’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ROCR_1.0-12.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/prompter_1.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/SimpleUpset_0.1.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/iCOBRA_1.43.0.tar.gz'
+* installing *source* package ‘ROCR’ ...
+** this is package ‘ROCR’ version ‘1.0-12’
+** package ‘ROCR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ROCR’ as ‘ROCR_1.0-12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ROCR)
+* installing *source* package ‘prompter’ ...
+** this is package ‘prompter’ version ‘1.2.1’
+** package ‘prompter’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prompter’ as ‘prompter_1.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prompter)
+* installing *source* package ‘SimpleUpset’ ...
+** this is package ‘SimpleUpset’ version ‘0.1.6’
+** package ‘SimpleUpset’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SimpleUpset’ as ‘SimpleUpset_0.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SimpleUpset)
+* installing *source* package ‘iCOBRA’ ...
+** this is package ‘iCOBRA’ version ‘1.43.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘iCOBRA’ as ‘iCOBRA_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (iCOBRA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpmgGzMe/downloaded_packages’
+
+real	0m23.525s
+user	0m21.302s
+sys	0m3.338s
