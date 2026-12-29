@@ -280,16 +280,13 @@
     "bluster",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "BatchSVG": [
     "scry",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "BatchVaria": [
     "SummarizedExperiment",
@@ -316,7 +313,6 @@
   "BgeeDB": [
     "topGO",
     "zellkonverter",
-    "HDF5Array",
     "AnnotationDbi",
     "SingleCellExperiment",
     "SummarizedExperiment",
@@ -388,9 +384,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "BiocNeighbors": [
-    "beachmat"
-  ],
+  "BiocNeighbors": [],
   "BiocPkgDash": [
     "BiocPkgTools",
     "biocViews"
@@ -402,10 +396,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "BiocSingular": [
-    "ScaledMatrix",
-    "beachmat"
-  ],
+  "BiocSingular": [],
   "BiocSklearn": [
     "SummarizedExperiment"
   ],
@@ -578,9 +569,7 @@
     "BiocSingular",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "GEOquery",
-    "ScaledMatrix",
-    "beachmat"
+    "GEOquery"
   ],
   "CPSM": [
     "SummarizedExperiment"
@@ -604,9 +593,7 @@
     "PCAtools",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CRISPRseek": [
     "GenomicFeatures",
@@ -710,18 +697,15 @@
   "CellMentor": [
     "SingleR",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "CellMixS": [
     "BiocNeighbors",
     "scater",
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "beachmat",
     "scuttle",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "CellNOptR": [],
   "CellTrails": [
@@ -864,8 +848,7 @@
   "ClusterGVis": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "scuttle",
-    "beachmat"
+    "scuttle"
   ],
   "CoCiteStats": [
     "AnnotationDbi",
@@ -974,8 +957,7 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "SingleCellExperiment",
-    "beachmat"
+    "SingleCellExperiment"
   ],
   "DEWSeq": [
     "DESeq2",
@@ -1104,10 +1086,7 @@
     "KEGGREST"
   ],
   "DelayedTensor": [
-    "HDF5Array",
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "DenoIST": [
     "SpatialExperiment",
@@ -1217,7 +1196,6 @@
     "globaltest",
     "safe",
     "KEGGREST",
-    "HDF5Array",
     "SummarizedExperiment",
     "GSEABase",
     "SingleCellExperiment",
@@ -1246,7 +1224,6 @@
     "SummarizedExperiment",
     "annotate",
     "AnnotationDbi",
-    "HDF5Array",
     "SingleCellExperiment",
     "SpatialExperiment",
     "KEGGREST"
@@ -1635,7 +1612,6 @@
     "cigarillo"
   ],
   "GSVA": [
-    "HDF5Array",
     "SummarizedExperiment",
     "GSEABase",
     "SingleCellExperiment",
@@ -1648,8 +1624,7 @@
     "SummarizedExperiment"
   ],
   "GeDi": [
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "GeneBreak": [
     "QDNAseq",
@@ -1776,7 +1751,6 @@
   ],
   "GenomicScores": [
     "AnnotationHub",
-    "HDF5Array",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -1857,7 +1831,6 @@
     "SummarizedExperiment",
     "VariantAnnotation"
   ],
-  "HDF5Array": [],
   "HELP": [],
   "HERON": [
     "SummarizedExperiment"
@@ -1910,7 +1883,6 @@
     "GenomicDataCommons",
     "MultiAssayExperiment",
     "RaggedExperiment",
-    "HDF5Array",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -2118,8 +2090,7 @@
   ],
   "LoomExperiment": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "HDF5Array"
+    "SummarizedExperiment"
   ],
   "LymphoSeq": [
     "msa",
@@ -2130,10 +2101,8 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "MACSr": [
     "ExperimentHub",
@@ -2169,10 +2138,8 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "MEDIPS": [
     "BSgenome",
@@ -2230,9 +2197,7 @@
     "DESeq2",
     "SummarizedExperiment"
   ],
-  "MOFA2": [
-    "HDF5Array"
-  ],
+  "MOFA2": [],
   "MOGAMUN": [],
   "MOMA": [
     "MultiAssayExperiment",
@@ -2627,9 +2592,7 @@
   "NewWave": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "NoRCE": [
     "KEGGREST",
@@ -2741,9 +2704,7 @@
     "cigarillo"
   ],
   "PCAtools": [
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "PECA": [
     "genefilter",
@@ -3060,7 +3021,6 @@
     "KEGGREST",
     "enrichplot",
     "GOSemSim",
-    "HDF5Array",
     "DOSE"
   ],
   "RITAN": [
@@ -3070,7 +3030,6 @@
     "AnnotationFilter",
     "topGO",
     "zellkonverter",
-    "HDF5Array",
     "AnnotationDbi",
     "rtracklayer",
     "Rsamtools",
@@ -3268,7 +3227,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "AnnotationHub",
-    "HDF5Array",
     "KEGGREST",
     "GenomicAlignments",
     "cigarillo"
@@ -3303,9 +3261,7 @@
   ],
   "ReactomeGSA": [
     "BiocSingular",
-    "SummarizedExperiment",
-    "ScaledMatrix",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "ReactomePA": [
     "AnnotationDbi",
@@ -3355,7 +3311,6 @@
     "AnnotationFilter",
     "cigarillo"
   ],
-  "ResidualMatrix": [],
   "Rhisat2": [
     "txdbmaker",
     "SGSeq",
@@ -3477,17 +3432,13 @@
   "SCArray": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "SCArray.sat": [
     "SCArray",
     "BiocSingular",
     "SummarizedExperiment",
-    "SingleCellExperiment",
-    "ScaledMatrix",
-    "beachmat"
+    "SingleCellExperiment"
   ],
   "SCOPE": [
     "Rsamtools",
@@ -3596,8 +3547,7 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "SWATH2stats": [
     "biomaRt",
@@ -3607,13 +3557,11 @@
   "SanityR": [
     "scuttle",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "Scale4C": [
     "SummarizedExperiment"
   ],
-  "ScaledMatrix": [],
   "SemDist": [
     "AnnotationDbi",
     "annotate",
@@ -3640,9 +3588,7 @@
     "SeqArray"
   ],
   "Seqtometry": [
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "ShortRead": [
     "Rsamtools",
@@ -3694,8 +3640,7 @@
     "SingleCellExperiment"
   ],
   "SingleR": [
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "Site2Target": [],
   "SomaticSignatures": [
@@ -3730,7 +3675,6 @@
     "SummarizedExperiment",
     "BiocNeighbors",
     "CardinalIO",
-    "beachmat",
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
@@ -3751,8 +3695,7 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "SingleCellExperiment",
-    "beachmat"
+    "SingleCellExperiment"
   ],
   "SpatialCPie": [
     "SummarizedExperiment"
@@ -3801,8 +3744,7 @@
   "SplineDV": [
     "scuttle",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "SpotClean": [
     "SummarizedExperiment",
@@ -3814,21 +3756,17 @@
     "SummarizedExperiment",
     "BiocNeighbors",
     "SingleCellExperiment",
-    "escheR",
-    "beachmat"
+    "escheR"
   ],
   "StabMap": [
     "BiocNeighbors",
     "SummarizedExperiment",
-    "BiocSingular",
-    "beachmat",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "StatescopeR": [
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scrapper",
-    "beachmat",
     "BiocNeighbors"
   ],
   "Statial": [
@@ -3884,7 +3822,6 @@
     "singscore",
     "SummarizedExperiment",
     "sva",
-    "HDF5Array",
     "GSEABase",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -3958,8 +3895,7 @@
   ],
   "TENxIO": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "HDF5Array"
+    "SummarizedExperiment"
   ],
   "TEQC": [
     "Rsamtools"
@@ -4072,10 +4008,8 @@
     "AnnotationDbi",
     "GOSemSim",
     "DOSE",
-    "beachmat",
     "BiocSingular",
-    "KEGGREST",
-    "ScaledMatrix"
+    "KEGGREST"
   ],
   "TileDBArray": [],
   "TissueEnrich": [
@@ -4115,8 +4049,7 @@
   "UCell": [
     "BiocNeighbors",
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "UMI4Cats": [
     "SummarizedExperiment",
@@ -4168,10 +4101,8 @@
     "SummarizedExperiment",
     "scater",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "VDJdive": [
     "SingleCellExperiment",
@@ -4224,7 +4155,6 @@
     "rtracklayer",
     "KEGGREST",
     "AnnotationHub",
-    "HDF5Array",
     "biomaRt",
     "ensembldb",
     "biovizBase",
@@ -4261,8 +4191,7 @@
     "TENxIO",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "HDF5Array"
+    "SummarizedExperiment"
   ],
   "VplotR": [
     "GenomicAlignments",
@@ -4296,8 +4225,7 @@
     "SingleCellExperiment",
     "SpatialExperiment",
     "SummarizedExperiment",
-    "VisiumIO",
-    "HDF5Array"
+    "VisiumIO"
   ],
   "YAPSA": [
     "SomaticSignatures",
@@ -4402,10 +4330,8 @@
     "scater",
     "apeglm",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "alabaster": [
     "alabaster.matrix",
@@ -4416,7 +4342,6 @@
     "alabaster.string",
     "alabaster.vcf",
     "alabaster.mae",
-    "HDF5Array",
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -4439,26 +4364,21 @@
     "alabaster.se",
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
-  "alabaster.matrix": [
-    "HDF5Array"
-  ],
+  "alabaster.matrix": [],
   "alabaster.ranges": [],
   "alabaster.sce": [
     "SingleCellExperiment",
     "alabaster.se",
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "alabaster.se": [
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "alabaster.spatial": [
     "SpatialExperiment",
@@ -4467,8 +4387,7 @@
     "SummarizedExperiment",
     "alabaster.se",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "alabaster.string": [],
   "alabaster.treese": [
@@ -4479,8 +4398,7 @@
     "SummarizedExperiment",
     "alabaster.se",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
@@ -4496,7 +4414,6 @@
     "alabaster.matrix",
     "KEGGREST",
     "GenomicAlignments",
-    "HDF5Array",
     "cigarillo"
   ],
   "altcdfenvs": [
@@ -4604,16 +4521,14 @@
     "alabaster.se",
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "augere.gsea": [
     "augere.de",
     "alabaster.se",
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "augere.screen": [
     "metapod",
@@ -4621,19 +4536,16 @@
     "alabaster.se",
     "SummarizedExperiment",
     "alabaster.ranges",
-    "alabaster.matrix",
-    "HDF5Array"
+    "alabaster.matrix"
   ],
   "augere.solo": [
     "scrapper",
     "scater",
-    "beachmat",
     "BiocNeighbors",
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "awst": [
     "SummarizedExperiment"
@@ -4642,8 +4554,7 @@
     "bluster",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "ballgown": [
     "sva",
@@ -4679,23 +4590,15 @@
     "SummarizedExperiment",
     "BiocNeighbors",
     "BiocSingular",
-    "scuttle",
-    "ResidualMatrix",
-    "ScaledMatrix",
-    "beachmat"
+    "scuttle"
   ],
   "bayNorm": [
     "SingleCellExperiment",
     "SummarizedExperiment"
   ],
   "baySeq": [],
-  "beachmat": [],
-  "beachmat.hdf5": [
-    "beachmat",
-    "HDF5Array"
-  ],
+  "beachmat.hdf5": [],
   "beachmat.tiledb": [
-    "beachmat",
     "TileDBArray"
   ],
   "beadarray": [
@@ -4713,8 +4616,7 @@
   ],
   "betterChromVAR": [
     "SummarizedExperiment",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "bettr": [
     "SummarizedExperiment"
@@ -4811,10 +4713,8 @@
     "SingleCellExperiment",
     "scater",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "blima": [
     "beadarray",
@@ -4822,8 +4722,7 @@
     "KEGGREST"
   ],
   "bluster": [
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "bnbc": [
     "SummarizedExperiment",
@@ -5036,7 +4935,6 @@
   "cellNexus": [
     "SummarizedExperiment",
     "SingleCellExperiment",
-    "HDF5Array",
     "zellkonverter"
   ],
   "cellbaseR": [
@@ -5054,7 +4952,6 @@
     "SummarizedExperiment",
     "SingleCellExperiment",
     "scrapper",
-    "beachmat",
     "BiocNeighbors"
   ],
   "cfDNAPro": [
@@ -5082,9 +4979,7 @@
     "annotate",
     "KEGGREST"
   ],
-  "chihaya": [
-    "HDF5Array"
-  ],
+  "chihaya": [],
   "chimeraviz": [
     "Gviz",
     "ensembldb",
@@ -5206,8 +5101,6 @@
     "scater",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "beachmat",
-    "ScaledMatrix",
     "scuttle"
   ],
   "clusterProfiler": [
@@ -5286,8 +5179,7 @@
     "bluster",
     "SingleCellExperiment",
     "SpatialExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "condiments": [
     "slingshot",
@@ -5297,19 +5189,15 @@
     "distinct",
     "scater",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "conformeR": [
     "SummarizedExperiment",
     "SingleCellExperiment",
     "lemur",
     "glmGamPoi",
-    "HDF5Array",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "consICA": [
     "SummarizedExperiment",
@@ -5320,7 +5208,6 @@
   "consensusOV": [
     "GSVA",
     "genefu",
-    "HDF5Array",
     "SummarizedExperiment",
     "GSEABase",
     "SingleCellExperiment",
@@ -5525,7 +5412,6 @@
     "GSVA",
     "SummarizedExperiment",
     "KEGGREST",
-    "HDF5Array",
     "GSEABase",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -5604,9 +5490,7 @@
     "SummarizedExperiment",
     "BiocNeighbors",
     "pcaMethods",
-    "BiocSingular",
-    "beachmat",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "dbSequence": [
     "rtracklayer",
@@ -5662,7 +5546,6 @@
     "scrapper",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "beachmat",
     "BiocNeighbors"
   ],
   "deepSNV": [
@@ -5764,10 +5647,8 @@
     "SingleCellExperiment",
     "scater",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "dittoSeq": [
     "SummarizedExperiment",
@@ -5912,7 +5793,6 @@
     "BSgenome",
     "TFBSTools",
     "Rsamtools",
-    "beachmat",
     "BiocNeighbors",
     "KEGGREST",
     "rtracklayer",
@@ -5930,7 +5810,6 @@
     "enrichplot",
     "GOSemSim",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
     "BiocSingular",
     "AnnotationHub",
@@ -5940,7 +5819,6 @@
     "metapod",
     "KEGGREST",
     "DOSE",
-    "ScaledMatrix",
     "BSgenome",
     "TFBSTools",
     "Rsamtools",
@@ -6316,8 +6194,6 @@
     "AnnotationDbi"
   ],
   "glmGamPoi": [
-    "beachmat",
-    "HDF5Array",
     "SummarizedExperiment",
     "SingleCellExperiment"
   ],
@@ -6583,10 +6459,8 @@
     "bluster",
     "DECIPHER",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "iSEEu": [
     "iSEE",
@@ -6677,7 +6551,6 @@
     "GenomicDataCommons",
     "MultiAssayExperiment",
     "RaggedExperiment",
-    "HDF5Array",
     "KEGGREST",
     "rtracklayer",
     "Rsamtools",
@@ -6777,8 +6650,7 @@
   ],
   "jvecfor": [
     "BiocNeighbors",
-    "bluster",
-    "beachmat"
+    "bluster"
   ],
   "karioCaS": [
     "SummarizedExperiment",
@@ -6847,17 +6719,13 @@
     "scater",
     "BiocNeighbors",
     "scuttle",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "lemur": [
     "SingleCellExperiment",
     "SummarizedExperiment",
     "glmGamPoi",
-    "HDF5Array",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "levi": [
     "SummarizedExperiment"
@@ -6976,8 +6844,7 @@
   ],
   "mbkmeans": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "mesa": [
     "qsea",
@@ -7081,8 +6948,7 @@
     "VariantAnnotation"
   ],
   "methylTFR": [
-    "SummarizedExperiment",
-    "HDF5Array"
+    "SummarizedExperiment"
   ],
   "methylVCF": [
     "Rsamtools",
@@ -7174,9 +7040,7 @@
     "scater",
     "BiocNeighbors",
     "scuttle",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaDash": [
     "iSEE",
@@ -7192,9 +7056,7 @@
     "miaViz",
     "MultiAssayExperiment",
     "DECIPHER",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaSim": [
     "TreeSummarizedExperiment",
@@ -7212,9 +7074,7 @@
     "scater",
     "BiocNeighbors",
     "scuttle",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "miaViz": [
     "mia",
@@ -7226,10 +7086,8 @@
     "bluster",
     "DECIPHER",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "microRNA": [],
   "microbiomeExplorer": [
@@ -7245,9 +7103,7 @@
     "BiocNeighbors",
     "SingleCellExperiment",
     "BiocSingular",
-    "SummarizedExperiment",
-    "beachmat",
-    "ScaledMatrix"
+    "SummarizedExperiment"
   ],
   "mimager": [
     "affyPLM",
@@ -7568,10 +7424,8 @@
     "scater",
     "SummarizedExperiment",
     "BiocSingular",
-    "beachmat",
     "QFeatures",
     "BiocNeighbors",
-    "ScaledMatrix",
     "MultiAssayExperiment",
     "AnnotationFilter"
   ],
@@ -7603,7 +7457,6 @@
     "GSVA",
     "annotate",
     "AnnotationDbi",
-    "HDF5Array",
     "SummarizedExperiment",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -7613,7 +7466,6 @@
     "SummarizedExperiment",
     "AnnotationHub",
     "ExperimentHub",
-    "HDF5Array",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -7718,10 +7570,8 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "pepVet": [
     "cleaver"
@@ -7741,14 +7591,11 @@
     "AnnotationDbi",
     "DESeq2",
     "apeglm",
-    "rhdf5client",
     "phantasusLite",
     "SummarizedExperiment",
     "KEGGREST"
   ],
-  "phantasusLite": [
-    "rhdf5client"
-  ],
+  "phantasusLite": [],
   "phenoTest": [
     "annotate",
     "Category",
@@ -7779,7 +7626,6 @@
     "GSVA",
     "SummarizedExperiment",
     "BiocSet",
-    "HDF5Array",
     "GSEABase",
     "SingleCellExperiment",
     "SpatialExperiment",
@@ -7813,8 +7659,7 @@
   ],
   "poem": [
     "BiocNeighbors",
-    "bluster",
-    "beachmat"
+    "bluster"
   ],
   "pogos": [
     "ontoProc",
@@ -7871,7 +7716,6 @@
     "GenomicAlignments",
     "BSgenome",
     "AnnotationHub",
-    "HDF5Array",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -8121,9 +7965,7 @@
   ],
   "regionalpcs": [
     "PCAtools",
-    "beachmat",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "regioneR": [
     "BSgenome",
@@ -8185,7 +8027,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "rhdf5client": [],
   "rhinotypeR": [
     "MultipleAlignment",
     "MSA2dist",
@@ -8326,7 +8167,6 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "scrapper",
-    "beachmat",
     "BiocNeighbors"
   ],
   "scBubbletree": [],
@@ -8334,8 +8174,7 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "UCell",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "scCompoundDE": [
     "SingleCellExperiment",
@@ -8356,18 +8195,15 @@
     "SingleCellExperiment",
     "SummarizedExperiment",
     "bluster",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "scDotPlot": [
     "scater",
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "scECODA": [
     "DESeq2",
@@ -8406,15 +8242,12 @@
     "SummarizedExperiment",
     "SingleCellExperiment"
   ],
-  "scPCA": [
-    "ScaledMatrix"
-  ],
+  "scPCA": [],
   "scProkaR": [
     "bluster",
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocNeighbors",
-    "beachmat"
+    "BiocNeighbors"
   ],
   "scQTLtools": [
     "DESeq2",
@@ -8484,7 +8317,6 @@
     "scrapper",
     "bluster",
     "SingleR",
-    "beachmat",
     "BiocNeighbors",
     "SummarizedExperiment"
   ],
@@ -8511,10 +8343,8 @@
     "SingleCellExperiment",
     "scuttle",
     "SummarizedExperiment",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "sccomp": [
     "SingleCellExperiment",
@@ -8556,7 +8386,6 @@
     "AnnotationFilter"
   ],
   "scrapper": [
-    "beachmat",
     "BiocNeighbors"
   ],
   "screenCounter": [
@@ -8587,14 +8416,11 @@
   "scry": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "BiocSingular",
-    "ScaledMatrix",
-    "beachmat"
+    "BiocSingular"
   ],
   "scuttle": [
     "SingleCellExperiment",
-    "SummarizedExperiment",
-    "beachmat"
+    "SummarizedExperiment"
   ],
   "sechm": [
     "SummarizedExperiment"
@@ -8674,13 +8500,11 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
     "BiocSingular",
     "SpatialExperiment",
     "RUVSeq",
     "KEGGREST",
-    "ScaledMatrix",
     "EDASeq",
     "ShortRead",
     "Rsamtools",
@@ -8699,7 +8523,6 @@
     "SummarizedExperiment",
     "AnnotationDbi",
     "ExperimentHub",
-    "HDF5Array",
     "GSEABase",
     "DOSE",
     "AnnotationHub",
@@ -8732,8 +8555,7 @@
   "simPIC": [
     "SingleCellExperiment",
     "SummarizedExperiment",
-    "scuttle",
-    "beachmat"
+    "scuttle"
   ],
   "simplifyEnrichment": [
     "AnnotationDbi",
@@ -8778,8 +8600,7 @@
     "SpatialExperiment",
     "SummarizedExperiment",
     "BiocNeighbors",
-    "SingleCellExperiment",
-    "beachmat"
+    "SingleCellExperiment"
   ],
   "smoppix": [
     "SummarizedExperiment",
@@ -8876,7 +8697,6 @@
     "scrapper",
     "scuttle",
     "SummarizedExperiment",
-    "beachmat",
     "BiocNeighbors"
   ],
   "splicelogic": [
@@ -8897,8 +8717,7 @@
     "nnSVG",
     "SummarizedExperiment",
     "scuttle",
-    "SingleCellExperiment",
-    "beachmat"
+    "SingleCellExperiment"
   ],
   "spqn": [
     "SummarizedExperiment"
@@ -9214,8 +9033,6 @@
   "transformGamPoi": [
     "glmGamPoi",
     "SummarizedExperiment",
-    "HDF5Array",
-    "beachmat",
     "SingleCellExperiment"
   ],
   "transmogR": [
@@ -9240,10 +9057,8 @@
     "SummarizedExperiment",
     "KEGGREST",
     "scuttle",
-    "beachmat",
     "BiocNeighbors",
-    "BiocSingular",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "triplex": [],
   "txcutr": [
@@ -9309,9 +9124,7 @@
     "zellkonverter",
     "scuttle",
     "SingleCellExperiment",
-    "BiocSingular",
-    "beachmat",
-    "ScaledMatrix"
+    "BiocSingular"
   ],
   "vidger": [
     "DESeq2",
@@ -9327,7 +9140,6 @@
   ],
   "vmrseq": [
     "bumphunter",
-    "HDF5Array",
     "SummarizedExperiment",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -9414,7 +9226,6 @@
   "xenLite": [
     "SpatialExperiment",
     "SummarizedExperiment",
-    "HDF5Array",
     "SingleCellExperiment",
     "TENxIO"
   ],
