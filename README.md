@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 980 (46%)
+- **Successfully Built:** 989 (46%)
 - **Failed:** 7 (0%)
-- **In Progress:** 273
+- **In Progress:** 264
 - **Not Started:** 863
 
 **Progress:** 46%
@@ -16,7 +16,7 @@
 ███████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (980)
+## Successfully Built Packages (989)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 930 more ...*
+*... and 939 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [transite](https://bioconductor.org/packages/3.25/bioc/html/transite.html) | [log](logs/transite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/transite) |
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.25/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/trio) |
 | [triplex](https://bioconductor.org/packages/3.25/bioc/html/triplex.html) | [log](logs/triplex/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/triplex) |
@@ -72,6 +71,7 @@
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.25/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weaver) |
 | [widgetTools](https://bioconductor.org/packages/3.25/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/widgetTools) |
+| [woven](https://bioconductor.org/packages/3.25/bioc/html/woven.html) | [log](logs/woven/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/woven) |
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
@@ -88,7 +88,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (273)
+## In Progress (264)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
@@ -104,7 +104,6 @@
 - ⏳ `CNORfuzzy`
 - ⏳ `CNORode`
 - ⏳ `CNVRanger`
-- ⏳ `CNViz`
 - ⏳ `COTAN`
 - ⏳ `CellBench`
 - ⏳ `CellTrails`
@@ -139,8 +138,9 @@
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
 - ⏳ `MSstatsBig`
+- ⏳ `MSstatsBioNet`
 
-... and 223 more ...
+... and 214 more ...
 
 ## Not Yet Started (863)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 813 more ...
 
 ---
-*Last updated: 2026-12-29 23:13:01 UTC*
-*Packages with verified BBS status: 130*
+*Last updated: 2026-12-29 23:15:22 UTC*
+*Packages with verified BBS status: 131*

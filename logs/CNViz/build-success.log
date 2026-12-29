@@ -1,0 +1,135 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'CNViz\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'CNViz'
+also installing the dependencies ‘regioneR’, ‘bezier’, ‘cn.mops’, ‘karyoploteR’, ‘CopyNumberPlots’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/regioneR_1.47.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/bezier_1.1.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cn.mops_1.61.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/karyoploteR_1.41.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CopyNumberPlots_1.31.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CNViz_1.23.0.tar.gz'
+* installing *source* package ‘regioneR’ ...
+** this is package ‘regioneR’ version ‘1.47.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘regioneR’ as ‘regioneR_1.47.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (regioneR)
+* installing *source* package ‘bezier’ ...
+** this is package ‘bezier’ version ‘1.1.2’
+** package ‘bezier’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bezier’ as ‘bezier_1.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bezier)
+* installing *source* package ‘cn.mops’ ...
+** this is package ‘cn.mops’ version ‘1.61.0’
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R_init_cnmops.c -o R_init_cnmops.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c cnmops.cpp -o cnmops.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c segment.cpp -o segment.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o cn.mops.so R_init_cnmops.o cnmops.o segment.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-cn.mops/00new/cn.mops/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cn.mops’ as ‘cn.mops_1.61.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cn.mops)
+* installing *source* package ‘CNViz’ ...
+** this is package ‘CNViz’ version ‘1.23.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CNViz’ as ‘CNViz_1.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CNViz)
+* installing *source* package ‘karyoploteR’ ...
+** this is package ‘karyoploteR’ version ‘1.41.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘karyoploteR’ as ‘karyoploteR_1.41.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (karyoploteR)
+* installing *source* package ‘CopyNumberPlots’ ...
+** this is package ‘CopyNumberPlots’ version ‘1.31.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CopyNumberPlots’ as ‘CopyNumberPlots_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CopyNumberPlots)
+
+The downloaded source packages are in
+	‘/tmp/RtmpJoEonq/downloaded_packages’
+
+real	2m13.784s
+user	1m55.442s
+sys	0m13.898s
