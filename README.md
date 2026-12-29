@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 744 (35%)
+- **Successfully Built:** 750 (35%)
 - **Failed:** 6 (0%)
-- **In Progress:** 284
-- **Not Started:** 1089
+- **In Progress:** 299
+- **Not Started:** 1068
 
 **Progress:** 35%
 ```
 █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (744)
+## Successfully Built Packages (750)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 694 more ...*
+*... and 700 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -87,8 +87,9 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (284)
+## In Progress (299)
 - ⏳ `ACME`
+- ⏳ `Anaquin`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
@@ -109,11 +110,18 @@
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `DECIPHER`
+- ⏳ `DEFormats`
+- ⏳ `DEGreport`
+- ⏳ `DELocal`
+- ⏳ `DEWSeq`
+- ⏳ `DEsubs`
 - ⏳ `DMRScan`
 - ⏳ `DNAshapeR`
 - ⏳ `DRIMSeq`
 - ⏳ `DelayedTensor`
 - ⏳ `DuckDBDataFrame`
+- ⏳ `EBSEA`
+- ⏳ `EGAD`
 - ⏳ `EnrichedHeatmap`
 - ⏳ `GMRP`
 - ⏳ `GeDi`
@@ -122,26 +130,18 @@
 - ⏳ `GenomicDataCommons`
 - ⏳ `GenomicDistributions`
 - ⏳ `GenomicTuples`
+- ⏳ `Glimma`
 - ⏳ `GrafGen`
 - ⏳ `HELP`
-- ⏳ `HERON`
+- ⏳ `HTSFilter`
 - ⏳ `HiCBricks`
-- ⏳ `IFAA`
-- ⏳ `ISLET`
+- ⏳ `HybridExpress`
 - ⏳ `IgGeneUsage`
 - ⏳ `IntrinsicScan`
-- ⏳ `IsoBayes`
-- ⏳ `KEGGREST`
-- ⏳ `LACHESIS`
-- ⏳ `LRDE`
-- ⏳ `LimROTS`
-- ⏳ `LipidTrend`
-- ⏳ `MBASED`
-- ⏳ `MBQN`
 
-... and 234 more ...
+... and 249 more ...
 
-## Not Yet Started (1089)
+## Not Yet Started (1068)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -157,7 +157,6 @@
 - ⏸️ `AUCell`
 - ⏸️ `AffiXcan`
 - ⏸️ `AgiMicroRna`
-- ⏸️ `Anaquin`
 - ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
@@ -192,9 +191,10 @@
 - ⏸️ `BioNet`
 - ⏸️ `Bioc.gff`
 - ⏸️ `BiocCheck`
+- ⏸️ `BiocHubsShiny`
 
-... and 1039 more ...
+... and 1018 more ...
 
 ---
-*Last updated: 2026-12-29 20:44:19 UTC*
+*Last updated: 2026-12-29 20:49:29 UTC*
 *Packages with verified BBS status: 125*
