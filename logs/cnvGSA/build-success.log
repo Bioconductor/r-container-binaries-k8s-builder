@@ -1,0 +1,51 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'cnvGSA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'cnvGSA'
+also installing the dependency ‘cnvGSAdata’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/cnvGSAdata_1.51.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cnvGSA_1.59.0.tar.gz'
+* installing *source* package ‘cnvGSA’ ...
+** this is package ‘cnvGSA’ version ‘1.59.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cnvGSA’ as ‘cnvGSA_1.59.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cnvGSA)
+* installing *source* package ‘cnvGSAdata’ ...
+** this is package ‘cnvGSAdata’ version ‘1.51.0’
+** using staged installation
+** data
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cnvGSAdata’ as ‘cnvGSAdata_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cnvGSAdata)
+
+The downloaded source packages are in
+	‘/tmp/RtmpF8cxkC/downloaded_packages’
+
+real	0m19.615s
+user	0m16.581s
+sys	0m2.208s

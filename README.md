@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 815 (38%)
-- **Failed:** 6 (0%)
-- **In Progress:** 261
-- **Not Started:** 1041
+- **Successfully Built:** 825 (38%)
+- **Failed:** 7 (0%)
+- **In Progress:** 258
+- **Not Started:** 1033
 
-**Progress:** 38%
+**Progress:** 39%
 ```
 ███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (815)
+## Successfully Built Packages (825)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 765 more ...*
+*... and 775 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,18 +76,19 @@
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (6)
+## Failed Packages (7)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (261)
+## In Progress (258)
 - ⏳ `ACME`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
@@ -105,12 +106,11 @@
 - ⏳ `CorNetto`
 - ⏳ `DAssemble`
 - ⏳ `DECIPHER`
-- ⏳ `DMRScan`
-- ⏳ `DNAshapeR`
-- ⏳ `DRIMSeq`
 - ⏳ `DelayedTensor`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `EnrichedHeatmap`
+- ⏳ `GBScleanR`
+- ⏳ `GDSArray`
 - ⏳ `GMRP`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
@@ -138,10 +138,11 @@
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MultiOmicsBridge`
 - ⏳ `MultimodalExperiment`
+- ⏳ `MultipleAlignment`
 
-... and 211 more ...
+... and 208 more ...
 
-## Not Yet Started (1041)
+## Not Yet Started (1033)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 991 more ...
+... and 983 more ...
 
 ---
-*Last updated: 2026-12-29 21:31:32 UTC*
-*Packages with verified BBS status: 127*
+*Last updated: 2026-12-29 21:36:10 UTC*
+*Packages with verified BBS status: 128*

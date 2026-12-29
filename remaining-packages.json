@@ -475,7 +475,6 @@
     "rtracklayer",
     "biovizBase",
     "GenomicFeatures",
-    "bamsignals",
     "AnnotationDbi",
     "cn.mops",
     "GenomicAlignments",
@@ -770,7 +769,6 @@
     "rtracklayer",
     "biovizBase",
     "GenomicFeatures",
-    "bamsignals",
     "AnnotationDbi",
     "BSgenome",
     "GenomicAlignments",
@@ -839,8 +837,6 @@
     "GenomicAlignments",
     "cigarillo"
   ],
-  "DMRScan": [],
-  "DNAshapeR": [],
   "DNEA": [
     "AnnotationDbi",
     "genefilter",
@@ -865,7 +861,6 @@
     "biomaRt",
     "cigarillo"
   ],
-  "DRIMSeq": [],
   "DaMiRseq": [
     "EDASeq",
     "sva",
@@ -1221,11 +1216,8 @@
     "GOSemSim",
     "KEGGREST"
   ],
-  "GDSAnnotator": [],
   "GDSArray": [],
-  "GENESIS": [
-    "SeqVarTools"
-  ],
+  "GENESIS": [],
   "GExPipe": [
     "AnnotationDbi",
     "biomaRt",
@@ -2469,7 +2461,6 @@
     "AnnotationDbi",
     "AnnotationFilter",
     "VariantAnnotation",
-    "SeqVarTools",
     "GenomicFeatures",
     "rtracklayer",
     "KEGGREST",
@@ -2993,7 +2984,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "SeqVarTools": [],
   "Seqtometry": [],
   "ShortRead": [
     "Rsamtools",
@@ -3210,7 +3200,6 @@
     "Rsamtools",
     "cigarillo"
   ],
-  "TDbasedUFEadv": [],
   "TEKRABber": [
     "AnnotationHub",
     "apeglm",
@@ -3624,7 +3613,6 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.ranges",
     "alabaster.se",
     "alabaster.sce",
     "alabaster.spatial",
@@ -3647,24 +3635,18 @@
     "Rsamtools"
   ],
   "alabaster.mae": [
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
-  "alabaster.ranges": [],
   "alabaster.sce": [
     "SingleCellExperiment",
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
-  "alabaster.se": [
-    "alabaster.ranges"
-  ],
+  "alabaster.se": [],
   "alabaster.spatial": [
     "SpatialExperiment",
     "alabaster.sce",
     "SingleCellExperiment",
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
   "alabaster.string": [],
   "alabaster.treese": [
@@ -3672,8 +3654,7 @@
     "alabaster.sce",
     "alabaster.string",
     "SingleCellExperiment",
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
@@ -3684,7 +3665,6 @@
     "rtracklayer",
     "BSgenome",
     "GenomicFeatures",
-    "alabaster.ranges",
     "KEGGREST",
     "GenomicAlignments",
     "cigarillo"
@@ -3776,19 +3756,16 @@
     "genefilter"
   ],
   "augere.de": [
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
   "augere.gsea": [
     "augere.de",
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
   "augere.screen": [
     "metapod",
     "augere.de",
-    "alabaster.se",
-    "alabaster.ranges"
+    "alabaster.se"
   ],
   "augere.solo": [
     "scater",
@@ -3820,7 +3797,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "bamsignals": [],
   "barbieQ": [],
   "batchCorr": [],
   "batchelor": [
@@ -4190,7 +4166,6 @@
     "pwalign",
     "cigarillo"
   ],
-  "chromDraw": [],
   "chromPlot": [
     "biomaRt",
     "AnnotationDbi",
@@ -4293,7 +4268,6 @@
   "cn.mops": [
     "Rsamtools"
   ],
-  "cnvGSA": [],
   "coRdon": [],
   "codelink": [
     "annotate",
@@ -4529,7 +4503,6 @@
     "SingleCellExperiment"
   ],
   "crupR": [
-    "bamsignals",
     "Rsamtools",
     "rtracklayer",
     "GenomicAlignments",
@@ -5048,7 +5021,6 @@
   ],
   "fourSynergy": [
     "karyoploteR",
-    "bamsignals",
     "AnnotationDbi",
     "regioneR",
     "Rsamtools",
@@ -5609,7 +5581,6 @@
     "rtracklayer",
     "biovizBase",
     "GenomicFeatures",
-    "bamsignals",
     "AnnotationDbi",
     "VariantAnnotation",
     "BSgenome",
@@ -5642,9 +5613,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "lantern": [
-    "SeqVarTools"
-  ],
+  "lantern": [],
   "leapR": [],
   "lefser": [
     "mia",
@@ -6180,7 +6149,6 @@
   ],
   "normalize450K": [],
   "normr": [
-    "bamsignals",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments",
@@ -7069,7 +7037,6 @@
   ],
   "segmenter": [
     "ChIPseeker",
-    "bamsignals",
     "AnnotationDbi",
     "enrichplot",
     "GenomicFeatures",
