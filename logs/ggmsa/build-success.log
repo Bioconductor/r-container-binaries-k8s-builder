@@ -1,0 +1,139 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ggmsa\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ggmsa'
+also installing the dependencies ‘shades’, ‘ggfittext’, ‘seqmagick’, ‘gggenes’, ‘statebins’
+
+trying URL 'https://cloud.r-project.org/src/contrib/shades_1.5.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggfittext_0.10.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/seqmagick_0.1.9.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/gggenes_0.7.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/statebins_1.4.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ggmsa_1.21.1.tar.gz'
+* installing *source* package ‘shades’ ...
+** this is package ‘shades’ version ‘1.5.0’
+** package ‘shades’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shades’ as ‘shades_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shades)
+* installing *source* package ‘seqmagick’ ...
+** this is package ‘seqmagick’ version ‘0.1.9’
+** package ‘seqmagick’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘seqmagick’ as ‘seqmagick_0.1.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (seqmagick)
+* installing *source* package ‘statebins’ ...
+** this is package ‘statebins’ version ‘1.4.0’
+** package ‘statebins’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Warning in structure(list(abbrev = c("AL", "AK", "AZ", "AR", "CA", "CO",  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘statebins’ as ‘statebins_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (statebins)
+* installing *source* package ‘ggfittext’ ...
+** this is package ‘ggfittext’ version ‘0.10.4’
+** package ‘ggfittext’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggfittext’ as ‘ggfittext_0.10.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggfittext)
+* installing *source* package ‘ggmsa’ ...
+** this is package ‘ggmsa’ version ‘1.21.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggmsa’ as ‘ggmsa_1.21.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggmsa)
+* installing *source* package ‘gggenes’ ...
+** this is package ‘gggenes’ version ‘0.7.0’
+** package ‘gggenes’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gggenes’ as ‘gggenes_0.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gggenes)
+
+The downloaded source packages are in
+	‘/tmp/RtmpLxAKdw/downloaded_packages’
+
+real	0m42.359s
+user	0m37.155s
+sys	0m5.900s
