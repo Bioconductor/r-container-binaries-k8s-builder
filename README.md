@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 182 (8%)
+- **Successfully Built:** 191 (8%)
 - **Failed:** 1 (0%)
-- **In Progress:** 244
+- **In Progress:** 235
 - **Not Started:** 1696
 
-**Progress:** 8%
+**Progress:** 9%
 ```
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (182)
+## Successfully Built Packages (191)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 
-*... and 132 more ...*
+*... and 141 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [seahtrue](https://bioconductor.org/packages/3.25/bioc/html/seahtrue.html) | [log](logs/seahtrue/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seahtrue) |
 | [semisup](https://bioconductor.org/packages/3.25/bioc/html/semisup.html) | [log](logs/semisup/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/semisup) |
 | [seq.hotSPOT](https://bioconductor.org/packages/3.25/bioc/html/seq.hotSPOT.html) | [log](logs/seq.hotSPOT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seq.hotSPOT) |
 | [seqLogo](https://bioconductor.org/packages/3.25/bioc/html/seqLogo.html) | [log](logs/seqLogo/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqLogo) |
@@ -73,6 +72,7 @@
 | [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
 | [ternarynet](https://bioconductor.org/packages/3.25/bioc/html/ternarynet.html) | [log](logs/ternarynet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ternarynet) |
 | [tidysbml](https://bioconductor.org/packages/3.25/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tidysbml) |
+| [timeOmics](https://bioconductor.org/packages/3.25/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timeOmics) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (244)
+## In Progress (235)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -99,7 +99,6 @@
 - ⏳ `Chicago`
 - ⏳ `Clomial`
 - ⏳ `ClusterJudge`
-- ⏳ `ClusterSignificance`
 - ⏳ `ComPrAn`
 - ⏳ `DART`
 - ⏳ `DCATS`
@@ -133,8 +132,9 @@
 - ⏳ `HPiP`
 - ⏳ `HVP`
 - ⏳ `Harman`
+- ⏳ `HuBMAPR`
 
-... and 194 more ...
+... and 185 more ...
 
 ## Not Yet Started (1696)
 - ⏸️ `ABarray`
@@ -191,5 +191,5 @@
 ... and 1646 more ...
 
 ---
-*Last updated: 2026-12-29 18:03:46 UTC*
-*Packages with verified BBS status: 69*
+*Last updated: 2026-12-29 18:07:08 UTC*
+*Packages with verified BBS status: 70*
