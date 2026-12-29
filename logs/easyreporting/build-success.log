@@ -1,0 +1,90 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'easyreporting\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'easyreporting'
+also installing the dependencies ‘aroma.light’, ‘distill’, ‘EDASeq’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/aroma.light_3.45.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/distill_1.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/EDASeq_2.49.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/easyreporting_1.27.0.tar.gz'
+* installing *source* package ‘aroma.light’ ...
+** this is package ‘aroma.light’ version ‘3.45.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘aroma.light’ as ‘aroma.light_3.45.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (aroma.light)
+* installing *source* package ‘distill’ ...
+** this is package ‘distill’ version ‘1.6’
+** package ‘distill’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘distill’ as ‘distill_1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (distill)
+* installing *source* package ‘easyreporting’ ...
+** this is package ‘easyreporting’ version ‘1.27.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘easyreporting’ as ‘easyreporting_1.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (easyreporting)
+* installing *source* package ‘EDASeq’ ...
+** this is package ‘EDASeq’ version ‘2.49.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EDASeq’ as ‘EDASeq_2.49.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EDASeq)
+
+The downloaded source packages are in
+	‘/tmp/RtmpsqnRhn/downloaded_packages’
+
+real	0m54.489s
+user	0m31.604s
+sys	0m5.198s
