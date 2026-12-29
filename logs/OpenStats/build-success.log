@@ -1,0 +1,409 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'OpenStats\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'OpenStats'
+also installing the dependencies ‘unmarked’, ‘rapportools’, ‘AICcmodavg’, ‘summarytools’
+
+trying URL 'https://cloud.r-project.org/src/contrib/unmarked_1.5.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rapportools_1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/AICcmodavg_2.3-4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/summarytools_1.1.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/OpenStats_1.27.0.tar.gz'
+* installing *source* package ‘unmarked’ ...
+** this is package ‘unmarked’ version ‘1.5.2’
+** package ‘unmarked’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:247,
+                 from /mnt/library/RcppEigen/include/Eigen/Dense:1,
+                 from /mnt/library/RcppEigen/include/RcppEigenForward.h:28,
+                 from /mnt/library/RcppEigen/include/RcppEigen.h:25,
+                 from RcppExports.cpp:5:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:52:40: warning: ignoring attributes on template argument ‘__m128i’ [-Wignored-attributes]
+   52 | typedef eigen_packet_wrapper<__m128i, 0> Packet4i;
+      |                                        ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:53:40: warning: ignoring attributes on template argument ‘__m128i’ [-Wignored-attributes]
+   53 | typedef eigen_packet_wrapper<__m128i, 1> Packet16b;
+      |                                        ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:54:40: warning: ignoring attributes on template argument ‘__m128i’ [-Wignored-attributes]
+   54 | typedef eigen_packet_wrapper<__m128i, 4> Packet4ui;
+      |                                        ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:55:40: warning: ignoring attributes on template argument ‘__m128i’ [-Wignored-attributes]
+   55 | typedef eigen_packet_wrapper<__m128i, 5> Packet2l;
+      |                                        ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:58:28: warning: ignoring attributes on template argument ‘__m128’ [-Wignored-attributes]
+   58 | struct is_arithmetic<__m128> {
+      |                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:62:29: warning: ignoring attributes on template argument ‘__m128i’ [-Wignored-attributes]
+   62 | struct is_arithmetic<__m128i> {
+      |                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:66:29: warning: ignoring attributes on template argument ‘__m128d’ [-Wignored-attributes]
+   66 | struct is_arithmetic<__m128d> {
+      |                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:304:32: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  304 | struct unpacket_traits<Packet4f> {
+      |                                ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:317:32: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  317 | struct unpacket_traits<Packet2d> {
+      |                                ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:1873:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+ 1873 | EIGEN_STRONG_INLINE void ptranspose(PacketBlock<Packet4f, 4>& kernel) {
+      |                                                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/PacketMath.h:1877:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+ 1877 | EIGEN_STRONG_INLINE void ptranspose(PacketBlock<Packet2d, 2>& kernel) {
+      |                                                            ^
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:248:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:206:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  206 | struct sse_predux_common<Packet4f, Op> {
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux(const Packet&) [with Packet = __vector(4) float; typename unpacket_traits<T>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:221:34: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  221 |   return sse_predux_impl<Packet4f>::run(a);
+      |                                  ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_mul(const Packet&) [with Packet = __vector(4) float; typename unpacket_traits<T>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:226:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  226 |   return sse_predux_mul_impl<Packet4f>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_min(const Packet&) [with Packet = __vector(4) float; typename unpacket_traits<T>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:231:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  231 |   return sse_predux_min_impl<Packet4f>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_min(const Packet&) [with int NaNPropagation = 2; Packet = __vector(4) float; typename unpacket_traits<PacketType>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:236:61: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  236 |   return sse_predux_min_prop_impl<PropagateNumbers, Packet4f>::run(a);
+      |                                                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_min(const Packet&) [with int NaNPropagation = 1; Packet = __vector(4) float; typename unpacket_traits<PacketType>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:241:57: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  241 |   return sse_predux_min_prop_impl<PropagateNaN, Packet4f>::run(a);
+      |                                                         ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_max(const Packet&) [with Packet = __vector(4) float; typename unpacket_traits<T>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:246:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  246 |   return sse_predux_max_impl<Packet4f>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_max(const Packet&) [with int NaNPropagation = 2; Packet = __vector(4) float; typename unpacket_traits<PacketType>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:251:61: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  251 |   return sse_predux_max_prop_impl<PropagateNumbers, Packet4f>::run(a);
+      |                                                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_max(const Packet&) [with int NaNPropagation = 1; Packet = __vector(4) float; typename unpacket_traits<PacketType>::type = float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:256:57: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+  256 |   return sse_predux_max_prop_impl<PropagateNaN, Packet4f>::run(a);
+      |                                                         ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: At global scope:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:267:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  267 | struct sse_predux_common<Packet2d, Op> {
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux(const Packet&) [with Packet = __vector(2) double; typename unpacket_traits<T>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:277:34: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  277 |   return sse_predux_impl<Packet2d>::run(a);
+      |                                  ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_mul(const Packet&) [with Packet = __vector(2) double; typename unpacket_traits<T>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:282:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  282 |   return sse_predux_mul_impl<Packet2d>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_min(const Packet&) [with Packet = __vector(2) double; typename unpacket_traits<T>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:287:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  287 |   return sse_predux_min_impl<Packet2d>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_min(const Packet&) [with int NaNPropagation = 2; Packet = __vector(2) double; typename unpacket_traits<PacketType>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:292:61: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  292 |   return sse_predux_min_prop_impl<PropagateNumbers, Packet2d>::run(a);
+      |                                                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_min(const Packet&) [with int NaNPropagation = 1; Packet = __vector(2) double; typename unpacket_traits<PacketType>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:297:57: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  297 |   return sse_predux_min_prop_impl<PropagateNaN, Packet2d>::run(a);
+      |                                                         ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<T>::type Eigen::internal::predux_max(const Packet&) [with Packet = __vector(2) double; typename unpacket_traits<T>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:302:38: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  302 |   return sse_predux_max_impl<Packet2d>::run(a);
+      |                                      ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_max(const Packet&) [with int NaNPropagation = 2; Packet = __vector(2) double; typename unpacket_traits<PacketType>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:307:61: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  307 |   return sse_predux_max_prop_impl<PropagateNumbers, Packet2d>::run(a);
+      |                                                             ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h: In function ‘typename Eigen::internal::unpacket_traits<PacketType>::type Eigen::internal::predux_max(const Packet&) [with int NaNPropagation = 1; Packet = __vector(2) double; typename unpacket_traits<PacketType>::type = double]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Reductions.h:312:57: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+  312 |   return sse_predux_max_prop_impl<PropagateNaN, Packet2d>::run(a);
+      |                                                         ^
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:250:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/MathFunctions.h: In function ‘Packet Eigen::internal::prsqrt(const Packet&) [with Packet = __vector(4) float]’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/MathFunctions.h:49:57: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+   49 |   return generic_rsqrt_newton_step<Packet4f, /*Steps=*/1>::run(x, _mm_rsqrt_ps(x));
+      |                                                         ^
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:202:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Complex.h: At global scope:
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/Default/ConjHelper.h:16:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+   16 |   struct conj_helper<PACKET_REAL, PACKET_CPLX, false, false> {                                                      \
+      |                                                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Complex.h:211:1: note: in expansion of macro ‘EIGEN_MAKE_CONJ_HELPER_CPLX_REAL’
+  211 | EIGEN_MAKE_CONJ_HELPER_CPLX_REAL(Packet2cf, Packet4f)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/Default/ConjHelper.h:26:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet4f’ {aka ‘__m128’} [-Wignored-attributes]
+   26 |   struct conj_helper<PACKET_CPLX, PACKET_REAL, false, false> {                                                      \
+      |                                                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Complex.h:211:1: note: in expansion of macro ‘EIGEN_MAKE_CONJ_HELPER_CPLX_REAL’
+  211 | EIGEN_MAKE_CONJ_HELPER_CPLX_REAL(Packet2cf, Packet4f)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/Default/ConjHelper.h:16:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+   16 |   struct conj_helper<PACKET_REAL, PACKET_CPLX, false, false> {                                                      \
+      |                                                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Complex.h:384:1: note: in expansion of macro ‘EIGEN_MAKE_CONJ_HELPER_CPLX_REAL’
+  384 | EIGEN_MAKE_CONJ_HELPER_CPLX_REAL(Packet1cd, Packet2d)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/Default/ConjHelper.h:26:60: warning: ignoring attributes on template argument ‘Eigen::internal::Packet2d’ {aka ‘__m128d’} [-Wignored-attributes]
+   26 |   struct conj_helper<PACKET_CPLX, PACKET_REAL, false, false> {                                                      \
+      |                                                            ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/arch/SSE/Complex.h:384:1: note: in expansion of macro ‘EIGEN_MAKE_CONJ_HELPER_CPLX_REAL’
+  384 | EIGEN_MAKE_CONJ_HELPER_CPLX_REAL(Packet1cd, Packet2d)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:189:
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h: In instantiation of ‘struct Eigen::internal::find_best_packet<float, 4>’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/Matrix.h:24:58:   required from ‘struct Eigen::internal::traits<Eigen::Matrix<float, 4, 1> >’
+   24 |   typedef typename find_best_packet<Scalar_, size>::type PacketScalar;
+      |                                                          ^~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:303:54:   required from ‘struct Eigen::internal::traits<Eigen::Quaternion<float> >’
+  303 |   enum { Alignment = internal::traits<Coefficients>::Alignment, Flags = LvalueBit };
+      |                                                      ^~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/arch/Geometry_SIMD.h:26:46:   required from here
+   26 |     ResAlignment = traits<Quaternion<float> >::Alignment
+      |                                              ^~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:48: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<float>::type’ {aka ‘__m128’} [-Wignored-attributes]
+  274 |           bool Stop = Size == Dynamic || (Size % unpacket_traits<PacketType>::size) == 0 ||
+      |                                          ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<float>::type’ {aka ‘__m128’} [-Wignored-attributes]
+  274 |           bool Stop = Size == Dynamic || (Size % unpacket_traits<PacketType>::size) == 0 ||
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+  275 |                       is_same<PacketType, typename unpacket_traits<PacketType>::half>::value>
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<float>::type’ {aka ‘__m128’} [-Wignored-attributes]
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::unpacket_traits<__vector(4) float>::half’ {aka ‘__m128’} [-Wignored-attributes]
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:290:89: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<float>::type’ {aka ‘__m128’} [-Wignored-attributes]
+  290 |   typedef typename find_best_packet_helper<Size, typename packet_traits<T>::type>::type type;
+      |                                                                                         ^~~~
+In file included from /mnt/library/RcppEigen/include/Eigen/Core:327:
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h: In instantiation of ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<float, 4, 1>, 0>’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:269:7:   required from ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<float, 4, 1>, 1>’
+  269 | class DenseCoeffsBase<Derived, WriteAccessors> : public DenseCoeffsBase<Derived, ReadOnlyAccessors> {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:467:7:   required from ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<float, 4, 1>, 3>’
+  467 | class DenseCoeffsBase<Derived, DirectWriteAccessors> : public DenseCoeffsBase<Derived, WriteAccessors> {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseBase.h:38:7:   required from ‘class Eigen::DenseBase<Eigen::Matrix<float, 4, 1> >’
+   38 | class DenseBase
+      |       ^~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/MatrixBase.h:52:7:   required from ‘class Eigen::MatrixBase<Eigen::Matrix<float, 4, 1> >’
+   52 | class MatrixBase : public DenseBase<Derived> {
+      |       ^~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:95:7:   required from ‘class Eigen::PlainObjectBase<Eigen::Matrix<float, 4, 1> >’
+   95 | class PlainObjectBase : public internal::dense_xpr_base<Derived>::type {
+      |       ^~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/Matrix.h:186:7:   required from ‘class Eigen::Matrix<float, 4, 1>’
+  186 | class Matrix : public PlainObjectBase<Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>> {
+      |       ^~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:45:50:   required from ‘class Eigen::QuaternionBase<Eigen::Quaternion<float> >’
+   45 |   typedef typename Coefficients::CoeffReturnType CoeffReturnType;
+      |                                                  ^~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:308:7:   required from ‘class Eigen::Quaternion<float>’
+  308 | class Quaternion : public QuaternionBase<Quaternion<Scalar_, Options_> > {
+      |       ^~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/arch/Geometry_SIMD.h:28:114:   required from here
+   28 |   static inline Quaternion<float> run(const QuaternionBase<Derived>& _a, const QuaternionBase<OtherDerived>& _b) {
+      |                                                                                                                  ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<float>::type’ {aka ‘__m128’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h: In instantiation of ‘struct Eigen::internal::find_best_packet<double, 4>’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/Matrix.h:24:58:   required from ‘struct Eigen::internal::traits<Eigen::Matrix<double, 4, 1> >’
+   24 |   typedef typename find_best_packet<Scalar_, size>::type PacketScalar;
+      |                                                          ^~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:303:54:   required from ‘struct Eigen::internal::traits<Eigen::Quaternion<double> >’
+  303 |   enum { Alignment = internal::traits<Coefficients>::Alignment, Flags = LvalueBit };
+      |                                                      ^~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/arch/Geometry_SIMD.h:88:98:   required from here
+   88 |   enum { BAlignment = traits<OtherDerived>::Alignment, ResAlignment = traits<Quaternion<double> >::Alignment };
+      |                                                                                                  ^~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:48: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+  274 |           bool Stop = Size == Dynamic || (Size % unpacket_traits<PacketType>::size) == 0 ||
+      |                                          ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+  274 |           bool Stop = Size == Dynamic || (Size % unpacket_traits<PacketType>::size) == 0 ||
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+  275 |                       is_same<PacketType, typename unpacket_traits<PacketType>::half>::value>
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:274:90: warning: ignoring attributes on template argument ‘Eigen::internal::unpacket_traits<__vector(2) double>::half’ {aka ‘__m128d’} [-Wignored-attributes]
+/mnt/library/RcppEigen/include/Eigen/src/Core/util/XprHelper.h:290:89: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+  290 |   typedef typename find_best_packet_helper<Size, typename packet_traits<T>::type>::type type;
+      |                                                                                         ^~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h: In instantiation of ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<double, 4, 1>, 0>’:
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:269:7:   required from ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<double, 4, 1>, 1>’
+  269 | class DenseCoeffsBase<Derived, WriteAccessors> : public DenseCoeffsBase<Derived, ReadOnlyAccessors> {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:467:7:   required from ‘class Eigen::DenseCoeffsBase<Eigen::Matrix<double, 4, 1>, 3>’
+  467 | class DenseCoeffsBase<Derived, DirectWriteAccessors> : public DenseCoeffsBase<Derived, WriteAccessors> {
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseBase.h:38:7:   required from ‘class Eigen::DenseBase<Eigen::Matrix<double, 4, 1> >’
+   38 | class DenseBase
+      |       ^~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/MatrixBase.h:52:7:   required from ‘class Eigen::MatrixBase<Eigen::Matrix<double, 4, 1> >’
+   52 | class MatrixBase : public DenseBase<Derived> {
+      |       ^~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:95:7:   required from ‘class Eigen::PlainObjectBase<Eigen::Matrix<double, 4, 1> >’
+   95 | class PlainObjectBase : public internal::dense_xpr_base<Derived>::type {
+      |       ^~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Core/Matrix.h:186:7:   required from ‘class Eigen::Matrix<double, 4, 1>’
+  186 | class Matrix : public PlainObjectBase<Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>> {
+      |       ^~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:45:50:   required from ‘class Eigen::QuaternionBase<Eigen::Quaternion<double> >’
+   45 |   typedef typename Coefficients::CoeffReturnType CoeffReturnType;
+      |                                                  ^~~~~~~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/Quaternion.h:308:7:   required from ‘class Eigen::Quaternion<double>’
+  308 | class Quaternion : public QuaternionBase<Quaternion<Scalar_, Options_> > {
+      |       ^~~~~~~~~~
+/mnt/library/RcppEigen/include/Eigen/src/Geometry/arch/Geometry_SIMD.h:90:115:   required from here
+   90 |   static inline Quaternion<double> run(const QuaternionBase<Derived>& _a, const QuaternionBase<OtherDerived>& _b) {
+      |                                                                                                                   ^
+/mnt/library/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c detfuns.cpp -o detfuns.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c distprob.cpp -o distprob.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c distr.cpp -o distr.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c get_lik_trans.cpp -o get_lik_trans.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c get_mlogit.cpp -o get_mlogit.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_distsamp.cpp -o nll_distsamp.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_distsampOpen.cpp -o nll_distsampOpen.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_gdistremoval.cpp -o nll_gdistremoval.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_gdistsamp.cpp -o nll_gdistsamp.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_gmultmix.cpp -o nll_gmultmix.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_gpcount.cpp -o nll_gpcount.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_multinomPois.cpp -o nll_multinomPois.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_multmixOpen.cpp -o nll_multmixOpen.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_nmixTTD.cpp -o nll_nmixTTD.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occu.cpp -o nll_occu.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuCOP.cpp -o nll_occuCOP.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuMS.cpp -o nll_occuMS.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuMulti.cpp -o nll_occuMulti.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuPEN.cpp -o nll_occuPEN.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuRN.cpp -o nll_occuRN.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_occuTTD.cpp -o nll_occuTTD.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_pcount.cpp -o nll_pcount.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nll_pcountOpen.cpp -o nll_pcountOpen.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c pifun.cpp -o pifun.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c tranprobs.cpp -o tranprobs.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DSTRICT_R_HEADERS -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c utils.cpp -o utils.o
+(cd TMB; /usr/local/lib/R/bin/Rscript \
+--no-save --no-restore compile.R '')
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+make[1]: Entering directory '/tmp/RtmpwoVSFH/R.INSTALL2e29a70f68/unmarked/src/TMB'
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I"/mnt/library/TMB/include" -I"/mnt/library/RcppEigen/include"   -DTMB_EIGEN_DISABLE_WARNINGS   -DTMB_LIB_INIT=R_init_unmarked_TMBExports  -DCPPAD_FRAMEWORK -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/TMB/include' -I'/mnt/library/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c unmarked_TMBExports.cpp -o unmarked_TMBExports.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o unmarked_TMBExports.so unmarked_TMBExports.o -L/usr/local/lib/R/lib -lR
+make[1]: Leaving directory '/tmp/RtmpwoVSFH/R.INSTALL2e29a70f68/unmarked/src/TMB'
+[1] TRUE
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o unmarked.so RcppExports.o detfuns.o distprob.o distr.o get_lik_trans.o get_mlogit.o nll_distsamp.o nll_distsampOpen.o nll_gdistremoval.o nll_gdistsamp.o nll_gmultmix.o nll_gpcount.o nll_multinomPois.o nll_multmixOpen.o nll_nmixTTD.o nll_occu.o nll_occuCOP.o nll_occuMS.o nll_occuMulti.o nll_occuPEN.o nll_occuRN.o nll_occuTTD.o nll_pcount.o nll_pcountOpen.o pifun.o tranprobs.o utils.o -llapack -lblas -lgfortran -lm -lquadmath -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-unmarked/00new/unmarked/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘unmarked’ as ‘unmarked_1.5.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (unmarked)
+* installing *source* package ‘rapportools’ ...
+** this is package ‘rapportools’ version ‘1.2’
+** package ‘rapportools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rapportools’ as ‘rapportools_1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rapportools)
+* installing *source* package ‘AICcmodavg’ ...
+** this is package ‘AICcmodavg’ version ‘2.3-4’
+** package ‘AICcmodavg’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘AICcmodavg’ as ‘AICcmodavg_2.3-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (AICcmodavg)
+* installing *source* package ‘summarytools’ ...
+** this is package ‘summarytools’ version ‘1.1.5’
+** package ‘summarytools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: no DISPLAY variable so Tk is not available
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: no DISPLAY variable so Tk is not available
+** testing if installed package can be loaded from final location
+Warning: no DISPLAY variable so Tk is not available
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘summarytools’ as ‘summarytools_1.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (summarytools)
+* installing *source* package ‘OpenStats’ ...
+** this is package ‘OpenStats’ version ‘1.27.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘OpenStats’ as ‘OpenStats_1.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (OpenStats)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp0URAuz/downloaded_packages’
+
+real	6m41.892s
+user	5m53.142s
+sys	0m33.649s

@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 385 (18%)
+- **Successfully Built:** 404 (19%)
 - **Failed:** 1 (0%)
-- **In Progress:** 102
-- **Not Started:** 1635
+- **In Progress:** 170
+- **Not Started:** 1548
 
-**Progress:** 18%
+**Progress:** 19%
 ```
 █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (385)
+## Successfully Built Packages (404)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,18 +46,15 @@
 | [Biobase](https://bioconductor.org/packages/3.25/bioc/html/Biobase.html) | [log](logs/Biobase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Biobase) |
 | [BiocBaseUtils](https://bioconductor.org/packages/3.25/bioc/html/BiocBaseUtils.html) | [log](logs/BiocBaseUtils/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocBaseUtils) |
 
-*... and 335 more ...*
+*... and 354 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [sparsenetgls](https://bioconductor.org/packages/3.25/bioc/html/sparsenetgls.html) | [log](logs/sparsenetgls/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/sparsenetgls) |
-| [specL](https://bioconductor.org/packages/3.25/bioc/html/specL.html) | [log](logs/specL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/specL) |
-| [spikeLI](https://bioconductor.org/packages/3.25/bioc/html/spikeLI.html) | [log](logs/spikeLI/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spikeLI) |
-| [splots](https://bioconductor.org/packages/3.25/bioc/html/splots.html) | [log](logs/splots/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/splots) |
 | [ssize](https://bioconductor.org/packages/3.25/bioc/html/ssize.html) | [log](logs/ssize/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssize) |
 | [ssrch](https://bioconductor.org/packages/3.25/bioc/html/ssrch.html) | [log](logs/ssrch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssrch) |
 | [statTarget](https://bioconductor.org/packages/3.25/bioc/html/statTarget.html) | [log](logs/statTarget/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/statTarget) |
 | [stepNorm](https://bioconductor.org/packages/3.25/bioc/html/stepNorm.html) | [log](logs/stepNorm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/stepNorm) |
+| [subSeq](https://bioconductor.org/packages/3.25/bioc/html/subSeq.html) | [log](logs/subSeq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/subSeq) |
 | [survcomp](https://bioconductor.org/packages/3.25/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.25/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
@@ -65,9 +62,12 @@
 | [ternarynet](https://bioconductor.org/packages/3.25/bioc/html/ternarynet.html) | [log](logs/ternarynet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ternarynet) |
 | [tidysbml](https://bioconductor.org/packages/3.25/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tidysbml) |
 | [timeOmics](https://bioconductor.org/packages/3.25/bioc/html/timeOmics.html) | [log](logs/timeOmics/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timeOmics) |
+| [timecourse](https://bioconductor.org/packages/3.25/bioc/html/timecourse.html) | [log](logs/timecourse/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timecourse) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
+| [tkWidgets](https://bioconductor.org/packages/3.25/bioc/html/tkWidgets.html) | [log](logs/tkWidgets/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tkWidgets) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
+| [twilight](https://bioconductor.org/packages/3.25/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twilight) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
@@ -82,17 +82,27 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (102)
+## In Progress (170)
+- ⏳ `ACME`
+- ⏳ `AIMS`
+- ⏳ `ANF`
+- ⏳ `BayesKnockdown`
+- ⏳ `BioQC`
 - ⏳ `BiocBook`
 - ⏳ `BiocBuildReporter`
 - ⏳ `BrowserViz`
+- ⏳ `CGHbase`
+- ⏳ `CMA`
 - ⏳ `ChemmineOB`
 - ⏳ `ChemmineR`
 - ⏳ `Chicago`
 - ⏳ `ClusterJudge`
+- ⏳ `ConsensusClusterPlus`
 - ⏳ `DEGseq`
+- ⏳ `DFP`
 - ⏳ `DriverNet`
 - ⏳ `EBImage`
+- ⏳ `EBarrays`
 - ⏳ `EMDomics`
 - ⏳ `EnMCB`
 - ⏳ `FamAgg`
@@ -100,9 +110,16 @@
 - ⏳ `GCPtools`
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
+- ⏳ `GSEAlm`
+- ⏳ `GWASTools`
+- ⏳ `GeneExpressionSignature`
+- ⏳ `GeneSelectMMD`
+- ⏳ `HELP`
+- ⏳ `HEM`
 - ⏳ `HMMcopy`
 - ⏳ `HPiP`
 - ⏳ `Harman`
+- ⏳ `HybridMTest`
 - ⏳ `IHW`
 - ⏳ `ISAnalytics`
 - ⏳ `Icens`
@@ -110,45 +127,25 @@
 - ⏳ `MACSQuantifyR`
 - ⏳ `MPFE`
 - ⏳ `MSstatsConvert`
+- ⏳ `MethPed`
 - ⏳ `MiCARA`
-- ⏳ `OPWeight`
-- ⏳ `OSTA.data`
-- ⏳ `OpenStats`
-- ⏳ `Oscope`
-- ⏳ `PLSDAbatch`
-- ⏳ `Path2PPI`
-- ⏳ `PathNet`
-- ⏳ `RGSEA`
-- ⏳ `RLassoCox`
-- ⏳ `RankProd`
-- ⏳ `Rbwa`
-- ⏳ `Rhdf5lib`
-- ⏳ `Rigraphlib`
-- ⏳ `Rsubread`
-- ⏳ `S4Cartographer`
-- ⏳ `S4Vectors`
-- ⏳ `SCBN`
-- ⏳ `SNPRelate`
-- ⏳ `SharedObject`
-- ⏳ `VERSO`
-- ⏳ `affxparser`
-- ⏳ `antiProfiles`
+- ⏳ `MiChip`
+- ⏳ `MiPP`
+- ⏳ `Mulcom`
+- ⏳ `NOISeq`
 
-... and 52 more ...
+... and 120 more ...
 
-## Not Yet Started (1635)
+## Not Yet Started (1548)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
-- ⏸️ `ACME`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
-- ⏸️ `AIMS`
 - ⏸️ `ALDEx2`
-- ⏸️ `ANF`
 - ⏸️ `APL`
 - ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
@@ -187,9 +184,12 @@
 - ⏸️ `BUScorrect`
 - ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
+- ⏸️ `BamScaleR`
+- ⏸️ `Banksy`
+- ⏸️ `Basic4Cseq`
 
-... and 1585 more ...
+... and 1498 more ...
 
 ---
-*Last updated: 2026-12-29 18:51:17 UTC*
-*Packages with verified BBS status: 87*
+*Last updated: 2026-12-29 18:56:44 UTC*
+*Packages with verified BBS status: 91*
