@@ -682,7 +682,6 @@
     "GenomicFeatures",
     "KEGGREST"
   ],
-  "DAssemble": [],
   "DECIPHER": [],
   "DEGraph": [
     "NCIgraph"
@@ -830,8 +829,7 @@
   ],
   "ECLIPSE": [
     "scRepertoire",
-    "VDJdive",
-    "immApex"
+    "VDJdive"
   ],
   "EDASeq": [
     "ShortRead",
@@ -1400,7 +1398,6 @@
     "GenomicAlignments"
   ],
   "Ibex": [
-    "immApex",
     "scRepertoire"
   ],
   "IdeoViz": [
@@ -1498,7 +1495,6 @@
     "KEGGREST"
   ],
   "Lheuristic": [],
-  "LinkHD": [],
   "LiquidAssociation": [
     "AnnotationDbi",
     "KEGGREST"
@@ -1574,7 +1570,6 @@
     "KEGGREST"
   ],
   "MOGAMUN": [],
-  "MOMA": [],
   "MOSClip": [
     "graphite",
     "AnnotationDbi",
@@ -1608,7 +1603,6 @@
   "MWASTools": [
     "KEGGREST"
   ],
-  "MagellanNTK": [],
   "MatrixQCvis": [
     "ExperimentHub",
     "proDA",
@@ -4292,23 +4286,15 @@
   ],
   "gDR": [
     "gDRcore",
-    "gDRimport",
-    "gDRutils"
+    "gDRimport"
   ],
-  "gDRcore": [
-    "gDRutils"
-  ],
-  "gDRimport": [
-    "gDRutils"
-  ],
-  "gDRplots": [
-    "gDRutils"
-  ],
+  "gDRcore": [],
+  "gDRimport": [],
+  "gDRplots": [],
   "gDRstyle": [
     "BiocCheck",
     "biocViews"
   ],
-  "gDRutils": [],
   "gVenn": [
     "rtracklayer",
     "Rsamtools",
@@ -4660,12 +4646,8 @@
   "imageTCGAutils": [
     "SpatialExperiment"
   ],
-  "immApex": [],
-  "immGLIPH": [
-    "immApex"
-  ],
+  "immGLIPH": [],
   "immLynx": [
-    "immApex",
     "zellkonverter"
   ],
   "immunogenViewer": [
@@ -5816,9 +5798,7 @@
     "TrajectoryUtils"
   ],
   "scReClassify": [],
-  "scRepertoire": [
-    "immApex"
-  ],
+  "scRepertoire": [],
   "scSimEval": [
     "CDI"
   ],

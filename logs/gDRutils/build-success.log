@@ -1,0 +1,71 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'gDRutils\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'gDRutils'
+also installing the dependencies ‘gDRstyle’, ‘gDRtestData’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/gDRstyle_1.13.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/gDRtestData_1.13.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/gDRutils_1.13.42.tar.gz'
+* installing *source* package ‘gDRstyle’ ...
+** this is package ‘gDRstyle’ version ‘1.13.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gDRstyle’ as ‘gDRstyle_1.13.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gDRstyle)
+* installing *source* package ‘gDRtestData’ ...
+** this is package ‘gDRtestData’ version ‘1.13.5’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gDRtestData’ as ‘gDRtestData_1.13.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gDRtestData)
+* installing *source* package ‘gDRutils’ ...
+** this is package ‘gDRutils’ version ‘1.13.42’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gDRutils’ as ‘gDRutils_1.13.42_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gDRutils)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp0Bxpgw/downloaded_packages’
+
+real	0m32.530s
+user	0m26.917s
+sys	0m3.324s

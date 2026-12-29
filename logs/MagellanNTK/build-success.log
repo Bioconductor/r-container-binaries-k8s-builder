@@ -1,0 +1,130 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'MagellanNTK\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'MagellanNTK'
+also installing the dependencies ‘bs4Dash’, ‘shinyEffects’, ‘shinyTree’, ‘shinyvalidate’, ‘rclipboard’
+
+trying URL 'https://cloud.r-project.org/src/contrib/bs4Dash_2.3.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinyEffects_0.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinyTree_1.0.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinyvalidate_0.1.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rclipboard_0.2.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MagellanNTK_1.1.0.tar.gz'
+* installing *source* package ‘bs4Dash’ ...
+** this is package ‘bs4Dash’ version ‘2.3.5’
+** package ‘bs4Dash’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bs4Dash’ as ‘bs4Dash_2.3.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bs4Dash)
+* installing *source* package ‘shinyEffects’ ...
+** this is package ‘shinyEffects’ version ‘0.2.0’
+** package ‘shinyEffects’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinyEffects’ as ‘shinyEffects_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinyEffects)
+* installing *source* package ‘shinyTree’ ...
+** this is package ‘shinyTree’ version ‘1.0.0’
+** package ‘shinyTree’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinyTree’ as ‘shinyTree_1.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinyTree)
+* installing *source* package ‘shinyvalidate’ ...
+** this is package ‘shinyvalidate’ version ‘0.1.3’
+** package ‘shinyvalidate’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinyvalidate’ as ‘shinyvalidate_0.1.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinyvalidate)
+* installing *source* package ‘rclipboard’ ...
+** this is package ‘rclipboard’ version ‘0.2.1’
+** package ‘rclipboard’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rclipboard’ as ‘rclipboard_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rclipboard)
+* installing *source* package ‘MagellanNTK’ ...
+** this is package ‘MagellanNTK’ version ‘1.1.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MagellanNTK’ as ‘MagellanNTK_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MagellanNTK)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpm76gRl/downloaded_packages’
+
+real	0m40.718s
+user	0m37.303s
+sys	0m5.424s

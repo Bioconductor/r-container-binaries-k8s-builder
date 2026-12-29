@@ -1,0 +1,530 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DAssemble\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DAssemble'
+Warning: dependencies ‘scran’, ‘phyloseq’ are not available
+also installing the dependencies ‘mlbench’, ‘mlr3measures’, ‘mlr3misc’, ‘palmerpenguins’, ‘mlr3tuning’, ‘spacefillr’, ‘moocore’, ‘enrichwith’, ‘mlr3’, ‘mlr3mbo’, ‘bbotk’, ‘paradox’, ‘MAST’, ‘brglm2’, ‘dfadjust’, ‘LOCOM2’, ‘MicrobiomeStat’
+
+trying URL 'https://cloud.r-project.org/src/contrib/mlbench_2.1-12.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mlr3measures_1.3.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mlr3misc_0.24.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/palmerpenguins_0.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mlr3tuning_1.7.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/spacefillr_0.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/moocore_0.3.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/enrichwith_0.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mlr3_1.8.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mlr3mbo_1.3.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/bbotk_1.13.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paradox_1.0.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MAST_1.41.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/brglm2_1.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dfadjust_1.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/LOCOM2_1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/MicrobiomeStat_1.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DAssemble_1.1.0.tar.gz'
+* installing *source* package ‘mlbench’ ...
+** this is package ‘mlbench’ version ‘2.1-12’
+** package ‘mlbench’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c waveform.c -o waveform.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mlbench.so init.o waveform.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mlbench/00new/mlbench/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlbench’ as ‘mlbench_2.1-12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlbench)
+* installing *source* package ‘mlr3misc’ ...
+** this is package ‘mlr3misc’ version ‘0.24.0’
+** package ‘mlr3misc’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c count_missing.c -o count_missing.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c keep_in_bounds.c -o keep_in_bounds.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c to_decimal.c -o to_decimal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c which_max.c -o which_max.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mlr3misc.so count_missing.o init.o keep_in_bounds.o to_decimal.o which_max.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mlr3misc/00new/mlr3misc/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr3misc’ as ‘mlr3misc_0.24.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr3misc)
+* installing *source* package ‘palmerpenguins’ ...
+** this is package ‘palmerpenguins’ version ‘0.1.1’
+** package ‘palmerpenguins’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘palmerpenguins’ as ‘palmerpenguins_0.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (palmerpenguins)
+* installing *source* package ‘spacefillr’ ...
+** this is package ‘spacefillr’ version ‘0.4.0’
+** package ‘spacefillr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I../inst/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I../inst/include -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c generate_point_functions.cpp -o generate_point_functions.o
+In file included from ../inst/include/pcg/pcg_random.hpp:102,
+                 from ../inst/include/rng.h:6,
+                 from ../inst/include/util.h:17,
+                 from generate_point_functions.cpp:4:
+../inst/include/pcg/pcg_extras.hpp:605:25: warning: macro ‘__DATE__’ might prevent reproducible builds [-Wdate-time]
+  605 |                         __DATE__ __TIME__ __FILE__);
+      |                         ^~~~~~~~
+../inst/include/pcg/pcg_extras.hpp:605:34: warning: macro ‘__TIME__’ might prevent reproducible builds [-Wdate-time]
+  605 |                         __DATE__ __TIME__ __FILE__);
+      |                                  ^~~~~~~~
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o spacefillr.so RcppExports.o generate_point_functions.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-spacefillr/00new/spacefillr/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spacefillr’ as ‘spacefillr_0.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spacefillr)
+* installing *source* package ‘moocore’ ...
+** this is package ‘moocore’ version ‘0.3.2’
+** package ‘moocore’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hv3dplus.c -o libmoocore/hv3dplus.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hv4d.c -o libmoocore/hv4d.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hv_contrib.c -o libmoocore/hv_contrib.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hv.c -o libmoocore/hv.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hvapprox.c -o libmoocore/hvapprox.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/hvc3d.c -o libmoocore/hvc3d.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/pareto.c -o libmoocore/pareto.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/r2_exact.c -o libmoocore/r2_exact.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/whv.c -o libmoocore/whv.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/whv_hype.c -o libmoocore/whv_hype.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/avl.c -o libmoocore/avl.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/eaf3d.c -o libmoocore/eaf3d.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/eaf.c -o libmoocore/eaf.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/io.c -o libmoocore/io.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/rng.c -o libmoocore/rng.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libmoocore/mt19937/mt19937.c -o libmoocore/mt19937/mt19937.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DR_PACKAGE -DDEBUG=0 -I./libmoocore/  -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Rmoocore.c -o Rmoocore.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o moocore.so libmoocore/hv3dplus.o libmoocore/hv4d.o libmoocore/hv_contrib.o libmoocore/hv.o libmoocore/hvapprox.o libmoocore/hvc3d.o libmoocore/pareto.o libmoocore/r2_exact.o libmoocore/whv.o libmoocore/whv_hype.o libmoocore/avl.o libmoocore/eaf3d.o libmoocore/eaf.o libmoocore/io.o libmoocore/rng.o libmoocore/mt19937/mt19937.o init.o Rmoocore.o -L/usr/local/lib/R/lib -lR
+make[1]: Entering directory '/tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/libmoocore'
+Building on 'Linux'
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/eaf <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/nondominated <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hv <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hvapprox <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/igd <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/epsilon <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/dominatedsets <---
+---> Removing /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/ndsort <---
+---> Removing object files: avl.o cmdline.o dominatedsets.o eaf3d.o eaf.o eafdiff.o eaf_main.o epsilon.o r2_exact.o hv3dplus.o hv4d.o hv.o hvapprox.o hvc3d.o hv_contrib.o igd.o io.o libutil.o main-hv.o main-hvapprox.o mt19937/mt19937.o ndsort.o nondominated.o pareto.o rng.o timer.o whv.o whv_hype.o <---
+make default
+make[2]: Entering directory '/tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/libmoocore'
+Building on 'Linux'
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o cmdline.o cmdline.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o io.o io.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o eaf.o eaf.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o eaf_main.o eaf_main.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o eaf3d.o eaf3d.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o avl.o avl.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/eaf version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/eaf cmdline.o io.o eaf.o eaf_main.o eaf3d.o avl.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o nondominated.o nondominated.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o timer.o timer.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/nondominated version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/nondominated cmdline.o io.o nondominated.o timer.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o main-hv.o main-hv.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hv.o hv.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hv3dplus.o hv3dplus.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hv4d.o hv4d.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hvc3d.o hvc3d.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hv_contrib.o hv_contrib.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hv version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hv cmdline.o io.o main-hv.o timer.o hv.o hv3dplus.o hv4d.o hvc3d.o hv_contrib.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o main-hvapprox.o main-hvapprox.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o hvapprox.o hvapprox.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o rng.o rng.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o mt19937/mt19937.o mt19937/mt19937.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hvapprox version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/hvapprox cmdline.o io.o main-hvapprox.o timer.o hvapprox.o rng.o mt19937/mt19937.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o igd.o igd.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/igd version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/igd cmdline.o io.o igd.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o epsilon.o epsilon.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/epsilon version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/epsilon cmdline.o io.o epsilon.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o dominatedsets.o dominatedsets.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/dominatedsets version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/dominatedsets cmdline.o io.o dominatedsets.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o ndsort.o ndsort.c
+gcc -D_GNU_SOURCE     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c -o pareto.o pareto.c
+--> Building /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/ndsort version 0.19.2 <---
+gcc -o /tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/ndsort cmdline.o io.o ndsort.o pareto.o hv.o hv3dplus.o hv4d.o hvc3d.o hv_contrib.o     -DDEBUG=0 -DVERSION='"0.19.2"' -DMARCH='""' -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -lm 
+make[2]: Leaving directory '/tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/libmoocore'
+make[1]: Leaving directory '/tmp/RtmpKxbd7L/R.INSTALL17c7227905e/moocore/src/libmoocore'
+installing via 'install.libs.R' to /tmp/library/00LOCK-moocore/00new/moocore
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘moocore’ as ‘moocore_0.3.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (moocore)
+* installing *source* package ‘enrichwith’ ...
+** this is package ‘enrichwith’ version ‘0.6’
+** package ‘enrichwith’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘enrichwith’ as ‘enrichwith_0.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (enrichwith)
+* installing *source* package ‘MAST’ ...
+** this is package ‘MAST’ version ‘1.41.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘MAST’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘MAST’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘MAST’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MAST’ as ‘MAST_1.41.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MAST)
+* installing *source* package ‘dfadjust’ ...
+** this is package ‘dfadjust’ version ‘1.1.0’
+** package ‘dfadjust’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dfadjust’ as ‘dfadjust_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dfadjust)
+* installing *source* package ‘LOCOM2’ ...
+** this is package ‘LOCOM2’ version ‘1.1’
+** package ‘LOCOM2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Newton.cpp -o Newton.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Newton_LOCOM2.cpp -o Newton_LOCOM2.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o LOCOM2.so Newton.o Newton_LOCOM2.o RcppExports.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-LOCOM2/00new/LOCOM2/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘LOCOM2’ as ‘LOCOM2_1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (LOCOM2)
+* installing *source* package ‘DAssemble’ ...
+** this is package ‘DAssemble’ version ‘1.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DAssemble’ as ‘DAssemble_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DAssemble)
+* installing *source* package ‘mlr3measures’ ...
+** this is package ‘mlr3measures’ version ‘1.3.0’
+** package ‘mlr3measures’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr3measures’ as ‘mlr3measures_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr3measures)
+* installing *source* package ‘paradox’ ...
+** this is package ‘paradox’ version ‘1.0.1’
+** package ‘paradox’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paradox’ as ‘paradox_1.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paradox)
+* installing *source* package ‘brglm2’ ...
+** this is package ‘brglm2’ version ‘1.1.1’
+** package ‘brglm2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c expectations.c -o expectations.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o brglm2.so expectations.o init.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-brglm2/00new/brglm2/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘brglm2’ as ‘brglm2_1.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (brglm2)
+* installing *source* package ‘mlr3’ ...
+** this is package ‘mlr3’ version ‘1.8.0’
+** package ‘mlr3’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr3’ as ‘mlr3_1.8.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr3)
+* installing *source* package ‘bbotk’ ...
+** this is package ‘bbotk’ version ‘1.13.1’
+** package ‘bbotk’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c local_search.c -o local_search.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rc_helpers.c -o rc_helpers.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c test_local_search.c -o test_local_search.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o bbotk.so init.o local_search.o rc_helpers.o test_local_search.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-bbotk/00new/bbotk/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bbotk’ as ‘bbotk_1.13.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bbotk)
+* installing *source* package ‘mlr3tuning’ ...
+** this is package ‘mlr3tuning’ version ‘1.7.0’
+** package ‘mlr3tuning’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr3tuning’ as ‘mlr3tuning_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr3tuning)
+* installing *source* package ‘mlr3mbo’ ...
+** this is package ‘mlr3mbo’ version ‘1.3.0’
+** package ‘mlr3mbo’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c avl.c -o avl.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c hv.c -o hv.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c infill.c -o infill.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mlr3mbo.so avl.o hv.o infill.o init.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mlr3mbo/00new/mlr3mbo/libs
+** R
+** inst
+** preparing package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mlr3mbo’ as ‘mlr3mbo_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mlr3mbo)
+* installing *source* package ‘MicrobiomeStat’ ...
+** this is package ‘MicrobiomeStat’ version ‘1.4’
+** package ‘MicrobiomeStat’ successfully unpacked and MD5 sums checked
+** using staged installation
+Checking for NLopt library...
+NLopt not found. Package will compile without NLopt support.
+To enable NLopt support, install NLopt library:
+  - Ubuntu/Debian: sudo apt-get install libnlopt-dev
+  - macOS: brew install nlopt
+  - Fedora/RHEL: sudo dnf install NLopt-devel
+Configuration complete.
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ADMM.cpp -o ADMM.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bmdd_nlopt.cpp -o bmdd_nlopt.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nlopt_check.cpp -o nlopt_check.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o MicrobiomeStat.so ADMM.o RcppExports.o bmdd_nlopt.o nlopt_check.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-MicrobiomeStat/00new/MicrobiomeStat/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MicrobiomeStat’ as ‘MicrobiomeStat_1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MicrobiomeStat)
+
+The downloaded source packages are in
+	‘/tmp/RtmptBtqM1/downloaded_packages’
+
+real	3m30.403s
+user	3m10.231s
+sys	0m23.581s
