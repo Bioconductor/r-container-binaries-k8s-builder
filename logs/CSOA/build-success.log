@@ -1,0 +1,174 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'CSOA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'CSOA'
+also installing the dependencies ‘abdiv’, ‘ggeasy’, ‘liver’, ‘prismatic’, ‘henna’, ‘kerntools’, ‘paletteer’
+
+trying URL 'https://cloud.r-project.org/src/contrib/abdiv_0.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggeasy_0.1.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/liver_1.33.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/prismatic_1.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/henna_0.8.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/kerntools_1.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paletteer_1.7.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CSOA_1.5.0.tar.gz'
+* installing *source* package ‘abdiv’ ...
+** this is package ‘abdiv’ version ‘0.2.0’
+** package ‘abdiv’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘abdiv’ as ‘abdiv_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (abdiv)
+* installing *source* package ‘ggeasy’ ...
+** this is package ‘ggeasy’ version ‘0.1.6’
+** package ‘ggeasy’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggeasy’ as ‘ggeasy_0.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggeasy)
+* installing *source* package ‘liver’ ...
+** this is package ‘liver’ version ‘1.33’
+** package ‘liver’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘liver’ as ‘liver_1.33_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (liver)
+* installing *source* package ‘prismatic’ ...
+** this is package ‘prismatic’ version ‘1.1.2’
+** package ‘prismatic’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘prismatic’ as ‘prismatic_1.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (prismatic)
+* installing *source* package ‘kerntools’ ...
+** this is package ‘kerntools’ version ‘1.2.1’
+** package ‘kerntools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘kerntools’ as ‘kerntools_1.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (kerntools)
+* installing *source* package ‘paletteer’ ...
+** this is package ‘paletteer’ version ‘1.7.1’
+** package ‘paletteer’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paletteer’ as ‘paletteer_1.7.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paletteer)
+* installing *source* package ‘henna’ ...
+** this is package ‘henna’ version ‘0.8.5’
+** package ‘henna’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘henna’ as ‘henna_0.8.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (henna)
+* installing *source* package ‘CSOA’ ...
+** this is package ‘CSOA’ version ‘1.5.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CSOA’ as ‘CSOA_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CSOA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpkAfNFk/downloaded_packages’
+
+real	1m4.608s
+user	0m54.295s
+sys	0m8.317s

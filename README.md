@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 794 (37%)
+- **Successfully Built:** 807 (38%)
 - **Failed:** 6 (0%)
-- **In Progress:** 282
+- **In Progress:** 269
 - **Not Started:** 1041
 
-**Progress:** 37%
+**Progress:** 38%
 ```
-██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (794)
+## Successfully Built Packages (807)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,15 +46,15 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 744 more ...*
+*... and 757 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.25/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/toppgene) |
 | [transite](https://bioconductor.org/packages/3.25/bioc/html/transite.html) | [log](logs/transite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/transite) |
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.25/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/trio) |
+| [triplex](https://bioconductor.org/packages/3.25/bioc/html/triplex.html) | [log](logs/triplex/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/triplex) |
 | [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
 | [ttgsea](https://bioconductor.org/packages/3.25/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ttgsea) |
 | [tweeDEseq](https://bioconductor.org/packages/3.25/bioc/html/tweeDEseq.html) | [log](logs/tweeDEseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tweeDEseq) |
@@ -87,25 +87,19 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (282)
+## In Progress (269)
 - ⏳ `ACME`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
 - ⏳ `BRAIN`
 - ⏳ `BREW3R.r`
-- ⏳ `BUScorrect`
-- ⏳ `Battlefield`
 - ⏳ `BiFET`
 - ⏳ `BiocBuildReporter`
-- ⏳ `BiocSklearn`
 - ⏳ `BreastSubtypeR`
-- ⏳ `BreedingExperiment`
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
-- ⏳ `CPSM`
-- ⏳ `CSOA`
 - ⏳ `CardinalIO`
 - ⏳ `CellNOptR`
 - ⏳ `CorNetto`
@@ -138,8 +132,14 @@
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
 - ⏳ `MSstats`
+- ⏳ `MagellanNTK`
+- ⏳ `MetNet`
+- ⏳ `MethPed`
+- ⏳ `MicrobiotaProcess`
+- ⏳ `Modstrings`
+- ⏳ `MultiOmicsBridge`
 
-... and 232 more ...
+... and 219 more ...
 
 ## Not Yet Started (1041)
 - ⏸️ `ACE`
@@ -196,5 +196,5 @@
 ... and 991 more ...
 
 ---
-*Last updated: 2026-12-29 21:20:47 UTC*
-*Packages with verified BBS status: 126*
+*Last updated: 2026-12-29 21:26:04 UTC*
+*Packages with verified BBS status: 127*

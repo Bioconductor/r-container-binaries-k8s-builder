@@ -1,0 +1,370 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'CPSM\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'CPSM'
+also installing the dependencies ‘mets’, ‘Publish’, ‘riskRegression’, ‘timereg’, ‘pec’, ‘MTLR’, ‘ggfortify’, ‘randomForestSRC’, ‘SurvMetrics’
+
+trying URL 'https://cloud.r-project.org/src/contrib/mets_1.3.12.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/Publish_2025.07.24.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/riskRegression_2026.12.19.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/timereg_2.0.7.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pec_2025.06.24.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/MTLR_0.2.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggfortify_0.4.25.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/randomForestSRC_3.10.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/SurvMetrics_0.5.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CPSM_1.7.1.tar.gz'
+* installing *source* package ‘Publish’ ...
+** this is package ‘Publish’ version ‘2025.07.24’
+** package ‘Publish’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘Publish’ as ‘Publish_2025.07.24_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (Publish)
+* installing *source* package ‘timereg’ ...
+** this is package ‘timereg’ version ‘2.0.7’
+** package ‘timereg’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Gprop-odds.c -o Gprop-odds.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c aalen.c -o aalen.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c aalenC.c -o aalenC.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c additive-compSs.c -o additive-compSs.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c breslow.c -o breslow.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c comprisk.c -o comprisk.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c comptest-cmprsk.c -o comptest-cmprsk.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c comptest.c -o comptest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cox-aalen.c -o cox-aalen.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c dynadd.c -o dynadd.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c ipcw-residualmean.c -o ipcw-residualmean.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c matrix.c -o matrix.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mgresid.c -o mgresid.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pava.c -o pava.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pe-sasieni.c -o pe-sasieni.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pred.c -o pred.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c prop-excess.c -o prop-excess.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c prop-odds-subdist2.c -o prop-odds-subdist2.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c prop-odds.c -o prop-odds.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c smooth.c -o smooth.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c smooth2.c -o smooth2.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c timecox.c -o timecox.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c timeregister.c -o timeregister.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c two-stage-reg.c -o two-stage-reg.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c unifConfBandResampling.c -o unifConfBandResampling.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o timereg.so Gprop-odds.o aalen.o aalenC.o additive-compSs.o breslow.o comprisk.o comptest-cmprsk.o comptest.o cox-aalen.o dynadd.o ipcw-residualmean.o matrix.o mgresid.o pava.o pe-sasieni.o pred.o prop-excess.o prop-odds-subdist2.o prop-odds.o smooth.o smooth2.o timecox.o timeregister.o two-stage-reg.o unifConfBandResampling.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-timereg/00new/timereg/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘timereg’ as ‘timereg_2.0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (timereg)
+* installing *source* package ‘MTLR’ ...
+** this is package ‘MTLR’ version ‘0.2.2’
+** package ‘MTLR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c MTLRHelper.cpp -o MTLRHelper.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o MTLR.so MTLRHelper.o RcppExports.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-MTLR/00new/MTLR/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MTLR’ as ‘MTLR_0.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MTLR)
+* installing *source* package ‘ggfortify’ ...
+** this is package ‘ggfortify’ version ‘0.4.25’
+** package ‘ggfortify’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggfortify’ as ‘ggfortify_0.4.25_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggfortify)
+* installing *source* package ‘randomForestSRC’ ...
+** this is package ‘randomForestSRC’ version ‘3.10.0’
+** package ‘randomForestSRC’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c R_init_randomForestSRC.c -o R_init_randomForestSRC.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c bootstrap.c -o bootstrap.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c classification.c -o classification.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c diagnostic.c -o diagnostic.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c entryGeneric.c -o entryGeneric.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c factorOps.c -o factorOps.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c importance.c -o importance.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c importanceAnti.c -o importanceAnti.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c importancePerm.c -o importancePerm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c importanceRand.c -o importanceRand.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c impute.c -o impute.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c internal.c -o internal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c leafLink.c -o leafLink.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c marginal.c -o marginal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c nodeOps.c -o nodeOps.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c nrutil.c -o nrutil.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c partial.c -o partial.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c polarity.c -o polarity.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c processEnsemble.c -o processEnsemble.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c quantile.c -o quantile.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c random.c -o random.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c regression.c -o regression.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rfsrc.c -o rfsrc.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rfsrcUtil.c -o rfsrcUtil.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c sampling.c -o sampling.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c sexpOutgoing.c -o sexpOutgoing.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c sortedLink.c -o sortedLink.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c split.c -o split.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitClas.c -o splitClas.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitCustom.c -o splitCustom.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitCustomDriver.c -o splitCustomDriver.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitGreedy.c -o splitGreedy.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitMahalanobis.c -o splitMahalanobis.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitMult.c -o splitMult.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitQuantile.c -o splitQuantile.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitRegr.c -o splitRegr.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitSurv.c -o splitSurv.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitUtil.c -o splitUtil.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c splitUtilSurv.c -o splitUtilSurv.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c stack.c -o stack.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c stackOutput.c -o stackOutput.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c stackOutputQQ.c -o stackOutputQQ.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c stackParallel.c -o stackParallel.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c stackPreDefined.c -o stackPreDefined.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c survival.c -o survival.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c survivalE.c -o survivalE.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c svdUtil.c -o svdUtil.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c termOps.c -o termOps.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c trace.c -o trace.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c tree.c -o tree.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c treeJIT.c -o treeJIT.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c treeUtil.c -o treeUtil.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cindex.c -o cindex.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c distance.c -o distance.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c entry.c -o entry.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c error.c -o error.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -Ishared  -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c nativeUtil.c -o nativeUtil.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o randomForestSRC.so R_init_randomForestSRC.o bootstrap.o classification.o diagnostic.o entryGeneric.o factorOps.o importance.o importanceAnti.o importancePerm.o importanceRand.o impute.o internal.o leafLink.o marginal.o nodeOps.o nrutil.o partial.o polarity.o processEnsemble.o quantile.o random.o regression.o rfsrc.o rfsrcUtil.o sampling.o sexpOutgoing.o sortedLink.o split.o splitClas.o splitCustom.o splitCustomDriver.o splitGreedy.o splitMahalanobis.o splitMult.o splitQuantile.o splitRegr.o splitSurv.o splitUtil.o splitUtilSurv.o stack.o stackOutput.o stackOutputQQ.o stackParallel.o stackPreDefined.o survival.o survivalE.o svdUtil.o termOps.o trace.o tree.o treeJIT.o treeUtil.o cindex.o distance.o entry.o error.o nativeUtil.o -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-randomForestSRC/00new/randomForestSRC/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘randomForestSRC’ as ‘randomForestSRC_3.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (randomForestSRC)
+* installing *source* package ‘mets’ ...
+** this is package ‘mets’ version ‘1.3.12’
+** package ‘mets’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c aalenfrailty.cpp -o aalenfrailty.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c apply.cpp -o apply.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c binomial-twostage.cpp -o binomial-twostage.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c biprobit.cpp -o biprobit.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c claytonoakes.cpp -o claytonoakes.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c clusterindex.cpp -o clusterindex.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c cor.cpp -o cor.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c fastcox.cpp -o fastcox.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c mvn.cpp -o mvn.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c pch.cpp -o pch.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c prop-odd.cpp -o prop-odd.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c randomF77.c -o randomF77.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c sim-tools.cpp -o sim-tools.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c survival-twostage.cpp -o survival-twostage.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c tools.cpp -o tools.o
+gfortran  -fpic  -g -O2  -c tvpack.f -o tvpack.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I'/mnt/library/mvtnorm/include' -I/usr/local/include   -fopenmp -I../inst/include -DNDEBUG -DARMA_DONT_USE_OPENMP -DARMA_NO_DEBUG -DARMA_WARN_LEVEL=1 -DRCPP_NO_MODULES -DRCPP_NO_RTTI -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c weibull.cpp -o weibull.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mets.so RcppExports.o aalenfrailty.o apply.o binomial-twostage.o biprobit.o claytonoakes.o clusterindex.o cor.o fastcox.o mvn.o pch.o prop-odd.o randomF77.o sim-tools.o survival-twostage.o tools.o tvpack.o weibull.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mets/00new/mets/libs
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mets’ as ‘mets_1.3.12_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mets)
+* installing *source* package ‘riskRegression’ ...
+** this is package ‘riskRegression’ version ‘2026.12.19’
+** package ‘riskRegression’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c IC-Nelson-Aalen-cens-time.cpp -o IC-Nelson-Aalen-cens-time.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c aucLoobFun.cpp -o aucLoobFun.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c baseHaz.cpp -o baseHaz.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c calcSeCSC.cpp -o calcSeCSC.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c calcSeCox.cpp -o calcSeCox.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c calculateDelongCovarianceMatrix.cpp -o calculateDelongCovarianceMatrix.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c colCumSum.cpp -o colCumSum.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c confBand.cpp -o confBand.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c getInfluenceFunctionAUC.cpp -o getInfluenceFunctionAUC.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c getInfluenceFunctionBrier.cpp -o getInfluenceFunctionBrier.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c iidCox.cpp -o iidCox.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c predictCIF.cpp -o predictCIF.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rowCumSum.cpp -o rowCumSum.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rowSumsCrossprod.cpp -o rowSumsCrossprod.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c sweepCenterScale.cpp -o sweepCenterScale.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c weightedAverageIFCumhazard.cpp -o weightedAverageIFCumhazard.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o riskRegression.so IC-Nelson-Aalen-cens-time.o RcppExports.o aucLoobFun.o baseHaz.o calcSeCSC.o calcSeCox.o calculateDelongCovarianceMatrix.o colCumSum.o confBand.o getInfluenceFunctionAUC.o getInfluenceFunctionBrier.o iidCox.o predictCIF.o rowCumSum.o rowSumsCrossprod.o sweepCenterScale.o weightedAverageIFCumhazard.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-riskRegression/00new/riskRegression/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘riskRegression’ as ‘riskRegression_2026.12.19_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (riskRegression)
+* installing *source* package ‘pec’ ...
+** this is package ‘pec’ version ‘2025.06.24’
+** package ‘pec’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c SNull.c -o SNull.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c auc.c -o auc.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c brier_score.c -o brier_score.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c ccr.c -o ccr.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cindex.c -o cindex.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pec.c -o pec.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pecResiduals.c -o pecResiduals.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c survest_cox_aalen.c -o survest_cox_aalen.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o pec.so SNull.o auc.o brier_score.o ccr.o cindex.o init.o pec.o pecResiduals.o survest_cox_aalen.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-pec/00new/pec/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pec’ as ‘pec_2025.06.24_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pec)
+* installing *source* package ‘SurvMetrics’ ...
+** this is package ‘SurvMetrics’ version ‘0.5.2’
+** package ‘SurvMetrics’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SurvMetrics’ as ‘SurvMetrics_0.5.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SurvMetrics)
+* installing *source* package ‘CPSM’ ...
+** this is package ‘CPSM’ version ‘1.7.1’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CPSM’ as ‘CPSM_1.7.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CPSM)
+
+The downloaded source packages are in
+	‘/tmp/RtmpkkQatW/downloaded_packages’
+
+real	8m11.181s
+user	7m18.373s
+sys	0m43.568s
