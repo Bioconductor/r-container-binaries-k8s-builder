@@ -1,0 +1,145 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'FamAgg\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'FamAgg'
+also installing the dependencies ‘gap.datasets’, ‘kinship2’, ‘gap’
+
+trying URL 'https://cloud.r-project.org/src/contrib/gap.datasets_0.0.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/kinship2_1.9.6.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/gap_1.15.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/FamAgg_1.43.0.tar.gz'
+* installing *source* package ‘gap.datasets’ ...
+** this is package ‘gap.datasets’ version ‘0.0.6’
+** package ‘gap.datasets’ successfully unpacked and MD5 sums checked
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gap.datasets’ as ‘gap.datasets_0.0.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gap.datasets)
+* installing *source* package ‘kinship2’ ...
+** this is package ‘kinship2’ version ‘1.9.6.2’
+** package ‘kinship2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘kinship2’ as ‘kinship2_1.9.6.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (kinship2)
+* installing *source* package ‘gap’ ...
+** this is package ‘gap’ version ‘1.15.3’
+** package ‘gap’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c 2k.c -o 2k.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c 2ld.c -o 2ld.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cline.c -o cline.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gcontrol_c.c -o gcontrol_c.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gcx.c -o gcx.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gif_c.c -o gif_c.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c hap_c.c -o hap_c.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c hwe.hardy.c -o hwe.hardy.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c kin.morgan.c -o kin.morgan.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c makeped_c.c -o makeped_c.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mia.c -o mia.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c muvar.c -o muvar.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c package_native_routine_registration_skeleton.c -o package_native_routine_registration_skeleton.o
+gfortran  -fpic  -g -O2  -c pfc.f -o pfc.o
+gfortran  -fpic  -g -O2  -c pfc.sim.f -o pfc.sim.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pgc_c.c -o pgc_c.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c whscore.c -o whscore.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o gap.so 2k.o 2ld.o cline.o gcontrol_c.o gcx.o gif_c.o hap_c.o hwe.hardy.o kin.morgan.o makeped_c.o mia.o muvar.o package_native_routine_registration_skeleton.o pfc.o pfc.sim.o pgc_c.o whscore.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-gap/00new/gap/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gap’ as ‘gap_1.15.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gap)
+* installing *source* package ‘FamAgg’ ...
+** this is package ‘FamAgg’ version ‘1.43.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+in method for ‘countGenerations’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘countGenerations’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘estimateGenerations’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘estimateGenerations’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘findFounders’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘findFounders’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘generationsFrom’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘generationsFrom’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getAncestors’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getAncestors’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getChildren’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getChildren’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getCommonAncestor’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getCommonAncestor’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getMissingMate’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getMissingMate’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getSiblings’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getSiblings’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getAll’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getAll’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getExternalMatched’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getExternalMatched’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getGenerationMatched’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getGenerationMatched’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getGenerationSexMatched’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getGenerationSexMatched’ with signature ‘"pedigree"’: no definition for class “pedigree”
+in method for ‘getSexMatched’ with signature ‘"pedigreeList"’: no definition for class “pedigreeList”
+in method for ‘getSexMatched’ with signature ‘"pedigree"’: no definition for class “pedigree”
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FamAgg’ as ‘FamAgg_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FamAgg)
+
+The downloaded source packages are in
+	‘/tmp/RtmppfTwtg/downloaded_packages’
+
+real	0m37.618s
+user	0m33.619s
+sys	0m3.987s

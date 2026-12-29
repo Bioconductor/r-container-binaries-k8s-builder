@@ -1,0 +1,192 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ChemmineOB\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ChemmineOB'
+also installing the dependencies ‘rsvg’, ‘ChemmineR’, ‘knitrBootstrap’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rsvg_2.7.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ChemmineR_3.67.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/knitrBootstrap_1.0.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ChemmineOB_1.53.0.tar.gz'
+* installing *source* package ‘rsvg’ ...
+** this is package ‘rsvg’ version ‘2.7.0’
+** package ‘rsvg’ successfully unpacked and MD5 sums checked
+** using staged installation
+Package librsvg-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `librsvg-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'librsvg-2.0' not found
+Using PKG_CFLAGS=
+Using PKG_LIBS=-lrsvg
+--------------------------- [ANTICONF] --------------------------------
+Configuration failed to find the librsvg-2.0 library. Try installing:
+ * deb: librsvg2-dev (Debian, Ubuntu, etc)
+ * rpm: librsvg2-devel (Fedora, EPEL)
+ * csw: librsvg_dev, sunx11_devel (Solaris)
+ * brew: librsvg (OSX)
+If librsvg-2.0 is already installed, check that 'pkg-config' is in your
+PATH and PKG_CONFIG_PATH contains a librsvg-2.0.pc file. If pkg-config
+is unavailable you can set INCLUDE_DIR and LIB_DIR manually via:
+R CMD INSTALL --configure-vars='INCLUDE_DIR=... LIB_DIR=...'
+-------------------------- [ERROR MESSAGE] ---------------------------
+<stdin>:1:10: fatal error: librsvg/rsvg.h: No such file or directory
+compilation terminated.
+--------------------------------------------------------------------
+ERROR: configuration failed for package ‘rsvg’
+* removing ‘/tmp/library/rsvg’
+* installing *source* package ‘knitrBootstrap’ ...
+** this is package ‘knitrBootstrap’ version ‘1.0.4’
+** package ‘knitrBootstrap’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** exec
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘knitrBootstrap’ as ‘knitrBootstrap_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (knitrBootstrap)
+* installing *source* package ‘ChemmineOB’ ...
+** this is package ‘ChemmineOB’ version ‘1.53.0’
+** using staged installation
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for OPENBABEL... no
+checking for OPENBABEL... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking how to run the C preprocessor... gcc -E
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I/usr/include/openbabel3  -I/usr/include/eigen3  -DUSE_BOOST -DHAVE_EIGEN -D_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION  -I/usr/local/include/eigen3 -I/usr/local/include/openbabel3    -I'/mnt/library/BH/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ChemmineOB.cpp -o ChemmineOB.o
+In file included from /usr/include/openbabel3/openbabel/format.h:22,
+                 from /usr/include/openbabel3/openbabel/obconversion.h:37,
+                 from ChemmineOB.cpp:1587:
+/usr/include/openbabel3/openbabel/plugin.h:41:42: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+   41 | struct OBERROR CharPtrLess : public std::binary_function<const char*,const char*, bool>
+      |                                          ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/15/string:51,
+                 from /usr/include/c++/15/stdexcept:41,
+                 from ChemmineOB.cpp:1559:
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp: In function ‘SEXPREC* R_swig_new_dummy()’:
+ChemmineOB.cpp:13729:45: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13729 | SWIGEXPORT SEXP R_swig_new_dummy ( ) { std::binary_function< char const *,char const *,bool > *result = 0 ;
+      |                                             ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp:13731:18: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13731 |   result = (std::binary_function< char const *,char const *,bool > *)new std::binary_function< char const *,char const *,bool >();
+      |                  ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp:13731:79: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13731 |   result = (std::binary_function< char const *,char const *,bool > *)new std::binary_function< char const *,char const *,bool >();
+      |                                                                               ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp: In function ‘SEXPREC* R_swig_delete_dummy(SEXP)’:
+ChemmineOB.cpp:13735:8: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13735 |   std::binary_function< char const *,char const *,bool > *arg1 = (std::binary_function< char const *,char const *,bool > *) 0 ;
+      |        ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp:13735:72: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13735 |   std::binary_function< char const *,char const *,bool > *arg1 = (std::binary_function< char const *,char const *,bool > *) 0 ;
+      |                                                                        ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp:13740:34: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+13740 |    arg1 = reinterpret_cast< std::binary_function< char const *,char const *,bool > * >(argp1); delete arg1; r_ans = R_NilValue;
+      |                                  ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+ChemmineOB.cpp: In function ‘void* _p_OpenBabel__CharPtrLessTo_p_std__binary_functionT_char_const_p_char_const_p_bool_t(void*, int*)’:
+ChemmineOB.cpp:39657:27: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+39657 |     return (void *)((std::binary_function< char const *,char const *,bool > *)  ((OpenBabel::CharPtrLess *) x));
+      |                           ^~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I/usr/include/openbabel3  -I/usr/include/eigen3  -DUSE_BOOST -DHAVE_EIGEN -D_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION  -I/usr/local/include/eigen3 -I/usr/local/include/openbabel3    -I'/mnt/library/BH/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c canonical.cpp -o canonical.o
+In file included from /usr/include/openbabel3/openbabel/op.h:25,
+                 from canonical.cpp:3:
+/usr/include/openbabel3/openbabel/plugin.h:41:42: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+   41 | struct OBERROR CharPtrLess : public std::binary_function<const char*,const char*, bool>
+      |                                          ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/15/string:51,
+                 from /usr/include/openbabel3/openbabel/op.h:23:
+/usr/include/c++/15/bits/stl_function.h:134:12: note: declared here
+  134 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o ChemmineOB.so ChemmineOB.o canonical.o -L/usr/local/lib/openbabel3 -lopenbabel -lz -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-ChemmineOB/00new/ChemmineOB/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+in method for ‘copyToR’ with signature ‘"_p_std::char_traits<(char)>"’: no definition for class “_p_std::char_traits<(char)>”
+in method for ‘copyToR’ with signature ‘"_p_std::pair<(unsigned int,unsigned int)>"’: no definition for class “_p_std::pair<(unsigned int,unsigned int)>”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::CharPtrLess"’: no definition for class “_p_OpenBabel::CharPtrLess”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::FptIndexHeader"’: no definition for class “_p_OpenBabel::FptIndexHeader”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::OBStereo"’: no definition for class “_p_OpenBabel::OBStereo”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::OBStereoUnit"’: no definition for class “_p_OpenBabel::OBStereoUnit”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::LineSearchType"’: no definition for class “_p_OpenBabel::LineSearchType”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::OBTetrahedralConfig"’: no definition for class “_p_OpenBabel::OBTetrahedralConfig”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::OBCisTransConfig"’: no definition for class “_p_OpenBabel::OBCisTransConfig”
+in method for ‘copyToR’ with signature ‘"_p_OpenBabel::OBSquarePlanarConfig"’: no definition for class “_p_OpenBabel::OBSquarePlanarConfig”
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ChemmineOB’ as ‘ChemmineOB_1.53.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ChemmineOB)
+ERROR: dependency ‘rsvg’ is not available for package ‘ChemmineR’
+Perhaps try a variation of:
+install.packages('rsvg')
+* removing ‘/tmp/library/ChemmineR’
+
+The downloaded source packages are in
+	‘/tmp/Rtmph1u0X1/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘rsvg’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘ChemmineR’ had non-zero exit status
+
+real	1m58.449s
+user	1m48.143s
+sys	0m6.643s

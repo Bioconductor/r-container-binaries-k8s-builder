@@ -1,0 +1,54 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'flowcatchR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'flowcatchR'
+also installing the dependency ‘colorRamps’
+
+trying URL 'https://cloud.r-project.org/src/contrib/colorRamps_2.3.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/flowcatchR_1.49.0.tar.gz'
+* installing *source* package ‘colorRamps’ ...
+** this is package ‘colorRamps’ version ‘2.3.4’
+** package ‘colorRamps’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘colorRamps’ as ‘colorRamps_2.3.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (colorRamps)
+* installing *source* package ‘flowcatchR’ ...
+** this is package ‘flowcatchR’ version ‘1.49.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘flowcatchR’ as ‘flowcatchR_1.49.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (flowcatchR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpbOLEkK/downloaded_packages’
+
+real	0m15.676s
+user	0m13.703s
+sys	0m2.088s
