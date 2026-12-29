@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 500 (23%)
-- **Failed:** 2 (0%)
-- **In Progress:** 105
-- **Not Started:** 1516
+- **Successfully Built:** 515 (24%)
+- **Failed:** 3 (0%)
+- **In Progress:** 123
+- **Not Started:** 1482
 
-**Progress:** 23%
+**Progress:** 24%
 ```
-███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (500)
+## Successfully Built Packages (515)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,13 +46,10 @@
 | [BEclear](https://bioconductor.org/packages/3.25/bioc/html/BEclear.html) | [log](logs/BEclear/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BEclear) |
 | [BG2](https://bioconductor.org/packages/3.25/bioc/html/BG2.html) | [log](logs/BG2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BG2) |
 
-*... and 450 more ...*
+*... and 465 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
-| [synapsis](https://bioconductor.org/packages/3.25/bioc/html/synapsis.html) | [log](logs/synapsis/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/synapsis) |
-| [synlet](https://bioconductor.org/packages/3.25/bioc/html/synlet.html) | [log](logs/synlet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/synlet) |
 | [systemPipeShiny](https://bioconductor.org/packages/3.25/bioc/html/systemPipeShiny.html) | [log](logs/systemPipeShiny/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/systemPipeShiny) |
 | [ternarynet](https://bioconductor.org/packages/3.25/bioc/html/ternarynet.html) | [log](logs/ternarynet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ternarynet) |
 | [tidysbml](https://bioconductor.org/packages/3.25/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tidysbml) |
@@ -64,8 +61,11 @@
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 | [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
 | [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
+| [ttgsea](https://bioconductor.org/packages/3.25/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ttgsea) |
 | [twilight](https://bioconductor.org/packages/3.25/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twilight) |
+| [twoddpcr](https://bioconductor.org/packages/3.25/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
+| [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
@@ -76,14 +76,15 @@
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 
-## Failed Packages (2)
+## Failed Packages (3)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
+| [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 
-## In Progress (105)
+## In Progress (123)
 - ⏳ `ACME`
 - ⏳ `AIMS`
 - ⏳ `ANF`
@@ -93,11 +94,13 @@
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHbase`
 - ⏳ `CMA`
-- ⏳ `ChemmineR`
+- ⏳ `CellMapper`
 - ⏳ `ConsensusClusterPlus`
 - ⏳ `DFP`
+- ⏳ `DFplyr`
 - ⏳ `EBarrays`
 - ⏳ `EnMCB`
+- ⏳ `ExploreModelMatrix`
 - ⏳ `GSEAlm`
 - ⏳ `GWASTools`
 - ⏳ `GeneExpressionSignature`
@@ -107,37 +110,35 @@
 - ⏳ `HMMcopy`
 - ⏳ `HybridMTest`
 - ⏳ `IHW`
+- ⏳ `IRanges`
+- ⏳ `MMUPHin`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MiChip`
 - ⏳ `MiPP`
+- ⏳ `MsCoreUtils`
 - ⏳ `Mulcom`
 - ⏳ `NOISeq`
 - ⏳ `NanoStringDiff`
 - ⏳ `NanoTube`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
+- ⏳ `Pedixplorer`
+- ⏳ `RBGL`
+- ⏳ `RBioFormats`
+- ⏳ `RCy3`
+- ⏳ `RCyjs`
+- ⏳ `RGraph2js`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `RNAseqCovarImpute`
 - ⏳ `ROTS`
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
-- ⏳ `ReadqPCR`
-- ⏳ `Rmagpie`
-- ⏳ `Rtpca`
-- ⏳ `SPEM`
-- ⏳ `SpeCond`
-- ⏳ `TPP`
-- ⏳ `a4Core`
-- ⏳ `a4Preproc`
-- ⏳ `affxparser`
-- ⏳ `affy`
-- ⏳ `affycomp`
 
-... and 55 more ...
+... and 73 more ...
 
-## Not Yet Started (1516)
+## Not Yet Started (1482)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -189,8 +190,8 @@
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
 
-... and 1466 more ...
+... and 1432 more ...
 
 ---
-*Last updated: 2026-12-29 19:24:45 UTC*
-*Packages with verified BBS status: 106*
+*Last updated: 2026-12-29 19:27:43 UTC*
+*Packages with verified BBS status: 110*
