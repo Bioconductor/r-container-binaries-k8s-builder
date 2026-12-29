@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 37 (1%)
+- **Successfully Built:** 40 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 301
+- **In Progress:** 298
 - **Not Started:** 1785
 
 **Progress:** 1%
@@ -16,7 +16,7 @@
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (37)
+## Successfully Built Packages (40)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -28,11 +28,13 @@
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
+| [BiocMaintainerApp](https://bioconductor.org/packages/3.25/bioc/html/BiocMaintainerApp.html) | [log](logs/BiocMaintainerApp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocMaintainerApp) |
 | [GIGSEA](https://bioconductor.org/packages/3.25/bioc/html/GIGSEA.html) | [log](logs/GIGSEA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GIGSEA) |
 | [GLAD](https://bioconductor.org/packages/3.25/bioc/html/GLAD.html) | [log](logs/GLAD/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GLAD) |
 | [GPA](https://bioconductor.org/packages/3.25/bioc/html/GPA.html) | [log](logs/GPA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GPA) |
 | [GRENITS](https://bioconductor.org/packages/3.25/bioc/html/GRENITS.html) | [log](logs/GRENITS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GRENITS) |
 | [GSALightning](https://bioconductor.org/packages/3.25/bioc/html/GSALightning.html) | [log](logs/GSALightning/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GSALightning) |
+| [HPAanalyze](https://bioconductor.org/packages/3.25/bioc/html/HPAanalyze.html) | [log](logs/HPAanalyze/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HPAanalyze) |
 | [TrajectoryGeometry](https://bioconductor.org/packages/3.25/bioc/html/TrajectoryGeometry.html) | [log](logs/TrajectoryGeometry/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/TrajectoryGeometry) |
 | [hierGWAS](https://bioconductor.org/packages/3.25/bioc/html/hierGWAS.html) | [log](logs/hierGWAS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/hierGWAS) |
 | [scatterHatch](https://bioconductor.org/packages/3.25/bioc/html/scatterHatch.html) | [log](logs/scatterHatch/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/scatterHatch) |
@@ -56,9 +58,10 @@
 | [survcomp](https://bioconductor.org/packages/3.25/bioc/html/survcomp.html) | [log](logs/survcomp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/survcomp) |
 | [swfdr](https://bioconductor.org/packages/3.25/bioc/html/swfdr.html) | [log](logs/swfdr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/swfdr) |
 | [switchBox](https://bioconductor.org/packages/3.25/bioc/html/switchBox.html) | [log](logs/switchBox/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/switchBox) |
+| [tidysbml](https://bioconductor.org/packages/3.25/bioc/html/tidysbml.html) | [log](logs/tidysbml/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tidysbml) |
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 
-## In Progress (301)
+## In Progress (298)
 - ⏳ `ANCOMBC`
 - ⏳ `AnVILBilling`
 - ⏳ `BADER`
@@ -70,7 +73,6 @@
 - ⏳ `BiocBaseUtils`
 - ⏳ `BiocFileCache`
 - ⏳ `BiocGenerics`
-- ⏳ `BiocMaintainerApp`
 - ⏳ `BiocParallel`
 - ⏳ `BiocStyle`
 - ⏳ `BiocVersion`
@@ -109,8 +111,9 @@
 - ⏳ `GEOfastq`
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
+- ⏳ `GGPA`
 
-... and 251 more ...
+... and 248 more ...
 
 ## Not Yet Started (1785)
 - ⏸️ `ABSSeq`
@@ -167,5 +170,5 @@
 ... and 1735 more ...
 
 ---
-*Last updated: 2026-12-29 17:03:21 UTC*
-*Packages with verified BBS status: 37*
+*Last updated: 2026-12-29 17:07:24 UTC*
+*Packages with verified BBS status: 40*
