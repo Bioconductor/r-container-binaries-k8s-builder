@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 21 (0%)
+- **Successfully Built:** 24 (1%)
 - **Failed:** 0 (0%)
-- **In Progress:** 317
+- **In Progress:** 314
 - **Not Started:** 1785
 
-**Progress:** 0%
+**Progress:** 1%
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (21)
+## Successfully Built Packages (24)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -41,8 +41,11 @@
 | [seqLogo](https://bioconductor.org/packages/3.25/bioc/html/seqLogo.html) | [log](logs/seqLogo/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqLogo) |
 | [seqcombo](https://bioconductor.org/packages/3.25/bioc/html/seqcombo.html) | [log](logs/seqcombo/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqcombo) |
 | [shinybiocloader](https://bioconductor.org/packages/3.25/bioc/html/shinybiocloader.html) | [log](logs/shinybiocloader/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/shinybiocloader) |
+| [similaRpeak](https://bioconductor.org/packages/3.25/bioc/html/similaRpeak.html) | [log](logs/similaRpeak/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/similaRpeak) |
+| [sincell](https://bioconductor.org/packages/3.25/bioc/html/sincell.html) | [log](logs/sincell/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/sincell) |
+| [sizepower](https://bioconductor.org/packages/3.25/bioc/html/sizepower.html) | [log](logs/sizepower/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/sizepower) |
 
-## In Progress (317)
+## In Progress (314)
 - ⏳ `ANCOMBC`
 - ⏳ `AnVILBilling`
 - ⏳ `BADER`
@@ -94,7 +97,7 @@
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 
-... and 267 more ...
+... and 264 more ...
 
 ## Not Yet Started (1785)
 - ⏸️ `ABSSeq`
@@ -151,5 +154,5 @@
 ... and 1735 more ...
 
 ---
-*Last updated: 2026-12-29 16:53:07 UTC*
-*Packages with verified BBS status: 21*
+*Last updated: 2026-12-29 16:58:14 UTC*
+*Packages with verified BBS status: 24*
