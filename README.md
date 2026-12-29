@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 914 (43%)
+- **Successfully Built:** 930 (43%)
 - **Failed:** 7 (0%)
-- **In Progress:** 232
-- **Not Started:** 970
+- **In Progress:** 315
+- **Not Started:** 871
 
-**Progress:** 43%
+**Progress:** 44%
 ```
-█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (914)
+## Successfully Built Packages (930)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 864 more ...*
+*... and 880 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,72 +88,70 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (232)
+## In Progress (315)
+- ⏳ `ADImpute`
+- ⏳ `ASURAT`
 - ⏳ `AffiXcan`
 - ⏳ `AnnotationFilter`
 - ⏳ `BREW3R.r`
+- ⏳ `BUSseq`
+- ⏳ `BatChef`
 - ⏳ `BreastSubtypeR`
+- ⏳ `CDI`
+- ⏳ `CHETAH`
 - ⏳ `CNORdt`
 - ⏳ `CNORfeeder`
 - ⏳ `CNORfuzzy`
 - ⏳ `CNORode`
 - ⏳ `CNViz`
+- ⏳ `COTAN`
+- ⏳ `CellBench`
+- ⏳ `CellTrails`
+- ⏳ `ClustIRR`
+- ⏳ `ClusterFoldSimilarity`
+- ⏳ `CoGAPS`
 - ⏳ `CorNetto`
 - ⏳ `DAssemble`
 - ⏳ `DECIPHER`
+- ⏳ `DeeDeeExperiment`
 - ⏳ `DelayedTensor`
+- ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
 - ⏳ `GeneRegionScan`
+- ⏳ `GloScope`
+- ⏳ `GraphExperiment`
+- ⏳ `HIPPO`
 - ⏳ `HiCBricks`
+- ⏳ `ILoReg`
 - ⏳ `IgGeneUsage`
 - ⏳ `IntegratedLearner`
 - ⏳ `KEGGREST`
 - ⏳ `LRDE`
 - ⏳ `Lheuristic`
 - ⏳ `LinkHD`
+- ⏳ `LoomExperiment`
+- ⏳ `LymphoSeq`
+- ⏳ `MAST`
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
-- ⏳ `MSA2dist`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsBioNet`
-- ⏳ `MSstatsTMT`
-- ⏳ `MagellanNTK`
-- ⏳ `MetNet`
-- ⏳ `MethPed`
-- ⏳ `MicrobiotaProcess`
-- ⏳ `MsBackendMassbank`
-- ⏳ `MsBackendMetaboLights`
-- ⏳ `MsBackendMetabolomicsWorkbench`
-- ⏳ `MsBackendMgf`
-- ⏳ `MsBackendMsp`
-- ⏳ `MsBackendParquet`
-- ⏳ `MsBackendRawFileReader`
-- ⏳ `MsBackendSql`
-- ⏳ `MultiOmicsBridge`
-- ⏳ `MultimodalExperiment`
-- ⏳ `NADIA`
-- ⏳ `NCIgraph`
-- ⏳ `NanoStringNCTools`
-- ⏳ `OmniCorr`
-- ⏳ `PCAtools`
 
-... and 182 more ...
+... and 265 more ...
 
-## Not Yet Started (970)
+## Not Yet Started (871)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
-- ⏸️ `ADImpute`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `APL`
 - ⏸️ `ASICS`
 - ⏸️ `ASSIGN`
-- ⏸️ `ASURAT`
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
 - ⏸️ `AgiMicroRna`
@@ -170,13 +168,11 @@
 - ⏸️ `BOBaFIT`
 - ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
-- ⏸️ `BUSseq`
 - ⏸️ `BaalChIP`
 - ⏸️ `BamScaleR`
 - ⏸️ `Banksy`
 - ⏸️ `Basic4Cseq`
 - ⏸️ `BasicSTARRseq`
-- ⏸️ `BatChef`
 - ⏸️ `BatchSVG`
 - ⏸️ `BatchVaria`
 - ⏸️ `BgeeCall`
@@ -193,9 +189,13 @@
 - ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
+- ⏸️ `BiocPkgTools`
+- ⏸️ `BiocSet`
+- ⏸️ `BloodGen3Module`
+- ⏸️ `BulkSignalR`
 
-... and 920 more ...
+... and 821 more ...
 
 ---
-*Last updated: 2026-12-29 22:11:47 UTC*
+*Last updated: 2026-12-29 22:17:54 UTC*
 *Packages with verified BBS status: 129*
