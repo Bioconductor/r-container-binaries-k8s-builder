@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 98 (4%)
+- **Successfully Built:** 106 (4%)
 - **Failed:** 0 (0%)
-- **In Progress:** 290
-- **Not Started:** 1735
+- **In Progress:** 285
+- **Not Started:** 1732
 
 **Progress:** 4%
 ```
 ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (98)
+## Successfully Built Packages (106)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 | [BridgeDbR](https://bioconductor.org/packages/3.25/bioc/html/BridgeDbR.html) | [log](logs/BridgeDbR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BridgeDbR) |
 
-*... and 48 more ...*
+*... and 56 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [timescape](https://bioconductor.org/packages/3.25/bioc/html/timescape.html) | [log](logs/timescape/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/timescape) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 
-## In Progress (290)
+## In Progress (285)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -102,6 +102,7 @@
 - ⏳ `DNAcopy`
 - ⏳ `DTA`
 - ⏳ `DeMAND`
+- ⏳ `DepecheR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
 - ⏳ `DynDoc`
@@ -122,15 +123,14 @@
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
 - ⏳ `GSAR`
-- ⏳ `GSEAmining`
 - ⏳ `GSgalgoR`
 - ⏳ `GeneGA`
 - ⏳ `GeneOverlap`
 - ⏳ `GeneticsPed`
 
-... and 240 more ...
+... and 235 more ...
 
-## Not Yet Started (1735)
+## Not Yet Started (1732)
 - ⏸️ `ABSSeq`
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
@@ -182,8 +182,8 @@
 - ⏸️ `BUS`
 - ⏸️ `BUScorrect`
 
-... and 1685 more ...
+... and 1682 more ...
 
 ---
-*Last updated: 2026-12-29 17:36:50 UTC*
+*Last updated: 2026-12-29 17:40:40 UTC*
 *Packages with verified BBS status: 66*

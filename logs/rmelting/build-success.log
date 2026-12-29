@@ -1,0 +1,37 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'rmelting\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'rmelting'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/rmelting_1.31.0.tar.gz'
+Content type 'application/gzip' length 2607522 bytes (2.5 MB)
+==================================================
+downloaded 2.5 MB
+
+* installing *source* package ‘rmelting’ ...
+** this is package ‘rmelting’ version ‘1.31.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rmelting’ as ‘rmelting_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rmelting)
+
+The downloaded source packages are in
+	‘/tmp/RtmpCT06C2/downloaded_packages’
+
+real	0m6.714s
+user	0m4.749s
+sys	0m0.816s
