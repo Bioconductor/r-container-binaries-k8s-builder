@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 192 (9%)
+- **Successfully Built:** 199 (9%)
 - **Failed:** 1 (0%)
-- **In Progress:** 234
+- **In Progress:** 227
 - **Not Started:** 1696
 
 **Progress:** 9%
@@ -16,7 +16,7 @@
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (192)
+## Successfully Built Packages (199)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [BiocStyle](https://bioconductor.org/packages/3.25/bioc/html/BiocStyle.html) | [log](logs/BiocStyle/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocStyle) |
 | [BiocVersion](https://bioconductor.org/packages/3.25/bioc/html/BiocVersion.html) | [log](logs/BiocVersion/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BiocVersion) |
 
-*... and 142 more ...*
+*... and 149 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -82,7 +82,7 @@
 |---------|-----|------------|------------------|
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 
-## In Progress (234)
+## In Progress (227)
 - ⏳ `AnVILAz`
 - ⏳ `AnnotationGx`
 - ⏳ `BioCartaImage`
@@ -106,7 +106,6 @@
 - ⏳ `DNABarcodeCompatibility`
 - ⏳ `DTA`
 - ⏳ `DeMAND`
-- ⏳ `DepecheR`
 - ⏳ `DiffLogo`
 - ⏳ `DriverNet`
 - ⏳ `DynDoc`
@@ -126,15 +125,16 @@
 - ⏳ `GEOmetadb`
 - ⏳ `GEWIST`
 - ⏳ `GGPA`
-- ⏳ `GeneOverlap`
-- ⏳ `HIBAG`
 - ⏳ `HMMcopy`
 - ⏳ `HPiP`
 - ⏳ `HVP`
 - ⏳ `Harman`
 - ⏳ `HuBMAPR`
+- ⏳ `IMPCdata`
+- ⏳ `INPower`
+- ⏳ `ISAnalytics`
 
-... and 184 more ...
+... and 177 more ...
 
 ## Not Yet Started (1696)
 - ⏸️ `ABarray`
@@ -191,5 +191,5 @@
 ... and 1646 more ...
 
 ---
-*Last updated: 2026-12-29 18:08:56 UTC*
+*Last updated: 2026-12-29 18:11:22 UTC*
 *Packages with verified BBS status: 70*
