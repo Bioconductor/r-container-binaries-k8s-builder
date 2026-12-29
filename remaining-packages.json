@@ -1471,7 +1471,6 @@
     "cigarillo"
   ],
   "Chromatograms": [
-    "MsCoreUtils",
     "Spectra",
     "MetaboCoreUtils"
   ],
@@ -1637,7 +1636,6 @@
     "AnnotationFilter",
     "ChemmineR",
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils",
     "GenomicRanges",
     "Seqinfo"
@@ -1980,7 +1978,6 @@
   "DaparToolshed": [
     "SummarizedExperiment",
     "QFeatures",
-    "MsCoreUtils",
     "AnnotationFilter",
     "GenomicRanges",
     "Seqinfo",
@@ -4154,7 +4151,6 @@
     "SparseArray",
     "XVector"
   ],
-  "MMUPHin": [],
   "MOFA2": [
     "HDF5Array",
     "DelayedArray",
@@ -4351,7 +4347,6 @@
   ],
   "MetCirc": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MetID": [
@@ -4413,7 +4408,6 @@
     "SparseArray"
   ],
   "MetaboAnnotation": [
-    "MsCoreUtils",
     "MetaboCoreUtils",
     "Spectra",
     "SummarizedExperiment",
@@ -4433,9 +4427,7 @@
     "XVector",
     "Biostrings"
   ],
-  "MetaboCoreUtils": [
-    "MsCoreUtils"
-  ],
+  "MetaboCoreUtils": [],
   "MetaboDynamics": [
     "KEGGREST",
     "SummarizedExperiment",
@@ -4619,50 +4611,40 @@
   ],
   "MsBackendMassIVE": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendMassbank": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendMetaboLights": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendMetabolomicsWorkbench": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendMgf": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendMsp": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendParquet": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendRawFileReader": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "MsBackendSql": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
-  "MsCoreUtils": [],
   "MsDataHub": [
     "ExperimentHub",
     "AnnotationHub",
@@ -4676,7 +4658,6 @@
     "Spectra",
     "SummarizedExperiment",
     "QFeatures",
-    "MsCoreUtils",
     "MetaboCoreUtils",
     "GenomicRanges",
     "Seqinfo",
@@ -4690,7 +4671,6 @@
   "MsExperimentStash": [
     "MsExperiment",
     "Spectra",
-    "MsCoreUtils",
     "SummarizedExperiment",
     "QFeatures",
     "MetaboCoreUtils",
@@ -4704,7 +4684,6 @@
     "XVector"
   ],
   "MsFeatures": [
-    "MsCoreUtils",
     "SummarizedExperiment",
     "GenomicRanges",
     "Seqinfo",
@@ -4718,7 +4697,6 @@
     "MsDataHub",
     "MsExperiment",
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils",
     "ExperimentHub",
     "SummarizedExperiment",
@@ -4856,7 +4834,6 @@
     "KEGGREST"
   ],
   "NADIA": [
-    "MsCoreUtils",
     "SummarizedExperiment",
     "GenomicRanges",
     "Seqinfo",
@@ -5257,7 +5234,6 @@
   "PSMatch": [
     "Spectra",
     "QFeatures",
-    "MsCoreUtils",
     "MetaboCoreUtils",
     "MultiAssayExperiment",
     "SummarizedExperiment",
@@ -5294,7 +5270,6 @@
     "SparseArray"
   ],
   "Path2PPI": [],
-  "Pedixplorer": [],
   "PepSetTest": [
     "SummarizedExperiment",
     "GenomicRanges",
@@ -5505,7 +5480,6 @@
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "AnnotationFilter",
-    "MsCoreUtils",
     "DelayedArray",
     "GenomicRanges",
     "Seqinfo",
@@ -5518,7 +5492,6 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "SingleCellExperiment",
-    "MsCoreUtils",
     "AnnotationFilter",
     "GenomicRanges",
     "Seqinfo",
@@ -5740,7 +5713,6 @@
     "h5mread",
     "XVector"
   ],
-  "RGraph2js": [],
   "RITAN": [
     "BgeeDB",
     "GenomicFeatures",
@@ -6156,12 +6128,8 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "Rcwl": [],
-  "RcwlPipelines": [
-    "Rcwl"
-  ],
+  "RcwlPipelines": [],
   "ReUseData": [
-    "Rcwl",
     "RcwlPipelines"
   ],
   "ReactomeGSA": [
@@ -6999,7 +6967,6 @@
     "CardinalIO",
     "S4Arrays",
     "SparseArray",
-    "MsCoreUtils",
     "beachmat",
     "GenomicRanges",
     "AnnotationHub",
@@ -7078,22 +7045,18 @@
   ],
   "SpeCond": [],
   "Spectra": [
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "SpectraQL": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "SpectraStash": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "SpectriPy": [
     "Spectra",
-    "MsCoreUtils",
     "MetaboCoreUtils"
   ],
   "SpliceImpactR": [
@@ -10759,7 +10722,6 @@
     "UCSC.utils",
     "cigarillo"
   ],
-  "ecolitk": [],
   "edge": [
     "sva",
     "genefilter",
@@ -11943,7 +11905,6 @@
   "hdxmsqc": [
     "QFeatures",
     "Spectra",
-    "MsCoreUtils",
     "MultiAssayExperiment",
     "SummarizedExperiment",
     "AnnotationFilter",
@@ -13654,7 +13615,6 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "MsCoreUtils",
     "GenomicRanges",
     "Seqinfo",
     "S4Arrays",
@@ -13668,7 +13628,6 @@
     "SummarizedExperiment",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "MsCoreUtils",
     "GenomicRanges",
     "Seqinfo",
     "S4Arrays",
@@ -13997,7 +13956,6 @@
     "ScaledMatrix",
     "MultiAssayExperiment",
     "AnnotationFilter",
-    "MsCoreUtils",
     "XVector"
   ],
   "omicsPrint": [
@@ -14627,7 +14585,6 @@
     "DelayedArray",
     "GenomicRanges",
     "AnnotationFilter",
-    "MsCoreUtils",
     "Seqinfo",
     "S4Arrays",
     "genefilter",
@@ -14726,7 +14683,6 @@
   ],
   "qmtools": [
     "SummarizedExperiment",
-    "MsCoreUtils",
     "GenomicRanges",
     "Seqinfo",
     "S4Arrays",
@@ -15839,7 +15795,6 @@
   "scp": [
     "QFeatures",
     "metapod",
-    "MsCoreUtils",
     "MultiAssayExperiment",
     "SingleCellExperiment",
     "SummarizedExperiment",

@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 589 (27%)
+- **Successfully Built:** 595 (28%)
 - **Failed:** 4 (0%)
-- **In Progress:** 106
-- **Not Started:** 1424
+- **In Progress:** 110
+- **Not Started:** 1414
 
-**Progress:** 27%
+**Progress:** 28%
 ```
-█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (589)
+## Successfully Built Packages (595)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnnotationGx](https://bioconductor.org/packages/3.25/bioc/html/AnnotationGx.html) | [log](logs/AnnotationGx/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnnotationGx) |
 | [BADER](https://bioconductor.org/packages/3.25/bioc/html/BADER.html) | [log](logs/BADER/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/BADER) |
 
-*... and 539 more ...*
+*... and 545 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -85,10 +85,11 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (106)
+## In Progress (110)
 - ⏳ `ACME`
 - ⏳ `BiocBuildReporter`
 - ⏳ `CGHnormaliter`
+- ⏳ `CardinalIO`
 - ⏳ `CellMapper`
 - ⏳ `DFplyr`
 - ⏳ `EnMCB`
@@ -101,12 +102,11 @@
 - ⏳ `HEM`
 - ⏳ `HMMcopy`
 - ⏳ `HybridMTest`
-- ⏳ `MMUPHin`
+- ⏳ `MSstats`
 - ⏳ `MethPed`
 - ⏳ `MiCARA`
 - ⏳ `MiChip`
 - ⏳ `MiPP`
-- ⏳ `MsCoreUtils`
 - ⏳ `Mulcom`
 - ⏳ `NOISeq`
 - ⏳ `NanoStringDiff`
@@ -114,17 +114,14 @@
 - ⏳ `OncoSimulR`
 - ⏳ `PLPE`
 - ⏳ `Path2PPI`
-- ⏳ `Pedixplorer`
 - ⏳ `RBGL`
 - ⏳ `RBioFormats`
 - ⏳ `RCy3`
-- ⏳ `RGraph2js`
 - ⏳ `RIVER`
 - ⏳ `RLassoCox`
 - ⏳ `ROTS`
 - ⏳ `RTCA`
 - ⏳ `RUVcorr`
-- ⏳ `Rcwl`
 - ⏳ `ReadqPCR`
 - ⏳ `Rmagpie`
 - ⏳ `Rtpca`
@@ -136,10 +133,13 @@
 - ⏳ `Seqinfo`
 - ⏳ `SpeCond`
 - ⏳ `TPP`
+- ⏳ `TRONCO`
+- ⏳ `TrIdent`
+- ⏳ `UCSC.utils`
 
-... and 56 more ...
+... and 60 more ...
 
-## Not Yet Started (1424)
+## Not Yet Started (1414)
 - ⏸️ `ABarray`
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
@@ -191,8 +191,8 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiFET`
 
-... and 1374 more ...
+... and 1364 more ...
 
 ---
-*Last updated: 2026-12-29 19:40:43 UTC*
+*Last updated: 2026-12-29 19:43:15 UTC*
 *Packages with verified BBS status: 118*
