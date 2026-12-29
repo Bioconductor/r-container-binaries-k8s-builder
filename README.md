@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 872 (41%)
+- **Successfully Built:** 876 (41%)
 - **Failed:** 7 (0%)
 - **In Progress:** 233
-- **Not Started:** 1011
+- **Not Started:** 1007
 
 **Progress:** 41%
 ```
 ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (872)
+## Successfully Built Packages (876)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 
-*... and 822 more ...*
+*... and 826 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,6 @@
 - ⏳ `CGRphylo2`
 - ⏳ `CNVMetrics`
 - ⏳ `CNViz`
-- ⏳ `CellNOptR`
 - ⏳ `CorNetto`
 - ⏳ `DAssemble`
 - ⏳ `DECIPHER`
@@ -119,6 +118,9 @@
 - ⏳ `MEDME`
 - ⏳ `MOGAMUN`
 - ⏳ `MOMA`
+- ⏳ `MSstatsBig`
+- ⏳ `MSstatsBioNet`
+- ⏳ `MSstatsTMT`
 - ⏳ `Maaslin2`
 - ⏳ `MagellanNTK`
 - ⏳ `MetNet`
@@ -137,12 +139,10 @@
 - ⏳ `PepSetTest`
 - ⏳ `PhyloProfile`
 - ⏳ `Pirat`
-- ⏳ `PlinkMatrix`
-- ⏳ `PolySTest`
 
 ... and 183 more ...
 
-## Not Yet Started (1011)
+## Not Yet Started (1007)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -194,8 +194,8 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
 
-... and 961 more ...
+... and 957 more ...
 
 ---
-*Last updated: 2026-12-29 21:55:37 UTC*
+*Last updated: 2026-12-29 21:57:45 UTC*
 *Packages with verified BBS status: 129*
