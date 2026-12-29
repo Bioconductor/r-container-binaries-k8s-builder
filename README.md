@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 768 (36%)
+- **Successfully Built:** 774 (36%)
 - **Failed:** 6 (0%)
-- **In Progress:** 283
-- **Not Started:** 1066
+- **In Progress:** 278
+- **Not Started:** 1065
 
 **Progress:** 36%
 ```
 ██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (768)
+## Successfully Built Packages (774)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILVRS](https://bioconductor.org/packages/3.25/bioc/html/AnVILVRS.html) | [log](logs/AnVILVRS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILVRS) |
 | [AnVILWorkflow](https://bioconductor.org/packages/3.25/bioc/html/AnVILWorkflow.html) | [log](logs/AnVILWorkflow/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILWorkflow) |
 
-*... and 718 more ...*
+*... and 724 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tomoseqr](https://bioconductor.org/packages/3.25/bioc/html/tomoseqr.html) | [log](logs/tomoseqr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tomoseqr) |
 | [topconfects](https://bioconductor.org/packages/3.25/bioc/html/topconfects.html) | [log](logs/topconfects/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/topconfects) |
 | [toppgene](https://bioconductor.org/packages/3.25/bioc/html/toppgene.html) | [log](logs/toppgene/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/toppgene) |
 | [transite](https://bioconductor.org/packages/3.25/bioc/html/transite.html) | [log](logs/transite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/transite) |
@@ -68,6 +67,7 @@
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
+| [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
@@ -87,7 +87,7 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (283)
+## In Progress (278)
 - ⏳ `ACME`
 - ⏳ `AnnotationFilter`
 - ⏳ `BCRANK`
@@ -139,9 +139,9 @@
 - ⏳ `MOGAMUN`
 - ⏳ `MPRAnalyze`
 
-... and 233 more ...
+... and 228 more ...
 
-## Not Yet Started (1066)
+## Not Yet Started (1065)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -193,8 +193,8 @@
 - ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
 
-... and 1016 more ...
+... and 1015 more ...
 
 ---
-*Last updated: 2026-12-29 20:56:25 UTC*
-*Packages with verified BBS status: 125*
+*Last updated: 2026-12-29 20:58:26 UTC*
+*Packages with verified BBS status: 126*
