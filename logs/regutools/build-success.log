@@ -1,0 +1,38 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'regutools\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'regutools'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/regutools_1.27.2.tar.gz'
+Content type 'application/gzip' length 383481 bytes (374 KB)
+==================================================
+downloaded 374 KB
+
+* installing *source* package ‘regutools’ ...
+** this is package ‘regutools’ version ‘1.27.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘regutools’ as ‘regutools_1.27.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (regutools)
+
+The downloaded source packages are in
+	‘/tmp/RtmpUQgVkt/downloaded_packages’
+
+real	0m50.027s
+user	0m44.853s
+sys	0m3.943s
