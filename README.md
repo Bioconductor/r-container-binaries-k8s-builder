@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1594 (75%)
+- **Successfully Built:** 1598 (75%)
 - **Failed:** 14 (0%)
 - **In Progress:** 133
-- **Not Started:** 382
+- **Not Started:** 378
 
 **Progress:** 75%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1594)
+## Successfully Built Packages (1598)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1544 more ...*
+*... and 1548 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,21 +99,20 @@
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BBCAnalyzer`
+- ⏳ `BLMA`
 - ⏳ `BioNAR`
 - ⏳ `CCAFE`
 - ⏳ `CEMiTool`
+- ⏳ `CaMutQC`
 - ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
 - ⏳ `DESpace`
 - ⏳ `EMMA`
-- ⏳ `G4SNVHunter`
-- ⏳ `GA4GHclient`
 - ⏳ `GOaGO`
 - ⏳ `GOfan`
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
-- ⏳ `GenomicFiles`
 - ⏳ `HTAN`
 - ⏳ `HistoImagePlot`
 - ⏳ `M3Drop`
@@ -146,10 +145,11 @@
 - ⏳ `affylmGUI`
 - ⏳ `airpart`
 - ⏳ `alabaster.vcf`
+- ⏳ `annaffy`
 
 ... and 83 more ...
 
-## Not Yet Started (382)
+## Not Yet Started (378)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -160,7 +160,6 @@
 - ⏸️ `AgiMicroRna`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `BERT`
-- ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BatchVaria`
 - ⏸️ `BgeeCall`
@@ -180,7 +179,6 @@
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTdata`
 - ⏸️ `CTexploreR`
-- ⏸️ `CaMutQC`
 - ⏸️ `Category`
 - ⏸️ `ChIPexoQual`
 - ⏸️ `ChromHeatMap`
@@ -200,9 +198,11 @@
 - ⏸️ `DeepTarget`
 - ⏸️ `DegNorm`
 - ⏸️ `DominoEffect`
+- ⏸️ `DrugVsDisease`
+- ⏸️ `DuckDBArray`
 
-... and 332 more ...
+... and 328 more ...
 
 ---
-*Last updated: 2026-12-30 09:07:00 UTC*
+*Last updated: 2026-12-30 09:09:03 UTC*
 *Packages with verified BBS status: 154*
