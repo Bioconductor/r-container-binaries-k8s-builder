@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1976 (93%)
 - **Failed:** 22 (1%)
-- **In Progress:** 42
-- **Not Started:** 83
+- **In Progress:** 44
+- **Not Started:** 81
 
 **Progress:** 94%
 ```
@@ -103,7 +103,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (42)
+## In Progress (44)
 - ⏳ `ADaCGH2`
 - ⏳ `AHMassBank`
 - ⏳ `CNTools`
@@ -118,6 +118,8 @@
 - ⏳ `IntEREst`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
+- ⏳ `RNAAgeCalc`
+- ⏳ `RnaSeqSampleSize`
 - ⏳ `Rqc`
 - ⏳ `SigCheck`
 - ⏳ `TCGAbiolinks`
@@ -147,7 +149,7 @@
 - ⏳ `standR`
 - ⏳ `tximeta`
 
-## Not Yet Started (83)
+## Not Yet Started (81)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BOBaFIT`
@@ -171,13 +173,11 @@
 - ⏸️ `OGRE`
 - ⏸️ `Pviz`
 - ⏸️ `R3CPET`
-- ⏸️ `RNAAgeCalc`
 - ⏸️ `RNAmodR`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
 - ⏸️ `ReportingTools`
-- ⏸️ `RnaSeqSampleSize`
 - ⏸️ `SomaticSignatures`
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
@@ -198,9 +198,11 @@
 - ⏸️ `chimeraviz`
 - ⏸️ `cicero`
 - ⏸️ `comapr`
+- ⏸️ `compEpiTools`
+- ⏸️ `consensusOV`
 
-... and 33 more ...
+... and 31 more ...
 
 ---
-*Last updated: 2026-12-30 14:41:45 UTC*
+*Last updated: 2026-12-30 14:42:36 UTC*
 *Packages with verified BBS status: 176*
