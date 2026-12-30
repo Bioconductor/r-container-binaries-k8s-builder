@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1696 (79%)
+- **Successfully Built:** 1699 (80%)
 - **Failed:** 17 (0%)
-- **In Progress:** 145
-- **Not Started:** 265
+- **In Progress:** 144
+- **Not Started:** 263
 
 **Progress:** 80%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1696)
+## Successfully Built Packages (1699)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1646 more ...*
+*... and 1649 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -98,16 +98,14 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (145)
+## In Progress (144)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
-- ⏳ `CEMiTool`
 - ⏳ `CHRONOS`
 - ⏳ `CNEr`
 - ⏳ `CaMutQC`
-- ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `ChromHeatMap`
 - ⏳ `DAMEfinder`
@@ -149,10 +147,12 @@
 - ⏳ `PREDA`
 - ⏳ `Pigengene`
 - ⏳ `ProteoMM`
+- ⏳ `QuasR`
+- ⏳ `R453Plus1Toolbox`
 
-... and 95 more ...
+... and 94 more ...
 
-## Not Yet Started (265)
+## Not Yet Started (263)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -204,8 +204,8 @@
 - ⏸️ `GARS`
 - ⏸️ `GDCRNATools`
 
-... and 215 more ...
+... and 213 more ...
 
 ---
-*Last updated: 2026-12-30 11:24:33 UTC*
+*Last updated: 2026-12-30 11:25:52 UTC*
 *Packages with verified BBS status: 159*
