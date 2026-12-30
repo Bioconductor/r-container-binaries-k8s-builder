@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2065 (97%)
+- **Successfully Built:** 2071 (97%)
 - **Failed:** 25 (1%)
-- **In Progress:** 10
+- **In Progress:** 4
 - **Not Started:** 23
 
 **Progress:** 98%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2065)
+## Successfully Built Packages (2071)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2015 more ...*
+*... and 2021 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,16 +106,10 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (10)
+## In Progress (4)
 - ⏳ `GSVA`
-- ⏳ `RNAmodR.AlkAnilineSeq`
-- ⏳ `RNAmodR.ML`
-- ⏳ `RNAmodR.RiboMethSeq`
-- ⏳ `affycoretools`
 - ⏳ `cellNexus`
 - ⏳ `compEpiTools`
-- ⏳ `crisprShiny`
-- ⏳ `crisprVerse`
 - ⏳ `dbSequence`
 
 ## Not Yet Started (23)
@@ -144,5 +138,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 16:13:58 UTC*
+*Last updated: 2026-12-30 16:19:55 UTC*
 *Packages with verified BBS status: 182*
