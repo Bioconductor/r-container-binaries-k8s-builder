@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1379 (64%)
+- **Successfully Built:** 1380 (65%)
 - **Failed:** 13 (0%)
 - **In Progress:** 75
-- **Not Started:** 656
+- **Not Started:** 655
 
 **Progress:** 65%
 ```
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1379)
+## Successfully Built Packages (1380)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1329 more ...*
+*... and 1330 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -98,6 +98,7 @@
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
+- ⏳ `BiocPkgDash`
 - ⏳ `CNORdt`
 - ⏳ `CRISPRball`
 - ⏳ `CorNetto`
@@ -144,11 +145,10 @@
 - ⏳ `iSEEpathways`
 - ⏳ `immGLIPH`
 - ⏳ `immLynx`
-- ⏳ `karioCaS`
 
 ... and 25 more ...
 
-## Not Yet Started (656)
+## Not Yet Started (655)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -180,7 +180,6 @@
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 - ⏸️ `BiocHubsShiny`
-- ⏸️ `BiocPkgDash`
 - ⏸️ `BiocSet`
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
@@ -199,9 +198,10 @@
 - ⏸️ `CSSQ`
 - ⏸️ `CTSV`
 - ⏸️ `CTdata`
+- ⏸️ `CTexploreR`
 
-... and 606 more ...
+... and 605 more ...
 
 ---
-*Last updated: 2026-12-30 02:38:38 UTC*
+*Last updated: 2026-12-30 02:40:01 UTC*
 *Packages with verified BBS status: 147*
