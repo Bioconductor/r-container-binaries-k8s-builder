@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1131 (53%)
+- **Successfully Built:** 1142 (53%)
 - **Failed:** 11 (0%)
-- **In Progress:** 175
+- **In Progress:** 164
 - **Not Started:** 806
 
-**Progress:** 53%
+**Progress:** 54%
 ```
-██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
+███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1131)
+## Successfully Built Packages (1142)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1081 more ...*
+*... and 1092 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,7 +92,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (175)
+## In Progress (164)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -102,7 +102,6 @@
 - ⏳ `BiocPkgTools`
 - ⏳ `BreastSubtypeR`
 - ⏳ `CNORdt`
-- ⏳ `CNVRanger`
 - ⏳ `CRISPRball`
 - ⏳ `CellTrails`
 - ⏳ `ClustIRR`
@@ -116,7 +115,6 @@
 - ⏳ `ERSSA`
 - ⏳ `GeDi`
 - ⏳ `GeneNetworkBuilder`
-- ⏳ `GeneRegionScan`
 - ⏳ `GeoDiff`
 - ⏳ `GraphExperiment`
 - ⏳ `HoloFoodR`
@@ -139,12 +137,14 @@
 - ⏳ `MultiOmicsBridge`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
-- ⏳ `Nebulosa`
 - ⏳ `Pirat`
 - ⏳ `PlinkMatrix`
 - ⏳ `QFeatures`
+- ⏳ `RCSL`
+- ⏳ `RUCova`
+- ⏳ `ReUseData`
 
-... and 125 more ...
+... and 114 more ...
 
 ## Not Yet Started (806)
 - ⏸️ `ACE`
@@ -201,5 +201,5 @@
 ... and 756 more ...
 
 ---
-*Last updated: 2026-12-30 01:22:49 UTC*
+*Last updated: 2026-12-30 01:26:02 UTC*
 *Packages with verified BBS status: 140*

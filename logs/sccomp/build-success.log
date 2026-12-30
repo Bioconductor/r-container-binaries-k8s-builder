@@ -1,0 +1,125 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'sccomp\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'sccomp'
+also installing the dependencies ‘instantiate’, ‘ggside’, ‘tidyseurat’, ‘tidySingleCellExperiment’
+
+trying URL 'https://cloud.r-project.org/src/contrib/instantiate_0.2.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggside_0.4.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tidyseurat_0.8.11.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/tidySingleCellExperiment_1.25.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/sccomp_2.7.0.tar.gz'
+* installing *source* package ‘instantiate’ ...
+** this is package ‘instantiate’ version ‘0.2.4’
+** package ‘instantiate’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -DCMDSTAN='""' -DCMDSTAN_INSTALL='""' -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cmdstan.c -o cmdstan.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o instantiate.so cmdstan.o -L/usr/local/lib/R/lib -lR
+installing via 'install.libs.R' to /tmp/library/00LOCK-instantiate/00new/instantiate
+Implicit installation: {instantiate} will use cmdstanr::cmdstan_path() to find CmdStan when the CMDSTAN_INSTALL environment variable is unset.
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘instantiate’ as ‘instantiate_0.2.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (instantiate)
+* installing *source* package ‘ggside’ ...
+** this is package ‘ggside’ version ‘0.4.1’
+** package ‘ggside’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ggside’ as ‘ggside_0.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ggside)
+* installing *source* package ‘tidyseurat’ ...
+** this is package ‘tidyseurat’ version ‘0.8.11’
+** package ‘tidyseurat’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyseurat’ as ‘tidyseurat_0.8.11_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyseurat)
+* installing *source* package ‘tidySingleCellExperiment’ ...
+** this is package ‘tidySingleCellExperiment’ version ‘1.25.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidySingleCellExperiment’ as ‘tidySingleCellExperiment_1.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidySingleCellExperiment)
+Warning: SystemRequirements specified C++14: support has been removed
+* installing *source* package ‘sccomp’ ...
+** this is package ‘sccomp’ version ‘2.7.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sccomp’ as ‘sccomp_2.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sccomp)
+
+The downloaded source packages are in
+	‘/tmp/RtmpqBAj7P/downloaded_packages’
+
+real	1m26.296s
+user	1m13.707s
+sys	0m9.232s
