@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1853 (87%)
 - **Failed:** 18 (0%)
-- **In Progress:** 110
-- **Not Started:** 142
+- **In Progress:** 112
+- **Not Started:** 140
 
 **Progress:** 88%
 ```
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (112)
 - ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -110,6 +110,7 @@
 - ⏳ `CTdata`
 - ⏳ `Category`
 - ⏳ `ChromHeatMap`
+- ⏳ `CircSeqAlignTk`
 - ⏳ `ClassifyR`
 - ⏳ `CoSIA`
 - ⏳ `DEXSeq`
@@ -149,11 +150,10 @@
 - ⏳ `SIM`
 - ⏳ `SeqSQC`
 - ⏳ `TCGAbiolinks`
-- ⏳ `TFEA.ChIP`
 
-... and 60 more ...
+... and 62 more ...
 
-## Not Yet Started (142)
+## Not Yet Started (140)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -166,7 +166,6 @@
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTexploreR`
 - ⏸️ `ChIPexoQual`
-- ⏸️ `CircSeqAlignTk`
 - ⏸️ `CleanUpRNAseq`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
@@ -204,9 +203,10 @@
 - ⏸️ `RNAAgeCalc`
 - ⏸️ `RNAmodR`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
+- ⏸️ `RNAmodR.ML`
 
-... and 92 more ...
+... and 90 more ...
 
 ---
-*Last updated: 2026-12-30 13:28:06 UTC*
+*Last updated: 2026-12-30 13:29:07 UTC*
 *Packages with verified BBS status: 166*
