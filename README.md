@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1842 (86%)
+- **Successfully Built:** 1844 (86%)
 - **Failed:** 18 (0%)
 - **In Progress:** 117
-- **Not Started:** 146
+- **Not Started:** 144
 
 **Progress:** 87%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1842)
+## Successfully Built Packages (1844)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1792 more ...*
+*... and 1794 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,6 @@
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
 ## In Progress (117)
-- ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
@@ -150,10 +149,11 @@
 - ⏳ `Rhisat2`
 - ⏳ `SBGNview`
 - ⏳ `SIM`
+- ⏳ `SeqGSEA`
 
 ... and 67 more ...
 
-## Not Yet Started (146)
+## Not Yet Started (144)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `R3CPET`
 - ⏸️ `RNAAgeCalc`
 
-... and 96 more ...
+... and 94 more ...
 
 ---
-*Last updated: 2026-12-30 13:00:14 UTC*
+*Last updated: 2026-12-30 13:01:31 UTC*
 *Packages with verified BBS status: 165*
