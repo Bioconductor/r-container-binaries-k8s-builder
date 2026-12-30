@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1509 (71%)
+- **Successfully Built:** 1511 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 91
+- **In Progress:** 89
 - **Not Started:** 510
 
 **Progress:** 71%
@@ -16,7 +16,7 @@
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1509)
+## Successfully Built Packages (1511)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1459 more ...*
+*... and 1461 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (91)
+## In Progress (89)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -140,13 +140,13 @@
 - ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
-- ⏳ `batchelor`
 - ⏳ `beadarray`
 - ⏳ `biomaRt`
 - ⏳ `cellNexus`
 - ⏳ `chipenrich`
+- ⏳ `clusterSeq`
 
-... and 41 more ...
+... and 39 more ...
 
 ## Not Yet Started (510)
 - ⏸️ `ADAMgui`
@@ -203,5 +203,5 @@
 ... and 460 more ...
 
 ---
-*Last updated: 2026-12-30 05:38:02 UTC*
+*Last updated: 2026-12-30 05:39:25 UTC*
 *Packages with verified BBS status: 150*
