@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1919 (90%)
+- **Successfully Built:** 1927 (90%)
 - **Failed:** 21 (0%)
-- **In Progress:** 48
-- **Not Started:** 135
+- **In Progress:** 55
+- **Not Started:** 120
 
 **Progress:** 91%
 ```
 █████████████████████████████████████████████░░░░░
 ```
 
-## Successfully Built Packages (1919)
+## Successfully Built Packages (1927)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,16 +46,15 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1869 more ...*
+*... and 1877 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
-| [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
 | [vissE](https://bioconductor.org/packages/3.25/bioc/html/vissE.html) | [log](logs/vissE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vissE) |
 | [vmrseq](https://bioconductor.org/packages/3.25/bioc/html/vmrseq.html) | [log](logs/vmrseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vmrseq) |
 | [vsclust](https://bioconductor.org/packages/3.25/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
+| [vtpnet](https://bioconductor.org/packages/3.25/bioc/html/vtpnet.html) | [log](logs/vtpnet/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vtpnet) |
 | [wSIR](https://bioconductor.org/packages/3.25/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wSIR) |
 | [waddR](https://bioconductor.org/packages/3.25/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/waddR) |
 | [wavClusteR](https://bioconductor.org/packages/3.25/bioc/html/wavClusteR.html) | [log](logs/wavClusteR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavClusteR) |
@@ -75,6 +74,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
+| [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
 ## Failed Packages (21)
 
@@ -102,57 +102,61 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (48)
+## In Progress (55)
 - ⏳ `AHMassBank`
 - ⏳ `BloodGen3Module`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
+- ⏳ `ChIPexoQual`
 - ⏳ `CircSeqAlignTk`
 - ⏳ `DEXSeq`
 - ⏳ `DNEA`
 - ⏳ `EpipwR`
 - ⏳ `ExperimentHubData`
+- ⏳ `GOstats`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
+- ⏳ `Gviz`
 - ⏳ `IsoNetAnalyzeR`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
 - ⏳ `RITAN`
+- ⏳ `Rqc`
+- ⏳ `SigCheck`
 - ⏳ `TCGAbiolinks`
-- ⏳ `arrayQualityMetrics`
+- ⏳ `TOAST`
+- ⏳ `TOP`
+- ⏳ `XDE`
+- ⏳ `a4`
 - ⏳ `cbaf`
 - ⏳ `cellNexus`
-- ⏳ `circRNAprofiler`
-- ⏳ `countsimQC`
-- ⏳ `covRNA`
 - ⏳ `crisprScore`
 - ⏳ `dbSequence`
 - ⏳ `drugTargetInteractions`
 - ⏳ `epivizrData`
+- ⏳ `ggbio`
 - ⏳ `gsean`
 - ⏳ `iSEEhub`
+- ⏳ `karyoploteR`
 - ⏳ `m6Aboost`
+- ⏳ `meshr`
 - ⏳ `miRspongeR`
-- ⏳ `mogsa`
 - ⏳ `mygene`
+- ⏳ `phenoTest`
 - ⏳ `pogos`
 - ⏳ `postNet`
-- ⏳ `protGear`
 - ⏳ `rTRMui`
 - ⏳ `recount`
 - ⏳ `regionReport`
+- ⏳ `ribosomeProfilingQC`
 - ⏳ `signatureSearch`
 - ⏳ `spatialFDA`
 - ⏳ `spatialHeatmap`
-- ⏳ `sva`
-- ⏳ `tenXplore`
-- ⏳ `tilingArray`
-- ⏳ `tximeta`
-- ⏳ `vtpnet`
-- ⏳ `zinbwave`
 
-## Not Yet Started (135)
+... and 5 more ...
+
+## Not Yet Started (120)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -164,7 +168,6 @@
 - ⏸️ `CAFE`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTexploreR`
-- ⏸️ `ChIPexoQual`
 - ⏸️ `CleanUpRNAseq`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
@@ -178,11 +181,9 @@
 - ⏸️ `EMTscore`
 - ⏸️ `GARS`
 - ⏸️ `GExPipe`
-- ⏸️ `GOstats`
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
-- ⏸️ `Gviz`
 - ⏸️ `HarmonizR`
 - ⏸️ `IntEREst`
 - ⏸️ `IsoformSwitchAnalyzeR`
@@ -203,9 +204,12 @@
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
+- ⏸️ `ReportingTools`
+- ⏸️ `RnaSeqSampleSize`
+- ⏸️ `SCAN.UPC`
 
-... and 85 more ...
+... and 70 more ...
 
 ---
-*Last updated: 2026-12-30 14:14:45 UTC*
-*Packages with verified BBS status: 172*
+*Last updated: 2026-12-30 14:17:02 UTC*
+*Packages with verified BBS status: 174*
