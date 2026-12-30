@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1394 (65%)
+- **Successfully Built:** 1395 (65%)
 - **Failed:** 13 (0%)
-- **In Progress:** 105
-- **Not Started:** 611
+- **In Progress:** 112
+- **Not Started:** 603
 
 **Progress:** 66%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1394)
+## Successfully Built Packages (1395)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1344 more ...*
+*... and 1345 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,8 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (105)
+## In Progress (112)
+- ⏳ `AnnotationDbi`
 - ⏳ `AssessORF`
 - ⏳ `Banksy`
 - ⏳ `BatChef`
@@ -107,14 +108,17 @@
 - ⏳ `CTSV`
 - ⏳ `CatsCradle`
 - ⏳ `CorNetto`
-- ⏳ `DMCFB`
 - ⏳ `DenoIST`
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ExperimentSubset`
+- ⏳ `FELLA`
 - ⏳ `HTAN`
+- ⏳ `KEGGemUP`
 - ⏳ `MGnifyR`
 - ⏳ `MSstatsTMT`
+- ⏳ `MWASTools`
+- ⏳ `MetaboDynamics`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MoleculeExperiment`
@@ -122,6 +126,7 @@
 - ⏳ `NADIA`
 - ⏳ `PACE`
 - ⏳ `QFeatures`
+- ⏳ `ROntoTools`
 - ⏳ `RPBC`
 - ⏳ `ReUseData`
 - ⏳ `SCnorm`
@@ -140,15 +145,10 @@
 - ⏳ `alabaster.spatial`
 - ⏳ `apbCatalogR`
 - ⏳ `bHIVE`
-- ⏳ `baySeq`
-- ⏳ `cellNexus`
-- ⏳ `cellbaseR`
-- ⏳ `cn.mops`
-- ⏳ `concordexR`
 
-... and 55 more ...
+... and 62 more ...
 
-## Not Yet Started (611)
+## Not Yet Started (603)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -159,7 +159,6 @@
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
 - ⏸️ `AgiMicroRna`
-- ⏸️ `AnnotationDbi`
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
@@ -199,9 +198,10 @@
 - ⏸️ `Category`
 - ⏸️ `CeTF`
 - ⏸️ `CellMentor`
+- ⏸️ `CellMixS`
 
-... and 561 more ...
+... and 553 more ...
 
 ---
-*Last updated: 2026-12-30 02:49:35 UTC*
+*Last updated: 2026-12-30 02:50:53 UTC*
 *Packages with verified BBS status: 148*
