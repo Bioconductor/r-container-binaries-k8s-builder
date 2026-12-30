@@ -1,0 +1,73 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'miaDash\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'miaDash'
+also installing the dependencies ‘fillpattern’, ‘rbiom’
+
+trying URL 'https://cloud.r-project.org/src/contrib/fillpattern_1.0.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rbiom_3.1.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/miaDash_1.7.0.tar.gz'
+* installing *source* package ‘fillpattern’ ...
+** this is package ‘fillpattern’ version ‘1.0.5’
+** package ‘fillpattern’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fillpattern’ as ‘fillpattern_1.0.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fillpattern)
+* installing *source* package ‘rbiom’ ...
+** this is package ‘rbiom’ version ‘3.1.0’
+** package ‘rbiom’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** exec
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rbiom’ as ‘rbiom_3.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rbiom)
+* installing *source* package ‘miaDash’ ...
+** this is package ‘miaDash’ version ‘1.7.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘miaDash’ as ‘miaDash_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (miaDash)
+
+The downloaded source packages are in
+	‘/tmp/RtmpEi483S/downloaded_packages’
+
+real	1m7.144s
+user	0m56.387s
+sys	0m6.780s
