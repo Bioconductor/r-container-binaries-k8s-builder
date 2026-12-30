@@ -1,0 +1,128 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'tidyexposomics\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'tidyexposomics'
+also installing the dependencies ‘visdat’, ‘naniar’, ‘densityClust’, ‘RGCCA’
+
+trying URL 'https://cloud.r-project.org/src/contrib/visdat_0.6.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/naniar_1.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/densityClust_0.3.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RGCCA_3.0.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/tidyexposomics_1.3.0.tar.gz'
+* installing *source* package ‘visdat’ ...
+** this is package ‘visdat’ version ‘0.6.1’
+** package ‘visdat’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘visdat’ as ‘visdat_0.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (visdat)
+* installing *source* package ‘densityClust’ ...
+** this is package ‘densityClust’ version ‘0.3.3’
+** package ‘densityClust’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/cpp11/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c cpp11.cpp -o cpp11.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/cpp11/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c distanceToPeak.cpp -o distanceToPeak.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/cpp11/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c findDistValueByRowColInd.cpp -o findDistValueByRowColInd.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/cpp11/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c localDensity.cpp -o localDensity.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o densityClust.so cpp11.o distanceToPeak.o findDistValueByRowColInd.o localDensity.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-densityClust/00new/densityClust/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘densityClust’ as ‘densityClust_0.3.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (densityClust)
+* installing *source* package ‘RGCCA’ ...
+** this is package ‘RGCCA’ version ‘3.0.3’
+** package ‘RGCCA’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RGCCA’ as ‘RGCCA_3.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RGCCA)
+* installing *source* package ‘naniar’ ...
+** this is package ‘naniar’ version ‘1.1.0’
+** package ‘naniar’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘naniar’ as ‘naniar_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (naniar)
+* installing *source* package ‘tidyexposomics’ ...
+** this is package ‘tidyexposomics’ version ‘1.3.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyexposomics’ as ‘tidyexposomics_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyexposomics)
+
+The downloaded source packages are in
+	‘/tmp/RtmpIBJrUC/downloaded_packages’
+
+real	1m9.312s
+user	0m55.777s
+sys	0m7.773s

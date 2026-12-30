@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1403 (66%)
+- **Successfully Built:** 1418 (66%)
 - **Failed:** 13 (0%)
-- **In Progress:** 115
+- **In Progress:** 100
 - **Not Started:** 592
 
-**Progress:** 66%
+**Progress:** 67%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1403)
+## Successfully Built Packages (1418)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1353 more ...*
+*... and 1368 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (115)
+## In Progress (100)
 - ⏳ `AnnotationDbi`
 - ⏳ `Banksy`
 - ⏳ `BatChef`
@@ -102,7 +102,6 @@
 - ⏳ `BiocPkgDash`
 - ⏳ `BulkSignalR`
 - ⏳ `CARDspa`
-- ⏳ `CNORdt`
 - ⏳ `CRISPRball`
 - ⏳ `CTSV`
 - ⏳ `CatsCradle`
@@ -120,7 +119,6 @@
 - ⏳ `MWASTools`
 - ⏳ `MetaboDynamics`
 - ⏳ `MicroBioMeta`
-- ⏳ `MicrobiotaProcess`
 - ⏳ `MoleculeExperiment`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperiment`
@@ -132,21 +130,23 @@
 - ⏳ `RPBC`
 - ⏳ `SCnorm`
 - ⏳ `SEraster`
-- ⏳ `SICtools`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
 - ⏳ `SingleR`
 - ⏳ `SpNeigh`
 - ⏳ `SpaceMarkers`
 - ⏳ `SpotClean`
-- ⏳ `TEQC`
 - ⏳ `VisiumIO`
-- ⏳ `alabaster.files`
 - ⏳ `alabaster.spatial`
 - ⏳ `apbCatalogR`
 - ⏳ `bHIVE`
+- ⏳ `cellNexus`
+- ⏳ `clusterSeq`
+- ⏳ `concordexR`
+- ⏳ `crossarrayEWAS`
+- ⏳ `enrichmet`
 
-... and 65 more ...
+... and 50 more ...
 
 ## Not Yet Started (592)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 542 more ...
 
 ---
-*Last updated: 2026-12-30 02:58:15 UTC*
+*Last updated: 2026-12-30 03:11:24 UTC*
 *Packages with verified BBS status: 148*
