@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 2081 (98%)
-- **Failed:** 13 (0%)
-- **In Progress:** 17
+- **Failed:** 14 (0%)
+- **In Progress:** 16
 - **Not Started:** 12
 
 **Progress:** 98%
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (13)
+## Failed Packages (14)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -93,8 +93,9 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
+| [postNet](https://bioconductor.org/packages/3.25/bioc/html/postNet.html) | [log](logs/postNet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/postNet) | Build failed with unknown error |
 
-## In Progress (17)
+## In Progress (16)
 - ⏳ `DuckDBArray`
 - ⏳ `DuckDBGRanges`
 - ⏳ `DuckDBSpatial`
@@ -106,7 +107,6 @@
 - ⏳ `infercnv`
 - ⏳ `oppar`
 - ⏳ `plaid`
-- ⏳ `postNet`
 - ⏳ `seqsetvis`
 - ⏳ `spatialHeatmap`
 - ⏳ `spatialdataR`
@@ -128,5 +128,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:35:05 UTC*
+*Last updated: 2026-12-30 22:35:46 UTC*
 *Packages with verified BBS status: 185*
