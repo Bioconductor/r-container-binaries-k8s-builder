@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1576 (74%)
+- **Successfully Built:** 1579 (74%)
 - **Failed:** 14 (0%)
-- **In Progress:** 105
-- **Not Started:** 428
+- **In Progress:** 107
+- **Not Started:** 423
 
-**Progress:** 74%
+**Progress:** 75%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1576)
+## Successfully Built Packages (1579)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1526 more ...*
+*... and 1529 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,11 +95,12 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (105)
+## In Progress (107)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
 - ⏳ `CEMiTool`
+- ⏳ `CPTACdata`
 - ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
@@ -145,11 +146,10 @@
 - ⏳ `augere.solo`
 - ⏳ `bambu`
 - ⏳ `beadarray`
-- ⏳ `biomaRt`
 
-... and 55 more ...
+... and 57 more ...
 
-## Not Yet Started (428)
+## Not Yet Started (423)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -180,7 +180,6 @@
 - ⏸️ `CNEr`
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
-- ⏸️ `CPTACdata`
 - ⏸️ `CTdata`
 - ⏸️ `CTexploreR`
 - ⏸️ `CaMutQC`
@@ -200,9 +199,10 @@
 - ⏸️ `DNEA`
 - ⏸️ `DOTSeq`
 - ⏸️ `DaMiRseq`
+- ⏸️ `DeMixT`
 
-... and 378 more ...
+... and 373 more ...
 
 ---
-*Last updated: 2026-12-30 08:52:49 UTC*
+*Last updated: 2026-12-30 08:54:56 UTC*
 *Packages with verified BBS status: 154*
