@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1543 (72%)
+- **Successfully Built:** 1548 (72%)
 - **Failed:** 14 (0%)
-- **In Progress:** 82
-- **Not Started:** 484
+- **In Progress:** 110
+- **Not Started:** 451
 
 **Progress:** 73%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1543)
+## Successfully Built Packages (1548)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -25,6 +25,7 @@
 | [ACE](https://bioconductor.org/packages/3.25/bioc/html/ACE.html) | [log](logs/ACE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACE) |
 | [ACME](https://bioconductor.org/packages/3.25/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACME) |
 | [ADAM](https://bioconductor.org/packages/3.25/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAM) |
+| [ADAMgui](https://bioconductor.org/packages/3.25/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAMgui) |
 | [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.25/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ALDEx2) |
@@ -44,9 +45,8 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
-| [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 
-*... and 1493 more ...*
+*... and 1498 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,19 +95,25 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (82)
-- ⏳ `ADAMgui`
+## In Progress (110)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
+- ⏳ `BindingSiteFinder`
 - ⏳ `BioNAR`
+- ⏳ `CSSQ`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
+- ⏳ `Cogito`
 - ⏳ `DESpace`
-- ⏳ `DOSE`
 - ⏳ `EMMA`
+- ⏳ `FindIT2`
 - ⏳ `GOfan`
+- ⏳ `GenomicInteractionNodes`
+- ⏳ `Guitar`
 - ⏳ `HTAN`
-- ⏳ `LiquidAssociation`
+- ⏳ `INSPEcT`
+- ⏳ `IVAS`
+- ⏳ `InPAS`
 - ⏳ `M3Drop`
 - ⏳ `MCbiclust`
 - ⏳ `MEB`
@@ -120,36 +126,30 @@
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
+- ⏳ `OrganismDbi`
+- ⏳ `OutSplice`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
-- ⏳ `Rcpi`
+- ⏳ `Rmmquant`
+- ⏳ `SGSeq`
+- ⏳ `SPICEY`
 - ⏳ `SingleCellSignalR`
+- ⏳ `SplicingGraphs`
 - ⏳ `SubCellBarCode`
+- ⏳ `TAPseq`
+- ⏳ `TCGAutils`
+- ⏳ `TRESS`
 - ⏳ `UniProt.ws`
 - ⏳ `VAExprs`
+- ⏳ `VariantAnnotation`
 - ⏳ `adSplit`
 - ⏳ `affylmGUI`
 - ⏳ `airpart`
 - ⏳ `annaffy`
-- ⏳ `annotate`
-- ⏳ `apComplex`
-- ⏳ `apbCatalogR`
-- ⏳ `artMS`
-- ⏳ `augere.solo`
-- ⏳ `beadarray`
-- ⏳ `biomaRt`
-- ⏳ `blase`
-- ⏳ `cellNexus`
-- ⏳ `chipenrich`
-- ⏳ `clustSIGNAL`
-- ⏳ `distinct`
-- ⏳ `dmGsea`
-- ⏳ `funOmics`
-- ⏳ `gage`
 
-... and 32 more ...
+... and 60 more ...
 
-## Not Yet Started (484)
+## Not Yet Started (451)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -168,7 +168,6 @@
 - ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 - ⏸️ `BicARE`
-- ⏸️ `BindingSiteFinder`
 - ⏸️ `BioCor`
 - ⏸️ `BioNERO`
 - ⏸️ `BiocHubsShiny`
@@ -183,8 +182,6 @@
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CPTACdata`
-- ⏸️ `CRISPRseek`
-- ⏸️ `CSSQ`
 - ⏸️ `CTdata`
 - ⏸️ `CTexploreR`
 - ⏸️ `CaMutQC`
@@ -198,11 +195,14 @@
 - ⏸️ `CleanUpRNAseq`
 - ⏸️ `ClonalSim`
 - ⏸️ `CoSIA`
-- ⏸️ `Cogito`
 - ⏸️ `CompoundDb`
+- ⏸️ `CopyNumberPlots`
+- ⏸️ `DAMEfinder`
+- ⏸️ `DEXSeq`
+- ⏸️ `DExMA`
 
-... and 434 more ...
+... and 401 more ...
 
 ---
-*Last updated: 2026-12-30 08:39:09 UTC*
-*Packages with verified BBS status: 153*
+*Last updated: 2026-12-30 08:40:57 UTC*
+*Packages with verified BBS status: 154*
