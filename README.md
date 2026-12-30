@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1894 (89%)
 - **Failed:** 19 (0%)
-- **In Progress:** 74
-- **Not Started:** 136
+- **In Progress:** 75
+- **Not Started:** 135
 
 **Progress:** 90%
 ```
@@ -100,7 +100,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (74)
+## In Progress (75)
 - ⏳ `AHMassBank`
 - ⏳ `BloodGen3Module`
 - ⏳ `CNTools`
@@ -152,9 +152,9 @@
 - ⏳ `gsean`
 - ⏳ `iSEEhub`
 
-... and 24 more ...
+... and 25 more ...
 
-## Not Yet Started (136)
+## Not Yet Started (135)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -206,8 +206,8 @@
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
 
-... and 86 more ...
+... and 85 more ...
 
 ---
-*Last updated: 2026-12-30 13:56:48 UTC*
+*Last updated: 2026-12-30 13:58:01 UTC*
 *Packages with verified BBS status: 169*
