@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1974 (92%)
+- **Successfully Built:** 1976 (93%)
 - **Failed:** 22 (1%)
-- **In Progress:** 39
-- **Not Started:** 88
+- **In Progress:** 42
+- **Not Started:** 83
 
 **Progress:** 94%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1974)
+## Successfully Built Packages (1976)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1924 more ...*
+*... and 1926 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,7 +103,8 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (39)
+## In Progress (42)
+- ⏳ `ADaCGH2`
 - ⏳ `AHMassBank`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
@@ -114,6 +115,7 @@
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
 - ⏳ `Gviz`
+- ⏳ `IntEREst`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
 - ⏳ `Rqc`
@@ -124,28 +126,28 @@
 - ⏳ `VaSP`
 - ⏳ `XDE`
 - ⏳ `a4`
+- ⏳ `blacksheepr`
 - ⏳ `cellNexus`
 - ⏳ `dbSequence`
+- ⏳ `diffUTR`
 - ⏳ `drugTargetInteractions`
 - ⏳ `epivizrData`
 - ⏳ `ggbio`
 - ⏳ `gsean`
 - ⏳ `karyoploteR`
 - ⏳ `meshr`
+- ⏳ `pairedGSEA`
 - ⏳ `phenoTest`
 - ⏳ `pogos`
 - ⏳ `postNet`
 - ⏳ `qsvaR`
 - ⏳ `rTRMui`
-- ⏳ `recount`
-- ⏳ `regionReport`
 - ⏳ `ribosomeProfilingQC`
 - ⏳ `scBFA`
 - ⏳ `standR`
 - ⏳ `tximeta`
 
-## Not Yet Started (88)
-- ⏸️ `ADaCGH2`
+## Not Yet Started (83)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BOBaFIT`
@@ -162,7 +164,6 @@
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
-- ⏸️ `IntEREst`
 - ⏸️ `IsoformSwitchAnalyzeR`
 - ⏸️ `MICSQTL`
 - ⏸️ `MetID`
@@ -189,15 +190,17 @@
 - ⏸️ `attract`
 - ⏸️ `bioassayR`
 - ⏸️ `biomvRCNS`
-- ⏸️ `blacksheepr`
 - ⏸️ `cageminer`
 - ⏸️ `canceR`
 - ⏸️ `carnation`
 - ⏸️ `categoryCompare`
 - ⏸️ `cghMCR`
+- ⏸️ `chimeraviz`
+- ⏸️ `cicero`
+- ⏸️ `comapr`
 
-... and 38 more ...
+... and 33 more ...
 
 ---
-*Last updated: 2026-12-30 14:40:07 UTC*
+*Last updated: 2026-12-30 14:41:45 UTC*
 *Packages with verified BBS status: 176*
