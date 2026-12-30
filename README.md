@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1980 (93%)
+- **Successfully Built:** 1981 (93%)
 - **Failed:** 23 (1%)
-- **In Progress:** 39
-- **Not Started:** 81
+- **In Progress:** 40
+- **Not Started:** 79
 
 **Progress:** 94%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1980)
+## Successfully Built Packages (1981)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1930 more ...*
+*... and 1931 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,8 +104,9 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (39)
+## In Progress (40)
 - ⏳ `ADaCGH2`
+- ⏳ `CTexploreR`
 - ⏳ `ChIPexoQual`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
@@ -126,12 +127,12 @@
 - ⏳ `a4`
 - ⏳ `blacksheepr`
 - ⏳ `cellNexus`
+- ⏳ `cghMCR`
 - ⏳ `dbSequence`
 - ⏳ `diffUTR`
 - ⏳ `drugTargetInteractions`
 - ⏳ `epivizrData`
 - ⏳ `ggbio`
-- ⏳ `gsean`
 - ⏳ `karyoploteR`
 - ⏳ `meshr`
 - ⏳ `pairedGSEA`
@@ -145,13 +146,12 @@
 - ⏳ `standR`
 - ⏳ `tximeta`
 
-## Not Yet Started (81)
+## Not Yet Started (79)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BOBaFIT`
 - ⏸️ `CAFE`
 - ⏸️ `CNVfilteR`
-- ⏸️ `CTexploreR`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
 - ⏸️ `DuckDBArray`
@@ -190,15 +190,16 @@
 - ⏸️ `canceR`
 - ⏸️ `carnation`
 - ⏸️ `categoryCompare`
-- ⏸️ `cghMCR`
 - ⏸️ `chimeraviz`
 - ⏸️ `cicero`
 - ⏸️ `comapr`
 - ⏸️ `compEpiTools`
 - ⏸️ `consensusOV`
+- ⏸️ `crisprShiny`
+- ⏸️ `crisprVerse`
 
-... and 31 more ...
+... and 29 more ...
 
 ---
-*Last updated: 2026-12-30 14:49:28 UTC*
+*Last updated: 2026-12-30 14:50:26 UTC*
 *Packages with verified BBS status: 178*
