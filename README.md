@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2076 (97%)
+- **Successfully Built:** 2077 (97%)
 - **Failed:** 0 (0%)
-- **In Progress:** 25
-- **Not Started:** 22
+- **In Progress:** 34
+- **Not Started:** 12
 
 **Progress:** 97%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2076)
+## Successfully Built Packages (2077)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2026 more ...*
+*... and 2027 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,14 +76,19 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## In Progress (25)
+## In Progress (34)
 - ⏳ `ChemmineR`
+- ⏳ `DuckDBArray`
+- ⏳ `DuckDBGRanges`
+- ⏳ `DuckDBSpatial`
+- ⏳ `EGSEA`
+- ⏳ `EMTscore`
 - ⏳ `MethylMix`
-- ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
 - ⏳ `RAMEN`
 - ⏳ `RBioFormats`
 - ⏳ `SBGNview`
+- ⏳ `TBSignatureProfiler`
 - ⏳ `TCGAbiolinks`
 - ⏳ `apbCatalogR`
 - ⏳ `cTRAP`
@@ -91,11 +96,15 @@
 - ⏳ `cellNexus`
 - ⏳ `cellchatr`
 - ⏳ `cola`
+- ⏳ `consensusOV`
+- ⏳ `ctdR`
 - ⏳ `cytolib`
 - ⏳ `dbSequence`
 - ⏳ `gVenn`
 - ⏳ `infercnv`
 - ⏳ `martini`
+- ⏳ `oppar`
+- ⏳ `plaid`
 - ⏳ `postNet`
 - ⏳ `seqsetvis`
 - ⏳ `spatialHeatmap`
@@ -103,30 +112,20 @@
 - ⏳ `spicyR`
 - ⏳ `ssPATHS`
 
-## Not Yet Started (22)
+## Not Yet Started (12)
 - ⏸️ `CompoundDb`
-- ⏸️ `DuckDBArray`
-- ⏸️ `DuckDBGRanges`
-- ⏸️ `DuckDBSpatial`
-- ⏸️ `EGSEA`
-- ⏸️ `EMTscore`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
 - ⏸️ `Statial`
-- ⏸️ `TBSignatureProfiler`
 - ⏸️ `TENET`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
-- ⏸️ `consensusOV`
-- ⏸️ `ctdR`
 - ⏸️ `customCMPdb`
 - ⏸️ `eiR`
 - ⏸️ `fmcsR`
 - ⏸️ `islify`
 - ⏸️ `miRLAB`
-- ⏸️ `oppar`
-- ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 22:13:48 UTC*
+*Last updated: 2026-12-30 22:14:47 UTC*
 *Packages with verified BBS status: 185*
