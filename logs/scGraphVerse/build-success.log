@@ -1,0 +1,423 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scGraphVerse\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scGraphVerse'
+also installing the dependencies ‘bst’, ‘WeightSVM’, ‘r2r’, ‘multinet’, ‘fdatest’, ‘perturbR’, ‘distributions3’, ‘mpath’, ‘INetTool’, ‘ReactomePA’, ‘robin’
+
+trying URL 'https://cloud.r-project.org/src/contrib/bst_0.3-24.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/WeightSVM_1.7-16.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/r2r_0.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/multinet_4.3.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/fdatest_2.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/perturbR_0.1.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/distributions3_0.3.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mpath_0.4-2.29.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/INetTool_0.1.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ReactomePA_2.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/robin_3.0.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scGraphVerse_1.5.0.tar.gz'
+* installing *source* package ‘bst’ ...
+** this is package ‘bst’ version ‘0.3-24’
+** package ‘bst’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bst’ as ‘bst_0.3-24_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bst)
+* installing *source* package ‘WeightSVM’ ...
+** this is package ‘WeightSVM’ version ‘1.7-16’
+** package ‘WeightSVM’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Rsvm.c -o Rsvm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c svm.cpp -o svm.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o WeightSVM.so Rsvm.o init.o svm.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-WeightSVM/00new/WeightSVM/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘WeightSVM’ as ‘WeightSVM_1.7-16_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (WeightSVM)
+* installing *source* package ‘r2r’ ...
+** this is package ‘r2r’ version ‘0.1.2’
+** package ‘r2r’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘r2r’ as ‘r2r_0.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (r2r)
+* installing *source* package ‘multinet’ ...
+** this is package ‘multinet’ version ‘4.3.4’
+** package ‘multinet’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c init.cpp -o init.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c r_functions.cpp -o r_functions.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rcpp_module_definition.cpp -o rcpp_module_definition.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rcpp_utils.cpp -o rcpp_utils.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/_impl/common.cpp -o src/community/_impl/common.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/_impl/glouvain2_utils.cpp -o src/community/_impl/glouvain2_utils.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/_impl/MetaNetwork.cpp -o src/community/_impl/MetaNetwork.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/_impl/GMetaNetwork.cpp -o src/community/_impl/GMetaNetwork.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/_impl/louvain_utils.cpp -o src/community/_impl/louvain_utils.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/community/optimize_slices.cpp -o src/community/optimize_slices.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/generate_subsets.cpp -o src/core/arules/generate_subsets.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/bottom_up_search.cpp -o src/core/arules/bottom_up_search.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/join_itemsets.cpp -o src/core/arules/join_itemsets.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/read_transactions.cpp -o src/core/arules/read_transactions.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/join_items.cpp -o src/core/arules/join_items.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/eclat.cpp -o src/core/arules/eclat.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/freq_itemset.cpp -o src/core/arules/freq_itemset.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/arules/intersect_tids.cpp -o src/core/arules/intersect_tids.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/objects/Object.cpp -o src/core/objects/Object.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/utils/random.cpp -o src/core/utils/random.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/utils/NameIterator.cpp -o src/core/utils/NameIterator.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/utils/string.cpp -o src/core/utils/string.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/utils/CSVReader.cpp -o src/core/utils/CSVReader.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/utils/vector.cpp -o src/core/utils/vector.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/NullPtrException.cpp -o src/core/exceptions/NullPtrException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/FileNotFoundException.cpp -o src/core/exceptions/FileNotFoundException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/assert_not_null.cpp -o src/core/exceptions/assert_not_null.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/DuplicateElementException.cpp -o src/core/exceptions/DuplicateElementException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/ExternalLibException.cpp -o src/core/exceptions/ExternalLibException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/ElementNotFoundException.cpp -o src/core/exceptions/ElementNotFoundException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/OutOfBoundsException.cpp -o src/core/exceptions/OutOfBoundsException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/OperationNotSupportedException.cpp -o src/core/exceptions/OperationNotSupportedException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/WrongParameterException.cpp -o src/core/exceptions/WrongParameterException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/exceptions/WrongFormatException.cpp -o src/core/exceptions/WrongFormatException.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/attributes/Text.cpp -o src/core/attributes/Text.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/attributes/Attribute.cpp -o src/core/attributes/Attribute.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/attributes/conversion.cpp -o src/core/attributes/conversion.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/attributes/AttributeType.cpp -o src/core/attributes/AttributeType.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/attributes/Time.cpp -o src/core/attributes/Time.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/core/observers/ObserverStore.cpp -o src/core/observers/ObserverStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/generation/communities.cpp -o src/generation/communities.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/generation/erdos_renyi.cpp -o src/generation/erdos_renyi.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/generation/standard_graphs.cpp -o src/generation/standard_graphs.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/_impl/parser/mlpass2/parser.cpp -o src/io/_impl/parser/mlpass2/parser.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/_impl/parser/mlpass1/utility_functions.cpp -o src/io/_impl/parser/mlpass1/utility_functions.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/_impl/parser/mlpass1/parser.cpp -o src/io/_impl/parser/mlpass1/parser.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/_impl/read_common.cpp -o src/io/_impl/read_common.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/_impl/GraphIOFileSection.cpp -o src/io/_impl/GraphIOFileSection.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/read_network.cpp -o src/io/read_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/write_multilayer_network.cpp -o src/io/write_multilayer_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/read_probabilistic_network.cpp -o src/io/read_probabilistic_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/read_weighted_network.cpp -o src/io/read_weighted_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/read_multilayer_network.cpp -o src/io/read_multilayer_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/io/read_temporal_network.cpp -o src/io/read_temporal_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/layout/multiforce.cpp -o src/layout/multiforce.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/MultilayerNetwork.cpp -o src/networks/MultilayerNetwork.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/Network.cpp -o src/networks/Network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/LayerStore.cpp -o src/networks/_impl/stores/LayerStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/MLECubeStore.cpp -o src/networks/_impl/stores/MLECubeStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/VertexStore.cpp -o src/networks/_impl/stores/VertexStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/SimpleEdgeStore.cpp -o src/networks/_impl/stores/SimpleEdgeStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/MultiEdgeStore.cpp -o src/networks/_impl/stores/MultiEdgeStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/stores/EdgeStore.cpp -o src/networks/_impl/stores/EdgeStore.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/observers/CheckVerticesExistObserver.cpp -o src/networks/_impl/observers/CheckVerticesExistObserver.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/_impl/observers/NoLoopCheckObserver2.cpp -o src/networks/_impl/observers/NoLoopCheckObserver2.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/OrderedMultiplexNetwork.cpp -o src/networks/OrderedMultiplexNetwork.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/MultiNetwork.cpp -o src/networks/MultiNetwork.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/weight.cpp -o src/networks/weight.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/probability.cpp -o src/networks/probability.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/networks/time.cpp -o src/networks/time.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Dyad.cpp -o src/objects/Dyad.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Walk.cpp -o src/objects/Walk.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Triad.cpp -o src/objects/Triad.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Path.cpp -o src/objects/Path.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/MLVertex.cpp -o src/objects/MLVertex.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Trail.cpp -o src/objects/Trail.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Vertex.cpp -o src/objects/Vertex.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/objects/Edge.cpp -o src/objects/Edge.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/MECube.cpp -o src/olap/MECube.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/indexing.cpp -o src/olap/indexing.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/VCube.cpp -o src/olap/VCube.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/sel/Indexes.cpp -o src/olap/sel/Indexes.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/sel/Range.cpp -o src/olap/sel/Range.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/sel/Set.cpp -o src/olap/sel/Set.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/sel/All.cpp -o src/olap/sel/All.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/sel/IndexIterator.cpp -o src/olap/sel/IndexIterator.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/ECube.cpp -o src/olap/ECube.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/olap/time.cpp -o src/olap/time.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/operations/slice.cpp -o src/operations/slice.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/operations/sample.cpp -o src/operations/sample.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -DCRAN -DONLY_C_LOCALE=1 -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -Isrc -Iboost -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c src/utils/summary.cpp -o src/utils/summary.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o multinet.so RcppExports.o init.o r_functions.o rcpp_module_definition.o rcpp_utils.o src/community/_impl/common.o src/community/_impl/glouvain2_utils.o src/community/_impl/MetaNetwork.o src/community/_impl/GMetaNetwork.o src/community/_impl/louvain_utils.o src/community/optimize_slices.o src/core/arules/generate_subsets.o src/core/arules/bottom_up_search.o src/core/arules/join_itemsets.o src/core/arules/read_transactions.o src/core/arules/join_items.o src/core/arules/eclat.o src/core/arules/freq_itemset.o src/core/arules/intersect_tids.o src/core/objects/Object.o src/core/utils/random.o src/core/utils/NameIterator.o src/core/utils/string.o src/core/utils/CSVReader.o src/core/utils/vector.o src/core/exceptions/NullPtrException.o src/core/exceptions/FileNotFoundException.o src/core/exceptions/assert_not_null.o src/core/exceptions/DuplicateElementException.o src/core/exceptions/ExternalLibException.o src/core/exceptions/ElementNotFoundException.o src/core/exceptions/OutOfBoundsException.o src/core/exceptions/OperationNotSupportedException.o src/core/exceptions/WrongParameterException.o src/core/exceptions/WrongFormatException.o src/core/attributes/Text.o src/core/attributes/Attribute.o src/core/attributes/conversion.o src/core/attributes/AttributeType.o src/core/attributes/Time.o src/core/observers/ObserverStore.o src/generation/communities.o src/generation/erdos_renyi.o src/generation/standard_graphs.o src/io/_impl/parser/mlpass2/parser.o src/io/_impl/parser/mlpass1/utility_functions.o src/io/_impl/parser/mlpass1/parser.o src/io/_impl/read_common.o src/io/_impl/GraphIOFileSection.o src/io/read_network.o src/io/write_multilayer_network.o src/io/read_probabilistic_network.o src/io/read_weighted_network.o src/io/read_multilayer_network.o src/io/read_temporal_network.o src/layout/multiforce.o src/networks/MultilayerNetwork.o src/networks/Network.o src/networks/_impl/stores/LayerStore.o src/networks/_impl/stores/MLECubeStore.o src/networks/_impl/stores/VertexStore.o src/networks/_impl/stores/SimpleEdgeStore.o src/networks/_impl/stores/MultiEdgeStore.o src/networks/_impl/stores/EdgeStore.o src/networks/_impl/observers/CheckVerticesExistObserver.o src/networks/_impl/observers/NoLoopCheckObserver2.o src/networks/OrderedMultiplexNetwork.o src/networks/MultiNetwork.o src/networks/weight.o src/networks/probability.o src/networks/time.o src/objects/Dyad.o src/objects/Walk.o src/objects/Triad.o src/objects/Path.o src/objects/MLVertex.o src/objects/Trail.o src/objects/Vertex.o src/objects/Edge.o src/olap/MECube.o src/olap/indexing.o src/olap/VCube.o src/olap/sel/Indexes.o src/olap/sel/Range.o src/olap/sel/Set.o src/olap/sel/All.o src/olap/sel/IndexIterator.o src/olap/ECube.o src/olap/time.o src/operations/slice.o src/operations/sample.o src/utils/summary.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-multinet/00new/multinet/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘multinet’ as ‘multinet_4.3.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (multinet)
+* installing *source* package ‘fdatest’ ...
+** this is package ‘fdatest’ version ‘2.1.1’
+** package ‘fdatest’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fdatest’ as ‘fdatest_2.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fdatest)
+* installing *source* package ‘perturbR’ ...
+** this is package ‘perturbR’ version ‘0.1.3’
+** package ‘perturbR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘perturbR’ as ‘perturbR_0.1.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (perturbR)
+* installing *source* package ‘distributions3’ ...
+** this is package ‘distributions3’ version ‘0.3.1’
+** package ‘distributions3’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c c_CRPS_numeric.c -o c_CRPS_numeric.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c c_moments_numeric.c -o c_moments_numeric.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c c_sinharcsinh.c -o c_sinharcsinh.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c deriv_HurdlePoisson.c -o deriv_HurdlePoisson.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c deriv_ZIPoisson.c -o deriv_ZIPoisson.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c deriv_ZTPoisson.c -o deriv_ZTPoisson.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c distributions3_init.c -o distributions3_init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o distributions3.so c_CRPS_numeric.o c_moments_numeric.o c_sinharcsinh.o deriv_HurdlePoisson.o deriv_ZIPoisson.o deriv_ZTPoisson.o distributions3_init.o -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-distributions3/00new/distributions3/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘distributions3’ as ‘distributions3_0.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (distributions3)
+* installing *source* package ‘ReactomePA’ ...
+** this is package ‘ReactomePA’ version ‘2.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ReactomePA’ as ‘ReactomePA_2.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ReactomePA)
+* installing *source* package ‘mpath’ ...
+** this is package ‘mpath’ version ‘0.4-2.29’
+** package ‘mpath’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fpic  -g -O2  -c activeset.f -o activeset.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c cfuns.c -o cfuns.o
+gfortran  -fpic  -g -O2  -c compute_g.f -o compute_g.o
+gfortran  -fpic  -g -O2  -c compute_h.f -o compute_h.o
+gfortran  -fpic  -g -O2  -c compute_u.f -o compute_u.o
+gfortran  -fpic  -g -O2  -c compute_v.f -o compute_v.o
+gfortran  -fpic  -g -O2  -c compute_wt3.f -o compute_wt3.o
+gfortran  -fpic  -g -O2  -c compute_z.f -o compute_z.o
+gfortran  -fpic  -g -O2  -c dnbinom.f -o dnbinom.o
+gfortran  -fpic  -g -O2  -c dpois.f -o dpois.o
+gfortran  -fpic  -g -O2  -c factorial.f -o factorial.o
+gfortran  -fpic  -g -O2  -c gfunc.f -o gfunc.o
+gfortran  -fpic  -g -O2  -c glmreg_fit_fortran.f -o glmreg_fit_fortran.o
+gfortran  -fpic  -g -O2  -c glmregnb_fortran.f -o glmregnb_fortran.o
+gfortran  -fpic  -g -O2  -c gradient.f -o gradient.o
+gfortran  -fpic  -g -O2  -c init.f -o init.o
+gfortran  -fpic  -g -O2  -c irglmreg_ad.f -o irglmreg_ad.o
+gfortran  -fpic  -g -O2  -c irglmreg_fortran.f -o irglmreg_fortran.o
+gfortran  -fpic  -g -O2  -c irglmreg_onelambda.f -o irglmreg_onelambda.o
+gfortran  -fpic  -g -O2  -c lmax_zipath.f -o lmax_zipath.o
+gfortran  -fpic  -g -O2  -c lmnetGLM.f -o lmnetGLM.o
+gfortran  -fpic  -g -O2  -c lmnetGaussian.f -o lmnetGaussian.o
+gfortran  -fpic  -g -O2  -c loss.f -o loss.o
+gfortran  -fpic  -g -O2  -c loss2.f -o loss2.o
+gfortran  -fpic  -g -O2  -c loss2_ccsvm.f -o loss2_ccsvm.o
+gfortran  -fpic  -g -O2  -c loss3.f -o loss3.o
+gfortran  -fpic  -g -O2  -c midloop.f -o midloop.o
+gfortran  -fpic  -g -O2  -c midloopGLM.f -o midloopGLM.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mpath_init.c -o mpath_init.o
+gfortran  -fpic  -g -O2  -c mutil.f -o mutil.o
+gfortran  -fpic  -g -O2  -c nclreg_ad.f -o nclreg_ad.o
+gfortran  -fpic  -g -O2  -c nclreg_fortran.f -o nclreg_fortran.o
+gfortran  -fpic  -g -O2  -c nclreg_onelambda.f -o nclreg_onelambda.o
+gfortran  -fpic  -g -O2  -c outloop.f -o outloop.o
+gfortran  -fpic  -g -O2  -c outprod.f -o outprod.o
+gfortran  -fpic  -g -O2  -c theta_ml.f -o theta_ml.o
+gfortran  -fpic  -g -O2  -c update_wt.f -o update_wt.o
+gfortran  -fpic  -g -O2  -c update_wt_ccsvm.f -o update_wt_ccsvm.o
+gfortran  -fpic  -g -O2  -c zi_onelambda.f -o zi_onelambda.o
+gfortran  -fpic  -g -O2  -c ziloss.f -o ziloss.o
+gfortran  -fpic  -g -O2  -c zipath_active.f -o zipath_active.o
+gfortran  -fpic  -g -O2  -c zipath_nonactive.f -o zipath_nonactive.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mpath.so activeset.o cfuns.o compute_g.o compute_h.o compute_u.o compute_v.o compute_wt3.o compute_z.o dnbinom.o dpois.o factorial.o gfunc.o glmreg_fit_fortran.o glmregnb_fortran.o gradient.o init.o irglmreg_ad.o irglmreg_fortran.o irglmreg_onelambda.o lmax_zipath.o lmnetGLM.o lmnetGaussian.o loss.o loss2.o loss2_ccsvm.o loss3.o midloop.o midloopGLM.o mpath_init.o mutil.o nclreg_ad.o nclreg_fortran.o nclreg_onelambda.o outloop.o outprod.o theta_ml.o update_wt.o update_wt_ccsvm.o zi_onelambda.o ziloss.o zipath_active.o zipath_nonactive.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mpath/00new/mpath/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mpath’ as ‘mpath_0.4-2.29_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mpath)
+* installing *source* package ‘robin’ ...
+** this is package ‘robin’ version ‘3.0.0’
+** package ‘robin’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘robin’ as ‘robin_3.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (robin)
+* installing *source* package ‘INetTool’ ...
+** this is package ‘INetTool’ version ‘0.1.2’
+** package ‘INetTool’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘INetTool’ as ‘INetTool_0.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (INetTool)
+* installing *source* package ‘scGraphVerse’ ...
+** this is package ‘scGraphVerse’ version ‘1.5.0’
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c regTree.c -o regTree.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c regrf.c -o regrf.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o scGraphVerse.so init.o regTree.o regrf.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-scGraphVerse/00new/scGraphVerse/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scGraphVerse’ as ‘scGraphVerse_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scGraphVerse)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp6zB57H/downloaded_packages’
+
+real	11m40.876s
+user	10m22.271s
+sys	1m3.805s
