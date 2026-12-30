@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1830 (86%)
+- **Successfully Built:** 1833 (86%)
 - **Failed:** 18 (0%)
-- **In Progress:** 102
+- **In Progress:** 99
 - **Not Started:** 173
 
 **Progress:** 87%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1830)
+## Successfully Built Packages (1833)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1780 more ...*
+*... and 1783 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (102)
+## In Progress (99)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -151,7 +151,7 @@
 - ⏳ `biovizBase`
 - ⏳ `cTRAP`
 
-... and 52 more ...
+... and 49 more ...
 
 ## Not Yet Started (173)
 - ⏸️ `ADaCGH2`
@@ -208,5 +208,5 @@
 ... and 123 more ...
 
 ---
-*Last updated: 2026-12-30 12:48:56 UTC*
+*Last updated: 2026-12-30 12:50:58 UTC*
 *Packages with verified BBS status: 165*
