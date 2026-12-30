@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1308 (61%)
+- **Successfully Built:** 1316 (61%)
 - **Failed:** 13 (0%)
-- **In Progress:** 128
-- **Not Started:** 674
+- **In Progress:** 125
+- **Not Started:** 669
 
 **Progress:** 62%
 ```
 ███████████████████████████████░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1308)
+## Successfully Built Packages (1316)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1258 more ...*
+*... and 1266 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (128)
+## In Progress (125)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
@@ -119,19 +119,16 @@
 - ⏳ `MGnifyR`
 - ⏳ `MRManalyzeR`
 - ⏳ `MSstatsTMT`
+- ⏳ `MatrixRider`
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
-- ⏳ `NCIgraph`
 - ⏳ `PICB`
 - ⏳ `QFeatures`
-- ⏳ `RJMCMCNucleosomes`
 - ⏳ `RUCova`
-- ⏳ `Rbec`
 - ⏳ `ReUseData`
-- ⏳ `SCANVIS`
 - ⏳ `SCArray`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
@@ -145,10 +142,13 @@
 - ⏳ `alabaster.files`
 - ⏳ `annotationTools`
 - ⏳ `apbCatalogR`
+- ⏳ `augere.de`
+- ⏳ `bHIVE`
+- ⏳ `baySeq`
 
-... and 78 more ...
+... and 75 more ...
 
-## Not Yet Started (674)
+## Not Yet Started (669)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CTSV`
 - ⏸️ `CTdata`
 
-... and 624 more ...
+... and 619 more ...
 
 ---
-*Last updated: 2026-12-30 02:16:18 UTC*
+*Last updated: 2026-12-30 02:17:53 UTC*
 *Packages with verified BBS status: 145*

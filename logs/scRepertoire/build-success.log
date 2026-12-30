@@ -1,0 +1,107 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scRepertoire\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scRepertoire'
+also installing the dependencies ‘alakazam’, ‘phylotate’, ‘shazam’, ‘dowser’
+
+trying URL 'https://cloud.r-project.org/src/contrib/alakazam_1.6.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/phylotate_1.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shazam_1.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dowser_2.5.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scRepertoire_2.11.1.tar.gz'
+* installing *source* package ‘alakazam’ ...
+** this is package ‘alakazam’ version ‘1.6.0’
+** package ‘alakazam’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppCollapse.cpp -o RcppCollapse.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppDistance.cpp -o RcppDistance.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppSeqMismatch.cpp -o RcppSeqMismatch.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c fastDist.cpp -o fastDist.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c fastDistAA.cpp -o fastDistAA.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o alakazam.so RcppCollapse.o RcppDistance.o RcppExports.o RcppSeqMismatch.o fastDist.o fastDistAA.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-alakazam/00new/alakazam/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Error: objects ‘explodeCigarOpLengths’, ‘explodeCigarOps’ are not exported by 'namespace:GenomicAlignments'
+Execution halted
+ERROR: lazy loading failed for package ‘alakazam’
+* removing ‘/tmp/library/alakazam’
+* installing *source* package ‘phylotate’ ...
+** this is package ‘phylotate’ version ‘1.3’
+** package ‘phylotate’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘phylotate’ as ‘phylotate_1.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (phylotate)
+* installing *source* package ‘scRepertoire’ ...
+** this is package ‘scRepertoire’ version ‘2.11.1’
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c constructConDfAndParseBCR.cpp -o constructConDfAndParseBCR.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c constructConDfAndparseTCR.cpp -o constructConDfAndparseTCR.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o scRepertoire.so RcppExports.o constructConDfAndParseBCR.o constructConDfAndparseTCR.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-scRepertoire/00new/scRepertoire/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Note: wrong number of arguments to 'floor' 
+Note: wrong number of arguments to 'floor' 
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scRepertoire’ as ‘scRepertoire_2.11.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scRepertoire)
+ERROR: dependency ‘alakazam’ is not available for package ‘shazam’
+Perhaps try a variation of:
+install.packages('alakazam')
+* removing ‘/tmp/library/shazam’
+ERROR: dependencies ‘alakazam’, ‘shazam’ are not available for package ‘dowser’
+Perhaps try a variation of:
+install.packages(c('alakazam', 'shazam'))
+* removing ‘/tmp/library/dowser’
+
+The downloaded source packages are in
+	‘/tmp/RtmpMmTkDW/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘alakazam’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘shazam’ had non-zero exit status
+3: In install.packages(...) :
+  installation of package ‘dowser’ had non-zero exit status
+
+real	1m26.296s
+user	1m12.390s
+sys	0m9.699s
