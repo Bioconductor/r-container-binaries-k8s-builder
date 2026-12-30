@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2010 (94%)
+- **Successfully Built:** 2011 (94%)
 - **Failed:** 25 (1%)
-- **In Progress:** 55
+- **In Progress:** 54
 - **Not Started:** 33
 
 **Progress:** 95%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2010)
+## Successfully Built Packages (2011)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 
-*... and 1960 more ...*
+*... and 1961 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (55)
+## In Progress (54)
 - ⏳ `ASpli`
 - ⏳ `BOBaFIT`
 - ⏳ `CAFE`
@@ -130,7 +130,6 @@
 - ⏳ `VariantFiltering`
 - ⏳ `attract`
 - ⏳ `biomvRCNS`
-- ⏳ `blacksheepr`
 - ⏳ `cageminer`
 - ⏳ `canceR`
 - ⏳ `carnation`
@@ -157,8 +156,9 @@
 - ⏳ `primirTSS`
 - ⏳ `regutools`
 - ⏳ `scTensor`
+- ⏳ `scruff`
 
-... and 5 more ...
+... and 4 more ...
 
 ## Not Yet Started (33)
 - ⏸️ `AgiMicroRna`
@@ -196,5 +196,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:28:28 UTC*
+*Last updated: 2026-12-30 15:29:30 UTC*
 *Packages with verified BBS status: 181*
