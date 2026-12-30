@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1581 (74%)
 - **Failed:** 14 (0%)
-- **In Progress:** 106
-- **Not Started:** 422
+- **In Progress:** 107
+- **Not Started:** 421
 
 **Progress:** 75%
 ```
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (106)
+## In Progress (107)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
@@ -110,6 +110,7 @@
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
 - ⏳ `HTAN`
+- ⏳ `HistoImagePlot`
 - ⏳ `M3Drop`
 - ⏳ `MCbiclust`
 - ⏳ `MEB`
@@ -145,11 +146,10 @@
 - ⏳ `augere.solo`
 - ⏳ `bambu`
 - ⏳ `beadarray`
-- ⏳ `biomaRt`
 
-... and 56 more ...
+... and 57 more ...
 
-## Not Yet Started (422)
+## Not Yet Started (421)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -201,8 +201,8 @@
 - ⏸️ `DaMiRseq`
 - ⏸️ `DeMixT`
 
-... and 372 more ...
+... and 371 more ...
 
 ---
-*Last updated: 2026-12-30 08:55:56 UTC*
+*Last updated: 2026-12-30 08:57:26 UTC*
 *Packages with verified BBS status: 154*
