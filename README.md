@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1147 (54%)
 - **Failed:** 11 (0%)
-- **In Progress:** 159
-- **Not Started:** 806
+- **In Progress:** 160
+- **Not Started:** 805
 
 **Progress:** 54%
 ```
@@ -92,7 +92,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (159)
+## In Progress (160)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -144,9 +144,9 @@
 - ⏳ `ReUseData`
 - ⏳ `ReactomeGSA`
 
-... and 109 more ...
+... and 110 more ...
 
-## Not Yet Started (806)
+## Not Yet Started (805)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -198,8 +198,8 @@
 - ⏸️ `CCPROMISE`
 - ⏸️ `CEMiTool`
 
-... and 756 more ...
+... and 755 more ...
 
 ---
-*Last updated: 2026-12-30 01:28:58 UTC*
+*Last updated: 2026-12-30 01:30:26 UTC*
 *Packages with verified BBS status: 140*
