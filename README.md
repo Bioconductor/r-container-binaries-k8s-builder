@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2077 (97%)
+- **Successfully Built:** 2078 (97%)
 - **Failed:** 0 (0%)
-- **In Progress:** 34
+- **In Progress:** 33
 - **Not Started:** 12
 
 **Progress:** 97%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2077)
+## Successfully Built Packages (2078)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2027 more ...*
+*... and 2028 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## In Progress (34)
+## In Progress (33)
 - ⏳ `ChemmineR`
 - ⏳ `DuckDBArray`
 - ⏳ `DuckDBGRanges`
@@ -84,7 +84,6 @@
 - ⏳ `EGSEA`
 - ⏳ `EMTscore`
 - ⏳ `MethylMix`
-- ⏳ `NADIA`
 - ⏳ `RAMEN`
 - ⏳ `RBioFormats`
 - ⏳ `SBGNview`
@@ -127,5 +126,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:14:47 UTC*
+*Last updated: 2026-12-30 22:15:17 UTC*
 *Packages with verified BBS status: 185*
