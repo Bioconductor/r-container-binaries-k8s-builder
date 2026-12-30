@@ -1,0 +1,129 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scBFA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scBFA'
+also installing the dependencies ‘ADGofTest’, ‘pspline’, ‘copula’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ADGofTest_0.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pspline_1.0-21.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/copula_1.1-7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scBFA_1.29.0.tar.gz'
+* installing *source* package ‘ADGofTest’ ...
+** this is package ‘ADGofTest’ version ‘0.3’
+** package ‘ADGofTest’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ADGofTest’ as ‘ADGofTest_0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ADGofTest)
+* installing *source* package ‘pspline’ ...
+** this is package ‘pspline’ version ‘1.0-21’
+** package ‘pspline’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fpic  -g -O2  -c Pspline.f -o Pspline.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o pspline.so Pspline.o init.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-pspline/00new/pspline/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pspline’ as ‘pspline_1.0-21_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pspline)
+* installing *source* package ‘copula’ ...
+** this is package ‘copula’ version ‘1.1-7’
+** package ‘copula’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c An.c -o An.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c ecIndepTest.c -o ecIndepTest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c empcop.c -o empcop.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c evtest.c -o evtest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c exchtest.c -o exchtest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c fgm.c -o fgm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gof.c -o gof.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c indepTest_utils.c -o indepTest_utils.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c logseries.c -o logseries.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c multIndepTest.c -o multIndepTest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c multSerialIndepTest.c -o multSerialIndepTest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c polyn_eval.c -o polyn_eval.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rF01Frank.c -o rF01Frank.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rF01Joe.c -o rF01Joe.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rLog.c -o rLog.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rSibuya.c -o rSibuya.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c retstable.c -o retstable.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c serialIndepTest.c -o serialIndepTest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I./gsl -I./gsl/specfunc  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c set_utils.c -o set_utils.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o copula.so An.o ecIndepTest.o empcop.o evtest.o exchtest.o fgm.o gof.o indepTest_utils.o init.o logseries.o multIndepTest.o multSerialIndepTest.o polyn_eval.o rF01Frank.o rF01Joe.o rLog.o rSibuya.o retstable.o serialIndepTest.o set_utils.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-copula/00new/copula/libs
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+Warning in structure(expression(cdf = (u1 * u2)^(1 - ((1 - log(u1)/log(u1 *  :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+Warning in structure(expression(cdf = { :
+  Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘copula’ as ‘copula_1.1-7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (copula)
+* installing *source* package ‘scBFA’ ...
+** this is package ‘scBFA’ version ‘1.29.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scBFA’ as ‘scBFA_1.29.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scBFA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpkR6Om7/downloaded_packages’
+
+real	1m16.541s
+user	1m3.741s
+sys	0m7.687s

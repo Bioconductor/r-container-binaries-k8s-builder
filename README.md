@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1990 (93%)
+- **Successfully Built:** 1999 (94%)
 - **Failed:** 25 (1%)
-- **In Progress:** 32
+- **In Progress:** 23
 - **Not Started:** 76
 
-**Progress:** 94%
+**Progress:** 95%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1990)
+## Successfully Built Packages (1999)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1940 more ...*
+*... and 1949 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (32)
+## In Progress (23)
 - ⏳ `ADaCGH2`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
@@ -119,7 +119,6 @@
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SigCheck`
 - ⏳ `VaSP`
-- ⏳ `XDE`
 - ⏳ `a4`
 - ⏳ `blacksheepr`
 - ⏳ `carnation`
@@ -128,16 +127,8 @@
 - ⏳ `dbSequence`
 - ⏳ `diffUTR`
 - ⏳ `drugTargetInteractions`
-- ⏳ `epivizrData`
-- ⏳ `ggbio`
-- ⏳ `karyoploteR`
-- ⏳ `meshr`
 - ⏳ `pairedGSEA`
-- ⏳ `phenoTest`
 - ⏳ `qsvaR`
-- ⏳ `ribosomeProfilingQC`
-- ⏳ `scBFA`
-- ⏳ `standR`
 - ⏳ `tximeta`
 
 ## Not Yet Started (76)
@@ -195,5 +186,5 @@
 ... and 26 more ...
 
 ---
-*Last updated: 2026-12-30 15:12:49 UTC*
+*Last updated: 2026-12-30 15:20:24 UTC*
 *Packages with verified BBS status: 180*
