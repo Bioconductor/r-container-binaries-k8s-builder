@@ -1,0 +1,42 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'sigFeature\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'sigFeature'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/sigFeature_1.33.0.tar.gz'
+Content type 'application/gzip' length 246934 bytes (241 KB)
+==================================================
+downloaded 241 KB
+
+* installing *source* package ‘sigFeature’ ...
+** this is package ‘sigFeature’ version ‘1.33.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘Matrix::det’ by ‘SparseM::det’ when loading ‘sigFeature’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘Matrix::det’ by ‘SparseM::det’ when loading ‘sigFeature’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘Matrix::det’ by ‘SparseM::det’ when loading ‘sigFeature’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sigFeature’ as ‘sigFeature_1.33.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sigFeature)
+
+The downloaded source packages are in
+	‘/tmp/RtmpVpd4Pu/downloaded_packages’
+
+real	0m28.311s
+user	0m24.645s
+sys	0m2.601s
