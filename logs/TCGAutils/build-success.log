@@ -1,0 +1,84 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'TCGAutils\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'TCGAutils'
+Warning: dependency ‘minfi’ is not available
+also installing the dependencies ‘miRBaseVersions.db’, ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’, ‘miRNAmeConverter’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/miRBaseVersions.db_1.5.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylation450kanno.ilmn12.hg19_0.6.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/miRNAmeConverter_1.43.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/TCGAutils_1.35.4.tar.gz'
+* installing *source* package ‘miRBaseVersions.db’ ...
+** this is package ‘miRBaseVersions.db’ version ‘1.5.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘miRBaseVersions.db’ as ‘miRBaseVersions.db_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (miRBaseVersions.db)
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylation450kanno.ilmn12.hg19’
+* installing *source* package ‘TCGAutils’ ...
+** this is package ‘TCGAutils’ version ‘1.35.4’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TCGAutils’ as ‘TCGAutils_1.35.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TCGAutils)
+* installing *source* package ‘miRNAmeConverter’ ...
+** this is package ‘miRNAmeConverter’ version ‘1.43.0’
+** using staged installation
+Warning in person1(given = given[[i]], family = family[[i]], middle = middle[[i]],  :
+  It is recommended to use ‘given’ instead of ‘middle’.
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘miRNAmeConverter’ as ‘miRNAmeConverter_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (miRNAmeConverter)
+
+The downloaded source packages are in
+	‘/tmp/RtmpGOUOcb/downloaded_packages’
+Warning message:
+In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ had non-zero exit status
+
+real	1m3.170s
+user	0m55.673s
+sys	0m6.050s
