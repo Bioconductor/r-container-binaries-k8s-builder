@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1373 (64%)
+- **Successfully Built:** 1375 (64%)
 - **Failed:** 13 (0%)
-- **In Progress:** 81
+- **In Progress:** 79
 - **Not Started:** 656
 
 **Progress:** 65%
@@ -16,7 +16,7 @@
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1373)
+## Successfully Built Packages (1375)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1323 more ...*
+*... and 1325 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (81)
+## In Progress (79)
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
@@ -104,10 +104,8 @@
 - ⏳ `CorNetto`
 - ⏳ `DMCFB`
 - ⏳ `DMCHMM`
-- ⏳ `DelayedTensor`
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
-- ⏳ `ECLIPSE`
 - ⏳ `Ibex`
 - ⏳ `KEGGREST`
 - ⏳ `MGnifyR`
@@ -145,8 +143,10 @@
 - ⏳ `iSEEhex`
 - ⏳ `iSEEid`
 - ⏳ `iSEEindex`
+- ⏳ `iSEEpathways`
+- ⏳ `immGLIPH`
 
-... and 31 more ...
+... and 29 more ...
 
 ## Not Yet Started (656)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 606 more ...
 
 ---
-*Last updated: 2026-12-30 02:34:24 UTC*
+*Last updated: 2026-12-30 02:35:53 UTC*
 *Packages with verified BBS status: 147*
