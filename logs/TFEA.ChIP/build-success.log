@@ -1,0 +1,97 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'TFEA.ChIP\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'TFEA.ChIP'
+also installing the dependencies ‘metabook’, ‘meta’, ‘rcompanion’
+
+trying URL 'https://cloud.r-project.org/src/contrib/metabook_0.2-0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/meta_9.0-0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rcompanion_2.5.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/TFEA.ChIP_1.35.0.tar.gz'
+* installing *source* package ‘metabook’ ...
+** this is package ‘metabook’ version ‘0.2-0’
+** package ‘metabook’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘metabook’ as ‘metabook_0.2-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (metabook)
+* installing *source* package ‘rcompanion’ ...
+** this is package ‘rcompanion’ version ‘2.5.4’
+** package ‘rcompanion’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rcompanion’ as ‘rcompanion_2.5.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rcompanion)
+* installing *source* package ‘TFEA.ChIP’ ...
+** this is package ‘TFEA.ChIP’ version ‘1.35.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TFEA.ChIP’ as ‘TFEA.ChIP_1.35.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TFEA.ChIP)
+* installing *source* package ‘meta’ ...
+** this is package ‘meta’ version ‘9.0-0’
+** package ‘meta’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘meta’ as ‘meta_9.0-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (meta)
+
+The downloaded source packages are in
+	‘/tmp/RtmpG6YRgr/downloaded_packages’
+
+real	1m48.322s
+user	1m36.286s
+sys	0m7.356s
