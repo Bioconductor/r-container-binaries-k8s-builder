@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2003 (94%)
+- **Successfully Built:** 2004 (94%)
 - **Failed:** 25 (1%)
-- **In Progress:** 41
+- **In Progress:** 40
 - **Not Started:** 54
 
 **Progress:** 95%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2003)
+## Successfully Built Packages (2004)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1953 more ...*
+*... and 1954 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (41)
+## In Progress (40)
 - ⏳ `ADaCGH2`
 - ⏳ `BOBaFIT`
 - ⏳ `CAFE`
@@ -124,7 +124,6 @@
 - ⏳ `ReportingTools`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SomaticSignatures`
-- ⏳ `VaSP`
 - ⏳ `attract`
 - ⏳ `blacksheepr`
 - ⏳ `cageminer`
@@ -204,5 +203,5 @@
 ... and 4 more ...
 
 ---
-*Last updated: 2026-12-30 15:22:26 UTC*
+*Last updated: 2026-12-30 15:23:16 UTC*
 *Packages with verified BBS status: 180*
