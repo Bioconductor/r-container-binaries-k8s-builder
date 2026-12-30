@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1628 (76%)
-- **Failed:** 14 (0%)
-- **In Progress:** 109
+- **Successfully Built:** 1629 (76%)
+- **Failed:** 15 (0%)
+- **In Progress:** 107
 - **Not Started:** 372
 
 **Progress:** 77%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1628)
+## Successfully Built Packages (1629)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1578 more ...*
+*... and 1579 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,13 +76,14 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (14)
+## Failed Packages (15)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [DuckDBDataFrame](https://bioconductor.org/packages/3.25/bioc/html/DuckDBDataFrame.html) | [log](logs/DuckDBDataFrame/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/DuckDBDataFrame) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
@@ -95,10 +96,9 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (109)
+## In Progress (107)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
-- ⏳ `BBCAnalyzer`
 - ⏳ `BLMA`
 - ⏳ `BioNAR`
 - ⏳ `CCAFE`
@@ -123,7 +123,6 @@
 - ⏳ `MetaPhOR`
 - ⏳ `MiRaGE`
 - ⏳ `MicrobiomeProfiler`
-- ⏳ `MsBackendParquet`
 - ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
 - ⏳ `PinPath`
@@ -146,8 +145,10 @@
 - ⏳ `beadarray`
 - ⏳ `biomaRt`
 - ⏳ `blase`
+- ⏳ `bumphunter`
+- ⏳ `cBioPortalData`
 
-... and 59 more ...
+... and 57 more ...
 
 ## Not Yet Started (372)
 - ⏸️ `ADaCGH2`
@@ -204,5 +205,5 @@
 ... and 322 more ...
 
 ---
-*Last updated: 2026-12-30 09:54:36 UTC*
-*Packages with verified BBS status: 154*
+*Last updated: 2026-12-30 09:55:33 UTC*
+*Packages with verified BBS status: 155*
