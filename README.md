@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2024 (95%)
+- **Successfully Built:** 2025 (95%)
 - **Failed:** 25 (1%)
-- **In Progress:** 41
-- **Not Started:** 33
+- **In Progress:** 42
+- **Not Started:** 31
 
 **Progress:** 96%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2024)
+## Successfully Built Packages (2025)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 
-*... and 1974 more ...*
+*... and 1975 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,8 +106,9 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (41)
+## In Progress (42)
 - ⏳ `ASpli`
+- ⏳ `CNVfilteR`
 - ⏳ `GSVA`
 - ⏳ `GeneStructureTools`
 - ⏳ `GmicR`
@@ -119,9 +120,9 @@
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
+- ⏳ `YAPSA`
 - ⏳ `attract`
 - ⏳ `biomvRCNS`
-- ⏳ `cageminer`
 - ⏳ `canceR`
 - ⏳ `categoryCompare`
 - ⏳ `cellNexus`
@@ -149,9 +150,8 @@
 - ⏳ `tadar`
 - ⏳ `uncoverappLib`
 
-## Not Yet Started (33)
+## Not Yet Started (31)
 - ⏸️ `AgiMicroRna`
-- ⏸️ `CNVfilteR`
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
@@ -166,7 +166,6 @@
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
 - ⏸️ `TENET`
-- ⏸️ `YAPSA`
 - ⏸️ `affycoretools`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
@@ -185,5 +184,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:48:01 UTC*
+*Last updated: 2026-12-30 15:48:45 UTC*
 *Packages with verified BBS status: 181*
