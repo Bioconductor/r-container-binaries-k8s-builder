@@ -1,0 +1,58 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'BamScaleR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'BamScaleR'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/BamScaleR_0.99.8.tar.gz'
+Content type 'application/gzip' length 2351913 bytes (2.2 MB)
+==================================================
+downloaded 2.2 MB
+
+* installing *source* package ‘BamScaleR’ ...
+** this is package ‘BamScaleR’ version ‘0.99.8’
+** using staged installation
+BamScaleR OpenMP flags from R's SHLIB_OPENMP_* macros:
+  compile (C++): $(SHLIB_OPENMP_CXXFLAGS)
+  link:          $(SHLIB_OPENMP_CXXFLAGS)
+** libs
+specified C++17
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bamscale.cpp -o bamscale.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bw_compress.cpp -o bw_compress.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c xstringset_build.c -o xstringset_build.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libBigWig/bwRead.c -o libBigWig/bwRead.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libBigWig/bwStats.c -o libBigWig/bwStats.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libBigWig/bwValues.c -o libBigWig/bwValues.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libBigWig/bwWrite.c -o libBigWig/bwWrite.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DNOCURL -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/ompBAM/include' -I'/mnt/library/S4Vectors/include' -I'/mnt/library/IRanges/include' -I'/mnt/library/XVector/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c libBigWig/io.c -o libBigWig/io.o
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o BamScaleR.so bamscale.o bw_compress.o RcppExports.o xstringset_build.o libBigWig/bwRead.o libBigWig/bwStats.o libBigWig/bwValues.o libBigWig/bwWrite.o libBigWig/io.o -lz -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-BamScaleR/00new/BamScaleR/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BamScaleR’ as ‘BamScaleR_0.99.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BamScaleR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpiT2pzP/downloaded_packages’
+
+real	0m43.706s
+user	0m35.677s
+sys	0m4.023s

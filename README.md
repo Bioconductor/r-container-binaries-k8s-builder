@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1246 (58%)
+- **Successfully Built:** 1261 (59%)
 - **Failed:** 11 (0%)
-- **In Progress:** 114
-- **Not Started:** 752
+- **In Progress:** 139
+- **Not Started:** 712
 
 **Progress:** 59%
 ```
 █████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1246)
+## Successfully Built Packages (1261)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,6 +24,7 @@
 | [ABarray](https://bioconductor.org/packages/3.25/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ABarray) |
 | [ACE](https://bioconductor.org/packages/3.25/bioc/html/ACE.html) | [log](logs/ACE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACE) |
 | [ACME](https://bioconductor.org/packages/3.25/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACME) |
+| [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.25/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ALDEx2) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
@@ -44,9 +45,8 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
-| [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 
-*... and 1196 more ...*
+*... and 1211 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,47 +92,50 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (114)
-- ⏳ `ADImpute`
+## In Progress (139)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
-- ⏳ `BaalChIP`
-- ⏳ `BamScaleR`
+- ⏳ `BSgenome`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
 - ⏳ `BiocPkgTools`
 - ⏳ `BreastSubtypeR`
 - ⏳ `CNORdt`
 - ⏳ `CRISPRball`
-- ⏳ `CellTrails`
 - ⏳ `CorNetto`
 - ⏳ `CrcBiomeScreen`
+- ⏳ `DMCFB`
+- ⏳ `DMCHMM`
 - ⏳ `DelayedTensor`
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
+- ⏳ `ExCluster`
 - ⏳ `GeDi`
-- ⏳ `GeneBreak`
 - ⏳ `GraphExperiment`
 - ⏳ `HoloFoodR`
-- ⏳ `ILoReg`
+- ⏳ `InTAD`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
-- ⏳ `LoomExperiment`
-- ⏳ `MDTS`
 - ⏳ `MGnifyR`
 - ⏳ `MRManalyzeR`
 - ⏳ `MSstatsTMT`
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
+- ⏳ `MotifDb`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
+- ⏳ `PAST`
 - ⏳ `PICB`
+- ⏳ `PMScanR`
+- ⏳ `PostChicago`
 - ⏳ `QFeatures`
-- ⏳ `RCSL`
+- ⏳ `RBPEqBind`
 - ⏳ `RUCova`
+- ⏳ `Rbec`
 - ⏳ `ReUseData`
+- ⏳ `SCANVIS`
 - ⏳ `SCArray`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
@@ -140,13 +143,10 @@
 - ⏳ `SingleR`
 - ⏳ `SpatialDecon`
 - ⏳ `SpatialExperiment`
-- ⏳ `SynExtend`
-- ⏳ `TEQC`
-- ⏳ `TTMap`
 
-... and 64 more ...
+... and 89 more ...
 
-## Not Yet Started (752)
+## Not Yet Started (712)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -167,7 +167,6 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BSgenome`
 - ⏸️ `BSgenomeForge`
 - ⏸️ `Banksy`
 - ⏸️ `Basic4Cseq`
@@ -197,9 +196,10 @@
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CODEX`
+- ⏸️ `CPTACdata`
 
-... and 702 more ...
+... and 662 more ...
 
 ---
-*Last updated: 2026-12-30 01:58:47 UTC*
-*Packages with verified BBS status: 142*
+*Last updated: 2026-12-30 02:03:10 UTC*
+*Packages with verified BBS status: 143*
