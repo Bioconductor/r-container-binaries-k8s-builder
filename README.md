@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1891 (89%)
+- **Successfully Built:** 1894 (89%)
 - **Failed:** 19 (0%)
-- **In Progress:** 77
+- **In Progress:** 74
 - **Not Started:** 136
 
-**Progress:** 89%
+**Progress:** 90%
 ```
-████████████████████████████████████████████░░░░░░
+█████████████████████████████████████████████░░░░░
 ```
 
-## Successfully Built Packages (1891)
+## Successfully Built Packages (1894)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1841 more ...*
+*... and 1844 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,10 +100,8 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (77)
+## In Progress (74)
 - ⏳ `AHMassBank`
-- ⏳ `BiSeq`
-- ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
@@ -123,7 +121,6 @@
 - ⏳ `GeneTonic`
 - ⏳ `IsoNetAnalyzeR`
 - ⏳ `LRcell`
-- ⏳ `MGFR`
 - ⏳ `MLInterfaces`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
@@ -151,8 +148,11 @@
 - ⏳ `dbSequence`
 - ⏳ `demuxSNP`
 - ⏳ `drugTargetInteractions`
+- ⏳ `epivizrData`
+- ⏳ `gsean`
+- ⏳ `iSEEhub`
 
-... and 27 more ...
+... and 24 more ...
 
 ## Not Yet Started (136)
 - ⏸️ `ADaCGH2`
@@ -209,5 +209,5 @@
 ... and 86 more ...
 
 ---
-*Last updated: 2026-12-30 13:56:00 UTC*
+*Last updated: 2026-12-30 13:56:48 UTC*
 *Packages with verified BBS status: 169*
