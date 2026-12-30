@@ -1,0 +1,45 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'igvR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'igvR'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/igvR_1.35.30.tar.gz'
+Content type 'application/gzip' length 10193075 bytes (9.7 MB)
+==================================================
+downloaded 9.7 MB
+
+* installing *source* package ‘igvR’ ...
+** this is package ‘igvR’ version ‘1.35.30’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Found more than one class "Track" in cache; using the first, from namespace 'rtracklayer'
+Also defined by ‘igvShiny’
+Found more than one class "Track" in cache; using the first, from namespace 'rtracklayer'
+Also defined by ‘igvShiny’
+Found more than one class "Track" in cache; using the first, from namespace 'rtracklayer'
+Also defined by ‘igvShiny’
+Found more than one class "Track" in cache; using the first, from namespace 'rtracklayer'
+Also defined by ‘igvShiny’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘igvR’ as ‘igvR_1.35.30_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (igvR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpRmMnSG/downloaded_packages’
+
+real	0m41.805s
+user	0m36.542s
+sys	0m3.857s
