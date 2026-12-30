@@ -1,0 +1,232 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'tidybulk\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'tidybulk'
+also installing the dependencies ‘lisp’, ‘PADOG’, ‘HTMLUtils’, ‘EGSEAdata’, ‘mcprogress’, ‘widyr’, ‘tidyHeatmap’, ‘functional’, ‘EGSEA’, ‘glmmSeq’
+
+trying URL 'https://cloud.r-project.org/src/contrib/lisp_0.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/PADOG_1.57.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/HTMLUtils_0.1.9.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/EGSEAdata_1.43.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mcprogress_0.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/widyr_0.1.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tidyHeatmap_1.13.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/functional_0.7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/EGSEA_1.43.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/glmmSeq_0.5.8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/tidybulk_2.5.0.tar.gz'
+* installing *source* package ‘lisp’ ...
+** this is package ‘lisp’ version ‘0.2’
+** package ‘lisp’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘lisp’ as ‘lisp_0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (lisp)
+* installing *source* package ‘PADOG’ ...
+** this is package ‘PADOG’ version ‘1.57.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PADOG’ as ‘PADOG_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PADOG)
+* installing *source* package ‘HTMLUtils’ ...
+** this is package ‘HTMLUtils’ version ‘0.1.9’
+** package ‘HTMLUtils’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘HTMLUtils’ as ‘HTMLUtils_0.1.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (HTMLUtils)
+* installing *source* package ‘EGSEAdata’ ...
+** this is package ‘EGSEAdata’ version ‘1.43.0’
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EGSEAdata’ as ‘EGSEAdata_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EGSEAdata)
+* installing *source* package ‘mcprogress’ ...
+** this is package ‘mcprogress’ version ‘0.1.1’
+** package ‘mcprogress’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mcprogress’ as ‘mcprogress_0.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mcprogress)
+* installing *source* package ‘widyr’ ...
+** this is package ‘widyr’ version ‘0.1.5’
+** package ‘widyr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘widyr’ as ‘widyr_0.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (widyr)
+* installing *source* package ‘tidyHeatmap’ ...
+** this is package ‘tidyHeatmap’ version ‘1.13.4’
+** package ‘tidyHeatmap’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyHeatmap’ as ‘tidyHeatmap_1.13.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyHeatmap)
+* installing *source* package ‘tidybulk’ ...
+** this is package ‘tidybulk’ version ‘2.5.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidybulk’ as ‘tidybulk_2.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidybulk)
+* installing *source* package ‘functional’ ...
+** this is package ‘functional’ version ‘0.7’
+** package ‘functional’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘functional’ as ‘functional_0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (functional)
+* installing *source* package ‘EGSEA’ ...
+** this is package ‘EGSEA’ version ‘1.43.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+** testing if installed package can be loaded from final location
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EGSEA’ as ‘EGSEA_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EGSEA)
+* installing *source* package ‘glmmSeq’ ...
+** this is package ‘glmmSeq’ version ‘0.5.8’
+** package ‘glmmSeq’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘glmmSeq’ as ‘glmmSeq_0.5.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (glmmSeq)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp1yJxMu/downloaded_packages’
+
+real	2m21.545s
+user	2m3.298s
+sys	0m15.969s
