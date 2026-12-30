@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2008 (94%)
+- **Successfully Built:** 2010 (94%)
 - **Failed:** 25 (1%)
-- **In Progress:** 56
-- **Not Started:** 34
+- **In Progress:** 55
+- **Not Started:** 33
 
 **Progress:** 95%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2008)
+## Successfully Built Packages (2010)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -27,6 +27,7 @@
 | [ADAM](https://bioconductor.org/packages/3.25/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAM) |
 | [ADAMgui](https://bioconductor.org/packages/3.25/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAMgui) |
 | [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
+| [ADaCGH2](https://bioconductor.org/packages/3.25/bioc/html/ADaCGH2.html) | [log](logs/ADaCGH2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADaCGH2) |
 | [AGDEX](https://bioconductor.org/packages/3.25/bioc/html/AGDEX.html) | [log](logs/AGDEX/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AGDEX) |
 | [AHMassBank](https://bioconductor.org/packages/3.25/bioc/html/AHMassBank.html) | [log](logs/AHMassBank/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AHMassBank) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
@@ -44,9 +45,8 @@
 | [ASSIGN](https://bioconductor.org/packages/3.25/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
-| [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1958 more ...*
+*... and 1960 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,8 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (56)
-- ⏳ `ADaCGH2`
+## In Progress (55)
 - ⏳ `ASpli`
 - ⏳ `BOBaFIT`
 - ⏳ `CAFE`
@@ -117,7 +116,7 @@
 - ⏳ `GeneStructureTools`
 - ⏳ `GenomicOZone`
 - ⏳ `GmicR`
-- ⏳ `IntEREst`
+- ⏳ `IsoformSwitchAnalyzeR`
 - ⏳ `MICSQTL`
 - ⏳ `OGRE`
 - ⏳ `Pviz`
@@ -157,10 +156,11 @@
 - ⏳ `pcaExplorer`
 - ⏳ `primirTSS`
 - ⏳ `regutools`
+- ⏳ `scTensor`
 
-... and 6 more ...
+... and 5 more ...
 
-## Not Yet Started (34)
+## Not Yet Started (33)
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CompoundDb`
@@ -169,7 +169,6 @@
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
-- ⏸️ `IsoformSwitchAnalyzeR`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
@@ -197,5 +196,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:27:23 UTC*
-*Packages with verified BBS status: 180*
+*Last updated: 2026-12-30 15:28:28 UTC*
+*Packages with verified BBS status: 181*
