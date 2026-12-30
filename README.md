@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1963 (92%)
+- **Successfully Built:** 1964 (92%)
 - **Failed:** 22 (1%)
-- **In Progress:** 49
+- **In Progress:** 48
 - **Not Started:** 89
 
 **Progress:** 93%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1963)
+## Successfully Built Packages (1964)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1913 more ...*
+*... and 1914 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,7 +103,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (49)
+## In Progress (48)
 - ⏳ `AHMassBank`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
@@ -130,7 +130,6 @@
 - ⏳ `dbSequence`
 - ⏳ `debrowser`
 - ⏳ `drugTargetInteractions`
-- ⏳ `edge`
 - ⏳ `epivizrData`
 - ⏳ `ggbio`
 - ⏳ `gsean`
@@ -209,5 +208,5 @@
 ... and 39 more ...
 
 ---
-*Last updated: 2026-12-30 14:34:48 UTC*
+*Last updated: 2026-12-30 14:35:45 UTC*
 *Packages with verified BBS status: 176*
