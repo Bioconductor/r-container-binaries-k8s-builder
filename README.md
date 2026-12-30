@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1678 (79%)
-- **Failed:** 15 (0%)
-- **In Progress:** 157
+- **Successfully Built:** 1682 (79%)
+- **Failed:** 16 (0%)
+- **In Progress:** 152
 - **Not Started:** 273
 
 **Progress:** 79%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1678)
+## Successfully Built Packages (1682)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1628 more ...*
+*... and 1632 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (15)
+## Failed Packages (16)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -86,6 +86,7 @@
 | [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
+| [apbCatalogR](https://bioconductor.org/packages/3.25/bioc/html/apbCatalogR.html) | [log](logs/apbCatalogR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/apbCatalogR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
 | [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
@@ -96,7 +97,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (157)
+## In Progress (152)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
@@ -137,7 +138,6 @@
 - ⏳ `MSstatsLiP`
 - ⏳ `MSstatsShiny`
 - ⏳ `MetaPhOR`
-- ⏳ `MiRaGE`
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MouseFM`
 - ⏳ `MsExperimentStash`
@@ -147,8 +147,9 @@
 - ⏳ `OmaDB`
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
+- ⏳ `PREDA`
 
-... and 107 more ...
+... and 102 more ...
 
 ## Not Yet Started (273)
 - ⏸️ `ADaCGH2`
@@ -205,5 +206,5 @@
 ... and 223 more ...
 
 ---
-*Last updated: 2026-12-30 11:01:45 UTC*
-*Packages with verified BBS status: 157*
+*Last updated: 2026-12-30 11:12:50 UTC*
+*Packages with verified BBS status: 158*
