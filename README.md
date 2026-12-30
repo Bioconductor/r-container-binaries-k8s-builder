@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1935 (91%)
+- **Successfully Built:** 1938 (91%)
 - **Failed:** 22 (1%)
-- **In Progress:** 48
-- **Not Started:** 118
+- **In Progress:** 72
+- **Not Started:** 91
 
 **Progress:** 92%
 ```
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1935)
+## Successfully Built Packages (1938)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1885 more ...*
+*... and 1888 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,97 +103,86 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (48)
+## In Progress (72)
 - ⏳ `AHMassBank`
+- ⏳ `ASSIGN`
+- ⏳ `BERT`
+- ⏳ `BatchVaria`
+- ⏳ `BioNERO`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
 - ⏳ `ChIPexoQual`
 - ⏳ `CircSeqAlignTk`
 - ⏳ `DEXSeq`
+- ⏳ `DExMA`
 - ⏳ `DNEA`
+- ⏳ `DaMiRseq`
+- ⏳ `DeMixT`
 - ⏳ `EpipwR`
+- ⏳ `GExPipe`
 - ⏳ `GOstats`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
 - ⏳ `Gviz`
+- ⏳ `HarmonizR`
+- ⏳ `MatrixQCvis`
+- ⏳ `MetaPathNet`
+- ⏳ `MetaboSignal`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
-- ⏳ `RITAN`
+- ⏳ `PAA`
+- ⏳ `POMA`
+- ⏳ `PROPS`
 - ⏳ `Rqc`
+- ⏳ `SCAN.UPC`
+- ⏳ `SEtools`
 - ⏳ `SigCheck`
 - ⏳ `TCGAbiolinks`
 - ⏳ `TOAST`
 - ⏳ `TOP`
 - ⏳ `XDE`
 - ⏳ `a4`
+- ⏳ `ballgown`
+- ⏳ `bnbc`
+- ⏳ `bnem`
 - ⏳ `cbaf`
 - ⏳ `cellNexus`
 - ⏳ `dbSequence`
+- ⏳ `debrowser`
+- ⏳ `doppelgangR`
 - ⏳ `drugTargetInteractions`
+- ⏳ `edge`
 - ⏳ `epivizrData`
-- ⏳ `ggbio`
-- ⏳ `gsean`
-- ⏳ `iSEEhub`
-- ⏳ `karyoploteR`
-- ⏳ `m6Aboost`
-- ⏳ `meshr`
-- ⏳ `phenoTest`
-- ⏳ `pogos`
-- ⏳ `postNet`
-- ⏳ `rTRMui`
-- ⏳ `recount`
-- ⏳ `regionReport`
-- ⏳ `ribosomeProfilingQC`
-- ⏳ `scBFA`
-- ⏳ `signatureSearch`
-- ⏳ `spatialFDA`
-- ⏳ `standR`
-- ⏳ `tenXplore`
-- ⏳ `tilingArray`
-- ⏳ `tximeta`
 
-## Not Yet Started (118)
+... and 22 more ...
+
+## Not Yet Started (91)
 - ⏸️ `ADaCGH2`
-- ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
-- ⏸️ `BERT`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BatchVaria`
-- ⏸️ `BioNERO`
 - ⏸️ `CAFE`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTexploreR`
 - ⏸️ `CleanUpRNAseq`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
-- ⏸️ `DExMA`
-- ⏸️ `DaMiRseq`
-- ⏸️ `DeMixT`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
 - ⏸️ `GARS`
-- ⏸️ `GExPipe`
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
-- ⏸️ `HarmonizR`
 - ⏸️ `IntEREst`
 - ⏸️ `IsoformSwitchAnalyzeR`
 - ⏸️ `MICSQTL`
-- ⏸️ `MatrixQCvis`
 - ⏸️ `MetID`
-- ⏸️ `MetaPathNet`
 - ⏸️ `MetaboAnnotation`
-- ⏸️ `MetaboSignal`
 - ⏸️ `OGRE`
-- ⏸️ `PAA`
-- ⏸️ `POMA`
-- ⏸️ `PROPS`
 - ⏸️ `Pviz`
 - ⏸️ `R3CPET`
 - ⏸️ `RNAAgeCalc`
@@ -203,10 +192,25 @@
 - ⏸️ `RNAmodR.RiboMethSeq`
 - ⏸️ `ReportingTools`
 - ⏸️ `RnaSeqSampleSize`
-- ⏸️ `SCAN.UPC`
+- ⏸️ `SomaticSignatures`
+- ⏸️ `Statial`
+- ⏸️ `TBSignatureProfiler`
+- ⏸️ `TENET`
+- ⏸️ `TVTB`
+- ⏸️ `VaSP`
+- ⏸️ `VariantFiltering`
+- ⏸️ `YAPSA`
+- ⏸️ `affycoretools`
+- ⏸️ `atacInferCnv`
+- ⏸️ `attract`
+- ⏸️ `bioassayR`
+- ⏸️ `biomvRCNS`
+- ⏸️ `blacksheepr`
+- ⏸️ `cageminer`
+- ⏸️ `canceR`
 
-... and 68 more ...
+... and 41 more ...
 
 ---
-*Last updated: 2026-12-30 14:21:46 UTC*
+*Last updated: 2026-12-30 14:23:42 UTC*
 *Packages with verified BBS status: 175*
