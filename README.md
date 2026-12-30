@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1689 (79%)
+- **Successfully Built:** 1691 (79%)
 - **Failed:** 16 (0%)
-- **In Progress:** 147
+- **In Progress:** 145
 - **Not Started:** 271
 
 **Progress:** 80%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1689)
+## Successfully Built Packages (1691)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1639 more ...*
+*... and 1641 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -97,7 +97,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (147)
+## In Progress (145)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
@@ -115,7 +115,6 @@
 - ⏳ `DrugVsDisease`
 - ⏳ `EDASeq`
 - ⏳ `ELViS`
-- ⏳ `EMMA`
 - ⏳ `EpiCompare`
 - ⏳ `EpiTxDb`
 - ⏳ `EventPointer`
@@ -148,8 +147,9 @@
 - ⏳ `PREDA`
 - ⏳ `Pigengene`
 - ⏳ `ProteoMM`
+- ⏳ `QuasR`
 
-... and 97 more ...
+... and 95 more ...
 
 ## Not Yet Started (271)
 - ⏸️ `ADaCGH2`
@@ -206,5 +206,5 @@
 ... and 221 more ...
 
 ---
-*Last updated: 2026-12-30 11:20:15 UTC*
+*Last updated: 2026-12-30 11:21:28 UTC*
 *Packages with verified BBS status: 158*
