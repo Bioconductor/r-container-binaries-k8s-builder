@@ -1,0 +1,114 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'rGenomeTracks\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'rGenomeTracks'
+also installing the dependencies ‘imager’, ‘rGenomeTracksData’
+
+trying URL 'https://cloud.r-project.org/src/contrib/imager_1.0.8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/rGenomeTracksData_0.99.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/rGenomeTracks_1.21.0.tar.gz'
+* installing *source* package ‘imager’ ...
+** this is package ‘imager’ version ‘1.0.8’
+** package ‘imager’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking for pkg-config... /usr/bin/pkg-config
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether the compiler supports GNU C++... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking for g++ -std=gnu++20 option to enable C++11 features... -std=gnu++11
+checking how to run the C++ preprocessor... g++ -std=gnu++20 -std=gnu++11 -E
+checking for X... libraries , headers 
+checking for XOpenDisplay in -lX11... yes
+X11 library found.
+configure: Checking if FFTW3 library is available using pkg-config
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for fftw3... yes
+FFTW3 found!
+checking whether pkg-config knows about libtiff-4... yes
+checking for configurable backends... checking whether --static is needed... no
+checking for g++ -std=gnu++20 -std=gnu++11 option to support OpenMP... -fopenmp
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I/usr/local/include  -Dcimg_use_fftw3  -I/usr/include/x86_64-linux-gnu -I/usr/include/webp -Dcimg_use_tiff -I../inst/include -DCIMG_COMPILING -Dcimg_use_rng -Dcimg_use_r -Dcimg_use_fftw3_singlethread -Dcimg_verbosity=1 -Dcimg_date='""' -Dcimg_time='""' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c unity.cpp -o unity.o
+In file included from /usr/local/lib/R/site-library/Rcpp/include/RcppCommon.h:29,
+                 from /usr/local/lib/R/site-library/Rcpp/include/Rcpp.h:27,
+                 from ../inst/include/imager.h:15,
+                 from colourspace.cpp:1,
+                 from unity.cpp:12:
+/usr/local/lib/R/site-library/Rcpp/include/Rcpp/r/check_r_headers.h:27:21: note: ‘#pragma message: R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410’
+   27 |     #pragma message "R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410"
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o imager.so unity.o -fopenmp -lX11 -Dcimg_use_fftw3 -lfftw3 -ltiff -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-imager/00new/imager/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘imager’ as ‘imager_1.0.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (imager)
+* installing *source* package ‘rGenomeTracksData’ ...
+** this is package ‘rGenomeTracksData’ version ‘0.99.0’
+** using staged installation
+** inst
+** help
+No man pages found in package  ‘rGenomeTracksData’ 
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rGenomeTracksData’ as ‘rGenomeTracksData_0.99.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rGenomeTracksData)
+* installing *source* package ‘rGenomeTracks’ ...
+** this is package ‘rGenomeTracks’ version ‘1.21.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rGenomeTracks’ as ‘rGenomeTracks_1.21.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rGenomeTracks)
+
+The downloaded source packages are in
+	‘/tmp/RtmpHYFJ2m/downloaded_packages’
+
+real	2m38.415s
+user	2m25.944s
+sys	0m8.148s
