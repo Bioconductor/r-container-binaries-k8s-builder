@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1106 (52%)
 - **Failed:** 10 (0%)
-- **In Progress:** 190
-- **Not Started:** 817
+- **In Progress:** 197
+- **Not Started:** 810
 
 **Progress:** 52%
 ```
@@ -91,7 +91,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (190)
+## In Progress (197)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -143,9 +143,9 @@
 - ⏳ `Nebulosa`
 - ⏳ `NewWave`
 
-... and 140 more ...
+... and 147 more ...
 
-## Not Yet Started (817)
+## Not Yet Started (810)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -197,8 +197,8 @@
 - ⏸️ `CCAFE`
 - ⏸️ `CCPROMISE`
 
-... and 767 more ...
+... and 760 more ...
 
 ---
-*Last updated: 2026-12-30 01:09:59 UTC*
+*Last updated: 2026-12-30 01:11:45 UTC*
 *Packages with verified BBS status: 138*
