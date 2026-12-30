@@ -1,0 +1,83 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scSimEval\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scSimEval'
+also installing the dependencies ‘fasano.franceschini.test’, ‘CellMixS’
+
+trying URL 'https://cloud.r-project.org/src/contrib/fasano.franceschini.test_2.2.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CellMixS_1.31.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scSimEval_0.99.19.tar.gz'
+* installing *source* package ‘fasano.franceschini.test’ ...
+** this is package ‘fasano.franceschini.test’ version ‘2.2.2’
+** package ‘fasano.franceschini.test’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ProgressBar.cpp -o ProgressBar.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppParallel/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ff_internal_functions.cpp -o ff_internal_functions.o
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o fasano.franceschini.test.so ProgressBar.o RcppExports.o ff_internal_functions.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-fasano.franceschini.test/00new/fasano.franceschini.test/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘fasano.franceschini.test’ as ‘fasano.franceschini.test_2.2.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (fasano.franceschini.test)
+* installing *source* package ‘CellMixS’ ...
+** this is package ‘CellMixS’ version ‘1.31.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CellMixS’ as ‘CellMixS_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CellMixS)
+* installing *source* package ‘scSimEval’ ...
+** this is package ‘scSimEval’ version ‘0.99.19’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scSimEval’ as ‘scSimEval_0.99.19_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scSimEval)
+
+The downloaded source packages are in
+	‘/tmp/RtmpKMfm2H/downloaded_packages’
+
+real	1m16.926s
+user	1m9.031s
+sys	0m6.919s
