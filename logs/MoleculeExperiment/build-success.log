@@ -1,0 +1,41 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'MoleculeExperiment\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'MoleculeExperiment'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MoleculeExperiment_1.15.0.tar.gz'
+Content type 'application/gzip' length 16343917 bytes (15.6 MB)
+==================================================
+downloaded 15.6 MB
+
+* installing *source* package ‘MoleculeExperiment’ ...
+** this is package ‘MoleculeExperiment’ version ‘1.15.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+Warning in utils::tar(filepath, curPkg, compression = compression, compression_level = compression_level,  :
+  storing paths of more than 100 bytes is not portable:
+  ‘MoleculeExperiment/extdata/vizgen_HumanOvarianCancerPatient2Slice2/cell_boundaries/feature_data_1753.hdf5’
+packaged installation of ‘MoleculeExperiment’ as ‘MoleculeExperiment_1.15.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MoleculeExperiment)
+
+The downloaded source packages are in
+	‘/tmp/RtmpzqE1Rm/downloaded_packages’
+
+real	0m46.351s
+user	0m38.735s
+sys	0m4.034s
