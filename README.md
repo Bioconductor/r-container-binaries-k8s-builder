@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1990 (93%)
 - **Failed:** 25 (1%)
-- **In Progress:** 30
-- **Not Started:** 78
+- **In Progress:** 32
+- **Not Started:** 76
 
 **Progress:** 94%
 ```
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (30)
+## In Progress (32)
 - ⏳ `ADaCGH2`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
@@ -114,6 +114,7 @@
 - ⏳ `GSVA`
 - ⏳ `Gviz`
 - ⏳ `IntEREst`
+- ⏳ `MICSQTL`
 - ⏳ `RNAAgeCalc`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `SigCheck`
@@ -123,6 +124,7 @@
 - ⏳ `blacksheepr`
 - ⏳ `carnation`
 - ⏳ `cellNexus`
+- ⏳ `cypress`
 - ⏳ `dbSequence`
 - ⏳ `diffUTR`
 - ⏳ `drugTargetInteractions`
@@ -138,7 +140,7 @@
 - ⏳ `standR`
 - ⏳ `tximeta`
 
-## Not Yet Started (78)
+## Not Yet Started (76)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BOBaFIT`
@@ -155,7 +157,6 @@
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
 - ⏸️ `IsoformSwitchAnalyzeR`
-- ⏸️ `MICSQTL`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
 - ⏸️ `OGRE`
@@ -189,9 +190,10 @@
 - ⏸️ `crisprShiny`
 - ⏸️ `crisprVerse`
 - ⏸️ `crisprViz`
+- ⏸️ `ctdR`
 
-... and 28 more ...
+... and 26 more ...
 
 ---
-*Last updated: 2026-12-30 15:12:15 UTC*
+*Last updated: 2026-12-30 15:12:49 UTC*
 *Packages with verified BBS status: 180*
