@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1844 (86%)
 - **Failed:** 18 (0%)
-- **In Progress:** 117
-- **Not Started:** 144
+- **In Progress:** 119
+- **Not Started:** 142
 
 **Progress:** 87%
 ```
@@ -99,7 +99,8 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (117)
+## In Progress (119)
+- ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
@@ -120,6 +121,7 @@
 - ⏳ `EpiDISH`
 - ⏳ `EpiTxDb`
 - ⏳ `EpipwR`
+- ⏳ `ExperimentHubData`
 - ⏳ `GDCRNATools`
 - ⏳ `GPlinksR`
 - ⏳ `GSEABenchmarkeR`
@@ -148,14 +150,11 @@
 - ⏳ `RareVariantVis`
 - ⏳ `Rhisat2`
 - ⏳ `SBGNview`
-- ⏳ `SIM`
-- ⏳ `SeqGSEA`
 
-... and 67 more ...
+... and 69 more ...
 
-## Not Yet Started (144)
+## Not Yet Started (142)
 - ⏸️ `ADaCGH2`
-- ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
@@ -179,7 +178,6 @@
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
-- ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
 - ⏸️ `GExPipe`
 - ⏸️ `GOstats`
@@ -204,9 +202,11 @@
 - ⏸️ `Pviz`
 - ⏸️ `R3CPET`
 - ⏸️ `RNAAgeCalc`
+- ⏸️ `RNAmodR`
+- ⏸️ `RNAmodR.AlkAnilineSeq`
 
-... and 94 more ...
+... and 92 more ...
 
 ---
-*Last updated: 2026-12-30 13:01:31 UTC*
+*Last updated: 2026-12-30 13:02:48 UTC*
 *Packages with verified BBS status: 165*
