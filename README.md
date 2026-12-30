@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1274 (60%)
-- **Failed:** 11 (0%)
-- **In Progress:** 128
-- **Not Started:** 710
+- **Successfully Built:** 1285 (60%)
+- **Failed:** 12 (0%)
+- **In Progress:** 119
+- **Not Started:** 707
 
-**Progress:** 60%
+**Progress:** 61%
 ```
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1274)
+## Successfully Built Packages (1285)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1224 more ...*
+*... and 1235 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.25/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 
-## Failed Packages (11)
+## Failed Packages (12)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -88,14 +88,14 @@
 | [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
+| [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (128)
+## In Progress (119)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
-- ⏳ `BSgenome`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
 - ⏳ `BiocPkgTools`
@@ -143,10 +143,11 @@
 - ⏳ `SimFFPE`
 - ⏳ `SingleR`
 - ⏳ `SpatialDecon`
+- ⏳ `SpatialExperiment`
 
-... and 78 more ...
+... and 69 more ...
 
-## Not Yet Started (710)
+## Not Yet Started (707)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -198,8 +199,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CPTACdata`
 
-... and 660 more ...
+... and 657 more ...
 
 ---
-*Last updated: 2026-12-30 02:06:33 UTC*
-*Packages with verified BBS status: 143*
+*Last updated: 2026-12-30 02:09:30 UTC*
+*Packages with verified BBS status: 144*

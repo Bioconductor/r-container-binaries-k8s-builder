@@ -1,0 +1,61 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'tidyCoverage\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'tidyCoverage'
+also installing the dependency ‘hues’
+
+trying URL 'https://cloud.r-project.org/src/contrib/hues_0.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/tidyCoverage_1.11.0.tar.gz'
+* installing *source* package ‘hues’ ...
+** this is package ‘hues’ version ‘0.2.0’
+** package ‘hues’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hues’ as ‘hues_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hues)
+* installing *source* package ‘tidyCoverage’ ...
+** this is package ‘tidyCoverage’ version ‘1.11.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+ℹ tidyCoverage says: The tidy printing is now handled externally.
+If you want to visualize the data in a tidy way, do `library(tidyprint)`.
+See `https://github.com/tidyomics/tidyprint` for more information.
+** testing if installed package can be loaded from final location
+ℹ tidyCoverage says: The tidy printing is now handled externally.
+If you want to visualize the data in a tidy way, do `library(tidyprint)`.
+See `https://github.com/tidyomics/tidyprint` for more information.
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tidyCoverage’ as ‘tidyCoverage_1.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tidyCoverage)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpuk0m0Z/downloaded_packages’
+
+real	0m37.057s
+user	0m32.804s
+sys	0m3.398s

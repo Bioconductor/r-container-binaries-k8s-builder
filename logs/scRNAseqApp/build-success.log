@@ -1,0 +1,40 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scRNAseqApp\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scRNAseqApp'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scRNAseqApp_1.15.9.tar.gz'
+Content type 'application/gzip' length 2825544 bytes (2.7 MB)
+==================================================
+downloaded 2.7 MB
+
+* installing *source* package ‘scRNAseqApp’ ...
+** this is package ‘scRNAseqApp’ version ‘1.15.9’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘TrajectoryUtils’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘TrajectoryUtils’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘S4Vectors::median’ by ‘stats::median’ when loading ‘TrajectoryUtils’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scRNAseqApp’ as ‘scRNAseqApp_1.15.9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scRNAseqApp)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp98knnN/downloaded_packages’
+
+real	1m10.387s
+user	0m55.515s
+sys	0m5.874s
