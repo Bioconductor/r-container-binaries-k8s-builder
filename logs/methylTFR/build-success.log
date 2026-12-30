@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'methylTFR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'methylTFR'
+Warning: dependency ‘RnBeads’ is not available
+also installing the dependency ‘RnBeads.hg38’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/RnBeads.hg38_1.47.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/methylTFR_1.1.0.tar.gz'
+* installing *source* package ‘RnBeads.hg38’ ...
+** this is package ‘RnBeads.hg38’ version ‘1.47.0’
+** using staged installation
+** data
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RnBeads.hg38’ as ‘RnBeads.hg38_1.47.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RnBeads.hg38)
+* installing *source* package ‘methylTFR’ ...
+** this is package ‘methylTFR’ version ‘1.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘methylTFR’ as ‘methylTFR_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (methylTFR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpOf4s4C/downloaded_packages’
+
+real	0m56.768s
+user	0m42.301s
+sys	0m5.855s
