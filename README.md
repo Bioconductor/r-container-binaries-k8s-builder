@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1875 (88%)
+- **Successfully Built:** 1889 (88%)
 - **Failed:** 19 (0%)
-- **In Progress:** 92
+- **In Progress:** 78
 - **Not Started:** 137
 
 **Progress:** 89%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (1875)
+## Successfully Built Packages (1889)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1825 more ...*
+*... and 1839 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [velociraptor](https://bioconductor.org/packages/3.25/bioc/html/velociraptor.html) | [log](logs/velociraptor/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/velociraptor) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
 | [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
@@ -69,6 +68,7 @@
 | [woven](https://bioconductor.org/packages/3.25/bioc/html/woven.html) | [log](logs/woven/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/woven) |
 | [wpm](https://bioconductor.org/packages/3.25/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wpm) |
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
+| [xCell2](https://bioconductor.org/packages/3.25/bioc/html/xCell2.html) | [log](logs/xCell2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xCell2) |
 | [xcore](https://bioconductor.org/packages/3.25/bioc/html/xcore.html) | [log](logs/xcore/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xcore) |
 | [xenLite](https://bioconductor.org/packages/3.25/bioc/html/xenLite.html) | [log](logs/xenLite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xenLite) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
@@ -100,16 +100,14 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (92)
+## In Progress (78)
 - ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
-- ⏳ `CCPROMISE`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
 - ⏳ `Category`
-- ⏳ `ChromHeatMap`
 - ⏳ `CircSeqAlignTk`
 - ⏳ `ClassifyR`
 - ⏳ `DEXSeq`
@@ -123,24 +121,17 @@
 - ⏳ `GSVA`
 - ⏳ `GeneMeta`
 - ⏳ `GeneTonic`
-- ⏳ `GlobalAncova`
 - ⏳ `IsoNetAnalyzeR`
 - ⏳ `LRcell`
-- ⏳ `MACSr`
 - ⏳ `MGFR`
 - ⏳ `MLInterfaces`
-- ⏳ `MOSClip`
-- ⏳ `MouseFM`
-- ⏳ `MsDataHub`
 - ⏳ `NADIA`
 - ⏳ `NBAMSeq`
 - ⏳ `PECA`
 - ⏳ `RAIDS`
 - ⏳ `RITAN`
 - ⏳ `RUVSeq`
-- ⏳ `RareVariantVis`
 - ⏳ `SBGNview`
-- ⏳ `SIM`
 - ⏳ `SeqSQC`
 - ⏳ `TCGAbiolinks`
 - ⏳ `a4Base`
@@ -151,8 +142,17 @@
 - ⏳ `cTRAP`
 - ⏳ `cbaf`
 - ⏳ `cellNexus`
+- ⏳ `cfTools`
+- ⏳ `circRNAprofiler`
+- ⏳ `countsimQC`
+- ⏳ `covRNA`
+- ⏳ `crisprScore`
+- ⏳ `damidBind`
+- ⏳ `dbSequence`
+- ⏳ `demuxSNP`
+- ⏳ `drugTargetInteractions`
 
-... and 42 more ...
+... and 28 more ...
 
 ## Not Yet Started (137)
 - ⏸️ `ADaCGH2`
@@ -209,5 +209,5 @@
 ... and 87 more ...
 
 ---
-*Last updated: 2026-12-30 13:49:01 UTC*
-*Packages with verified BBS status: 168*
+*Last updated: 2026-12-30 13:54:44 UTC*
+*Packages with verified BBS status: 169*
