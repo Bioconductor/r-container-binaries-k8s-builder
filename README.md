@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 1894 (89%)
-- **Failed:** 19 (0%)
-- **In Progress:** 75
+- **Failed:** 20 (0%)
+- **In Progress:** 74
 - **Not Started:** 135
 
 **Progress:** 90%
@@ -76,7 +76,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (19)
+## Failed Packages (20)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -87,6 +87,7 @@
 | [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
+| [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
 | [apbCatalogR](https://bioconductor.org/packages/3.25/bioc/html/apbCatalogR.html) | [log](logs/apbCatalogR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/apbCatalogR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
 | [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
@@ -100,7 +101,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (75)
+## In Progress (74)
 - ⏳ `AHMassBank`
 - ⏳ `BloodGen3Module`
 - ⏳ `CNTools`
@@ -129,7 +130,6 @@
 - ⏳ `RAIDS`
 - ⏳ `RITAN`
 - ⏳ `RUVSeq`
-- ⏳ `SBGNview`
 - ⏳ `SeqSQC`
 - ⏳ `TCGAbiolinks`
 - ⏳ `a4Base`
@@ -151,8 +151,9 @@
 - ⏳ `epivizrData`
 - ⏳ `gsean`
 - ⏳ `iSEEhub`
+- ⏳ `m6Aboost`
 
-... and 25 more ...
+... and 24 more ...
 
 ## Not Yet Started (135)
 - ⏸️ `ADaCGH2`
@@ -209,5 +210,5 @@
 ... and 85 more ...
 
 ---
-*Last updated: 2026-12-30 13:58:01 UTC*
-*Packages with verified BBS status: 169*
+*Last updated: 2026-12-30 13:59:50 UTC*
+*Packages with verified BBS status: 170*
