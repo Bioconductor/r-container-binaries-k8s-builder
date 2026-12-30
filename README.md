@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 2073 (97%)
-- **Failed:** 26 (1%)
-- **In Progress:** 2
+- **Failed:** 27 (1%)
+- **In Progress:** 1
 - **Not Started:** 22
 
 **Progress:** 98%
@@ -76,12 +76,13 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (26)
+## Failed Packages (27)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [DuckDBDataFrame](https://bioconductor.org/packages/3.25/bioc/html/DuckDBDataFrame.html) | [log](logs/DuckDBDataFrame/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/DuckDBDataFrame) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
+| [GSVA](https://bioconductor.org/packages/3.25/bioc/html/GSVA.html) | [log](logs/GSVA/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GSVA) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [HTAN](https://bioconductor.org/packages/3.25/bioc/html/HTAN.html) | [log](logs/HTAN/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HTAN) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
@@ -107,8 +108,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (2)
-- ⏳ `GSVA`
+## In Progress (1)
 - ⏳ `cellNexus`
 
 ## Not Yet Started (22)
@@ -136,5 +136,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 17:49:33 UTC*
-*Packages with verified BBS status: 183*
+*Last updated: 2026-12-30 17:55:59 UTC*
+*Packages with verified BBS status: 184*
