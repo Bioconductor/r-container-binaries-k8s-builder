@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1942 (91%)
+- **Successfully Built:** 1944 (91%)
 - **Failed:** 22 (1%)
-- **In Progress:** 68
+- **In Progress:** 66
 - **Not Started:** 91
 
 **Progress:** 92%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1942)
+## Successfully Built Packages (1944)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1892 more ...*
+*... and 1894 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,10 +103,8 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (68)
+## In Progress (66)
 - ⏳ `AHMassBank`
-- ⏳ `BatchVaria`
-- ⏳ `BioNERO`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
 - ⏳ `ChIPexoQual`
@@ -154,8 +152,10 @@
 - ⏳ `gsean`
 - ⏳ `iSEEhub`
 - ⏳ `karyoploteR`
+- ⏳ `meshr`
+- ⏳ `omicRexposome`
 
-... and 18 more ...
+... and 16 more ...
 
 ## Not Yet Started (91)
 - ⏸️ `ADaCGH2`
@@ -212,5 +212,5 @@
 ... and 41 more ...
 
 ---
-*Last updated: 2026-12-30 14:24:34 UTC*
+*Last updated: 2026-12-30 14:25:17 UTC*
 *Packages with verified BBS status: 176*
