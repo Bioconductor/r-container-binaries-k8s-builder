@@ -1,0 +1,112 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'dbSequence\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'dbSequence'
+also installing the dependencies ‘rscontract’, ‘pins’, ‘connections’, ‘dbProject’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rscontract_0.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pins_1.4.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/connections_0.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dbProject_0.1.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/dbSequence_1.1.0.tar.gz'
+* installing *source* package ‘rscontract’ ...
+** this is package ‘rscontract’ version ‘0.1.2’
+** package ‘rscontract’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rscontract’ as ‘rscontract_0.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rscontract)
+* installing *source* package ‘pins’ ...
+** this is package ‘pins’ version ‘1.4.2’
+** package ‘pins’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pins’ as ‘pins_1.4.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pins)
+* installing *source* package ‘connections’ ...
+** this is package ‘connections’ version ‘0.2.1’
+** package ‘connections’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘connections’ as ‘connections_0.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (connections)
+* installing *source* package ‘dbProject’ ...
+** this is package ‘dbProject’ version ‘0.1.2’
+** package ‘dbProject’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dbProject’ as ‘dbProject_0.1.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dbProject)
+* installing *source* package ‘dbSequence’ ...
+** this is package ‘dbSequence’ version ‘1.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dbSequence’ as ‘dbSequence_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dbSequence)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4ogYDZ/downloaded_packages’
+
+real	1m4.182s
+user	0m57.753s
+sys	0m7.045s

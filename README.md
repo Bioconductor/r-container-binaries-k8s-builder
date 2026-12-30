@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2080 (97%)
-- **Failed:** 7 (0%)
-- **In Progress:** 24
+- **Successfully Built:** 2081 (98%)
+- **Failed:** 13 (0%)
+- **In Progress:** 17
 - **Not Started:** 12
 
 **Progress:** 98%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2080)
+## Successfully Built Packages (2081)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2030 more ...*
+*... and 2031 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,35 +76,34 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (7)
+## Failed Packages (13)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
+| [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
 | [TCGAbiolinks](https://bioconductor.org/packages/3.25/bioc/html/TCGAbiolinks.html) | [log](logs/TCGAbiolinks/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/TCGAbiolinks) | Build failed with unknown error |
 | [cTRAP](https://bioconductor.org/packages/3.25/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cTRAP) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
+| [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
+| [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
+| [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
+| [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
+| [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (24)
+## In Progress (17)
 - ⏳ `DuckDBArray`
 - ⏳ `DuckDBGRanges`
 - ⏳ `DuckDBSpatial`
 - ⏳ `EGSEA`
 - ⏳ `EMTscore`
-- ⏳ `RBioFormats`
 - ⏳ `TBSignatureProfiler`
-- ⏳ `cellchatr`
-- ⏳ `cola`
 - ⏳ `consensusOV`
 - ⏳ `ctdR`
-- ⏳ `cytolib`
-- ⏳ `dbSequence`
-- ⏳ `gVenn`
 - ⏳ `infercnv`
-- ⏳ `martini`
 - ⏳ `oppar`
 - ⏳ `plaid`
 - ⏳ `postNet`
@@ -129,5 +128,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:28:04 UTC*
+*Last updated: 2026-12-30 22:35:05 UTC*
 *Packages with verified BBS status: 185*
