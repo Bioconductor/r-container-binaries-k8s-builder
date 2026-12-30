@@ -1,0 +1,47 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GeneNetworkBuilder\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GeneNetworkBuilder'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GeneNetworkBuilder_1.57.0.tar.gz'
+Content type 'application/gzip' length 7596109 bytes (7.2 MB)
+==================================================
+downloaded 7.2 MB
+
+* installing *source* package ‘GeneNetworkBuilder’ ...
+** this is package ‘GeneNetworkBuilder’ version ‘1.57.0’
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c geneTree.cpp -o geneTree.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c nodefilter.cpp -o nodefilter.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o GeneNetworkBuilder.so RcppExports.o geneTree.o nodefilter.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-GeneNetworkBuilder/00new/GeneNetworkBuilder/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GeneNetworkBuilder’ as ‘GeneNetworkBuilder_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GeneNetworkBuilder)
+
+The downloaded source packages are in
+	‘/tmp/RtmpYban1J/downloaded_packages’
+
+real	0m28.020s
+user	0m21.169s
+sys	0m3.003s

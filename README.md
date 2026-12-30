@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1147 (54%)
+- **Successfully Built:** 1174 (55%)
 - **Failed:** 11 (0%)
-- **In Progress:** 160
+- **In Progress:** 133
 - **Not Started:** 805
 
-**Progress:** 54%
+**Progress:** 55%
 ```
 ███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1147)
+## Successfully Built Packages (1174)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1097 more ...*
+*... and 1124 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
 | [ttgsea](https://bioconductor.org/packages/3.25/bioc/html/ttgsea.html) | [log](logs/ttgsea/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ttgsea) |
 | [tweeDEseq](https://bioconductor.org/packages/3.25/bioc/html/tweeDEseq.html) | [log](logs/tweeDEseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tweeDEseq) |
 | [twilight](https://bioconductor.org/packages/3.25/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twilight) |
@@ -74,6 +73,7 @@
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xcore](https://bioconductor.org/packages/3.25/bioc/html/xcore.html) | [log](logs/xcore/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xcore) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
+| [yamss](https://bioconductor.org/packages/3.25/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 
 ## Failed Packages (11)
@@ -92,7 +92,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (160)
+## In Progress (133)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -104,7 +104,6 @@
 - ⏳ `CNORdt`
 - ⏳ `CRISPRball`
 - ⏳ `CellTrails`
-- ⏳ `ClustIRR`
 - ⏳ `CoGAPS`
 - ⏳ `CorNetto`
 - ⏳ `CrcBiomeScreen`
@@ -112,14 +111,11 @@
 - ⏳ `DiPPER`
 - ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
-- ⏳ `ERSSA`
 - ⏳ `GeDi`
-- ⏳ `GeneNetworkBuilder`
 - ⏳ `GeoDiff`
 - ⏳ `GraphExperiment`
 - ⏳ `HoloFoodR`
 - ⏳ `ILoReg`
-- ⏳ `IgGeneUsage`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
 - ⏳ `LoomExperiment`
@@ -132,19 +128,23 @@
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendParquet`
-- ⏳ `MuData`
-- ⏳ `MultiOmicsBridge`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
 - ⏳ `Pirat`
-- ⏳ `PlinkMatrix`
 - ⏳ `QFeatures`
 - ⏳ `RCSL`
 - ⏳ `RUCova`
 - ⏳ `ReUseData`
-- ⏳ `ReactomeGSA`
+- ⏳ `RmzTabM`
+- ⏳ `Rsamtools`
+- ⏳ `SCArray`
+- ⏳ `SCnorm`
+- ⏳ `SETA`
+- ⏳ `SingleR`
+- ⏳ `SpatialDecon`
+- ⏳ `SpatialExperiment`
 
-... and 110 more ...
+... and 83 more ...
 
 ## Not Yet Started (805)
 - ⏸️ `ACE`
@@ -201,5 +201,5 @@
 ... and 755 more ...
 
 ---
-*Last updated: 2026-12-30 01:30:26 UTC*
-*Packages with verified BBS status: 140*
+*Last updated: 2026-12-30 01:43:14 UTC*
+*Packages with verified BBS status: 141*

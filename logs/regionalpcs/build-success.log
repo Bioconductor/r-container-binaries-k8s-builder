@@ -1,0 +1,59 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'regionalpcs\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'regionalpcs'
+Warning: dependency ‘minfi’ is not available
+also installing the dependencies ‘IlluminaHumanMethylation450kmanifest’, ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’, ‘minfiData’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylation450kmanifest_0.4.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/IlluminaHumanMethylation450kanno.ilmn12.hg19_0.6.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/minfiData_0.59.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/regionalpcs_1.13.0.tar.gz'
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylation450kmanifest’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylation450kmanifest’
+ERROR: dependency ‘minfi’ is not available for package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’
+Perhaps try a variation of:
+install.packages('minfi')
+* removing ‘/tmp/library/IlluminaHumanMethylation450kanno.ilmn12.hg19’
+* installing *source* package ‘regionalpcs’ ...
+** this is package ‘regionalpcs’ version ‘1.13.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘regionalpcs’ as ‘regionalpcs_1.13.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (regionalpcs)
+ERROR: dependencies ‘minfi’, ‘IlluminaHumanMethylation450kmanifest’, ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ are not available for package ‘minfiData’
+Perhaps try a variation of:
+install.packages(c('minfi', 'IlluminaHumanMethylation450kmanifest', 'IlluminaHumanMethylation450kanno.ilmn12.hg19'))
+* removing ‘/tmp/library/minfiData’
+
+The downloaded source packages are in
+	‘/tmp/RtmpDXnn2h/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylation450kmanifest’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ had non-zero exit status
+3: In install.packages(...) :
+  installation of package ‘minfiData’ had non-zero exit status
+
+real	0m19.825s
+user	0m15.366s
+sys	0m2.304s

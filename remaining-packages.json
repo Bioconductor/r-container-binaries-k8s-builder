@@ -576,7 +576,6 @@
     "KEGGREST",
     "GenomicAlignments"
   ],
-  "ClustIRR": [],
   "ClusterGVis": [
     "scuttle"
   ],
@@ -826,7 +825,6 @@
     "SpatialExperiment",
     "KEGGREST"
   ],
-  "ERSSA": [],
   "EWCE": [
     "ExperimentHub",
     "AnnotationHub",
@@ -920,8 +918,7 @@
     "SpatialExperiment"
   ],
   "FEAST": [
-    "TSCAN",
-    "TrajectoryUtils"
+    "TSCAN"
   ],
   "FELLA": [
     "KEGGREST"
@@ -1131,7 +1128,6 @@
     "annotate",
     "KEGGREST"
   ],
-  "GeneNetworkBuilder": [],
   "GeneStructureTools": [
     "Gviz",
     "rtracklayer",
@@ -1332,7 +1328,6 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "IgGeneUsage": [],
   "InPAS": [
     "AnnotationDbi",
     "BSgenome",
@@ -1661,8 +1656,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "MuData": [],
-  "MultiOmicsBridge": [],
   "MungeSumstats": [
     "BSgenome",
     "VariantAnnotation",
@@ -1853,7 +1846,6 @@
     "KEGGREST"
   ],
   "Pirat": [],
-  "PlinkMatrix": [],
   "PostChicago": [
     "rtracklayer",
     "Rsamtools",
@@ -1994,7 +1986,6 @@
   ],
   "RCSL": [],
   "RFLOMICS": [
-    "coseq",
     "AnnotationDbi",
     "clusterProfiler",
     "KEGGREST",
@@ -2166,7 +2157,6 @@
     "KEGGREST"
   ],
   "ReUseData": [],
-  "ReactomeGSA": [],
   "ReactomePA": [
     "AnnotationDbi",
     "enrichplot",
@@ -2358,7 +2348,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "SPOTlight": [],
   "STADyUM": [
     "rtracklayer",
     "plyranges",
@@ -2628,10 +2617,7 @@
     "GenomicAlignments",
     "KEGGREST"
   ],
-  "TSCAN": [
-    "TrajectoryUtils"
-  ],
-  "TSENAT": [],
+  "TSCAN": [],
   "TTMap": [],
   "TVTB": [
     "ensembldb",
@@ -2669,7 +2655,6 @@
     "GOSemSim",
     "KEGGREST"
   ],
-  "TrajectoryUtils": [],
   "UMI4Cats": [
     "ShortRead",
     "regioneR",
@@ -2881,7 +2866,6 @@
     "scuttle"
   ],
   "alabaster": [
-    "alabaster.sce",
     "alabaster.spatial",
     "alabaster.vcf",
     "alabaster.mae",
@@ -2899,14 +2883,10 @@
     "Rsamtools"
   ],
   "alabaster.mae": [],
-  "alabaster.sce": [],
   "alabaster.spatial": [
-    "SpatialExperiment",
-    "alabaster.sce"
+    "SpatialExperiment"
   ],
-  "alabaster.treese": [
-    "alabaster.sce"
-  ],
+  "alabaster.treese": [],
   "alabaster.vcf": [
     "VariantAnnotation",
     "Rsamtools",
@@ -2996,7 +2976,6 @@
     "scater",
     "scuttle"
   ],
-  "awst": [],
   "bHIVE": [],
   "ballgown": [
     "sva",
@@ -3075,7 +3054,6 @@
     "KEGGREST",
     "VariantAnnotation"
   ],
-  "biotmle": [],
   "biovizBase": [
     "Rsamtools",
     "GenomicAlignments",
@@ -3444,7 +3422,6 @@
   ],
   "condiments": [
     "slingshot",
-    "TrajectoryUtils",
     "distinct",
     "scater",
     "scuttle"
@@ -3478,7 +3455,6 @@
     "GenomicAlignments"
   ],
   "corral": [],
-  "coseq": [],
   "countsimQC": [
     "genefilter",
     "AnnotationDbi",
@@ -4084,7 +4060,6 @@
     "GenomicAlignments",
     "rtracklayer"
   ],
-  "gemma.R": [],
   "geneAttribution": [
     "GenomicFeatures",
     "rtracklayer",
@@ -4485,7 +4460,6 @@
     "KEGGREST",
     "GenomicAlignments"
   ],
-  "lionessR": [],
   "lisaClust": [
     "SpatialExperiment"
   ],
@@ -4699,7 +4673,6 @@
     "scater",
     "scuttle"
   ],
-  "midasHLA": [],
   "mimager": [
     "oligo"
   ],
@@ -4876,8 +4849,6 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "notameStats": [],
-  "notameViz": [],
   "npGSEA": [
     "GSEABase",
     "annotate",
@@ -5286,7 +5257,6 @@
     "VariantAnnotation",
     "BSgenome"
   ],
-  "regionalpcs": [],
   "regioneR": [
     "BSgenome",
     "rtracklayer",
@@ -5431,10 +5401,8 @@
     "Rsamtools",
     "rtracklayer",
     "slingshot",
-    "GenomicAlignments",
-    "TrajectoryUtils"
+    "GenomicAlignments"
   ],
-  "scReClassify": [],
   "scRepertoire": [],
   "scSimEval": [],
   "scTGIF": [
@@ -5530,7 +5498,6 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "selexprepR": [],
   "seq2pathway": [
     "biomaRt",
     "AnnotationDbi",
@@ -5640,9 +5607,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "slingshot": [
-    "TrajectoryUtils"
-  ],
+  "slingshot": [],
   "smartid": [],
   "smoothclust": [
     "SpatialExperiment"
@@ -5695,7 +5660,6 @@
     "SpatialExperiment"
   ],
   "spatialdataR": [],
-  "speckle": [],
   "spicyR": [],
   "spiky": [
     "Rsamtools",
@@ -5768,7 +5732,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "survClust": [],
   "sva": [
     "genefilter",
     "AnnotationDbi",
@@ -5866,14 +5829,11 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "tidySingleCellExperiment": [],
   "tidySpatialExperiment": [
-    "SpatialExperiment",
-    "tidySingleCellExperiment"
+    "SpatialExperiment"
   ],
   "tidyexposomics": [],
   "tidyomics": [
-    "tidySingleCellExperiment",
     "tidySpatialExperiment",
     "plyranges",
     "SpatialExperiment",
@@ -5903,8 +5863,7 @@
     "Rsamtools"
   ],
   "tradeSeq": [
-    "slingshot",
-    "TrajectoryUtils"
+    "slingshot"
   ],
   "transcriptR": [
     "chipseq",
@@ -6063,7 +6022,6 @@
     "SpatialExperiment",
     "TENxIO"
   ],
-  "yamss": [],
   "zellkonverter": [],
   "zenith": [
     "EnrichmentBrowser",

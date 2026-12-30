@@ -1,0 +1,450 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'notameStats\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'notameStats'
+also installing the dependencies ‘audio’, ‘beepr’, ‘splines2’, ‘dcurver’, ‘SimDesign’, ‘tryCatchLog’, ‘mirt’, ‘polycor’, ‘dae’, ‘ThreeWay’, ‘dbstats’, ‘StatMatch’, ‘MultBiplotR’, ‘dbrobust’, ‘MUVR2’, ‘PERMANOVA’, ‘PK’, ‘rmcorr’
+
+trying URL 'https://cloud.r-project.org/src/contrib/audio_0.1-13.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/beepr_2.0.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/splines2_0.5.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dcurver_0.9.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/SimDesign_2.29.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tryCatchLog_1.3.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mirt_1.49.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/polycor_0.8-2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dae_3.2.35.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ThreeWay_1.1.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dbstats_2.0.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/StatMatch_1.4.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/MultBiplotR_25.11.15.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dbrobust_1.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/MUVR2_0.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/PERMANOVA_16.11.26.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/PK_1.3-6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rmcorr_0.7.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/notameStats_1.5.0.tar.gz'
+* installing *source* package ‘audio’ ...
+** this is package ‘audio’ version ‘0.1-13’
+** package ‘audio’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking AudioUnits... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for library containing dlsym... none required
+checking for portaudio.h... no
+configure: creating ./config.status
+config.status: creating src/Makevars
+config.status: creating src/config.h
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c au.c -o au.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c driver.c -o driver.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c file.c -o file.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c pa.c -o pa.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c reg.c -o reg.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -DHAS_CONFIG_H=1 -I/usr/local/include  -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c wmm.c -o wmm.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o audio.so au.o driver.o file.o pa.o reg.o wmm.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-audio/00new/audio/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘audio’ as ‘audio_0.1-13_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (audio)
+* installing *source* package ‘splines2’ ...
+** this is package ‘splines2’ version ‘0.5.4’
+** package ‘splines2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c splines2_export.cpp -o splines2_export.o
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o splines2.so RcppExports.o splines2_export.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-splines2/00new/splines2/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘splines2’ as ‘splines2_0.5.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (splines2)
+* installing *source* package ‘dcurver’ ...
+** this is package ‘dcurver’ version ‘0.9.3’
+** package ‘dcurver’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c dcUtils.cpp -o dcUtils.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c distFuncs.cpp -o distFuncs.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp  -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c estFuncs.cpp -o estFuncs.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o dcurver.so RcppExports.o dcUtils.o distFuncs.o estFuncs.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-dcurver/00new/dcurver/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dcurver’ as ‘dcurver_0.9.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dcurver)
+* installing *source* package ‘tryCatchLog’ ...
+** this is package ‘tryCatchLog’ version ‘1.3.3’
+** package ‘tryCatchLog’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘tryCatchLog’ as ‘tryCatchLog_1.3.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (tryCatchLog)
+* installing *source* package ‘polycor’ ...
+** this is package ‘polycor’ version ‘0.8-2’
+** package ‘polycor’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘polycor’ as ‘polycor_0.8-2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (polycor)
+* installing *source* package ‘ThreeWay’ ...
+** this is package ‘ThreeWay’ version ‘1.1.4’
+** package ‘ThreeWay’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ThreeWay’ as ‘ThreeWay_1.1.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ThreeWay)
+* installing *source* package ‘dbstats’ ...
+** this is package ‘dbstats’ version ‘2.0.3’
+** package ‘dbstats’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dbstats’ as ‘dbstats_2.0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dbstats)
+* installing *source* package ‘StatMatch’ ...
+** this is package ‘StatMatch’ version ‘1.4.3’
+** package ‘StatMatch’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘StatMatch’ as ‘StatMatch_1.4.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (StatMatch)
+* installing *source* package ‘MUVR2’ ...
+** this is package ‘MUVR2’ version ‘0.1.0’
+** package ‘MUVR2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MUVR2’ as ‘MUVR2_0.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MUVR2)
+* installing *source* package ‘PK’ ...
+** this is package ‘PK’ version ‘1.3-6’
+** package ‘PK’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PK’ as ‘PK_1.3-6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PK)
+* installing *source* package ‘rmcorr’ ...
+** this is package ‘rmcorr’ version ‘0.7.0’
+** package ‘rmcorr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rmcorr’ as ‘rmcorr_0.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rmcorr)
+* installing *source* package ‘notameStats’ ...
+** this is package ‘notameStats’ version ‘1.5.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘notameStats’ as ‘notameStats_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (notameStats)
+* installing *source* package ‘beepr’ ...
+** this is package ‘beepr’ version ‘2.0.1’
+** package ‘beepr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘beepr’ as ‘beepr_2.0.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (beepr)
+* installing *source* package ‘dae’ ...
+** this is package ‘dae’ version ‘3.2.35’
+** package ‘dae’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dae’ as ‘dae_3.2.35_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dae)
+* installing *source* package ‘dbrobust’ ...
+** this is package ‘dbrobust’ version ‘1.1.1’
+** package ‘dbrobust’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c relms_core.cpp -o relms_core.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o dbrobust.so RcppExports.o relms_core.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-dbrobust/00new/dbrobust/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dbrobust’ as ‘dbrobust_1.1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dbrobust)
+* installing *source* package ‘SimDesign’ ...
+** this is package ‘SimDesign’ version ‘2.29’
+** package ‘SimDesign’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SimDesign’ as ‘SimDesign_2.29_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SimDesign)
+* installing *source* package ‘mirt’ ...
+** this is package ‘mirt’ version ‘1.49’
+** package ‘mirt’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Estep.cpp -o Estep.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Misc.cpp -o Misc.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c dpars.cpp -o dpars.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ggum_derivs.cpp -o ggum_derivs.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c traceLinePts.cpp -o traceLinePts.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o mirt.so Estep.o Misc.o dpars.o ggum_derivs.o traceLinePts.o -llapack -lblas -lgfortran -lm -lquadmath -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-mirt/00new/mirt/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mirt’ as ‘mirt_1.49_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mirt)
+* installing *source* package ‘MultBiplotR’ ...
+** this is package ‘MultBiplotR’ version ‘25.11.15’
+** package ‘MultBiplotR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MultBiplotR’ as ‘MultBiplotR_25.11.15_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MultBiplotR)
+* installing *source* package ‘PERMANOVA’ ...
+** this is package ‘PERMANOVA’ version ‘16.11.26’
+** package ‘PERMANOVA’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘PERMANOVA’ as ‘PERMANOVA_16.11.26_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (PERMANOVA)
+
+The downloaded source packages are in
+	‘/tmp/RtmprRMtZa/downloaded_packages’
+
+real	4m49.804s
+user	4m17.512s
+sys	0m30.026s
