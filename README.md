@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1951 (91%)
+- **Successfully Built:** 1952 (91%)
 - **Failed:** 22 (1%)
 - **In Progress:** 59
-- **Not Started:** 91
+- **Not Started:** 90
 
 **Progress:** 92%
 ```
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1951)
+## Successfully Built Packages (1952)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1901 more ...*
+*... and 1902 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -111,12 +111,12 @@
 - ⏳ `DEXSeq`
 - ⏳ `DNEA`
 - ⏳ `EpipwR`
+- ⏳ `GARS`
 - ⏳ `GOstats`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
 - ⏳ `Gviz`
-- ⏳ `MetaPathNet`
 - ⏳ `MetaboSignal`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
@@ -157,7 +157,7 @@
 
 ... and 9 more ...
 
-## Not Yet Started (91)
+## Not Yet Started (90)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
@@ -173,7 +173,6 @@
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
-- ⏸️ `GARS`
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
@@ -208,9 +207,10 @@
 - ⏸️ `blacksheepr`
 - ⏸️ `cageminer`
 - ⏸️ `canceR`
+- ⏸️ `carnation`
 
-... and 41 more ...
+... and 40 more ...
 
 ---
-*Last updated: 2026-12-30 14:29:12 UTC*
+*Last updated: 2026-12-30 14:30:22 UTC*
 *Packages with verified BBS status: 176*
