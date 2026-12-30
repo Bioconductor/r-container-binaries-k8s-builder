@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1548 (72%)
+- **Successfully Built:** 1551 (73%)
 - **Failed:** 14 (0%)
 - **In Progress:** 110
-- **Not Started:** 451
+- **Not Started:** 448
 
 **Progress:** 73%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1548)
+## Successfully Built Packages (1551)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1498 more ...*
+*... and 1501 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -98,12 +98,9 @@
 ## In Progress (110)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
-- ⏳ `BindingSiteFinder`
 - ⏳ `BioNAR`
-- ⏳ `CSSQ`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
-- ⏳ `Cogito`
 - ⏳ `DESpace`
 - ⏳ `EMMA`
 - ⏳ `FindIT2`
@@ -130,6 +127,7 @@
 - ⏳ `OutSplice`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
+- ⏳ `RegEnrich`
 - ⏳ `Rmmquant`
 - ⏳ `SGSeq`
 - ⏳ `SPICEY`
@@ -146,10 +144,12 @@
 - ⏳ `affylmGUI`
 - ⏳ `airpart`
 - ⏳ `annaffy`
+- ⏳ `annotate`
+- ⏳ `apComplex`
 
 ... and 60 more ...
 
-## Not Yet Started (451)
+## Not Yet Started (448)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -201,8 +201,8 @@
 - ⏸️ `DEXSeq`
 - ⏸️ `DExMA`
 
-... and 401 more ...
+... and 398 more ...
 
 ---
-*Last updated: 2026-12-30 08:40:57 UTC*
+*Last updated: 2026-12-30 08:41:59 UTC*
 *Packages with verified BBS status: 154*
