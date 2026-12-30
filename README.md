@@ -7,13 +7,13 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 2073 (97%)
-- **Failed:** 28 (1%)
+- **Failed:** 0 (0%)
 - **In Progress:** 0
-- **Not Started:** 22
+- **Not Started:** 50
 
-**Progress:** 98%
+**Progress:** 97%
 ```
-█████████████████████████████████████████████████░
+████████████████████████████████████████████████░░
 ```
 
 ## Successfully Built Packages (2073)
@@ -76,63 +76,58 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (28)
-
-| Package | Log | BBS Status | Failure Reasons |
-|---------|-----|------------|------------------|
-| [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
-| [DuckDBDataFrame](https://bioconductor.org/packages/3.25/bioc/html/DuckDBDataFrame.html) | [log](logs/DuckDBDataFrame/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/DuckDBDataFrame) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [GSVA](https://bioconductor.org/packages/3.25/bioc/html/GSVA.html) | [log](logs/GSVA/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/GSVA) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [HTAN](https://bioconductor.org/packages/3.25/bioc/html/HTAN.html) | [log](logs/HTAN/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HTAN) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
-| [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [NADIA](https://bioconductor.org/packages/3.25/bioc/html/NADIA.html) | [log](logs/NADIA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/NADIA) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
-| [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
-| [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
-| [TCGAbiolinks](https://bioconductor.org/packages/3.25/bioc/html/TCGAbiolinks.html) | [log](logs/TCGAbiolinks/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/TCGAbiolinks) | Build failed with unknown error |
-| [apbCatalogR](https://bioconductor.org/packages/3.25/bioc/html/apbCatalogR.html) | [log](logs/apbCatalogR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/apbCatalogR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [cTRAP](https://bioconductor.org/packages/3.25/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cTRAP) | Build failed with unknown error |
-| [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
-| [cellNexus](https://bioconductor.org/packages/3.25/bioc/html/cellNexus.html) | [log](logs/cellNexus/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellNexus) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
-| [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
-| [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
-| [dbSequence](https://bioconductor.org/packages/3.25/bioc/html/dbSequence.html) | [log](logs/dbSequence/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/dbSequence) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
-| [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
-| [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
-| [postNet](https://bioconductor.org/packages/3.25/bioc/html/postNet.html) | [log](logs/postNet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/postNet) | Build failed with unknown error |
-| [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
-| [spatialHeatmap](https://bioconductor.org/packages/3.25/bioc/html/spatialHeatmap.html) | [log](logs/spatialHeatmap/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialHeatmap) | Build failed with unknown error |
-| [spatialdataR](https://bioconductor.org/packages/3.25/bioc/html/spatialdataR.html) | [log](logs/spatialdataR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialdataR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
-| [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
-
-## Not Yet Started (22)
+## Not Yet Started (50)
+- ⏸️ `ChemmineR`
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
+- ⏸️ `DuckDBDataFrame`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
+- ⏸️ `GSVA`
+- ⏸️ `HTAN`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
+- ⏸️ `MethylMix`
+- ⏸️ `MsBackendParquet`
+- ⏸️ `NADIA`
+- ⏸️ `RAMEN`
+- ⏸️ `RBioFormats`
+- ⏸️ `SBGNview`
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
+- ⏸️ `TCGAbiolinks`
 - ⏸️ `TENET`
+- ⏸️ `apbCatalogR`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
+- ⏸️ `cTRAP`
+- ⏸️ `ccImpute`
+- ⏸️ `cellNexus`
+- ⏸️ `cellchatr`
+- ⏸️ `cola`
 - ⏸️ `consensusOV`
 - ⏸️ `ctdR`
 - ⏸️ `customCMPdb`
+- ⏸️ `cytolib`
+- ⏸️ `dbSequence`
 - ⏸️ `eiR`
 - ⏸️ `fmcsR`
+- ⏸️ `gVenn`
+- ⏸️ `infercnv`
 - ⏸️ `islify`
+- ⏸️ `martini`
 - ⏸️ `miRLAB`
 - ⏸️ `oppar`
 - ⏸️ `plaid`
+- ⏸️ `postNet`
+- ⏸️ `seqsetvis`
+- ⏸️ `spatialHeatmap`
+- ⏸️ `spatialdataR`
+- ⏸️ `spicyR`
+- ⏸️ `ssPATHS`
 
 ---
-*Last updated: 2026-12-30 22:04:49 UTC*
+*Last updated: 2026-12-30 22:12:26 UTC*
 *Packages with verified BBS status: 185*
