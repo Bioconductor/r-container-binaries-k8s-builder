@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'UPDhmm\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'UPDhmm'
+also installing the dependency ‘HMM’
+
+trying URL 'https://cloud.r-project.org/src/contrib/HMM_1.0.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/UPDhmm_1.11.0.tar.gz'
+* installing *source* package ‘HMM’ ...
+** this is package ‘HMM’ version ‘1.0.2’
+** package ‘HMM’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘HMM’ as ‘HMM_1.0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (HMM)
+* installing *source* package ‘UPDhmm’ ...
+** this is package ‘UPDhmm’ version ‘1.11.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘UPDhmm’ as ‘UPDhmm_1.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (UPDhmm)
+
+The downloaded source packages are in
+	‘/tmp/RtmpNJOhmX/downloaded_packages’
+
+real	0m15.879s
+user	0m10.524s
+sys	0m1.864s
