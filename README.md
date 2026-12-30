@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1616 (76%)
+- **Successfully Built:** 1618 (76%)
 - **Failed:** 14 (0%)
-- **In Progress:** 118
-- **Not Started:** 375
+- **In Progress:** 117
+- **Not Started:** 374
 
 **Progress:** 76%
 ```
 ██████████████████████████████████████░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1616)
+## Successfully Built Packages (1618)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1566 more ...*
+*... and 1568 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (118)
+## In Progress (117)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BBCAnalyzer`
@@ -147,9 +147,9 @@
 - ⏳ `annaffy`
 - ⏳ `annotate`
 
-... and 68 more ...
+... and 67 more ...
 
-## Not Yet Started (375)
+## Not Yet Started (374)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -201,8 +201,8 @@
 - ⏸️ `DrugVsDisease`
 - ⏸️ `DuckDBArray`
 
-... and 325 more ...
+... and 324 more ...
 
 ---
-*Last updated: 2026-12-30 09:18:09 UTC*
+*Last updated: 2026-12-30 09:20:09 UTC*
 *Packages with verified BBS status: 154*
