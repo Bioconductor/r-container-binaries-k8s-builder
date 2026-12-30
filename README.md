@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1860 (87%)
+- **Successfully Built:** 1862 (87%)
 - **Failed:** 18 (0%)
 - **In Progress:** 105
-- **Not Started:** 140
+- **Not Started:** 138
 
 **Progress:** 88%
 ```
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (1860)
+## Successfully Built Packages (1862)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1810 more ...*
+*... and 1812 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -104,7 +104,6 @@
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
 - ⏳ `BloodGen3Module`
-- ⏳ `CBNplot`
 - ⏳ `CCPROMISE`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
@@ -112,7 +111,6 @@
 - ⏳ `ChromHeatMap`
 - ⏳ `CircSeqAlignTk`
 - ⏳ `ClassifyR`
-- ⏳ `CoSIA`
 - ⏳ `DEXSeq`
 - ⏳ `DNEA`
 - ⏳ `DOTSeq`
@@ -150,10 +148,12 @@
 - ⏳ `SIM`
 - ⏳ `SeqSQC`
 - ⏳ `TCGAbiolinks`
+- ⏳ `TFEA.ChIP`
+- ⏳ `a4Base`
 
 ... and 55 more ...
 
-## Not Yet Started (140)
+## Not Yet Started (138)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -205,8 +205,8 @@
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 
-... and 90 more ...
+... and 88 more ...
 
 ---
-*Last updated: 2026-12-30 13:36:09 UTC*
+*Last updated: 2026-12-30 13:37:50 UTC*
 *Packages with verified BBS status: 166*
