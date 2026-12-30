@@ -1,0 +1,87 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'evaluomeR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'evaluomeR'
+also installing the dependencies ‘RSKC’, ‘sparcl’
+
+trying URL 'https://cloud.r-project.org/src/contrib/RSKC_2.4.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/sparcl_1.0.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/evaluomeR_1.31.0.tar.gz'
+* installing *source* package ‘RSKC’ ...
+** this is package ‘RSKC’ version ‘2.4.2’
+** package ‘RSKC’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c RSKC_trimkmeans.c -o RSKC_trimkmeans.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o RSKC.so RSKC_trimkmeans.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-RSKC/00new/RSKC/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RSKC’ as ‘RSKC_2.4.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RSKC)
+* installing *source* package ‘sparcl’ ...
+** this is package ‘sparcl’ version ‘1.0.4’
+** package ‘sparcl’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fpic  -g -O2  -c distfun.f -o distfun.o
+gfortran  -fpic  -g -O2  -c multfun.f -o multfun.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o sparcl.so distfun.o multfun.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-sparcl/00new/sparcl/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sparcl’ as ‘sparcl_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sparcl)
+* installing *source* package ‘evaluomeR’ ...
+** this is package ‘evaluomeR’ version ‘1.31.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘evaluomeR’ as ‘evaluomeR_1.31.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (evaluomeR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpnJEwVM/downloaded_packages’
+
+real	0m41.129s
+user	0m35.924s
+sys	0m4.596s
