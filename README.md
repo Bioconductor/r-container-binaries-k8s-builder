@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1688 (79%)
+- **Successfully Built:** 1689 (79%)
 - **Failed:** 16 (0%)
 - **In Progress:** 147
-- **Not Started:** 272
+- **Not Started:** 271
 
 **Progress:** 80%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1688)
+## Successfully Built Packages (1689)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1638 more ...*
+*... and 1639 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -151,7 +151,7 @@
 
 ... and 97 more ...
 
-## Not Yet Started (272)
+## Not Yet Started (271)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,8 +203,8 @@
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
 
-... and 222 more ...
+... and 221 more ...
 
 ---
-*Last updated: 2026-12-30 11:18:59 UTC*
+*Last updated: 2026-12-30 11:20:15 UTC*
 *Packages with verified BBS status: 158*
