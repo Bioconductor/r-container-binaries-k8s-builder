@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1555 (73%)
+- **Successfully Built:** 1559 (73%)
 - **Failed:** 14 (0%)
-- **In Progress:** 106
+- **In Progress:** 102
 - **Not Started:** 448
 
-**Progress:** 73%
+**Progress:** 74%
 ```
-████████████████████████████████████░░░░░░░░░░░░░░
+█████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1555)
+## Successfully Built Packages (1559)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1505 more ...*
+*... and 1509 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (106)
+## In Progress (102)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
@@ -147,7 +147,7 @@
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
 
-... and 56 more ...
+... and 52 more ...
 
 ## Not Yet Started (448)
 - ⏸️ `ADaCGH2`
@@ -204,5 +204,5 @@
 ... and 398 more ...
 
 ---
-*Last updated: 2026-12-30 08:43:50 UTC*
+*Last updated: 2026-12-30 08:45:19 UTC*
 *Packages with verified BBS status: 154*
