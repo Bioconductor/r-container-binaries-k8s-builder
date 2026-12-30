@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1699 (80%)
+- **Successfully Built:** 1719 (80%)
 - **Failed:** 18 (0%)
-- **In Progress:** 143
+- **In Progress:** 123
 - **Not Started:** 263
 
-**Progress:** 80%
+**Progress:** 81%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1699)
+## Successfully Built Packages (1719)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1649 more ...*
+*... and 1669 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,15 +99,12 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (143)
+## In Progress (123)
 - ⏳ `AnnotationForge`
-- ⏳ `BLMA`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
 - ⏳ `CHRONOS`
 - ⏳ `CNEr`
-- ⏳ `CaMutQC`
-- ⏳ `CellMentor`
 - ⏳ `ChromHeatMap`
 - ⏳ `DAMEfinder`
 - ⏳ `DOTSeq`
@@ -128,7 +125,6 @@
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
 - ⏳ `GenomicScores`
-- ⏳ `HistoImagePlot`
 - ⏳ `LACE`
 - ⏳ `M3Drop`
 - ⏳ `MEDIPS`
@@ -137,7 +133,6 @@
 - ⏳ `MetaPhOR`
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MouseFM`
-- ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
 - ⏳ `NetSAM`
 - ⏳ `NoRCE`
@@ -150,8 +145,13 @@
 - ⏳ `QuasR`
 - ⏳ `R453Plus1Toolbox`
 - ⏳ `RCAS`
+- ⏳ `RepViz`
+- ⏳ `Rhisat2`
+- ⏳ `RiboDiPA`
+- ⏳ `SPONGE`
+- ⏳ `SWATH2stats`
 
-... and 93 more ...
+... and 73 more ...
 
 ## Not Yet Started (263)
 - ⏸️ `ADaCGH2`
@@ -208,5 +208,5 @@
 ... and 213 more ...
 
 ---
-*Last updated: 2026-12-30 11:27:11 UTC*
+*Last updated: 2026-12-30 11:32:43 UTC*
 *Packages with verified BBS status: 160*

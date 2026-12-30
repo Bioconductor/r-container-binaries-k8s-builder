@@ -1,0 +1,114 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'goatea\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'goatea'
+also installing the dependencies ‘MonoPoly’, ‘goat’, ‘upsetjs’
+
+trying URL 'https://cloud.r-project.org/src/contrib/MonoPoly_0.3-10.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/goat_1.1.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/upsetjs_1.11.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/goatea_2.3.0.tar.gz'
+* installing *source* package ‘MonoPoly’ ...
+** this is package ‘MonoPoly’ version ‘0.3-10’
+** package ‘MonoPoly’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fvisibility=hidden -fpic  -g -O2  -c beta_trans.f -o beta_trans.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o MonoPoly.so beta_trans.o init.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-MonoPoly/00new/MonoPoly/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MonoPoly’ as ‘MonoPoly_0.3-10_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MonoPoly)
+* installing *source* package ‘upsetjs’ ...
+** this is package ‘upsetjs’ version ‘1.11.1’
+** package ‘upsetjs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘upsetjs’ as ‘upsetjs_1.11.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (upsetjs)
+* installing *source* package ‘goat’ ...
+** this is package ‘goat’ version ‘1.1.5’
+** package ‘goat’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rcpp_gene_to_geneset_scores.cpp -o rcpp_gene_to_geneset_scores.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -fopenmp -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c rcpp_null_distributions.cpp -o rcpp_null_distributions.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o goat.so RcppExports.o rcpp_gene_to_geneset_scores.o rcpp_null_distributions.o -llapack -lblas -lgfortran -lm -lquadmath -fopenmp -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-goat/00new/goat/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘goat’ as ‘goat_1.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (goat)
+* installing *source* package ‘goatea’ ...
+** this is package ‘goatea’ version ‘2.3.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘goatea’ as ‘goatea_2.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (goatea)
+
+The downloaded source packages are in
+	‘/tmp/RtmpkGZLHH/downloaded_packages’
+
+real	1m0.439s
+user	0m51.133s
+sys	0m6.696s
