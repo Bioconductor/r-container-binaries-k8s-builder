@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1463 (68%)
+- **Successfully Built:** 1464 (68%)
 - **Failed:** 13 (0%)
 - **In Progress:** 78
-- **Not Started:** 569
+- **Not Started:** 568
 
 **Progress:** 69%
 ```
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1463)
+## Successfully Built Packages (1464)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1413 more ...*
+*... and 1414 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -122,7 +122,7 @@
 - ⏳ `SingleR`
 - ⏳ `SpatialArtifacts`
 - ⏳ `SplineDV`
-- ⏳ `alabaster.spatial`
+- ⏳ `XeniumIO`
 - ⏳ `apbCatalogR`
 - ⏳ `batchelor`
 - ⏳ `cellNexus`
@@ -148,7 +148,7 @@
 
 ... and 28 more ...
 
-## Not Yet Started (569)
+## Not Yet Started (568)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
 
-... and 519 more ...
+... and 518 more ...
 
 ---
-*Last updated: 2026-12-30 04:46:10 UTC*
+*Last updated: 2026-12-30 04:47:06 UTC*
 *Packages with verified BBS status: 149*
