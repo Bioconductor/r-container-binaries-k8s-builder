@@ -136,6 +136,12 @@ kubectl cp ${NAMESPACE}/${BIOC_POD}:/mnt/r_version r_version 2>/dev/null || echo
 kubectl cp ${NAMESPACE}/${BIOC_POD}:/mnt/container_name container_name 2>/dev/null || echo "Warning: container_name file not found"
 
 
+# Install packages that take too long to compile from prebuilt binaries, before
+# any job is dispatched. Without them, jobs fall back to compiling from source.
+echo "Seeding prebuilt binaries..."
+bash ./.github/scripts/seed_binaries.sh "${BUILD_ID}" \
+  || echo "::warning::Could not seed prebuilt binaries; packages that need duckdb may exceed the build deadline"
+
 # Create configmap for Bioconductor version
 echo "Creating Bioconductor version configmap..."
 BIOC_VERSION=$(cat "bioc_version" 2>/dev/null || echo "")

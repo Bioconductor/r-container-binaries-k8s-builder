@@ -192,6 +192,20 @@ but a pod stuck in kernel I/O may stay `Terminating` until the NFS server
 answers or the node is rebooted. Check the health of the NFS server backing
 the `nfs-client` StorageClass.
 
+### Packages time out compiling a CRAN dependency
+Some CRAN packages, such as `duckdb`, take longer than the build deadline to
+compile. `setup_k8s.sh` calls `seed_binaries.sh` to install them from
+[r-universe](https://cran.r-universe.dev) binaries before any job is
+dispatched. To seed a cycle that is already running, or to add a package:
+
+```bash
+bash .github/scripts/seed_binaries.sh 2025-10-31-143027-bioconductor-release321 duckdb
+```
+
+Packages that already failed must also be removed from
+`logs/dispatched-packages.txt` and `logs/failed-packages.txt` on the build
+branch to be built again.
+
 ### Tuning build jobs
 These optional repository variables (Settings → Secrets and variables →
 Actions → Variables) are read by `run.yaml` and passed to
