@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1530 (72%)
-- **Failed:** 13 (0%)
-- **In Progress:** 90
+- **Successfully Built:** 1539 (72%)
+- **Failed:** 14 (0%)
+- **In Progress:** 80
 - **Not Started:** 490
 
-**Progress:** 72%
+**Progress:** 73%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1530)
+## Successfully Built Packages (1539)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -24,6 +24,7 @@
 | [ABarray](https://bioconductor.org/packages/3.25/bioc/html/ABarray.html) | [log](logs/ABarray/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ABarray) |
 | [ACE](https://bioconductor.org/packages/3.25/bioc/html/ACE.html) | [log](logs/ACE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACE) |
 | [ACME](https://bioconductor.org/packages/3.25/bioc/html/ACME.html) | [log](logs/ACME/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ACME) |
+| [ADAM](https://bioconductor.org/packages/3.25/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAM) |
 | [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.25/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ALDEx2) |
@@ -44,9 +45,8 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
-| [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1480 more ...*
+*... and 1489 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,11 +76,12 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (13)
+## Failed Packages (14)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
+| [DuckDBDataFrame](https://bioconductor.org/packages/3.25/bioc/html/DuckDBDataFrame.html) | [log](logs/DuckDBDataFrame/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/DuckDBDataFrame) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
@@ -94,23 +95,16 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (90)
-- ⏳ `ADAM`
+## In Progress (80)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
-- ⏳ `BioNet`
-- ⏳ `BiocSet`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
-- ⏳ `CoCiteStats`
 - ⏳ `DESpace`
-- ⏳ `DuckDBDataFrame`
 - ⏳ `EMMA`
-- ⏳ `GOSemSim`
 - ⏳ `GOfan`
 - ⏳ `GOfuncR`
-- ⏳ `GOpro`
 - ⏳ `GenomicFeatures`
 - ⏳ `HTAN`
 - ⏳ `KEGGlincs`
@@ -130,7 +124,6 @@
 - ⏳ `NADIA`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
-- ⏳ `ROntoTools`
 - ⏳ `SingleCellSignalR`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
@@ -145,8 +138,16 @@
 - ⏳ `artMS`
 - ⏳ `augere.solo`
 - ⏳ `beadarray`
+- ⏳ `biomaRt`
+- ⏳ `blase`
+- ⏳ `cellNexus`
+- ⏳ `chipenrich`
+- ⏳ `clustSIGNAL`
+- ⏳ `distinct`
+- ⏳ `dmGsea`
+- ⏳ `funOmics`
 
-... and 40 more ...
+... and 30 more ...
 
 ## Not Yet Started (490)
 - ⏸️ `ADAMgui`
@@ -203,5 +204,5 @@
 ... and 440 more ...
 
 ---
-*Last updated: 2026-12-30 08:29:30 UTC*
-*Packages with verified BBS status: 151*
+*Last updated: 2026-12-30 08:38:04 UTC*
+*Packages with verified BBS status: 153*

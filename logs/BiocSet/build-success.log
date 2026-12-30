@@ -1,0 +1,37 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'BiocSet\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'BiocSet'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/BiocSet_1.29.3.tar.gz'
+Content type 'application/gzip' length 367589 bytes (358 KB)
+==================================================
+downloaded 358 KB
+
+* installing *source* package ‘BiocSet’ ...
+** this is package ‘BiocSet’ version ‘1.29.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BiocSet’ as ‘BiocSet_1.29.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BiocSet)
+
+The downloaded source packages are in
+	‘/tmp/RtmpndLkxN/downloaded_packages’
+
+real	0m20.726s
+user	0m17.825s
+sys	0m2.102s
