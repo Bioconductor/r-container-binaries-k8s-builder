@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1581 (74%)
+- **Successfully Built:** 1587 (74%)
 - **Failed:** 14 (0%)
-- **In Progress:** 107
+- **In Progress:** 101
 - **Not Started:** 421
 
 **Progress:** 75%
@@ -16,7 +16,7 @@
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1581)
+## Successfully Built Packages (1587)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1531 more ...*
+*... and 1537 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (107)
+## In Progress (101)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
@@ -112,12 +112,9 @@
 - ⏳ `HTAN`
 - ⏳ `HistoImagePlot`
 - ⏳ `M3Drop`
-- ⏳ `MCbiclust`
 - ⏳ `MEB`
-- ⏳ `MLP`
 - ⏳ `MSstatsLiP`
 - ⏳ `MSstatsShiny`
-- ⏳ `MeSHDbi`
 - ⏳ `MesKit`
 - ⏳ `MetaPhOR`
 - ⏳ `MiRaGE`
@@ -134,7 +131,6 @@
 - ⏳ `TraianProt`
 - ⏳ `UniProt.ws`
 - ⏳ `VAExprs`
-- ⏳ `VariantAnnotation`
 - ⏳ `adSplit`
 - ⏳ `affylmGUI`
 - ⏳ `airpart`
@@ -146,8 +142,12 @@
 - ⏳ `augere.solo`
 - ⏳ `bambu`
 - ⏳ `beadarray`
+- ⏳ `biomaRt`
+- ⏳ `blase`
+- ⏳ `bumphunter`
+- ⏳ `cBioPortalData`
 
-... and 57 more ...
+... and 51 more ...
 
 ## Not Yet Started (421)
 - ⏸️ `ADaCGH2`
@@ -204,5 +204,5 @@
 ... and 371 more ...
 
 ---
-*Last updated: 2026-12-30 08:57:26 UTC*
+*Last updated: 2026-12-30 09:04:36 UTC*
 *Packages with verified BBS status: 154*
