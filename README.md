@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2036 (95%)
+- **Successfully Built:** 2037 (95%)
 - **Failed:** 25 (1%)
 - **In Progress:** 32
-- **Not Started:** 30
+- **Not Started:** 29
 
 **Progress:** 97%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2036)
+## Successfully Built Packages (2037)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 
-*... and 1986 more ...*
+*... and 1987 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -119,6 +119,7 @@
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
 - ⏳ `YAPSA`
+- ⏳ `affycoretools`
 - ⏳ `attract`
 - ⏳ `biomvRCNS`
 - ⏳ `cellNexus`
@@ -132,7 +133,6 @@
 - ⏳ `maser`
 - ⏳ `methylPipe`
 - ⏳ `motifbreakR`
-- ⏳ `pcaExplorer`
 - ⏳ `primirTSS`
 - ⏳ `regutools`
 - ⏳ `scTensor`
@@ -140,7 +140,7 @@
 - ⏳ `tadar`
 - ⏳ `uncoverappLib`
 
-## Not Yet Started (30)
+## Not Yet Started (29)
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
@@ -156,7 +156,6 @@
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
 - ⏸️ `TENET`
-- ⏸️ `affycoretools`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
 - ⏸️ `compEpiTools`
@@ -173,5 +172,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:55:17 UTC*
+*Last updated: 2026-12-30 15:55:55 UTC*
 *Packages with verified BBS status: 181*
