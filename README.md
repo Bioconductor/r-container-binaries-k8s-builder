@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1694 (79%)
-- **Failed:** 16 (0%)
-- **In Progress:** 143
-- **Not Started:** 270
+- **Successfully Built:** 1696 (79%)
+- **Failed:** 17 (0%)
+- **In Progress:** 145
+- **Not Started:** 265
 
 **Progress:** 80%
 ```
 ████████████████████████████████████████░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1694)
+## Successfully Built Packages (1696)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1644 more ...*
+*... and 1646 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (16)
+## Failed Packages (17)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -95,9 +95,10 @@
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
+| [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (143)
+## In Progress (145)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
@@ -109,6 +110,7 @@
 - ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `ChromHeatMap`
+- ⏳ `DAMEfinder`
 - ⏳ `DOTSeq`
 - ⏳ `DegNorm`
 - ⏳ `DominoEffect`
@@ -147,11 +149,10 @@
 - ⏳ `PREDA`
 - ⏳ `Pigengene`
 - ⏳ `ProteoMM`
-- ⏳ `QuasR`
 
-... and 93 more ...
+... and 95 more ...
 
-## Not Yet Started (270)
+## Not Yet Started (265)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -184,7 +185,6 @@
 - ⏸️ `CoSIA`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
-- ⏸️ `DAMEfinder`
 - ⏸️ `DEXSeq`
 - ⏸️ `DExMA`
 - ⏸️ `DNEA`
@@ -202,9 +202,10 @@
 - ⏸️ `EpipwR`
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
+- ⏸️ `GDCRNATools`
 
-... and 220 more ...
+... and 215 more ...
 
 ---
-*Last updated: 2026-12-30 11:23:10 UTC*
-*Packages with verified BBS status: 158*
+*Last updated: 2026-12-30 11:24:33 UTC*
+*Packages with verified BBS status: 159*
