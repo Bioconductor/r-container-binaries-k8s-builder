@@ -1,0 +1,92 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DeeDeeExperiment\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DeeDeeExperiment'
+Warning: dependency ‘muscat’ is not available
+also installing the dependencies ‘geneLenDataBase’, ‘goseq’, ‘mosdef’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/geneLenDataBase_1.51.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/goseq_1.67.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/mosdef_1.11.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DeeDeeExperiment_1.5.0.tar.gz'
+* installing *source* package ‘geneLenDataBase’ ...
+** this is package ‘geneLenDataBase’ version ‘1.51.0’
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘geneLenDataBase’ as ‘geneLenDataBase_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (geneLenDataBase)
+* installing *source* package ‘DeeDeeExperiment’ ...
+** this is package ‘DeeDeeExperiment’ version ‘1.5.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DeeDeeExperiment’ as ‘DeeDeeExperiment_1.5.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DeeDeeExperiment)
+* installing *source* package ‘goseq’ ...
+** this is package ‘goseq’ version ‘1.67.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘goseq’ as ‘goseq_1.67.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (goseq)
+* installing *source* package ‘mosdef’ ...
+** this is package ‘mosdef’ version ‘1.11.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mosdef’ as ‘mosdef_1.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mosdef)
+
+The downloaded source packages are in
+	‘/tmp/RtmpxoXOaM/downloaded_packages’
+
+real	2m5.209s
+user	1m47.577s
+sys	0m12.260s

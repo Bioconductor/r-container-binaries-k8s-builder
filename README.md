@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1076 (50%)
+- **Successfully Built:** 1077 (50%)
 - **Failed:** 8 (0%)
 - **In Progress:** 212
-- **Not Started:** 827
+- **Not Started:** 826
 
 **Progress:** 51%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1076)
+## Successfully Built Packages (1077)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1026 more ...*
+*... and 1027 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,6 @@
 - ⏳ `ClustIRR`
 - ⏳ `CoGAPS`
 - ⏳ `CorNetto`
-- ⏳ `DeeDeeExperiment`
 - ⏳ `DelayedTensor`
 - ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
@@ -140,10 +139,11 @@
 - ⏳ `NewWave`
 - ⏳ `OmniCorr`
 - ⏳ `Pirat`
+- ⏳ `PlinkMatrix`
 
 ... and 162 more ...
 
-## Not Yet Started (827)
+## Not Yet Started (826)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -195,8 +195,8 @@
 - ⏸️ `CCAFE`
 - ⏸️ `CCPROMISE`
 
-... and 777 more ...
+... and 776 more ...
 
 ---
-*Last updated: 2026-12-30 00:44:19 UTC*
+*Last updated: 2026-12-30 00:46:43 UTC*
 *Packages with verified BBS status: 136*
