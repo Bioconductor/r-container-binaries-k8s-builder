@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1539 (72%)
+- **Successfully Built:** 1543 (72%)
 - **Failed:** 14 (0%)
-- **In Progress:** 80
-- **Not Started:** 490
+- **In Progress:** 82
+- **Not Started:** 484
 
 **Progress:** 73%
 ```
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1539)
+## Successfully Built Packages (1543)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 
-*... and 1489 more ...*
+*... and 1493 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,20 +95,18 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (80)
+## In Progress (82)
+- ⏳ `ADAMgui`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
 - ⏳ `DESpace`
+- ⏳ `DOSE`
 - ⏳ `EMMA`
 - ⏳ `GOfan`
-- ⏳ `GOfuncR`
-- ⏳ `GenomicFeatures`
 - ⏳ `HTAN`
-- ⏳ `KEGGlincs`
-- ⏳ `LRBaseDbi`
 - ⏳ `LiquidAssociation`
 - ⏳ `M3Drop`
 - ⏳ `MCbiclust`
@@ -124,6 +122,7 @@
 - ⏳ `NADIA`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
+- ⏳ `Rcpi`
 - ⏳ `SingleCellSignalR`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
@@ -146,11 +145,11 @@
 - ⏳ `distinct`
 - ⏳ `dmGsea`
 - ⏳ `funOmics`
+- ⏳ `gage`
 
-... and 30 more ...
+... and 32 more ...
 
-## Not Yet Started (490)
-- ⏸️ `ADAMgui`
+## Not Yet Started (484)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -200,9 +199,10 @@
 - ⏸️ `ClonalSim`
 - ⏸️ `CoSIA`
 - ⏸️ `Cogito`
+- ⏸️ `CompoundDb`
 
-... and 440 more ...
+... and 434 more ...
 
 ---
-*Last updated: 2026-12-30 08:38:04 UTC*
+*Last updated: 2026-12-30 08:39:09 UTC*
 *Packages with verified BBS status: 153*
