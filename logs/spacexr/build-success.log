@@ -1,0 +1,38 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'spacexr\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'spacexr'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/spacexr_1.7.0.tar.gz'
+Content type 'application/gzip' length 353243 bytes (344 KB)
+==================================================
+downloaded 344 KB
+
+* installing *source* package ‘spacexr’ ...
+** this is package ‘spacexr’ version ‘1.7.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spacexr’ as ‘spacexr_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spacexr)
+
+The downloaded source packages are in
+	‘/tmp/RtmpyqyBg0/downloaded_packages’
+
+real	0m31.561s
+user	0m27.595s
+sys	0m2.678s
