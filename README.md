@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1927 (90%)
+- **Successfully Built:** 1928 (90%)
 - **Failed:** 21 (0%)
 - **In Progress:** 55
-- **Not Started:** 120
+- **Not Started:** 119
 
 **Progress:** 91%
 ```
 █████████████████████████████████████████████░░░░░
 ```
 
-## Successfully Built Packages (1927)
+## Successfully Built Packages (1928)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1877 more ...*
+*... and 1878 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -141,7 +141,6 @@
 - ⏳ `karyoploteR`
 - ⏳ `m6Aboost`
 - ⏳ `meshr`
-- ⏳ `miRspongeR`
 - ⏳ `mygene`
 - ⏳ `phenoTest`
 - ⏳ `pogos`
@@ -150,13 +149,14 @@
 - ⏳ `recount`
 - ⏳ `regionReport`
 - ⏳ `ribosomeProfilingQC`
+- ⏳ `scBFA`
 - ⏳ `signatureSearch`
 - ⏳ `spatialFDA`
 - ⏳ `spatialHeatmap`
 
 ... and 5 more ...
 
-## Not Yet Started (120)
+## Not Yet Started (119)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -208,8 +208,8 @@
 - ⏸️ `RnaSeqSampleSize`
 - ⏸️ `SCAN.UPC`
 
-... and 70 more ...
+... and 69 more ...
 
 ---
-*Last updated: 2026-12-30 14:17:02 UTC*
+*Last updated: 2026-12-30 14:17:53 UTC*
 *Packages with verified BBS status: 174*
