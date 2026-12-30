@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1745 (82%)
+- **Successfully Built:** 1750 (82%)
 - **Failed:** 18 (0%)
-- **In Progress:** 126
-- **Not Started:** 234
+- **In Progress:** 122
+- **Not Started:** 233
 
 **Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1745)
+## Successfully Built Packages (1750)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1695 more ...*
+*... and 1700 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (126)
+## In Progress (122)
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BicARE`
@@ -151,9 +151,9 @@
 - ⏳ `RCAS`
 - ⏳ `RepViz`
 
-... and 76 more ...
+... and 72 more ...
 
-## Not Yet Started (234)
+## Not Yet Started (233)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
 
-... and 184 more ...
+... and 183 more ...
 
 ---
-*Last updated: 2026-12-30 11:44:00 UTC*
+*Last updated: 2026-12-30 11:46:03 UTC*
 *Packages with verified BBS status: 163*

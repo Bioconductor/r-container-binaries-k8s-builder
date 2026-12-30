@@ -1,0 +1,40 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'npGSEA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'npGSEA'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/npGSEA_1.51.0.tar.gz'
+Content type 'application/gzip' length 287643 bytes (280 KB)
+==================================================
+downloaded 280 KB
+
+* installing *source* package ‘npGSEA’ ...
+** this is package ‘npGSEA’ version ‘1.51.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+No methods found in package ‘BiocGenerics’ for request: ‘unlist’ when loading ‘npGSEA’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+No methods found in package ‘BiocGenerics’ for request: ‘unlist’ when loading ‘npGSEA’
+** testing if installed package can be loaded from final location
+No methods found in package ‘BiocGenerics’ for request: ‘unlist’ when loading ‘npGSEA’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘npGSEA’ as ‘npGSEA_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (npGSEA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpMtF4Sh/downloaded_packages’
+
+real	0m21.374s
+user	0m18.252s
+sys	0m2.410s
