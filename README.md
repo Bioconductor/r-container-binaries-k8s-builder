@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2037 (95%)
+- **Successfully Built:** 2039 (96%)
 - **Failed:** 25 (1%)
-- **In Progress:** 32
+- **In Progress:** 30
 - **Not Started:** 29
 
 **Progress:** 97%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2037)
+## Successfully Built Packages (2039)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 
-*... and 1987 more ...*
+*... and 1989 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (32)
+## In Progress (30)
 - ⏳ `ASpli`
 - ⏳ `CNVfilteR`
 - ⏳ `GSVA`
@@ -115,7 +115,6 @@
 - ⏳ `OGRE`
 - ⏳ `Pviz`
 - ⏳ `RNAmodR`
-- ⏳ `RnaSeqSampleSize`
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
 - ⏳ `YAPSA`
@@ -129,7 +128,6 @@
 - ⏳ `crisprViz`
 - ⏳ `dbSequence`
 - ⏳ `epivizrStandalone`
-- ⏳ `ideal`
 - ⏳ `maser`
 - ⏳ `methylPipe`
 - ⏳ `motifbreakR`
@@ -172,5 +170,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:55:55 UTC*
+*Last updated: 2026-12-30 15:56:32 UTC*
 *Packages with verified BBS status: 181*
