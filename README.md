@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2088 (98%)
+- **Successfully Built:** 2089 (98%)
 - **Failed:** 18 (0%)
 - **In Progress:** 5
-- **Not Started:** 12
+- **Not Started:** 11
 
 **Progress:** 99%
 ```
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2088)
+## Successfully Built Packages (2089)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2038 more ...*
+*... and 2039 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -101,16 +101,15 @@
 
 ## In Progress (5)
 - ⏳ `EMTscore`
+- ⏳ `Statial`
 - ⏳ `consensusOV`
-- ⏳ `ctdR`
 - ⏳ `oppar`
 - ⏳ `plaid`
 
-## Not Yet Started (12)
+## Not Yet Started (11)
 - ⏸️ `CompoundDb`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
-- ⏸️ `Statial`
 - ⏸️ `TENET`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
@@ -121,5 +120,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:41:07 UTC*
+*Last updated: 2026-12-30 22:41:36 UTC*
 *Packages with verified BBS status: 185*
