@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2078 (97%)
-- **Failed:** 0 (0%)
-- **In Progress:** 33
+- **Successfully Built:** 2079 (97%)
+- **Failed:** 3 (0%)
+- **In Progress:** 29
 - **Not Started:** 12
 
-**Progress:** 97%
+**Progress:** 98%
 ```
-████████████████████████████████████████████████░░
+█████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2078)
+## Successfully Built Packages (2079)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2028 more ...*
+*... and 2029 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,20 +76,24 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## In Progress (33)
-- ⏳ `ChemmineR`
+## Failed Packages (3)
+
+| Package | Log | BBS Status | Failure Reasons |
+|---------|-----|------------|------------------|
+| [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
+| [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
+| [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
+
+## In Progress (29)
 - ⏳ `DuckDBArray`
 - ⏳ `DuckDBGRanges`
 - ⏳ `DuckDBSpatial`
 - ⏳ `EGSEA`
 - ⏳ `EMTscore`
-- ⏳ `MethylMix`
-- ⏳ `RAMEN`
 - ⏳ `RBioFormats`
 - ⏳ `SBGNview`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCGAbiolinks`
-- ⏳ `apbCatalogR`
 - ⏳ `cTRAP`
 - ⏳ `ccImpute`
 - ⏳ `cellNexus`
@@ -126,5 +130,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:15:46 UTC*
+*Last updated: 2026-12-30 22:21:22 UTC*
 *Packages with verified BBS status: 185*
