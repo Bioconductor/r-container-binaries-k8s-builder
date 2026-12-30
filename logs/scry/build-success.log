@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'scry\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'scry'
+also installing the dependency ‘DuoClustering2018’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/DuoClustering2018_1.33.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/scry_1.27.0.tar.gz'
+* installing *source* package ‘DuoClustering2018’ ...
+** this is package ‘DuoClustering2018’ version ‘1.33.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DuoClustering2018’ as ‘DuoClustering2018_1.33.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DuoClustering2018)
+* installing *source* package ‘scry’ ...
+** this is package ‘scry’ version ‘1.27.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scry’ as ‘scry_1.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scry)
+
+The downloaded source packages are in
+	‘/tmp/RtmpNmVo3V/downloaded_packages’
+
+real	0m39.433s
+user	0m32.394s
+sys	0m3.957s
