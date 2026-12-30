@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1976 (93%)
-- **Failed:** 22 (1%)
-- **In Progress:** 44
+- **Successfully Built:** 1980 (93%)
+- **Failed:** 23 (1%)
+- **In Progress:** 39
 - **Not Started:** 81
 
 **Progress:** 94%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1976)
+## Successfully Built Packages (1980)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -28,6 +28,7 @@
 | [ADAMgui](https://bioconductor.org/packages/3.25/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAMgui) |
 | [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
 | [AGDEX](https://bioconductor.org/packages/3.25/bioc/html/AGDEX.html) | [log](logs/AGDEX/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AGDEX) |
+| [AHMassBank](https://bioconductor.org/packages/3.25/bioc/html/AHMassBank.html) | [log](logs/AHMassBank/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AHMassBank) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.25/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ALDEx2) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
@@ -44,9 +45,8 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
-| [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1926 more ...*
+*... and 1930 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (22)
+## Failed Packages (23)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -88,6 +88,7 @@
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
+| [TCGAbiolinks](https://bioconductor.org/packages/3.25/bioc/html/TCGAbiolinks.html) | [log](logs/TCGAbiolinks/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/TCGAbiolinks) | Build failed with unknown error |
 | [apbCatalogR](https://bioconductor.org/packages/3.25/bioc/html/apbCatalogR.html) | [log](logs/apbCatalogR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/apbCatalogR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [cTRAP](https://bioconductor.org/packages/3.25/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cTRAP) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
@@ -103,11 +104,8 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (44)
+## In Progress (39)
 - ⏳ `ADaCGH2`
-- ⏳ `AHMassBank`
-- ⏳ `CNTools`
-- ⏳ `CTdata`
 - ⏳ `ChIPexoQual`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
@@ -116,13 +114,11 @@
 - ⏳ `GeneTonic`
 - ⏳ `Gviz`
 - ⏳ `IntEREst`
-- ⏳ `MsQuality`
 - ⏳ `NADIA`
 - ⏳ `RNAAgeCalc`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `Rqc`
 - ⏳ `SigCheck`
-- ⏳ `TCGAbiolinks`
 - ⏳ `TOAST`
 - ⏳ `TOP`
 - ⏳ `VaSP`
@@ -204,5 +200,5 @@
 ... and 31 more ...
 
 ---
-*Last updated: 2026-12-30 14:43:13 UTC*
-*Packages with verified BBS status: 176*
+*Last updated: 2026-12-30 14:49:28 UTC*
+*Packages with verified BBS status: 178*
