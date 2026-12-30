@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1103 (51%)
+- **Successfully Built:** 1106 (52%)
 - **Failed:** 10 (0%)
-- **In Progress:** 193
+- **In Progress:** 190
 - **Not Started:** 817
 
 **Progress:** 52%
@@ -16,7 +16,7 @@
 ██████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1103)
+## Successfully Built Packages (1106)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1053 more ...*
+*... and 1056 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -91,7 +91,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (193)
+## In Progress (190)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -143,7 +143,7 @@
 - ⏳ `Nebulosa`
 - ⏳ `NewWave`
 
-... and 143 more ...
+... and 140 more ...
 
 ## Not Yet Started (817)
 - ⏸️ `ACE`
@@ -200,5 +200,5 @@
 ... and 767 more ...
 
 ---
-*Last updated: 2026-12-30 01:08:22 UTC*
+*Last updated: 2026-12-30 01:09:59 UTC*
 *Packages with verified BBS status: 138*

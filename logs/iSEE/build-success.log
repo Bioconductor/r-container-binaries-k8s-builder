@@ -1,0 +1,37 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'iSEE\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'iSEE'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/iSEE_2.27.0.tar.gz'
+Content type 'application/gzip' length 26850622 bytes (25.6 MB)
+==================================================
+downloaded 25.6 MB
+
+* installing *source* package ‘iSEE’ ...
+** this is package ‘iSEE’ version ‘2.27.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘iSEE’ as ‘iSEE_2.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (iSEE)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpmy3Kvx/downloaded_packages’
+
+real	0m47.662s
+user	0m41.659s
+sys	0m3.437s
