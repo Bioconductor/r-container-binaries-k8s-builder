@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1774 (83%)
+- **Successfully Built:** 1775 (83%)
 - **Failed:** 18 (0%)
-- **In Progress:** 135
-- **Not Started:** 196
+- **In Progress:** 136
+- **Not Started:** 194
 
 **Progress:** 84%
 ```
 ██████████████████████████████████████████░░░░░░░░
 ```
 
-## Successfully Built Packages (1774)
+## Successfully Built Packages (1775)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1724 more ...*
+*... and 1725 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (135)
+## In Progress (136)
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
@@ -140,7 +140,6 @@
 - ⏳ `MouseFM`
 - ⏳ `MsDataHub`
 - ⏳ `NADIA`
-- ⏳ `NoRCE`
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
@@ -149,11 +148,12 @@
 - ⏳ `QuasR`
 - ⏳ `R453Plus1Toolbox`
 - ⏳ `RCAS`
+- ⏳ `RareVariantVis`
 - ⏳ `RepViz`
 
-... and 85 more ...
+... and 86 more ...
 
-## Not Yet Started (196)
+## Not Yet Started (194)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `IsoNetAnalyzeR`
 - ⏸️ `IsoformSwitchAnalyzeR`
 
-... and 146 more ...
+... and 144 more ...
 
 ---
-*Last updated: 2026-12-30 12:08:06 UTC*
+*Last updated: 2026-12-30 12:09:39 UTC*
 *Packages with verified BBS status: 164*
