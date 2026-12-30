@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1527 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 90
-- **Not Started:** 493
+- **In Progress:** 92
+- **Not Started:** 491
 
 **Progress:** 72%
 ```
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (90)
+## In Progress (92)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -120,6 +120,8 @@
 - ⏳ `MCbiclust`
 - ⏳ `MEB`
 - ⏳ `MLP`
+- ⏳ `MSstatsLiP`
+- ⏳ `MSstatsShiny`
 - ⏳ `MeSHDbi`
 - ⏳ `MesKit`
 - ⏳ `MiRaGE`
@@ -143,12 +145,10 @@
 - ⏳ `artMS`
 - ⏳ `augere.solo`
 - ⏳ `beadarray`
-- ⏳ `biomaRt`
-- ⏳ `blase`
 
-... and 40 more ...
+... and 42 more ...
 
-## Not Yet Started (493)
+## Not Yet Started (491)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `CoSIA`
 - ⏸️ `Cogito`
 
-... and 443 more ...
+... and 441 more ...
 
 ---
-*Last updated: 2026-12-30 06:54:44 UTC*
+*Last updated: 2026-12-30 06:55:41 UTC*
 *Packages with verified BBS status: 151*
