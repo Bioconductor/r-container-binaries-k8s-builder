@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1435 (67%)
 - **Failed:** 13 (0%)
-- **In Progress:** 94
-- **Not Started:** 581
+- **In Progress:** 95
+- **Not Started:** 580
 
 **Progress:** 68%
 ```
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (94)
+## In Progress (95)
 - ⏳ `AnnotationDbi`
 - ⏳ `Banksy`
 - ⏳ `BatChef`
@@ -142,13 +142,13 @@
 - ⏳ `concordexR`
 - ⏳ `enrichmet`
 - ⏳ `escheR`
+- ⏳ `gDR`
 - ⏳ `ggspavis`
 - ⏳ `hdxmsqc`
-- ⏳ `hoodscanR`
 
-... and 44 more ...
+... and 45 more ...
 
-## Not Yet Started (581)
+## Not Yet Started (580)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
 
-... and 531 more ...
+... and 530 more ...
 
 ---
-*Last updated: 2026-12-30 04:09:56 UTC*
+*Last updated: 2026-12-30 04:11:05 UTC*
 *Packages with verified BBS status: 149*
