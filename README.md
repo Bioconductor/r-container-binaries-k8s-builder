@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1825 (85%)
+- **Successfully Built:** 1827 (86%)
 - **Failed:** 18 (0%)
-- **In Progress:** 95
-- **Not Started:** 185
+- **In Progress:** 94
+- **Not Started:** 184
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1825)
+## Successfully Built Packages (1827)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1775 more ...*
+*... and 1777 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (95)
+## In Progress (94)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -134,6 +134,7 @@
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
 - ⏳ `PscanR`
+- ⏳ `RUVSeq`
 - ⏳ `RareVariantVis`
 - ⏳ `Rhisat2`
 - ⏳ `SBGNview`
@@ -149,11 +150,10 @@
 - ⏳ `cTRAP`
 - ⏳ `cellNexus`
 - ⏳ `cfTools`
-- ⏳ `clipper`
 
-... and 45 more ...
+... and 44 more ...
 
-## Not Yet Started (185)
+## Not Yet Started (184)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `MatrixQCvis`
 - ⏸️ `MetID`
 
-... and 135 more ...
+... and 134 more ...
 
 ---
-*Last updated: 2026-12-30 12:44:55 UTC*
+*Last updated: 2026-12-30 12:45:56 UTC*
 *Packages with verified BBS status: 165*
