@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1984 (93%)
-- **Failed:** 24 (1%)
-- **In Progress:** 37
+- **Successfully Built:** 1990 (93%)
+- **Failed:** 25 (1%)
+- **In Progress:** 30
 - **Not Started:** 78
 
 **Progress:** 94%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1984)
+## Successfully Built Packages (1990)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1934 more ...*
+*... and 1940 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (24)
+## Failed Packages (25)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -99,15 +99,15 @@
 | [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
+| [postNet](https://bioconductor.org/packages/3.25/bioc/html/postNet.html) | [log](logs/postNet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/postNet) | Build failed with unknown error |
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [spatialHeatmap](https://bioconductor.org/packages/3.25/bioc/html/spatialHeatmap.html) | [log](logs/spatialHeatmap/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialHeatmap) | Build failed with unknown error |
 | [spatialdataR](https://bioconductor.org/packages/3.25/bioc/html/spatialdataR.html) | [log](logs/spatialdataR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialdataR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (37)
+## In Progress (30)
 - ⏳ `ADaCGH2`
-- ⏳ `ChIPexoQual`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
 - ⏳ `GOstats`
@@ -116,10 +116,7 @@
 - ⏳ `IntEREst`
 - ⏳ `RNAAgeCalc`
 - ⏳ `RnaSeqSampleSize`
-- ⏳ `Rqc`
 - ⏳ `SigCheck`
-- ⏳ `TOAST`
-- ⏳ `TOP`
 - ⏳ `VaSP`
 - ⏳ `XDE`
 - ⏳ `a4`
@@ -135,10 +132,7 @@
 - ⏳ `meshr`
 - ⏳ `pairedGSEA`
 - ⏳ `phenoTest`
-- ⏳ `pogos`
-- ⏳ `postNet`
 - ⏳ `qsvaR`
-- ⏳ `rTRMui`
 - ⏳ `ribosomeProfilingQC`
 - ⏳ `scBFA`
 - ⏳ `standR`
@@ -199,5 +193,5 @@
 ... and 28 more ...
 
 ---
-*Last updated: 2026-12-30 15:01:36 UTC*
-*Packages with verified BBS status: 179*
+*Last updated: 2026-12-30 15:12:15 UTC*
+*Packages with verified BBS status: 180*
