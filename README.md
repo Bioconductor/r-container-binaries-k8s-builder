@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2002 (94%)
+- **Successfully Built:** 2003 (94%)
 - **Failed:** 25 (1%)
-- **In Progress:** 35
-- **Not Started:** 61
+- **In Progress:** 41
+- **Not Started:** 54
 
 **Progress:** 95%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (2002)
+## Successfully Built Packages (2003)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1952 more ...*
+*... and 1953 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (35)
+## In Progress (41)
 - ⏳ `ADaCGH2`
 - ⏳ `BOBaFIT`
 - ⏳ `CAFE`
@@ -115,19 +115,22 @@
 - ⏳ `DNEA`
 - ⏳ `GSVA`
 - ⏳ `GenomicOZone`
+- ⏳ `GmicR`
 - ⏳ `Gviz`
 - ⏳ `IntEREst`
 - ⏳ `MICSQTL`
 - ⏳ `R3CPET`
 - ⏳ `RNAAgeCalc`
+- ⏳ `ReportingTools`
 - ⏳ `RnaSeqSampleSize`
-- ⏳ `SigCheck`
 - ⏳ `SomaticSignatures`
 - ⏳ `VaSP`
+- ⏳ `attract`
 - ⏳ `blacksheepr`
 - ⏳ `cageminer`
 - ⏳ `canceR`
 - ⏳ `carnation`
+- ⏳ `categoryCompare`
 - ⏳ `cellNexus`
 - ⏳ `cypress`
 - ⏳ `dbSequence`
@@ -136,14 +139,17 @@
 - ⏳ `epivizr`
 - ⏳ `epivizrChart`
 - ⏳ `fourSynergy`
+- ⏳ `ideal`
 - ⏳ `intansv`
 - ⏳ `pairedGSEA`
+- ⏳ `pcaExplorer`
 - ⏳ `qsvaR`
+- ⏳ `scTensor`
 - ⏳ `scruff`
 - ⏳ `shinyDSP`
 - ⏳ `tximeta`
 
-## Not Yet Started (61)
+## Not Yet Started (54)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CNVfilteR`
@@ -154,7 +160,6 @@
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
 - ⏸️ `GeneStructureTools`
-- ⏸️ `GmicR`
 - ⏸️ `IsoformSwitchAnalyzeR`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
@@ -164,7 +169,6 @@
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
 - ⏸️ `RNAmodR.RiboMethSeq`
-- ⏸️ `ReportingTools`
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
 - ⏸️ `TENET`
@@ -173,10 +177,8 @@
 - ⏸️ `YAPSA`
 - ⏸️ `affycoretools`
 - ⏸️ `atacInferCnv`
-- ⏸️ `attract`
 - ⏸️ `bioassayR`
 - ⏸️ `biomvRCNS`
-- ⏸️ `categoryCompare`
 - ⏸️ `chimeraviz`
 - ⏸️ `cicero`
 - ⏸️ `comapr`
@@ -190,13 +192,17 @@
 - ⏸️ `eiR`
 - ⏸️ `epivizrStandalone`
 - ⏸️ `fmcsR`
-- ⏸️ `ideal`
 - ⏸️ `islify`
 - ⏸️ `maser`
 - ⏸️ `methylPipe`
+- ⏸️ `miRLAB`
+- ⏸️ `motifbreakR`
+- ⏸️ `oppar`
+- ⏸️ `plaid`
+- ⏸️ `primirTSS`
 
-... and 11 more ...
+... and 4 more ...
 
 ---
-*Last updated: 2026-12-30 15:21:40 UTC*
+*Last updated: 2026-12-30 15:22:26 UTC*
 *Packages with verified BBS status: 180*
