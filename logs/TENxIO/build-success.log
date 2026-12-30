@@ -1,0 +1,53 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'TENxIO\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'TENxIO'
+also installing the dependency ‘DropletTestFiles’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/DropletTestFiles_1.25.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/TENxIO_1.17.3.tar.gz'
+* installing *source* package ‘DropletTestFiles’ ...
+** this is package ‘DropletTestFiles’ version ‘1.25.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DropletTestFiles’ as ‘DropletTestFiles_1.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DropletTestFiles)
+* installing *source* package ‘TENxIO’ ...
+** this is package ‘TENxIO’ version ‘1.17.3’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘TENxIO’ as ‘TENxIO_1.17.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (TENxIO)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpzp90Yf/downloaded_packages’
+
+real	0m45.188s
+user	0m35.898s
+sys	0m4.832s
