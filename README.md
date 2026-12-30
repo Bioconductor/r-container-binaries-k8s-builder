@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1565 (73%)
+- **Successfully Built:** 1569 (73%)
 - **Failed:** 14 (0%)
-- **In Progress:** 99
-- **Not Started:** 445
+- **In Progress:** 111
+- **Not Started:** 429
 
 **Progress:** 74%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1565)
+## Successfully Built Packages (1569)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1515 more ...*
+*... and 1519 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,17 +95,20 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (99)
+## In Progress (111)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
+- ⏳ `CEMiTool`
+- ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
 - ⏳ `DESpace`
 - ⏳ `EMMA`
+- ⏳ `GOaGO`
 - ⏳ `GOfan`
+- ⏳ `GSEAlens`
 - ⏳ `HTAN`
-- ⏳ `InPAS`
 - ⏳ `M3Drop`
 - ⏳ `MCbiclust`
 - ⏳ `MEB`
@@ -114,14 +117,15 @@
 - ⏳ `MSstatsShiny`
 - ⏳ `MeSHDbi`
 - ⏳ `MesKit`
+- ⏳ `MetaPhOR`
 - ⏳ `MiRaGE`
+- ⏳ `MicrobiomeProfiler`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
-- ⏳ `OrganismDbi`
-- ⏳ `OutSplice`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
+- ⏳ `RFLOMICS`
 - ⏳ `Rmmquant`
 - ⏳ `SGSeq`
 - ⏳ `SPICEY`
@@ -131,6 +135,8 @@
 - ⏳ `TAPseq`
 - ⏳ `TCGAutils`
 - ⏳ `TRESS`
+- ⏳ `TiDEomics`
+- ⏳ `TraianProt`
 - ⏳ `UniProt.ws`
 - ⏳ `VAExprs`
 - ⏳ `VariantAnnotation`
@@ -140,16 +146,10 @@
 - ⏳ `annaffy`
 - ⏳ `annotate`
 - ⏳ `apComplex`
-- ⏳ `apbCatalogR`
-- ⏳ `artMS`
-- ⏳ `augere.solo`
-- ⏳ `bambu`
-- ⏳ `beadarray`
-- ⏳ `biomaRt`
 
-... and 49 more ...
+... and 61 more ...
 
-## Not Yet Started (445)
+## Not Yet Started (429)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -176,7 +176,6 @@
 - ⏸️ `CBNplot`
 - ⏸️ `CCAFE`
 - ⏸️ `CCPROMISE`
-- ⏸️ `CEMiTool`
 - ⏸️ `CHRONOS`
 - ⏸️ `CNEr`
 - ⏸️ `CNTools`
@@ -186,7 +185,6 @@
 - ⏸️ `CTexploreR`
 - ⏸️ `CaMutQC`
 - ⏸️ `Category`
-- ⏸️ `CeTF`
 - ⏸️ `ChIPexoQual`
 - ⏸️ `ChromHeatMap`
 - ⏸️ `CircSeqAlignTk`
@@ -200,9 +198,11 @@
 - ⏸️ `DEXSeq`
 - ⏸️ `DExMA`
 - ⏸️ `DNEA`
+- ⏸️ `DOTSeq`
+- ⏸️ `DaMiRseq`
 
-... and 395 more ...
+... and 379 more ...
 
 ---
-*Last updated: 2026-12-30 08:47:54 UTC*
+*Last updated: 2026-12-30 08:49:33 UTC*
 *Packages with verified BBS status: 154*

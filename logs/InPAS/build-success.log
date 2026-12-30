@@ -1,0 +1,81 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'InPAS\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'InPAS'
+also installing the dependencies ‘depmixS4’, ‘EnsDb.Mmusculus.v79’
+
+trying URL 'https://cloud.r-project.org/src/contrib/depmixS4_1.5-4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/EnsDb.Mmusculus.v79_2.99.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/InPAS_2.23.0.tar.gz'
+* installing *source* package ‘depmixS4’ ...
+** this is package ‘depmixS4’ version ‘1.5-4’
+** package ‘depmixS4’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c depmixS4_init.c -o depmixS4_init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c fb.c -o fb.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o depmixS4.so depmixS4_init.o fb.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-depmixS4/00new/depmixS4/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘depmixS4’ as ‘depmixS4_1.5-4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (depmixS4)
+* installing *source* package ‘EnsDb.Mmusculus.v79’ ...
+** this is package ‘EnsDb.Mmusculus.v79’ version ‘2.99.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘EnsDb.Mmusculus.v79’ as ‘EnsDb.Mmusculus.v79_2.99.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (EnsDb.Mmusculus.v79)
+* installing *source* package ‘InPAS’ ...
+** this is package ‘InPAS’ version ‘2.23.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘InPAS’ as ‘InPAS_2.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (InPAS)
+
+The downloaded source packages are in
+	‘/tmp/RtmpPAbAp8/downloaded_packages’
+
+real	1m50.676s
+user	1m39.787s
+sys	0m7.503s
