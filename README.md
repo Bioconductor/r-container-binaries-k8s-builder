@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1674 (78%)
 - **Failed:** 15 (0%)
-- **In Progress:** 157
-- **Not Started:** 277
+- **In Progress:** 158
+- **Not Started:** 276
 
 **Progress:** 79%
 ```
@@ -96,7 +96,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (157)
+## In Progress (158)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
@@ -148,9 +148,9 @@
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
 
-... and 107 more ...
+... and 108 more ...
 
-## Not Yet Started (277)
+## Not Yet Started (276)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -202,8 +202,8 @@
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
 
-... and 227 more ...
+... and 226 more ...
 
 ---
-*Last updated: 2026-12-30 10:17:57 UTC*
+*Last updated: 2026-12-30 10:20:01 UTC*
 *Packages with verified BBS status: 157*
