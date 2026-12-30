@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 1984 (93%)
-- **Failed:** 23 (1%)
-- **In Progress:** 38
+- **Failed:** 24 (1%)
+- **In Progress:** 37
 - **Not Started:** 78
 
 **Progress:** 94%
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (23)
+## Failed Packages (24)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -85,6 +85,7 @@
 | [HTAN](https://bioconductor.org/packages/3.25/bioc/html/HTAN.html) | [log](logs/HTAN/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HTAN) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
+| [NADIA](https://bioconductor.org/packages/3.25/bioc/html/NADIA.html) | [log](logs/NADIA/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/NADIA) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
 | [RBioFormats](https://bioconductor.org/packages/3.25/bioc/html/RBioFormats.html) | [log](logs/RBioFormats/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RBioFormats) | Build failed with unknown error |
 | [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
@@ -104,7 +105,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (38)
+## In Progress (37)
 - ⏳ `ADaCGH2`
 - ⏳ `ChIPexoQual`
 - ⏳ `CleanUpRNAseq`
@@ -113,7 +114,6 @@
 - ⏳ `GSVA`
 - ⏳ `Gviz`
 - ⏳ `IntEREst`
-- ⏳ `NADIA`
 - ⏳ `RNAAgeCalc`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `Rqc`
@@ -199,5 +199,5 @@
 ... and 28 more ...
 
 ---
-*Last updated: 2026-12-30 14:55:15 UTC*
-*Packages with verified BBS status: 178*
+*Last updated: 2026-12-30 15:01:36 UTC*
+*Packages with verified BBS status: 179*
