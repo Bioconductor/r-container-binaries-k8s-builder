@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1090 (51%)
+- **Successfully Built:** 1093 (51%)
 - **Failed:** 9 (0%)
-- **In Progress:** 198
-- **Not Started:** 826
+- **In Progress:** 203
+- **Not Started:** 818
 
 **Progress:** 51%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1090)
+## Successfully Built Packages (1093)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1040 more ...*
+*... and 1043 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -90,7 +90,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (198)
+## In Progress (203)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
@@ -107,7 +107,9 @@
 - ⏳ `ClustIRR`
 - ⏳ `CoGAPS`
 - ⏳ `CorNetto`
+- ⏳ `CrcBiomeScreen`
 - ⏳ `DelayedTensor`
+- ⏳ `DiPPER`
 - ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ERSSA`
@@ -116,16 +118,19 @@
 - ⏳ `GeneRegionScan`
 - ⏳ `GeoDiff`
 - ⏳ `GraphExperiment`
+- ⏳ `HoloFoodR`
 - ⏳ `ILoReg`
 - ⏳ `IgGeneUsage`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
 - ⏳ `LoomExperiment`
 - ⏳ `MAST`
+- ⏳ `MGnifyR`
 - ⏳ `MRManalyzeR`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsTMT`
 - ⏳ `MetMashR`
+- ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendParquet`
@@ -136,15 +141,10 @@
 - ⏳ `Nebulosa`
 - ⏳ `NewWave`
 - ⏳ `OmniCorr`
-- ⏳ `Pirat`
-- ⏳ `PlinkMatrix`
-- ⏳ `QFeatures`
-- ⏳ `RCSL`
-- ⏳ `RTNduals`
 
-... and 148 more ...
+... and 153 more ...
 
-## Not Yet Started (826)
+## Not Yet Started (818)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -196,8 +196,8 @@
 - ⏸️ `CCAFE`
 - ⏸️ `CCPROMISE`
 
-... and 776 more ...
+... and 768 more ...
 
 ---
-*Last updated: 2026-12-30 00:55:53 UTC*
+*Last updated: 2026-12-30 00:58:00 UTC*
 *Packages with verified BBS status: 137*
