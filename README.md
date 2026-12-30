@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1670 (78%)
+- **Successfully Built:** 1673 (78%)
 - **Failed:** 15 (0%)
-- **In Progress:** 142
-- **Not Started:** 296
+- **In Progress:** 158
+- **Not Started:** 277
 
 **Progress:** 79%
 ```
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1670)
+## Successfully Built Packages (1673)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1620 more ...*
+*... and 1623 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,9 +96,10 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (142)
+## In Progress (158)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
+- ⏳ `BgeeCall`
 - ⏳ `BioNAR`
 - ⏳ `CEMiTool`
 - ⏳ `CHRONOS`
@@ -106,13 +107,17 @@
 - ⏳ `CaMutQC`
 - ⏳ `CeTF`
 - ⏳ `CellMentor`
-- ⏳ `CellMixS`
 - ⏳ `ChromHeatMap`
+- ⏳ `DOTSeq`
+- ⏳ `DegNorm`
 - ⏳ `DominoEffect`
 - ⏳ `DrugVsDisease`
 - ⏳ `EDASeq`
+- ⏳ `ELViS`
 - ⏳ `EMMA`
 - ⏳ `EpiCompare`
+- ⏳ `EpiTxDb`
+- ⏳ `EventPointer`
 - ⏳ `ExperimentHub`
 - ⏳ `GA4GHshiny`
 - ⏳ `GOaGO`
@@ -126,7 +131,6 @@
 - ⏳ `HistoImagePlot`
 - ⏳ `LACE`
 - ⏳ `M3Drop`
-- ⏳ `MEB`
 - ⏳ `MEDIPS`
 - ⏳ `MGFM`
 - ⏳ `MGFR`
@@ -143,14 +147,10 @@
 - ⏳ `OmaDB`
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
-- ⏳ `PREDA`
-- ⏳ `Pigengene`
-- ⏳ `PinPath`
-- ⏳ `ProteoMM`
 
-... and 92 more ...
+... and 108 more ...
 
-## Not Yet Started (296)
+## Not Yet Started (277)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -162,7 +162,6 @@
 - ⏸️ `BERT`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BatchVaria`
-- ⏸️ `BgeeCall`
 - ⏸️ `BiSeq`
 - ⏸️ `BicARE`
 - ⏸️ `BioCor`
@@ -188,22 +187,23 @@
 - ⏸️ `DEXSeq`
 - ⏸️ `DExMA`
 - ⏸️ `DNEA`
-- ⏸️ `DOTSeq`
 - ⏸️ `DaMiRseq`
 - ⏸️ `DeMixT`
 - ⏸️ `DeepTarget`
-- ⏸️ `DegNorm`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
-- ⏸️ `ELViS`
 - ⏸️ `EMTscore`
 - ⏸️ `EWCE`
 - ⏸️ `EnrichmentBrowser`
+- ⏸️ `EpiDISH`
+- ⏸️ `EpipwR`
+- ⏸️ `ExperimentHubData`
+- ⏸️ `GARS`
 
-... and 246 more ...
+... and 227 more ...
 
 ---
-*Last updated: 2026-12-30 10:14:53 UTC*
+*Last updated: 2026-12-30 10:16:51 UTC*
 *Packages with verified BBS status: 157*
