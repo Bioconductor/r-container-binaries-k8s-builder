@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1479 (69%)
+- **Successfully Built:** 1480 (69%)
 - **Failed:** 13 (0%)
-- **In Progress:** 64
+- **In Progress:** 63
 - **Not Started:** 567
 
 **Progress:** 70%
@@ -16,7 +16,7 @@
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1479)
+## Successfully Built Packages (1480)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1429 more ...*
+*... and 1430 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [twoddpcr](https://bioconductor.org/packages/3.25/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
 | [uSORT](https://bioconductor.org/packages/3.25/bioc/html/uSORT.html) | [log](logs/uSORT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/uSORT) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
@@ -62,6 +61,7 @@
 | [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
+| [wSIR](https://bioconductor.org/packages/3.25/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wSIR) |
 | [waddR](https://bioconductor.org/packages/3.25/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/waddR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.25/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weaver) |
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (64)
+## In Progress (63)
 - ⏳ `AnnotationDbi`
 - ⏳ `BulkSignalR`
 - ⏳ `CARDspa`
@@ -146,7 +146,7 @@
 - ⏳ `scater`
 - ⏳ `scmap`
 
-... and 14 more ...
+... and 13 more ...
 
 ## Not Yet Started (567)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 517 more ...
 
 ---
-*Last updated: 2026-12-30 05:01:44 UTC*
-*Packages with verified BBS status: 149*
+*Last updated: 2026-12-30 05:02:27 UTC*
+*Packages with verified BBS status: 150*
