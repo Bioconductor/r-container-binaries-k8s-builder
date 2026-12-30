@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2039 (96%)
+- **Successfully Built:** 2044 (96%)
 - **Failed:** 25 (1%)
-- **In Progress:** 30
+- **In Progress:** 25
 - **Not Started:** 29
 
 **Progress:** 97%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2039)
+## Successfully Built Packages (2044)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -44,9 +44,9 @@
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [ASSIGN](https://bioconductor.org/packages/3.25/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
-| [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
+| [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 1989 more ...*
+*... and 1994 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,15 +106,10 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (30)
-- ⏳ `ASpli`
+## In Progress (25)
 - ⏳ `CNVfilteR`
 - ⏳ `GSVA`
-- ⏳ `GeneStructureTools`
 - ⏳ `IsoformSwitchAnalyzeR`
-- ⏳ `OGRE`
-- ⏳ `Pviz`
-- ⏳ `RNAmodR`
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
 - ⏳ `YAPSA`
@@ -170,5 +165,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:57:04 UTC*
-*Packages with verified BBS status: 181*
+*Last updated: 2026-12-30 16:00:05 UTC*
+*Packages with verified BBS status: 182*
