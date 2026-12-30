@@ -1,0 +1,37 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GenomicOZone\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GenomicOZone'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GenomicOZone_1.29.0.tar.gz'
+Content type 'application/gzip' length 1338414 bytes (1.3 MB)
+==================================================
+downloaded 1.3 MB
+
+* installing *source* package ‘GenomicOZone’ ...
+** this is package ‘GenomicOZone’ version ‘1.29.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GenomicOZone’ as ‘GenomicOZone_1.29.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GenomicOZone)
+
+The downloaded source packages are in
+	‘/tmp/RtmpovIMw3/downloaded_packages’
+
+real	0m48.216s
+user	0m42.286s
+sys	0m4.046s
