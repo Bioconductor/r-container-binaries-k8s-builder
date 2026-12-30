@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1742 (82%)
+- **Successfully Built:** 1745 (82%)
 - **Failed:** 18 (0%)
-- **In Progress:** 127
-- **Not Started:** 236
+- **In Progress:** 126
+- **Not Started:** 234
 
-**Progress:** 82%
+**Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1742)
+## Successfully Built Packages (1745)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -41,12 +41,12 @@
 | [ASICS](https://bioconductor.org/packages/3.25/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
+| [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
-| [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 
-*... and 1692 more ...*
+*... and 1695 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,8 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (127)
-- ⏳ `AUCell`
+## In Progress (126)
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BicARE`
@@ -135,6 +134,7 @@
 - ⏳ `MGFM`
 - ⏳ `MGFR`
 - ⏳ `MetaPhOR`
+- ⏳ `MethylSeekR`
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MouseFM`
 - ⏳ `NADIA`
@@ -151,9 +151,9 @@
 - ⏳ `RCAS`
 - ⏳ `RepViz`
 
-... and 77 more ...
+... and 76 more ...
 
-## Not Yet Started (236)
+## Not Yet Started (234)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
 
-... and 186 more ...
+... and 184 more ...
 
 ---
-*Last updated: 2026-12-30 11:42:56 UTC*
-*Packages with verified BBS status: 162*
+*Last updated: 2026-12-30 11:44:00 UTC*
+*Packages with verified BBS status: 163*
