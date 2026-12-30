@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1219 (57%)
+- **Successfully Built:** 1231 (57%)
 - **Failed:** 11 (0%)
-- **In Progress:** 127
-- **Not Started:** 766
+- **In Progress:** 129
+- **Not Started:** 752
 
-**Progress:** 57%
+**Progress:** 58%
 ```
-████████████████████████████░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████████████░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1219)
+## Successfully Built Packages (1231)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1169 more ...*
+*... and 1181 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,7 +92,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (127)
+## In Progress (129)
 - ⏳ `ACE`
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
@@ -112,7 +112,6 @@
 - ⏳ `CrcBiomeScreen`
 - ⏳ `DelayedTensor`
 - ⏳ `DiPPER`
-- ⏳ `DifferentialRegulation`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `GeDi`
 - ⏳ `GeneBreak`
@@ -135,18 +134,19 @@
 - ⏳ `PICB`
 - ⏳ `QFeatures`
 - ⏳ `RCSL`
+- ⏳ `RSVSim`
 - ⏳ `RUCova`
-- ⏳ `Rbowtie2`
 - ⏳ `ReUseData`
 - ⏳ `SCArray`
 - ⏳ `SCnorm`
-- ⏳ `SETA`
 - ⏳ `SICtools`
 - ⏳ `SimFFPE`
+- ⏳ `SingleR`
+- ⏳ `SpatialDecon`
 
-... and 77 more ...
+... and 79 more ...
 
-## Not Yet Started (766)
+## Not Yet Started (752)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -198,8 +198,8 @@
 - ⏸️ `CNVfilteR`
 - ⏸️ `CODEX`
 
-... and 716 more ...
+... and 702 more ...
 
 ---
-*Last updated: 2026-12-30 01:52:05 UTC*
+*Last updated: 2026-12-30 01:54:32 UTC*
 *Packages with verified BBS status: 141*
