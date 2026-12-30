@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1982 (93%)
+- **Successfully Built:** 1983 (93%)
 - **Failed:** 23 (1%)
 - **In Progress:** 39
-- **Not Started:** 79
+- **Not Started:** 78
 
 **Progress:** 94%
 ```
 ███████████████████████████████████████████████░░░
 ```
 
-## Successfully Built Packages (1982)
+## Successfully Built Packages (1983)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 
-*... and 1932 more ...*
+*... and 1933 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,6 @@
 
 ## In Progress (39)
 - ⏳ `ADaCGH2`
-- ⏳ `CTexploreR`
 - ⏳ `ChIPexoQual`
 - ⏳ `CleanUpRNAseq`
 - ⏳ `DNEA`
@@ -125,6 +124,7 @@
 - ⏳ `XDE`
 - ⏳ `a4`
 - ⏳ `blacksheepr`
+- ⏳ `carnation`
 - ⏳ `cellNexus`
 - ⏳ `cghMCR`
 - ⏳ `dbSequence`
@@ -145,7 +145,7 @@
 - ⏳ `standR`
 - ⏳ `tximeta`
 
-## Not Yet Started (79)
+## Not Yet Started (78)
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BOBaFIT`
@@ -187,7 +187,6 @@
 - ⏸️ `biomvRCNS`
 - ⏸️ `cageminer`
 - ⏸️ `canceR`
-- ⏸️ `carnation`
 - ⏸️ `categoryCompare`
 - ⏸️ `chimeraviz`
 - ⏸️ `cicero`
@@ -196,9 +195,10 @@
 - ⏸️ `consensusOV`
 - ⏸️ `crisprShiny`
 - ⏸️ `crisprVerse`
+- ⏸️ `crisprViz`
 
-... and 29 more ...
+... and 28 more ...
 
 ---
-*Last updated: 2026-12-30 14:51:00 UTC*
+*Last updated: 2026-12-30 14:51:54 UTC*
 *Packages with verified BBS status: 178*
