@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1761 (82%)
+- **Successfully Built:** 1764 (83%)
 - **Failed:** 18 (0%)
 - **In Progress:** 114
-- **Not Started:** 230
+- **Not Started:** 227
 
 **Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1761)
+## Successfully Built Packages (1764)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,14 +46,14 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1711 more ...*
+*... and 1714 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
+| [velociraptor](https://bioconductor.org/packages/3.25/bioc/html/velociraptor.html) | [log](logs/velociraptor/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/velociraptor) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
 | [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
@@ -103,6 +103,7 @@
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
+- ⏳ `CCPROMISE`
 - ⏳ `CHRONOS`
 - ⏳ `ChromHeatMap`
 - ⏳ `DAMEfinder`
@@ -130,13 +131,13 @@
 - ⏳ `MEDIPS`
 - ⏳ `MGFM`
 - ⏳ `MGFR`
+- ⏳ `MOSClip`
 - ⏳ `MetaPhOR`
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MouseFM`
 - ⏳ `NADIA`
 - ⏳ `NetSAM`
 - ⏳ `NoRCE`
-- ⏳ `OmaDB`
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
@@ -149,11 +150,10 @@
 - ⏳ `RiboDiPA`
 - ⏳ `SBGNview`
 - ⏳ `SPONGE`
-- ⏳ `SWATH2stats`
 
 ... and 64 more ...
 
-## Not Yet Started (230)
+## Not Yet Started (227)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -168,7 +168,6 @@
 - ⏸️ `BloodGen3Module`
 - ⏸️ `CAFE`
 - ⏸️ `CBNplot`
-- ⏸️ `CCPROMISE`
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTdata`
@@ -204,9 +203,10 @@
 - ⏸️ `GSRI`
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
+- ⏸️ `GeneTonic`
 
-... and 180 more ...
+... and 177 more ...
 
 ---
-*Last updated: 2026-12-30 11:52:42 UTC*
-*Packages with verified BBS status: 163*
+*Last updated: 2026-12-30 11:54:00 UTC*
+*Packages with verified BBS status: 164*
