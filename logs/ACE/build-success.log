@@ -1,0 +1,39 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'ACE\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'ACE'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ACE_1.33.0.tar.gz'
+Content type 'application/gzip' length 714811 bytes (698 KB)
+==================================================
+downloaded 698 KB
+
+* installing *source* package ‘ACE’ ...
+** this is package ‘ACE’ version ‘1.33.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ACE’ as ‘ACE_1.33.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ACE)
+
+The downloaded source packages are in
+	‘/tmp/RtmpTOgQRN/downloaded_packages’
+
+real	0m25.831s
+user	0m21.874s
+sys	0m2.341s
