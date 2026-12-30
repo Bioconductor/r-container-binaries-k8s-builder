@@ -1,0 +1,99 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'MLInterfaces\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'MLInterfaces'
+also installing the dependencies ‘threejs’, ‘party’
+
+trying URL 'https://cloud.r-project.org/src/contrib/threejs_0.3.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/party_1.3-23.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MLInterfaces_1.95.0.tar.gz'
+* installing *source* package ‘threejs’ ...
+** this is package ‘threejs’ version ‘0.3.4’
+** package ‘threejs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘threejs’ as ‘threejs_0.3.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (threejs)
+* installing *source* package ‘party’ ...
+** this is package ‘party’ version ‘1.3-23’
+** package ‘party’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Classes.c -o Classes.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Convenience.c -o Convenience.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Distributions.c -o Distributions.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c IndependenceTest.c -o IndependenceTest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c LinearStatistic.c -o LinearStatistic.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Memory.c -o Memory.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Node.c -o Node.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Predict.c -o Predict.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c RandomForest.c -o RandomForest.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c S3Classes.c -o S3Classes.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Splits.c -o Splits.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c SurrogateSplits.c -o SurrogateSplits.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c TestStatistic.c -o TestStatistic.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c TreeGrow.c -o TreeGrow.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c Utils.c -o Utils.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/mnt/library/mvtnorm/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o party.so Classes.o Convenience.o Distributions.o IndependenceTest.o LinearStatistic.o Memory.o Node.o Predict.o RandomForest.o S3Classes.o Splits.o SurrogateSplits.o TestStatistic.o TreeGrow.o Utils.o init.o -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-party/00new/party/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘party’ as ‘party_1.3-23_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (party)
+* installing *source* package ‘MLInterfaces’ ...
+** this is package ‘MLInterfaces’ version ‘1.95.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MLInterfaces’ as ‘MLInterfaces_1.95.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MLInterfaces)
+
+The downloaded source packages are in
+	‘/tmp/RtmpYoLiHk/downloaded_packages’
+
+real	0m45.458s
+user	0m39.093s
+sys	0m5.103s
