@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1485 (69%)
+- **Successfully Built:** 1489 (70%)
 - **Failed:** 13 (0%)
-- **In Progress:** 58
-- **Not Started:** 567
+- **In Progress:** 109
+- **Not Started:** 512
 
 **Progress:** 70%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1485)
+## Successfully Built Packages (1489)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1435 more ...*
+*... and 1439 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,62 +94,61 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (58)
+## In Progress (109)
+- ⏳ `ADAM`
+- ⏳ `AnnotationForge`
+- ⏳ `AnnotationHub`
+- ⏳ `BioNAR`
+- ⏳ `BioNet`
+- ⏳ `BiocSet`
 - ⏳ `BulkSignalR`
 - ⏳ `CARDspa`
+- ⏳ `CellMentor`
 - ⏳ `ClusterGVis`
+- ⏳ `CoCiteStats`
 - ⏳ `DESpace`
 - ⏳ `DaparToolshed`
 - ⏳ `DuckDBDataFrame`
+- ⏳ `EMMA`
+- ⏳ `GOSemSim`
+- ⏳ `GOfan`
+- ⏳ `GOfuncR`
+- ⏳ `GOpro`
+- ⏳ `GenomicFeatures`
 - ⏳ `HTAN`
+- ⏳ `KEGGlincs`
+- ⏳ `LRBaseDbi`
+- ⏳ `LiquidAssociation`
+- ⏳ `MCbiclust`
 - ⏳ `MGnifyR`
+- ⏳ `MLP`
 - ⏳ `MSstatsTMT`
-- ⏳ `MWASTools`
+- ⏳ `MeSHDbi`
+- ⏳ `MesKit`
+- ⏳ `MiRaGE`
 - ⏳ `MicroBioMeta`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperiment`
 - ⏳ `NADIA`
 - ⏳ `PACE`
+- ⏳ `PADOG`
 - ⏳ `PSMatch`
+- ⏳ `PinPath`
 - ⏳ `QFeaturesGUI`
 - ⏳ `ROntoTools`
 - ⏳ `SEraster`
 - ⏳ `SanityR`
 - ⏳ `SpatialArtifacts`
 - ⏳ `SplineDV`
+- ⏳ `SubCellBarCode`
+- ⏳ `UniProt.ws`
 - ⏳ `XeniumIO`
-- ⏳ `apbCatalogR`
-- ⏳ `batchelor`
-- ⏳ `cellNexus`
-- ⏳ `clusterSeq`
-- ⏳ `escheR`
-- ⏳ `gDR`
-- ⏳ `hdxmsqc`
-- ⏳ `hoodscanR`
-- ⏳ `hummingbird`
-- ⏳ `iSEEid`
-- ⏳ `iSEEu`
-- ⏳ `imageTCGAutils`
-- ⏳ `immLynx`
-- ⏳ `metabolomicsWorkbenchR`
-- ⏳ `mspms`
-- ⏳ `msqrob2`
-- ⏳ `nnSVG`
-- ⏳ `punKEGGer`
-- ⏳ `riboSeqR`
-- ⏳ `scSimEval`
-- ⏳ `scater`
-- ⏳ `scmap`
-- ⏳ `scp`
-- ⏳ `segmentSeq`
-- ⏳ `simPIC`
-- ⏳ `smoppix`
-- ⏳ `sosta`
+- ⏳ `adSplit`
+- ⏳ `affylmGUI`
 
-... and 8 more ...
+... and 59 more ...
 
-## Not Yet Started (567)
-- ⏸️ `ADAM`
+## Not Yet Started (512)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -159,8 +158,6 @@
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
 - ⏸️ `AgiMicroRna`
-- ⏸️ `AnnotationForge`
-- ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BERT`
@@ -173,11 +170,8 @@
 - ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
 - ⏸️ `BioCor`
-- ⏸️ `BioNAR`
 - ⏸️ `BioNERO`
-- ⏸️ `BioNet`
 - ⏸️ `BiocHubsShiny`
-- ⏸️ `BiocSet`
 - ⏸️ `BloodGen3Module`
 - ⏸️ `CAFE`
 - ⏸️ `CBNplot`
@@ -196,12 +190,18 @@
 - ⏸️ `CaMutQC`
 - ⏸️ `Category`
 - ⏸️ `CeTF`
-- ⏸️ `CellMentor`
 - ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
+- ⏸️ `ChIPseeker`
+- ⏸️ `ChromHeatMap`
+- ⏸️ `CircSeqAlignTk`
+- ⏸️ `ClassifyR`
+- ⏸️ `CleanUpRNAseq`
+- ⏸️ `ClonalSim`
+- ⏸️ `CoSIA`
 
-... and 517 more ...
+... and 462 more ...
 
 ---
-*Last updated: 2026-12-30 05:14:12 UTC*
+*Last updated: 2026-12-30 05:16:48 UTC*
 *Packages with verified BBS status: 150*
