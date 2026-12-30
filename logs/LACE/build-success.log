@@ -1,0 +1,93 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'LACE\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'LACE'
+also installing the dependencies ‘common’, ‘configr’, ‘logr’
+
+trying URL 'https://cloud.r-project.org/src/contrib/common_1.1.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/configr_0.3.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/logr_1.4.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/LACE_2.19.0.tar.gz'
+* installing *source* package ‘common’ ...
+** this is package ‘common’ version ‘1.1.5’
+** package ‘common’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘common’ as ‘common_1.1.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (common)
+* installing *source* package ‘configr’ ...
+** this is package ‘configr’ version ‘0.3.6’
+** package ‘configr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘configr’ as ‘configr_0.3.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (configr)
+* installing *source* package ‘logr’ ...
+** this is package ‘logr’ version ‘1.4.1’
+** package ‘logr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘logr’ as ‘logr_1.4.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (logr)
+* installing *source* package ‘LACE’ ...
+** this is package ‘LACE’ version ‘2.19.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘LACE’ as ‘LACE_2.19.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (LACE)
+
+The downloaded source packages are in
+	‘/tmp/RtmplzwfIg/downloaded_packages’
+
+real	0m45.227s
+user	0m38.544s
+sys	0m5.230s

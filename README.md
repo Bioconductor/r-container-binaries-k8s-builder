@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1827 (86%)
+- **Successfully Built:** 1829 (86%)
 - **Failed:** 18 (0%)
-- **In Progress:** 94
-- **Not Started:** 184
+- **In Progress:** 103
+- **Not Started:** 173
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1827)
+## Successfully Built Packages (1829)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1777 more ...*
+*... and 1779 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (94)
+## In Progress (103)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -118,11 +118,12 @@
 - ⏳ `EpipwR`
 - ⏳ `GDCRNATools`
 - ⏳ `GNOSIS`
+- ⏳ `GPlinksR`
 - ⏳ `GSEABenchmarkeR`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
 - ⏳ `GlobalAncova`
-- ⏳ `LACE`
+- ⏳ `IsoNetAnalyzeR`
 - ⏳ `LRcell`
 - ⏳ `MACSr`
 - ⏳ `MGFR`
@@ -134,6 +135,8 @@
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
 - ⏳ `PscanR`
+- ⏳ `RAIDS`
+- ⏳ `RITAN`
 - ⏳ `RUVSeq`
 - ⏳ `RareVariantVis`
 - ⏳ `Rhisat2`
@@ -144,16 +147,13 @@
 - ⏳ `SeqSQC`
 - ⏳ `TCGAbiolinks`
 - ⏳ `TFEA.ChIP`
-- ⏳ `TraianProt`
 - ⏳ `ViSEAGO`
 - ⏳ `bioCancer`
-- ⏳ `cTRAP`
-- ⏳ `cellNexus`
-- ⏳ `cfTools`
+- ⏳ `biovizBase`
 
-... and 44 more ...
+... and 53 more ...
 
-## Not Yet Started (184)
+## Not Yet Started (173)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -189,7 +189,6 @@
 - ⏸️ `GARS`
 - ⏸️ `GExPipe`
 - ⏸️ `GOstats`
-- ⏸️ `GPlinksR`
 - ⏸️ `GSRI`
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
@@ -198,15 +197,16 @@
 - ⏸️ `Gviz`
 - ⏸️ `HarmonizR`
 - ⏸️ `IntEREst`
-- ⏸️ `IsoNetAnalyzeR`
 - ⏸️ `IsoformSwitchAnalyzeR`
 - ⏸️ `MICSQTL`
 - ⏸️ `MLInterfaces`
 - ⏸️ `MatrixQCvis`
 - ⏸️ `MetID`
+- ⏸️ `MetaPathNet`
+- ⏸️ `MetaboAnnotation`
 
-... and 134 more ...
+... and 123 more ...
 
 ---
-*Last updated: 2026-12-30 12:45:56 UTC*
+*Last updated: 2026-12-30 12:47:24 UTC*
 *Packages with verified BBS status: 165*
