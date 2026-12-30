@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1438 (67%)
+- **Successfully Built:** 1439 (67%)
 - **Failed:** 13 (0%)
-- **In Progress:** 92
-- **Not Started:** 580
+- **In Progress:** 101
+- **Not Started:** 570
 
 **Progress:** 68%
 ```
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1438)
+## Successfully Built Packages (1439)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1388 more ...*
+*... and 1389 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (92)
+## In Progress (101)
 - ⏳ `AnnotationDbi`
 - ⏳ `Banksy`
 - ⏳ `BioGA`
@@ -103,7 +103,9 @@
 - ⏳ `CARDspa`
 - ⏳ `CTSV`
 - ⏳ `CatsCradle`
+- ⏳ `ClusterGVis`
 - ⏳ `CorNetto`
+- ⏳ `DESpace`
 - ⏳ `DaparToolshed`
 - ⏳ `DenoIST`
 - ⏳ `DuckDBDataFrame`
@@ -128,27 +130,25 @@
 - ⏳ `SEraster`
 - ⏳ `SPIAT`
 - ⏳ `SVP`
+- ⏳ `SanityR`
 - ⏳ `SingleR`
 - ⏳ `SpNeigh`
 - ⏳ `SpaceMarkers`
+- ⏳ `SpatialArtifacts`
+- ⏳ `SplineDV`
 - ⏳ `SpotClean`
 - ⏳ `VisiumIO`
 - ⏳ `alabaster.spatial`
 - ⏳ `apbCatalogR`
+- ⏳ `batchelor`
 - ⏳ `cellNexus`
 - ⏳ `clusterSeq`
 - ⏳ `concordexR`
 - ⏳ `enrichmet`
-- ⏳ `escheR`
-- ⏳ `gDR`
-- ⏳ `ggspavis`
-- ⏳ `hdxmsqc`
-- ⏳ `hoodscanR`
-- ⏳ `hummingbird`
 
-... and 42 more ...
+... and 51 more ...
 
-## Not Yet Started (580)
+## Not Yet Started (570)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
 
-... and 530 more ...
+... and 520 more ...
 
 ---
-*Last updated: 2026-12-30 04:20:03 UTC*
+*Last updated: 2026-12-30 04:21:20 UTC*
 *Packages with verified BBS status: 149*
