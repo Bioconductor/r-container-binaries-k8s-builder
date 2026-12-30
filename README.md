@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1929 (90%)
-- **Failed:** 21 (0%)
-- **In Progress:** 54
-- **Not Started:** 119
+- **Successfully Built:** 1931 (90%)
+- **Failed:** 22 (1%)
+- **In Progress:** 52
+- **Not Started:** 118
 
 **Progress:** 91%
 ```
 █████████████████████████████████████████████░░░░░
 ```
 
-## Successfully Built Packages (1929)
+## Successfully Built Packages (1931)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1879 more ...*
+*... and 1881 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (21)
+## Failed Packages (22)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -98,11 +98,12 @@
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
+| [spatialHeatmap](https://bioconductor.org/packages/3.25/bioc/html/spatialHeatmap.html) | [log](logs/spatialHeatmap/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialHeatmap) | Build failed with unknown error |
 | [spatialdataR](https://bioconductor.org/packages/3.25/bioc/html/spatialdataR.html) | [log](logs/spatialdataR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialdataR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (54)
+## In Progress (52)
 - ⏳ `AHMassBank`
 - ⏳ `BloodGen3Module`
 - ⏳ `CNTools`
@@ -112,13 +113,11 @@
 - ⏳ `DEXSeq`
 - ⏳ `DNEA`
 - ⏳ `EpipwR`
-- ⏳ `ExperimentHubData`
 - ⏳ `GOstats`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
 - ⏳ `Gviz`
-- ⏳ `IsoNetAnalyzeR`
 - ⏳ `MsQuality`
 - ⏳ `NADIA`
 - ⏳ `RITAN`
@@ -131,6 +130,7 @@
 - ⏳ `a4`
 - ⏳ `cbaf`
 - ⏳ `cellNexus`
+- ⏳ `crisprDesign`
 - ⏳ `dbSequence`
 - ⏳ `drugTargetInteractions`
 - ⏳ `epivizrData`
@@ -151,12 +151,13 @@
 - ⏳ `scBFA`
 - ⏳ `signatureSearch`
 - ⏳ `spatialFDA`
-- ⏳ `spatialHeatmap`
 - ⏳ `standR`
+- ⏳ `sva`
+- ⏳ `tenXplore`
 
-... and 4 more ...
+... and 2 more ...
 
-## Not Yet Started (119)
+## Not Yet Started (118)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -208,8 +209,8 @@
 - ⏸️ `RnaSeqSampleSize`
 - ⏸️ `SCAN.UPC`
 
-... and 69 more ...
+... and 68 more ...
 
 ---
-*Last updated: 2026-12-30 14:18:29 UTC*
-*Packages with verified BBS status: 174*
+*Last updated: 2026-12-30 14:19:50 UTC*
+*Packages with verified BBS status: 175*
