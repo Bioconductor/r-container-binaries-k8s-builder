@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2034 (95%)
+- **Successfully Built:** 2036 (95%)
 - **Failed:** 25 (1%)
-- **In Progress:** 33
-- **Not Started:** 31
+- **In Progress:** 32
+- **Not Started:** 30
 
-**Progress:** 96%
+**Progress:** 97%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2034)
+## Successfully Built Packages (2036)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 
-*... and 1984 more ...*
+*... and 1986 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -106,7 +106,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (33)
+## In Progress (32)
 - ⏳ `ASpli`
 - ⏳ `CNVfilteR`
 - ⏳ `GSVA`
@@ -115,20 +115,19 @@
 - ⏳ `OGRE`
 - ⏳ `Pviz`
 - ⏳ `RNAmodR`
-- ⏳ `ReportingTools`
 - ⏳ `RnaSeqSampleSize`
 - ⏳ `TVTB`
 - ⏳ `VariantFiltering`
 - ⏳ `YAPSA`
 - ⏳ `attract`
 - ⏳ `biomvRCNS`
-- ⏳ `categoryCompare`
 - ⏳ `cellNexus`
 - ⏳ `chimeraviz`
 - ⏳ `cicero`
 - ⏳ `comapr`
 - ⏳ `crisprViz`
 - ⏳ `dbSequence`
+- ⏳ `epivizrStandalone`
 - ⏳ `ideal`
 - ⏳ `maser`
 - ⏳ `methylPipe`
@@ -141,7 +140,7 @@
 - ⏳ `tadar`
 - ⏳ `uncoverappLib`
 
-## Not Yet Started (31)
+## Not Yet Started (30)
 - ⏸️ `AgiMicroRna`
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
@@ -167,7 +166,6 @@
 - ⏸️ `ctdR`
 - ⏸️ `customCMPdb`
 - ⏸️ `eiR`
-- ⏸️ `epivizrStandalone`
 - ⏸️ `fmcsR`
 - ⏸️ `islify`
 - ⏸️ `miRLAB`
@@ -175,5 +173,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 15:54:08 UTC*
+*Last updated: 2026-12-30 15:55:17 UTC*
 *Packages with verified BBS status: 181*
