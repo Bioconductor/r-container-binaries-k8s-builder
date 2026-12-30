@@ -1,0 +1,296 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'imageTCGAutils\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'imageTCGAutils'
+Warning: dependency ‘SpatialFeatureExperiment’ is not available
+also installing the dependencies ‘paws.analytics’, ‘paws.application.integration’, ‘paws.compute’, ‘paws.cost.management’, ‘paws.customer.engagement’, ‘paws.database’, ‘paws.developer.tools’, ‘paws.end.user.computing’, ‘paws.machine.learning’, ‘paws.management’, ‘paws.networking’, ‘paws.security.identity’, ‘imageFeatureTCGA’, ‘paws’, ‘sfdep’
+
+trying URL 'https://cloud.r-project.org/src/contrib/paws.analytics_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.application.integration_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.compute_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.cost.management_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.customer.engagement_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.database_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.developer.tools_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.end.user.computing_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.machine.learning_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.management_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.networking_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws.security.identity_0.11.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/imageFeatureTCGA_1.3.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/paws_0.11.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/sfdep_0.2.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/imageTCGAutils_1.3.0.tar.gz'
+* installing *source* package ‘paws.analytics’ ...
+** this is package ‘paws.analytics’ version ‘0.11.0’
+** package ‘paws.analytics’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.analytics’ as ‘paws.analytics_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.analytics)
+* installing *source* package ‘paws.application.integration’ ...
+** this is package ‘paws.application.integration’ version ‘0.11.0’
+** package ‘paws.application.integration’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.application.integration’ as ‘paws.application.integration_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.application.integration)
+* installing *source* package ‘paws.compute’ ...
+** this is package ‘paws.compute’ version ‘0.11.0’
+** package ‘paws.compute’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.compute’ as ‘paws.compute_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.compute)
+* installing *source* package ‘paws.cost.management’ ...
+** this is package ‘paws.cost.management’ version ‘0.11.0’
+** package ‘paws.cost.management’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.cost.management’ as ‘paws.cost.management_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.cost.management)
+* installing *source* package ‘paws.customer.engagement’ ...
+** this is package ‘paws.customer.engagement’ version ‘0.11.0’
+** package ‘paws.customer.engagement’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.customer.engagement’ as ‘paws.customer.engagement_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.customer.engagement)
+* installing *source* package ‘paws.database’ ...
+** this is package ‘paws.database’ version ‘0.11.0’
+** package ‘paws.database’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.database’ as ‘paws.database_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.database)
+* installing *source* package ‘paws.developer.tools’ ...
+** this is package ‘paws.developer.tools’ version ‘0.11.0’
+** package ‘paws.developer.tools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.developer.tools’ as ‘paws.developer.tools_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.developer.tools)
+* installing *source* package ‘paws.end.user.computing’ ...
+** this is package ‘paws.end.user.computing’ version ‘0.11.0’
+** package ‘paws.end.user.computing’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.end.user.computing’ as ‘paws.end.user.computing_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.end.user.computing)
+* installing *source* package ‘paws.machine.learning’ ...
+** this is package ‘paws.machine.learning’ version ‘0.11.0’
+** package ‘paws.machine.learning’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.machine.learning’ as ‘paws.machine.learning_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.machine.learning)
+* installing *source* package ‘paws.management’ ...
+** this is package ‘paws.management’ version ‘0.11.0’
+** package ‘paws.management’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.management’ as ‘paws.management_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.management)
+* installing *source* package ‘paws.networking’ ...
+** this is package ‘paws.networking’ version ‘0.11.0’
+** package ‘paws.networking’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.networking’ as ‘paws.networking_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.networking)
+* installing *source* package ‘paws.security.identity’ ...
+** this is package ‘paws.security.identity’ version ‘0.11.0’
+** package ‘paws.security.identity’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws.security.identity’ as ‘paws.security.identity_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws.security.identity)
+* installing *source* package ‘imageFeatureTCGA’ ...
+** this is package ‘imageFeatureTCGA’ version ‘1.3.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘imageFeatureTCGA’ as ‘imageFeatureTCGA_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (imageFeatureTCGA)
+* installing *source* package ‘sfdep’ ...
+** this is package ‘sfdep’ version ‘0.2.5’
+** package ‘sfdep’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘sfdep’ as ‘sfdep_0.2.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (sfdep)
+* installing *source* package ‘imageTCGAutils’ ...
+** this is package ‘imageTCGAutils’ version ‘1.3.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘imageTCGAutils’ as ‘imageTCGAutils_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (imageTCGAutils)
+* installing *source* package ‘paws’ ...
+** this is package ‘paws’ version ‘0.11.0’
+** package ‘paws’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘paws’ as ‘paws_0.11.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (paws)
+
+The downloaded source packages are in
+	‘/tmp/RtmpsV6pp5/downloaded_packages’
+
+real	6m42.949s
+user	6m17.663s
+sys	0m25.540s
