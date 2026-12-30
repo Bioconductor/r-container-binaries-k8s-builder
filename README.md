@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1071 (50%)
+- **Successfully Built:** 1076 (50%)
 - **Failed:** 8 (0%)
-- **In Progress:** 209
-- **Not Started:** 835
+- **In Progress:** 212
+- **Not Started:** 827
 
-**Progress:** 50%
+**Progress:** 51%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1071)
+## Successfully Built Packages (1076)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILBilling](https://bioconductor.org/packages/3.25/bioc/html/AnVILBilling.html) | [log](logs/AnVILBilling/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBilling) |
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 
-*... and 1021 more ...*
+*... and 1026 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -89,23 +89,21 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (209)
+## In Progress (212)
 - ⏳ `ADImpute`
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
-- ⏳ `BUSseq`
 - ⏳ `BatChef`
+- ⏳ `BioGA`
+- ⏳ `BiocCheck`
+- ⏳ `BiocPkgTools`
 - ⏳ `BreastSubtypeR`
-- ⏳ `CDI`
-- ⏳ `CHETAH`
 - ⏳ `CNORdt`
 - ⏳ `CNORfeeder`
 - ⏳ `CNVRanger`
 - ⏳ `COTAN`
-- ⏳ `CellBench`
 - ⏳ `CellTrails`
 - ⏳ `ClustIRR`
-- ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoGAPS`
 - ⏳ `CorNetto`
 - ⏳ `DeeDeeExperiment`
@@ -127,8 +125,10 @@
 - ⏳ `LoomExperiment`
 - ⏳ `LymphoSeq`
 - ⏳ `MAST`
+- ⏳ `MRManalyzeR`
 - ⏳ `MSstatsBig`
 - ⏳ `MSstatsTMT`
+- ⏳ `MetMashR`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendParquet`
@@ -141,9 +141,9 @@
 - ⏳ `OmniCorr`
 - ⏳ `Pirat`
 
-... and 159 more ...
+... and 162 more ...
 
-## Not Yet Started (835)
+## Not Yet Started (827)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -180,23 +180,23 @@
 - ⏸️ `BicARE`
 - ⏸️ `BindingSiteFinder`
 - ⏸️ `BioCor`
-- ⏸️ `BioGA`
 - ⏸️ `BioNAR`
 - ⏸️ `BioNERO`
 - ⏸️ `BioNet`
 - ⏸️ `Bioc.gff`
-- ⏸️ `BiocCheck`
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocPkgDash`
-- ⏸️ `BiocPkgTools`
 - ⏸️ `BiocSet`
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
 - ⏸️ `CARDspa`
+- ⏸️ `CBNplot`
+- ⏸️ `CCAFE`
+- ⏸️ `CCPROMISE`
 
-... and 785 more ...
+... and 777 more ...
 
 ---
-*Last updated: 2026-12-30 00:42:08 UTC*
+*Last updated: 2026-12-30 00:44:19 UTC*
 *Packages with verified BBS status: 136*
