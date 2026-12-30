@@ -1,0 +1,57 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'SEraster\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'SEraster'
+also installing the dependency ‘CooccurrenceAffinity’
+
+trying URL 'https://cloud.r-project.org/src/contrib/CooccurrenceAffinity_2.0.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/SEraster_1.7.0.tar.gz'
+* installing *source* package ‘CooccurrenceAffinity’ ...
+** this is package ‘CooccurrenceAffinity’ version ‘2.0.0’
+** package ‘CooccurrenceAffinity’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CooccurrenceAffinity’ as ‘CooccurrenceAffinity_2.0.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CooccurrenceAffinity)
+* installing *source* package ‘SEraster’ ...
+** this is package ‘SEraster’ version ‘1.7.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SEraster’ as ‘SEraster_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SEraster)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp1DMW8b/downloaded_packages’
+
+real	0m38.442s
+user	0m33.998s
+sys	0m3.792s

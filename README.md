@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1499 (70%)
+- **Successfully Built:** 1508 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 100
+- **In Progress:** 91
 - **Not Started:** 511
 
 **Progress:** 71%
@@ -16,7 +16,7 @@
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1499)
+## Successfully Built Packages (1508)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1449 more ...*
+*... and 1458 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,16 +94,14 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (100)
+## In Progress (91)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
 - ⏳ `BioNet`
 - ⏳ `BiocSet`
-- ⏳ `CARDspa`
 - ⏳ `CellMentor`
-- ⏳ `ClusterGVis`
 - ⏳ `CoCiteStats`
 - ⏳ `DESpace`
 - ⏳ `DuckDBDataFrame`
@@ -118,7 +116,6 @@
 - ⏳ `LRBaseDbi`
 - ⏳ `LiquidAssociation`
 - ⏳ `MCbiclust`
-- ⏳ `MGnifyR`
 - ⏳ `MLP`
 - ⏳ `MSstatsTMT`
 - ⏳ `MeSHDbi`
@@ -128,15 +125,11 @@
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperiment`
 - ⏳ `NADIA`
-- ⏳ `PACE`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
 - ⏳ `QFeaturesGUI`
 - ⏳ `ROntoTools`
-- ⏳ `SEraster`
-- ⏳ `SanityR`
 - ⏳ `SingleCellSignalR`
-- ⏳ `SpatialArtifacts`
 - ⏳ `SplineDV`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
@@ -145,8 +138,15 @@
 - ⏳ `affylmGUI`
 - ⏳ `annaffy`
 - ⏳ `annotate`
+- ⏳ `apComplex`
+- ⏳ `apbCatalogR`
+- ⏳ `artMS`
+- ⏳ `batchelor`
+- ⏳ `beadarray`
+- ⏳ `biomaRt`
+- ⏳ `cellNexus`
 
-... and 50 more ...
+... and 41 more ...
 
 ## Not Yet Started (511)
 - ⏸️ `ADAMgui`
@@ -203,5 +203,5 @@
 ... and 461 more ...
 
 ---
-*Last updated: 2026-12-30 05:30:47 UTC*
+*Last updated: 2026-12-30 05:37:08 UTC*
 *Packages with verified BBS status: 150*
