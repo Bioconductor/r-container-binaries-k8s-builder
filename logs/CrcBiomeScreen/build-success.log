@@ -1,0 +1,93 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'CrcBiomeScreen\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'CrcBiomeScreen'
+Warning: dependencies ‘microbiome’, ‘phyloseq’ are not available
+also installing the dependencies ‘bigD’, ‘juicyjuice’, ‘gt’
+
+trying URL 'https://cloud.r-project.org/src/contrib/bigD_0.3.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/juicyjuice_0.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/gt_1.4.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CrcBiomeScreen_1.3.0.tar.gz'
+* installing *source* package ‘bigD’ ...
+** this is package ‘bigD’ version ‘0.3.1’
+** package ‘bigD’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘bigD’ as ‘bigD_0.3.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (bigD)
+* installing *source* package ‘juicyjuice’ ...
+** this is package ‘juicyjuice’ version ‘0.1.0’
+** package ‘juicyjuice’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘juicyjuice’ as ‘juicyjuice_0.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (juicyjuice)
+* installing *source* package ‘CrcBiomeScreen’ ...
+** this is package ‘CrcBiomeScreen’ version ‘1.3.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘CrcBiomeScreen’ as ‘CrcBiomeScreen_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (CrcBiomeScreen)
+* installing *source* package ‘gt’ ...
+** this is package ‘gt’ version ‘1.4.0’
+** package ‘gt’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gt’ as ‘gt_1.4.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gt)
+
+The downloaded source packages are in
+	‘/tmp/RtmpztOjoA/downloaded_packages’
+
+real	1m5.414s
+user	0m57.623s
+sys	0m6.222s

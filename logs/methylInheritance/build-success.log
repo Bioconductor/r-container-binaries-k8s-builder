@@ -1,0 +1,140 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'methylInheritance\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'methylInheritance'
+also installing the dependencies ‘rebus.base’, ‘rebus.datetimes’, ‘rebus.numbers’, ‘rebus.unicode’, ‘rebus’, ‘methInheritSim’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rebus.base_0.0-3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rebus.datetimes_0.0-2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rebus.numbers_0.0-1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rebus.unicode_0.0-2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rebus_0.1-3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/methInheritSim_1.37.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/methylInheritance_1.39.0.tar.gz'
+* installing *source* package ‘rebus.base’ ...
+** this is package ‘rebus.base’ version ‘0.0-3’
+** package ‘rebus.base’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebus.base’ as ‘rebus.base_0.0-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebus.base)
+* installing *source* package ‘methInheritSim’ ...
+** this is package ‘methInheritSim’ version ‘1.37.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘methInheritSim’ as ‘methInheritSim_1.37.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (methInheritSim)
+* installing *source* package ‘rebus.datetimes’ ...
+** this is package ‘rebus.datetimes’ version ‘0.0-2.1’
+** package ‘rebus.datetimes’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebus.datetimes’ as ‘rebus.datetimes_0.0-2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebus.datetimes)
+* installing *source* package ‘rebus.numbers’ ...
+** this is package ‘rebus.numbers’ version ‘0.0-1.1’
+** package ‘rebus.numbers’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebus.numbers’ as ‘rebus.numbers_0.0-1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebus.numbers)
+* installing *source* package ‘rebus.unicode’ ...
+** this is package ‘rebus.unicode’ version ‘0.0-2.1’
+** package ‘rebus.unicode’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebus.unicode’ as ‘rebus.unicode_0.0-2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebus.unicode)
+* installing *source* package ‘rebus’ ...
+** this is package ‘rebus’ version ‘0.1-3’
+** package ‘rebus’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘rebus’ as ‘rebus_0.1-3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (rebus)
+* installing *source* package ‘methylInheritance’ ...
+** this is package ‘methylInheritance’ version ‘1.39.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘methylInheritance’ as ‘methylInheritance_1.39.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (methylInheritance)
+
+The downloaded source packages are in
+	‘/tmp/RtmpwPIRJn/downloaded_packages’
+
+real	1m2.306s
+user	0m53.984s
+sys	0m7.755s
