@@ -1,0 +1,40 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GA4GHshiny\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GA4GHshiny'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GA4GHshiny_1.37.0.tar.gz'
+Content type 'application/gzip' length 306026 bytes (298 KB)
+==================================================
+downloaded 298 KB
+
+* installing *source* package ‘GA4GHshiny’ ...
+** this is package ‘GA4GHshiny’ version ‘1.37.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+No methods found in package ‘BiocGenerics’ for request: ‘lengths’ when loading ‘GA4GHclient’
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+No methods found in package ‘BiocGenerics’ for request: ‘lengths’ when loading ‘GA4GHclient’
+** testing if installed package can be loaded from final location
+No methods found in package ‘BiocGenerics’ for request: ‘lengths’ when loading ‘GA4GHclient’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GA4GHshiny’ as ‘GA4GHshiny_1.37.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GA4GHshiny)
+
+The downloaded source packages are in
+	‘/tmp/RtmpOyx1zG/downloaded_packages’
+
+real	0m43.246s
+user	0m35.570s
+sys	0m4.051s
