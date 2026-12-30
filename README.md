@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1964 (92%)
+- **Successfully Built:** 1967 (92%)
 - **Failed:** 22 (1%)
-- **In Progress:** 48
+- **In Progress:** 45
 - **Not Started:** 89
 
 **Progress:** 93%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1964)
+## Successfully Built Packages (1967)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1914 more ...*
+*... and 1917 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,7 +103,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (48)
+## In Progress (45)
 - ⏳ `AHMassBank`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
@@ -128,7 +128,6 @@
 - ⏳ `a4`
 - ⏳ `cellNexus`
 - ⏳ `dbSequence`
-- ⏳ `debrowser`
 - ⏳ `drugTargetInteractions`
 - ⏳ `epivizrData`
 - ⏳ `ggbio`
@@ -136,11 +135,9 @@
 - ⏳ `iSEEhub`
 - ⏳ `karyoploteR`
 - ⏳ `meshr`
-- ⏳ `omicRexposome`
 - ⏳ `phenoTest`
 - ⏳ `pogos`
 - ⏳ `postNet`
-- ⏳ `proBatch`
 - ⏳ `qsmooth`
 - ⏳ `qsvaR`
 - ⏳ `rTRMui`
@@ -208,5 +205,5 @@
 ... and 39 more ...
 
 ---
-*Last updated: 2026-12-30 14:35:45 UTC*
+*Last updated: 2026-12-30 14:36:37 UTC*
 *Packages with verified BBS status: 176*

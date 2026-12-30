@@ -1,0 +1,77 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'debrowser\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'debrowser'
+also installing the dependency ‘ipaddress’
+
+trying URL 'https://cloud.r-project.org/src/contrib/ipaddress_1.0.4.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/debrowser_1.43.0.tar.gz'
+* installing *source* package ‘ipaddress’ ...
+** this is package ‘ipaddress’ version ‘1.0.4’
+** package ‘ipaddress’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c address_ranges.cpp -o address_ranges.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_address.cpp -o ip_address.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_network.cpp -o ip_network.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_to_binary.cpp -o ip_to_binary.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_to_bytes.cpp -o ip_to_bytes.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_to_hex.cpp -o ip_to_hex.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c ip_to_hostname.cpp -o ip_to_hostname.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c masking.cpp -o masking.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c networks.cpp -o networks.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c operators.cpp -o operators.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c reserved.cpp -o reserved.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c reverse_pointer.cpp -o reverse_pointer.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c sample.cpp -o sample.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I../inst/include/ -DASIO_STANDALONE -DASIO_NO_DEPRECATED -I'/mnt/library/AsioHeaders/include' -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -D_LIBCPP_DISABLE_DEPRECATION_WARNINGS -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c sequence.cpp -o sequence.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o ipaddress.so RcppExports.o address_ranges.o ip_address.o ip_network.o ip_to_binary.o ip_to_bytes.o ip_to_hex.o ip_to_hostname.o masking.o networks.o operators.o reserved.o reverse_pointer.o sample.o sequence.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-ipaddress/00new/ipaddress/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘ipaddress’ as ‘ipaddress_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (ipaddress)
+* installing *source* package ‘debrowser’ ...
+** this is package ‘debrowser’ version ‘1.43.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘debrowser’ as ‘debrowser_1.43.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (debrowser)
+
+The downloaded source packages are in
+	‘/tmp/RtmpDjpB9j/downloaded_packages’
+
+real	2m6.364s
+user	1m47.818s
+sys	0m12.142s
