@@ -1,0 +1,73 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'DrugVsDisease\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'DrugVsDisease'
+also installing the dependencies ‘DrugVsDiseasedata’, ‘cMap2data’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/DrugVsDiseasedata_1.51.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/cMap2data_1.51.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/DrugVsDisease_2.57.0.tar.gz'
+* installing *source* package ‘DrugVsDiseasedata’ ...
+** this is package ‘DrugVsDiseasedata’ version ‘1.51.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DrugVsDiseasedata’ as ‘DrugVsDiseasedata_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DrugVsDiseasedata)
+* installing *source* package ‘cMap2data’ ...
+** this is package ‘cMap2data’ version ‘1.51.0’
+** using staged installation
+** data
+*** moving datasets to lazyload DB
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cMap2data’ as ‘cMap2data_1.51.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cMap2data)
+* installing *source* package ‘DrugVsDisease’ ...
+** this is package ‘DrugVsDisease’ version ‘2.57.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘DrugVsDisease’ as ‘DrugVsDisease_2.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (DrugVsDisease)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpa5lsTD/downloaded_packages’
+
+real	0m51.514s
+user	0m44.187s
+sys	0m5.364s
