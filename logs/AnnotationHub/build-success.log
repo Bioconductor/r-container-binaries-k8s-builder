@@ -1,0 +1,80 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'AnnotationHub\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'AnnotationHub'
+Warning: dependency ‘MSnbase’ is not available
+also installing the dependencies ‘rsvg’, ‘ChemmineR’, ‘CompoundDb’
+
+trying URL 'https://cloud.r-project.org/src/contrib/rsvg_2.7.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/ChemmineR_3.67.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/CompoundDb_1.19.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/AnnotationHub_4.5.1.tar.gz'
+* installing *source* package ‘rsvg’ ...
+** this is package ‘rsvg’ version ‘2.7.0’
+** package ‘rsvg’ successfully unpacked and MD5 sums checked
+** using staged installation
+Package librsvg-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `librsvg-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'librsvg-2.0' not found
+Using PKG_CFLAGS=
+Using PKG_LIBS=-lrsvg
+--------------------------- [ANTICONF] --------------------------------
+Configuration failed to find the librsvg-2.0 library. Try installing:
+ * deb: librsvg2-dev (Debian, Ubuntu, etc)
+ * rpm: librsvg2-devel (Fedora, EPEL)
+ * csw: librsvg_dev, sunx11_devel (Solaris)
+ * brew: librsvg (OSX)
+If librsvg-2.0 is already installed, check that 'pkg-config' is in your
+PATH and PKG_CONFIG_PATH contains a librsvg-2.0.pc file. If pkg-config
+is unavailable you can set INCLUDE_DIR and LIB_DIR manually via:
+R CMD INSTALL --configure-vars='INCLUDE_DIR=... LIB_DIR=...'
+-------------------------- [ERROR MESSAGE] ---------------------------
+<stdin>:1:10: fatal error: librsvg/rsvg.h: No such file or directory
+compilation terminated.
+--------------------------------------------------------------------
+ERROR: configuration failed for package ‘rsvg’
+* removing ‘/tmp/library/rsvg’
+* installing *source* package ‘AnnotationHub’ ...
+** this is package ‘AnnotationHub’ version ‘4.5.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘AnnotationHub’ as ‘AnnotationHub_4.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (AnnotationHub)
+ERROR: dependency ‘rsvg’ is not available for package ‘ChemmineR’
+Perhaps try a variation of:
+install.packages('rsvg')
+* removing ‘/tmp/library/ChemmineR’
+ERROR: dependency ‘ChemmineR’ is not available for package ‘CompoundDb’
+Perhaps try a variation of:
+install.packages('ChemmineR')
+* removing ‘/tmp/library/CompoundDb’
+
+The downloaded source packages are in
+	‘/tmp/Rtmpv7ySHc/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘rsvg’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘ChemmineR’ had non-zero exit status
+3: In install.packages(...) :
+  installation of package ‘CompoundDb’ had non-zero exit status
+
+real	0m26.401s
+user	0m19.631s
+sys	0m2.917s
