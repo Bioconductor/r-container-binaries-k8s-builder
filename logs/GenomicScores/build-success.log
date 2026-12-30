@@ -1,0 +1,95 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GenomicScores\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GenomicScores'
+also installing the dependencies ‘phastCons100way.UCSC.hg38’, ‘MafDb.1Kgenomes.phase1.hs37d5’, ‘MafH5.gnomAD.v4.0.GRCh38’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/phastCons100way.UCSC.hg38_3.7.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/MafDb.1Kgenomes.phase1.hs37d5_3.10.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/MafH5.gnomAD.v4.0.GRCh38_3.19.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GenomicScores_2.27.0.tar.gz'
+* installing *source* package ‘GenomicScores’ ...
+** this is package ‘GenomicScores’ version ‘2.27.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GenomicScores’ as ‘GenomicScores_2.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GenomicScores)
+* installing *source* package ‘phastCons100way.UCSC.hg38’ ...
+** this is package ‘phastCons100way.UCSC.hg38’ version ‘3.7.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘phastCons100way.UCSC.hg38’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘phastCons100way.UCSC.hg38’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘phastCons100way.UCSC.hg38’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘phastCons100way.UCSC.hg38’ as ‘phastCons100way.UCSC.hg38_3.7.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (phastCons100way.UCSC.hg38)
+* installing *source* package ‘MafDb.1Kgenomes.phase1.hs37d5’ ...
+** this is package ‘MafDb.1Kgenomes.phase1.hs37d5’ version ‘3.10.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafDb.1Kgenomes.phase1.hs37d5’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafDb.1Kgenomes.phase1.hs37d5’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafDb.1Kgenomes.phase1.hs37d5’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MafDb.1Kgenomes.phase1.hs37d5’ as ‘MafDb.1Kgenomes.phase1.hs37d5_3.10.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MafDb.1Kgenomes.phase1.hs37d5)
+* installing *source* package ‘MafH5.gnomAD.v4.0.GRCh38’ ...
+** this is package ‘MafH5.gnomAD.v4.0.GRCh38’ version ‘3.19.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafH5.gnomAD.v4.0.GRCh38’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafH5.gnomAD.v4.0.GRCh38’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘utils::findMatches’ by ‘S4Vectors::findMatches’ when loading ‘MafH5.gnomAD.v4.0.GRCh38’
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MafH5.gnomAD.v4.0.GRCh38’ as ‘MafH5.gnomAD.v4.0.GRCh38_3.19.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MafH5.gnomAD.v4.0.GRCh38)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp2WeLaq/downloaded_packages’
+
+real	7m24.465s
+user	6m2.766s
+sys	0m49.172s
