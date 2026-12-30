@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2073 (97%)
+- **Successfully Built:** 2076 (97%)
 - **Failed:** 0 (0%)
-- **In Progress:** 0
-- **Not Started:** 50
+- **In Progress:** 25
+- **Not Started:** 22
 
 **Progress:** 97%
 ```
 ████████████████████████████████████████████████░░
 ```
 
-## Successfully Built Packages (2073)
+## Successfully Built Packages (2076)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2023 more ...*
+*... and 2026 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,58 +76,57 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Not Yet Started (50)
-- ⏸️ `ChemmineR`
+## In Progress (25)
+- ⏳ `ChemmineR`
+- ⏳ `MethylMix`
+- ⏳ `MsBackendParquet`
+- ⏳ `NADIA`
+- ⏳ `RAMEN`
+- ⏳ `RBioFormats`
+- ⏳ `SBGNview`
+- ⏳ `TCGAbiolinks`
+- ⏳ `apbCatalogR`
+- ⏳ `cTRAP`
+- ⏳ `ccImpute`
+- ⏳ `cellNexus`
+- ⏳ `cellchatr`
+- ⏳ `cola`
+- ⏳ `cytolib`
+- ⏳ `dbSequence`
+- ⏳ `gVenn`
+- ⏳ `infercnv`
+- ⏳ `martini`
+- ⏳ `postNet`
+- ⏳ `seqsetvis`
+- ⏳ `spatialHeatmap`
+- ⏳ `spatialdataR`
+- ⏳ `spicyR`
+- ⏳ `ssPATHS`
+
+## Not Yet Started (22)
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
-- ⏸️ `DuckDBDataFrame`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
-- ⏸️ `GSVA`
-- ⏸️ `HTAN`
 - ⏸️ `MetID`
 - ⏸️ `MetaboAnnotation`
-- ⏸️ `MethylMix`
-- ⏸️ `MsBackendParquet`
-- ⏸️ `NADIA`
-- ⏸️ `RAMEN`
-- ⏸️ `RBioFormats`
-- ⏸️ `SBGNview`
 - ⏸️ `Statial`
 - ⏸️ `TBSignatureProfiler`
-- ⏸️ `TCGAbiolinks`
 - ⏸️ `TENET`
-- ⏸️ `apbCatalogR`
 - ⏸️ `atacInferCnv`
 - ⏸️ `bioassayR`
-- ⏸️ `cTRAP`
-- ⏸️ `ccImpute`
-- ⏸️ `cellNexus`
-- ⏸️ `cellchatr`
-- ⏸️ `cola`
 - ⏸️ `consensusOV`
 - ⏸️ `ctdR`
 - ⏸️ `customCMPdb`
-- ⏸️ `cytolib`
-- ⏸️ `dbSequence`
 - ⏸️ `eiR`
 - ⏸️ `fmcsR`
-- ⏸️ `gVenn`
-- ⏸️ `infercnv`
 - ⏸️ `islify`
-- ⏸️ `martini`
 - ⏸️ `miRLAB`
 - ⏸️ `oppar`
 - ⏸️ `plaid`
-- ⏸️ `postNet`
-- ⏸️ `seqsetvis`
-- ⏸️ `spatialHeatmap`
-- ⏸️ `spatialdataR`
-- ⏸️ `spicyR`
-- ⏸️ `ssPATHS`
 
 ---
-*Last updated: 2026-12-30 22:12:26 UTC*
+*Last updated: 2026-12-30 22:13:48 UTC*
 *Packages with verified BBS status: 185*
