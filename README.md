@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1864 (87%)
-- **Failed:** 18 (0%)
-- **In Progress:** 103
+- **Successfully Built:** 1866 (87%)
+- **Failed:** 19 (0%)
+- **In Progress:** 100
 - **Not Started:** 138
 
 **Progress:** 88%
@@ -16,7 +16,7 @@
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (1864)
+## Successfully Built Packages (1866)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1814 more ...*
+*... and 1816 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (18)
+## Failed Packages (19)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -96,10 +96,11 @@
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
+| [spatialdataR](https://bioconductor.org/packages/3.25/bioc/html/spatialdataR.html) | [log](logs/spatialdataR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialdataR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (103)
+## In Progress (100)
 - ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -120,7 +121,6 @@
 - ⏳ `ExperimentHubData`
 - ⏳ `GDCRNATools`
 - ⏳ `GPlinksR`
-- ⏳ `GSEABenchmarkeR`
 - ⏳ `GSRI`
 - ⏳ `GSVA`
 - ⏳ `GeneMeta`
@@ -137,7 +137,6 @@
 - ⏳ `NADIA`
 - ⏳ `NBAMSeq`
 - ⏳ `PECA`
-- ⏳ `PscanR`
 - ⏳ `RAIDS`
 - ⏳ `RITAN`
 - ⏳ `RUVSeq`
@@ -150,8 +149,10 @@
 - ⏳ `a4Base`
 - ⏳ `annmap`
 - ⏳ `arrayQualityMetrics`
+- ⏳ `biovizBase`
+- ⏳ `broadSeq`
 
-... and 53 more ...
+... and 50 more ...
 
 ## Not Yet Started (138)
 - ⏸️ `ADaCGH2`
@@ -208,5 +209,5 @@
 ... and 88 more ...
 
 ---
-*Last updated: 2026-12-30 13:39:40 UTC*
-*Packages with verified BBS status: 166*
+*Last updated: 2026-12-30 13:40:41 UTC*
+*Packages with verified BBS status: 167*
