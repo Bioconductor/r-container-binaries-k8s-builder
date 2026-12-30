@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1418 (66%)
 - **Failed:** 13 (0%)
-- **In Progress:** 100
-- **Not Started:** 592
+- **In Progress:** 111
+- **Not Started:** 581
 
 **Progress:** 67%
 ```
@@ -94,8 +94,9 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (100)
+## In Progress (111)
 - ⏳ `AnnotationDbi`
+- ⏳ `ArrayExpress`
 - ⏳ `Banksy`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
@@ -113,6 +114,7 @@
 - ⏳ `ExperimentSubset`
 - ⏳ `FELLA`
 - ⏳ `HTAN`
+- ⏳ `ITALICS`
 - ⏳ `KEGGemUP`
 - ⏳ `MGnifyR`
 - ⏳ `MSstatsTMT`
@@ -142,13 +144,11 @@
 - ⏳ `bHIVE`
 - ⏳ `cellNexus`
 - ⏳ `clusterSeq`
-- ⏳ `concordexR`
-- ⏳ `crossarrayEWAS`
-- ⏳ `enrichmet`
+- ⏳ `cn.farms`
 
-... and 50 more ...
+... and 61 more ...
 
-## Not Yet Started (592)
+## Not Yet Started (581)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -162,7 +162,6 @@
 - ⏸️ `AnnotationForge`
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
-- ⏸️ `ArrayExpress`
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
@@ -199,9 +198,10 @@
 - ⏸️ `CeTF`
 - ⏸️ `CellMentor`
 - ⏸️ `CellMixS`
+- ⏸️ `ChIPexoQual`
 
-... and 542 more ...
+... and 531 more ...
 
 ---
-*Last updated: 2026-12-30 03:11:24 UTC*
+*Last updated: 2026-12-30 03:12:58 UTC*
 *Packages with verified BBS status: 148*
