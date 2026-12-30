@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1261 (59%)
+- **Successfully Built:** 1269 (59%)
 - **Failed:** 11 (0%)
-- **In Progress:** 139
-- **Not Started:** 712
+- **In Progress:** 132
+- **Not Started:** 711
 
-**Progress:** 59%
+**Progress:** 60%
 ```
-█████████████████████████████░░░░░░░░░░░░░░░░░░░░░
+██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1261)
+## Successfully Built Packages (1269)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1211 more ...*
+*... and 1219 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -92,7 +92,7 @@
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (139)
+## In Progress (132)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BSgenome`
@@ -144,9 +144,9 @@
 - ⏳ `SpatialDecon`
 - ⏳ `SpatialExperiment`
 
-... and 89 more ...
+... and 82 more ...
 
-## Not Yet Started (712)
+## Not Yet Started (711)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -198,8 +198,8 @@
 - ⏸️ `CODEX`
 - ⏸️ `CPTACdata`
 
-... and 662 more ...
+... and 661 more ...
 
 ---
-*Last updated: 2026-12-30 02:03:10 UTC*
+*Last updated: 2026-12-30 02:04:31 UTC*
 *Packages with verified BBS status: 143*
