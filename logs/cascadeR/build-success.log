@@ -1,0 +1,162 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'cascadeR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'cascadeR'
+Warning: dependency ‘scran’ is not available
+also installing the dependencies ‘billboarder’, ‘scrypt’, ‘shinymanager’
+
+trying URL 'https://cloud.r-project.org/src/contrib/billboarder_0.6.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/scrypt_0.1.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/shinymanager_1.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cascadeR_0.99.3.tar.gz'
+* installing *source* package ‘billboarder’ ...
+** this is package ‘billboarder’ version ‘0.6.0’
+** package ‘billboarder’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘billboarder’ as ‘billboarder_0.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (billboarder)
+* installing *source* package ‘scrypt’ ...
+** this is package ‘scrypt’ version ‘0.1.6’
+** package ‘scrypt’ successfully unpacked and MD5 sums checked
+** using staged installation
++ : /usr/local/lib/R
++ test -z /usr/local/lib/R
++ /usr/local/lib/R/bin/R CMD config CC
++ CC=gcc
++ /usr/local/lib/R/bin/R CMD config CFLAGS
++ CFLAGS=-g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g
++ /usr/local/lib/R/bin/R CMD config CPPFLAGS
++ CPPFLAGS=-I/usr/local/include
++ export CC
++ export CFLAGS
++ export CPPFLAGS
++ cd src/scrypt-1.1.6/
++ chmod +x ./configure
++ cd src/scrypt-1.1.6/
++ ./configure
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for err.h... yes
+checking for sys/endian.h... no
+checking for sys/sysinfo.h... yes
+checking for clock_gettime in -lrt... yes
+checking for clock_gettime... yes
+checking for sysinfo... yes
+checking for posix_memalign... yes
+checking for struct sysinfo... yes
+checking for struct sysinfo.mem_unit... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+** libs
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c scrypt-1.1.6/lib/crypto/sha256.c -o scrypt-1.1.6/lib/crypto/sha256.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c scrypt-1.1.6/lib/crypto/crypto_scrypt-ref.c -o scrypt-1.1.6/lib/crypto/crypto_scrypt-ref.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c scrypt.cpp -o scrypt.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c base64.cpp -o base64.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -I./scrypt-1.1.6/ -I./scrypt-1.1.6/lib -I./scrypt-1.1.6/lib/util -DHAVE_CONFIG_H -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c util.cpp -o util.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o scrypt.so scrypt-1.1.6/lib/crypto/sha256.o scrypt-1.1.6/lib/crypto/crypto_scrypt-ref.o RcppExports.o scrypt.o base64.o util.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-scrypt/00new/scrypt/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘scrypt’ as ‘scrypt_0.1.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (scrypt)
+* installing *source* package ‘cascadeR’ ...
+** this is package ‘cascadeR’ version ‘0.99.3’
+** using non-staged installation via StagedInstall field
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded
+* SHA256 sums
+* creating tarball
+packaged installation of ‘cascadeR’ as ‘cascadeR_0.99.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (cascadeR)
+* installing *source* package ‘shinymanager’ ...
+** this is package ‘shinymanager’ version ‘1.2.0’
+** package ‘shinymanager’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘shinymanager’ as ‘shinymanager_1.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (shinymanager)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4PO3ph/downloaded_packages’
+
+real	1m8.259s
+user	0m56.134s
+sys	0m8.979s
