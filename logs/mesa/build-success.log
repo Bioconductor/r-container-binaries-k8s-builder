@@ -1,0 +1,75 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'mesa\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'mesa'
+also installing the dependencies ‘modelenv’, ‘workflows’
+
+trying URL 'https://cloud.r-project.org/src/contrib/modelenv_0.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/workflows_1.3.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/mesa_1.1.0.tar.gz'
+* installing *source* package ‘modelenv’ ...
+** this is package ‘modelenv’ version ‘0.2.0’
+** package ‘modelenv’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘modelenv’ as ‘modelenv_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (modelenv)
+* installing *source* package ‘mesa’ ...
+** this is package ‘mesa’ version ‘1.1.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘mesa’ as ‘mesa_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (mesa)
+* installing *source* package ‘workflows’ ...
+** this is package ‘workflows’ version ‘1.3.0’
+** package ‘workflows’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘workflows’ as ‘workflows_1.3.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (workflows)
+
+The downloaded source packages are in
+	‘/tmp/RtmpC6uLhs/downloaded_packages’
+
+real	0m59.911s
+user	0m52.957s
+sys	0m5.099s
