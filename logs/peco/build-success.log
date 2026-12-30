@@ -1,0 +1,148 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'peco\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'peco'
+also installing the dependencies ‘geigen’, ‘circular’, ‘conicfit’, ‘genlasso’
+
+trying URL 'https://cloud.r-project.org/src/contrib/geigen_2.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/circular_0.5-2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/conicfit_1.0.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/genlasso_1.6.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/peco_1.27.0.tar.gz'
+* installing *source* package ‘geigen’ ...
+** this is package ‘geigen’ version ‘2.4’
+** package ‘geigen’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gfortran  -fpic  -g -O2  -c dggsvd3.f -o dggsvd3.o
+gfortran  -fpic  -g -O2  -c dggsvp3.f -o dggsvp3.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gfortran  -fpic  -g -O2  -c xdgges.f -o xdgges.o
+gfortran  -fpic  -g -O2  -c xdggev.f -o xdggev.o
+gfortran  -fpic  -g -O2  -c xdggsvd.f -o xdggsvd.o
+gfortran  -fpic  -g -O2  -c xzgges.f -o xzgges.o
+gfortran  -fpic  -g -O2  -c xzggev.f -o xzggev.o
+gfortran  -fpic  -g -O2  -c xzggsvd.f -o xzggsvd.o
+gfortran  -fpic  -g -O2  -c zggsvdall.f -o zggsvdall.o
+gfortran  -fpic  -g -O2  -c zhegall.f -o zhegall.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o geigen.so dggsvd3.o dggsvp3.o init.o xdgges.o xdggev.o xdggsvd.o xzgges.o xzggev.o xzggsvd.o zggsvdall.o zhegall.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-geigen/00new/geigen/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘geigen’ as ‘geigen_2.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (geigen)
+* installing *source* package ‘circular’ ...
+** this is package ‘circular’ version ‘0.5-2’
+** package ‘circular’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c distance.c -o distance.o
+gfortran  -fpic  -g -O2  -c dwrappednormal.f -o dwrappednormal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mean.circular.c -o mean.circular.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c median.circular.c -o median.circular.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c medianHL.circular.c -o medianHL.circular.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c minuspipluspi.c -o minuspipluspi.o
+gfortran  -fpic  -g -O2  -c mle.wrappednormal.f -o mle.wrappednormal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c rvonmises.c -o rvonmises.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c weighted.mean.circular.c -o weighted.mean.circular.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o circular.so distance.o dwrappednormal.o init.o mean.circular.o median.circular.o medianHL.circular.o minuspipluspi.o mle.wrappednormal.o rvonmises.o weighted.mean.circular.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-circular/00new/circular/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘circular’ as ‘circular_0.5-2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (circular)
+* installing *source* package ‘genlasso’ ...
+** this is package ‘genlasso’ version ‘1.6.1’
+** package ‘genlasso’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c matrixcomps.c -o matrixcomps.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o genlasso.so init.o matrixcomps.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-genlasso/00new/genlasso/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘genlasso’ as ‘genlasso_1.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (genlasso)
+* installing *source* package ‘conicfit’ ...
+** this is package ‘conicfit’ version ‘1.0.4’
+** package ‘conicfit’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** demo
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘conicfit’ as ‘conicfit_1.0.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (conicfit)
+* installing *source* package ‘peco’ ...
+** this is package ‘peco’ version ‘1.27.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘peco’ as ‘peco_1.27.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (peco)
+
+The downloaded source packages are in
+	‘/tmp/RtmprOPRf9/downloaded_packages’
+
+real	0m51.833s
+user	0m42.960s
+sys	0m6.192s
