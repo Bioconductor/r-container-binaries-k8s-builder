@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1648 (77%)
+- **Successfully Built:** 1651 (77%)
 - **Failed:** 15 (0%)
-- **In Progress:** 103
-- **Not Started:** 357
+- **In Progress:** 108
+- **Not Started:** 349
 
 **Progress:** 78%
 ```
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1648)
+## Successfully Built Packages (1651)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1598 more ...*
+*... and 1601 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,10 +96,12 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (103)
+## In Progress (108)
+- ⏳ `APL`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BLMA`
+- ⏳ `BgeeDB`
 - ⏳ `BioNAR`
 - ⏳ `CEMiTool`
 - ⏳ `CNEr`
@@ -128,11 +130,12 @@
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
+- ⏳ `OmaDB`
 - ⏳ `PREDA`
 - ⏳ `PinPath`
 - ⏳ `RFLOMICS`
+- ⏳ `ReactomePA`
 - ⏳ `SemDist`
-- ⏳ `SingleCellSignalR`
 - ⏳ `TiDEomics`
 - ⏳ `TraianProt`
 - ⏳ `UMI4Cats`
@@ -144,17 +147,13 @@
 - ⏳ `artMS`
 - ⏳ `augere.solo`
 - ⏳ `bambu`
-- ⏳ `beadarray`
-- ⏳ `biomaRt`
-- ⏳ `blase`
 
-... and 53 more ...
+... and 58 more ...
 
-## Not Yet Started (357)
+## Not Yet Started (349)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
-- ⏸️ `APL`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
 - ⏸️ `AUCell`
@@ -164,7 +163,6 @@
 - ⏸️ `BOBaFIT`
 - ⏸️ `BatchVaria`
 - ⏸️ `BgeeCall`
-- ⏸️ `BgeeDB`
 - ⏸️ `BiSeq`
 - ⏸️ `BicARE`
 - ⏸️ `BioCor`
@@ -201,9 +199,11 @@
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
+- ⏸️ `EDASeq`
+- ⏸️ `EGSEA`
 
-... and 307 more ...
+... and 299 more ...
 
 ---
-*Last updated: 2026-12-30 10:02:27 UTC*
+*Last updated: 2026-12-30 10:04:13 UTC*
 *Packages with verified BBS status: 156*
