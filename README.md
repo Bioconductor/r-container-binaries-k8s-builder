@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1511 (71%)
+- **Successfully Built:** 1513 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 89
-- **Not Started:** 510
+- **In Progress:** 101
+- **Not Started:** 496
 
 **Progress:** 71%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1511)
+## Successfully Built Packages (1513)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1461 more ...*
+*... and 1463 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (89)
+## In Progress (101)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -102,6 +102,7 @@
 - ⏳ `BioNet`
 - ⏳ `BiocSet`
 - ⏳ `CellMentor`
+- ⏳ `CellMixS`
 - ⏳ `CoCiteStats`
 - ⏳ `DESpace`
 - ⏳ `DuckDBDataFrame`
@@ -115,7 +116,9 @@
 - ⏳ `KEGGlincs`
 - ⏳ `LRBaseDbi`
 - ⏳ `LiquidAssociation`
+- ⏳ `M3Drop`
 - ⏳ `MCbiclust`
+- ⏳ `MEB`
 - ⏳ `MLP`
 - ⏳ `MSstatsTMT`
 - ⏳ `MeSHDbi`
@@ -132,23 +135,20 @@
 - ⏳ `SingleCellSignalR`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
+- ⏳ `VAExprs`
 - ⏳ `XeniumIO`
 - ⏳ `adSplit`
 - ⏳ `affylmGUI`
+- ⏳ `airpart`
 - ⏳ `annaffy`
 - ⏳ `annotate`
 - ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
-- ⏳ `beadarray`
-- ⏳ `biomaRt`
-- ⏳ `cellNexus`
-- ⏳ `chipenrich`
-- ⏳ `clusterSeq`
 
-... and 39 more ...
+... and 51 more ...
 
-## Not Yet Started (510)
+## Not Yet Started (496)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -190,7 +190,6 @@
 - ⏸️ `CaMutQC`
 - ⏸️ `Category`
 - ⏸️ `CeTF`
-- ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
 - ⏸️ `ChIPseeker`
 - ⏸️ `ChromHeatMap`
@@ -199,9 +198,10 @@
 - ⏸️ `CleanUpRNAseq`
 - ⏸️ `ClonalSim`
 - ⏸️ `CoSIA`
+- ⏸️ `Cogito`
 
-... and 460 more ...
+... and 446 more ...
 
 ---
-*Last updated: 2026-12-30 05:39:25 UTC*
+*Last updated: 2026-12-30 05:41:28 UTC*
 *Packages with verified BBS status: 150*
