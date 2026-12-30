@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1490 (70%)
 - **Failed:** 13 (0%)
-- **In Progress:** 108
-- **Not Started:** 512
+- **In Progress:** 109
+- **Not Started:** 511
 
 **Progress:** 70%
 ```
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (108)
+## In Progress (109)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -137,6 +137,7 @@
 - ⏳ `ROntoTools`
 - ⏳ `SEraster`
 - ⏳ `SanityR`
+- ⏳ `SingleCellSignalR`
 - ⏳ `SpatialArtifacts`
 - ⏳ `SplineDV`
 - ⏳ `SubCellBarCode`
@@ -144,11 +145,10 @@
 - ⏳ `XeniumIO`
 - ⏳ `adSplit`
 - ⏳ `affylmGUI`
-- ⏳ `annaffy`
 
-... and 58 more ...
+... and 59 more ...
 
-## Not Yet Started (512)
+## Not Yet Started (511)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `ClonalSim`
 - ⏸️ `CoSIA`
 
-... and 462 more ...
+... and 461 more ...
 
 ---
-*Last updated: 2026-12-30 05:17:59 UTC*
+*Last updated: 2026-12-30 05:18:52 UTC*
 *Packages with verified BBS status: 150*
