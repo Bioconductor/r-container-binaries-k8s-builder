@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1461 (68%)
+- **Successfully Built:** 1462 (68%)
 - **Failed:** 13 (0%)
-- **In Progress:** 80
+- **In Progress:** 79
 - **Not Started:** 569
 
 **Progress:** 69%
@@ -16,7 +16,7 @@
 ██████████████████████████████████░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1461)
+## Successfully Built Packages (1462)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1411 more ...*
+*... and 1412 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (80)
+## In Progress (79)
 - ⏳ `AnnotationDbi`
 - ⏳ `BulkSignalR`
 - ⏳ `CARDspa`
@@ -122,7 +122,6 @@
 - ⏳ `SingleR`
 - ⏳ `SpatialArtifacts`
 - ⏳ `SplineDV`
-- ⏳ `SpotClean`
 - ⏳ `VisiumIO`
 - ⏳ `alabaster.spatial`
 - ⏳ `apbCatalogR`
@@ -145,8 +144,9 @@
 - ⏳ `metabolomicsWorkbenchR`
 - ⏳ `mspms`
 - ⏳ `msqrob2`
+- ⏳ `multipointR`
 
-... and 30 more ...
+... and 29 more ...
 
 ## Not Yet Started (569)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 519 more ...
 
 ---
-*Last updated: 2026-12-30 04:44:31 UTC*
+*Last updated: 2026-12-30 04:45:21 UTC*
 *Packages with verified BBS status: 149*
