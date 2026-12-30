@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1723 (81%)
+- **Successfully Built:** 1725 (81%)
 - **Failed:** 18 (0%)
-- **In Progress:** 122
+- **In Progress:** 120
 - **Not Started:** 260
 
 **Progress:** 82%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1723)
+## Successfully Built Packages (1725)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1673 more ...*
+*... and 1675 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
 | [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
@@ -58,6 +57,7 @@
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
 | [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
+| [vsclust](https://bioconductor.org/packages/3.25/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
 | [wSIR](https://bioconductor.org/packages/3.25/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wSIR) |
 | [waddR](https://bioconductor.org/packages/3.25/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/waddR) |
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (122)
+## In Progress (120)
 - ⏳ `AnnotationForge`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
@@ -151,7 +151,7 @@
 - ⏳ `SPONGE`
 - ⏳ `SWATH2stats`
 
-... and 72 more ...
+... and 70 more ...
 
 ## Not Yet Started (260)
 - ⏸️ `ADaCGH2`
@@ -208,5 +208,5 @@
 ... and 210 more ...
 
 ---
-*Last updated: 2026-12-30 11:34:48 UTC*
-*Packages with verified BBS status: 160*
+*Last updated: 2026-12-30 11:36:18 UTC*
+*Packages with verified BBS status: 161*
