@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1285 (60%)
-- **Failed:** 12 (0%)
-- **In Progress:** 119
-- **Not Started:** 707
+- **Successfully Built:** 1296 (61%)
+- **Failed:** 13 (0%)
+- **In Progress:** 138
+- **Not Started:** 676
 
 **Progress:** 61%
 ```
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1285)
+## Successfully Built Packages (1296)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1235 more ...*
+*... and 1246 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [yamss](https://bioconductor.org/packages/3.25/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 
-## Failed Packages (12)
+## Failed Packages (13)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -91,16 +91,17 @@
 | [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
 | [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
+| [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (119)
+## In Progress (138)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
 - ⏳ `BiocPkgTools`
-- ⏳ `BreastSubtypeR`
 - ⏳ `CNORdt`
+- ⏳ `CODEX`
 - ⏳ `CRISPRball`
 - ⏳ `CorNetto`
 - ⏳ `CrcBiomeScreen`
@@ -110,10 +111,11 @@
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ExCluster`
+- ⏳ `GOTHiC`
 - ⏳ `GeDi`
 - ⏳ `GraphExperiment`
+- ⏳ `GreyListChIP`
 - ⏳ `HoloFoodR`
-- ⏳ `InTAD`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
 - ⏳ `MGnifyR`
@@ -122,32 +124,31 @@
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
-- ⏳ `MotifDb`
+- ⏳ `Motif2Site`
+- ⏳ `MotifPeeker`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
-- ⏳ `PAST`
+- ⏳ `ORFhunteR`
 - ⏳ `PICB`
-- ⏳ `PMScanR`
-- ⏳ `PostChicago`
 - ⏳ `QFeatures`
-- ⏳ `RBPEqBind`
+- ⏳ `RBPSpecificity`
 - ⏳ `RJMCMCNucleosomes`
 - ⏳ `RUCova`
 - ⏳ `Rbec`
 - ⏳ `ReUseData`
 - ⏳ `SCANVIS`
 - ⏳ `SCArray`
+- ⏳ `SCOPE`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
+- ⏳ `STADyUM`
 - ⏳ `SimFFPE`
 - ⏳ `SingleR`
-- ⏳ `SpatialDecon`
-- ⏳ `SpatialExperiment`
 
-... and 69 more ...
+... and 88 more ...
 
-## Not Yet Started (707)
+## Not Yet Started (676)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -164,13 +165,10 @@
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
 - ⏸️ `BBCAnalyzer`
-- ⏸️ `BEAT`
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `BSgenomeForge`
 - ⏸️ `Banksy`
-- ⏸️ `Basic4Cseq`
 - ⏸️ `BatchVaria`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
@@ -196,11 +194,14 @@
 - ⏸️ `CNEr`
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
-- ⏸️ `CODEX`
 - ⏸️ `CPTACdata`
+- ⏸️ `CRISPRseek`
+- ⏸️ `CSSQ`
+- ⏸️ `CTSV`
+- ⏸️ `CTdata`
 
-... and 657 more ...
+... and 626 more ...
 
 ---
-*Last updated: 2026-12-30 02:09:30 UTC*
-*Packages with verified BBS status: 144*
+*Last updated: 2026-12-30 02:12:20 UTC*
+*Packages with verified BBS status: 145*
