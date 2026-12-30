@@ -1,0 +1,208 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'MicroBioMeta\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'MicroBioMeta'
+Warning: dependencies ‘phyloseq’, ‘microbiome’ are not available
+also installing the dependencies ‘FD’, ‘picante’, ‘hillR’, ‘hilldiv3’, ‘betapart’, ‘geosphere’
+
+trying URL 'https://cloud.r-project.org/src/contrib/FD_1.0-12.6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/picante_1.8.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/hillR_0.7.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/hilldiv3_3.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/betapart_1.6.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/geosphere_1.6-8.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MicroBioMeta_0.99.5.tar.gz'
+* installing *source* package ‘FD’ ...
+** this is package ‘FD’ version ‘1.0-12.6’
+** package ‘FD’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using Fortran compiler: ‘GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gowdisC.c -o gowdisC.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+gfortran  -fpic  -g -O2  -c itscale5.f -o itscale5.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o FD.so gowdisC.o init.o itscale5.o -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-FD/00new/FD/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FD’ as ‘FD_1.0-12.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FD)
+* installing *source* package ‘picante’ ...
+** this is package ‘picante’ version ‘1.8.4’
+** package ‘picante’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c picante.c -o picante.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c picante_init.c -o picante_init.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o picante.so picante.o picante_init.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-picante/00new/picante/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘picante’ as ‘picante_1.8.4_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (picante)
+* installing *source* package ‘hilldiv3’ ...
+** this is package ‘hilldiv3’ version ‘3.2.1’
+** package ‘hilldiv3’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hilldiv3’ as ‘hilldiv3_3.2.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hilldiv3)
+* installing *source* package ‘geosphere’ ...
+** this is package ‘geosphere’ version ‘1.6-8’
+** package ‘geosphere’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Accumulator.cpp -o Accumulator.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c AuxAngle.cpp -o AuxAngle.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c AuxLatitude.cpp -o AuxLatitude.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c DAuxLatitude.cpp -o DAuxLatitude.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c DST.cpp -o DST.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c EllipticFunction.cpp -o EllipticFunction.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Geodesic.cpp -o Geodesic.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c GeodesicExact.cpp -o GeodesicExact.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c GeodesicLine.cpp -o GeodesicLine.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c GeodesicLineExact.cpp -o GeodesicLineExact.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Intersect.cpp -o Intersect.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Math.cpp -o Math.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c OSGB.cpp -o OSGB.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c PolygonArea.cpp -o PolygonArea.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Rhumb.cpp -o Rhumb.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c TransverseMercator.cpp -o TransverseMercator.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c TransverseMercatorExact.cpp -o TransverseMercatorExact.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Utility.cpp -o Utility.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c a_dist.c -o a_dist.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c a_geodesic.cpp -o a_geodesic.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c a_geolib.cpp -o a_geolib.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c a_util.c -o a_util.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o geosphere.so Accumulator.o AuxAngle.o AuxLatitude.o DAuxLatitude.o DST.o EllipticFunction.o Geodesic.o GeodesicExact.o GeodesicLine.o GeodesicLineExact.o Intersect.o Math.o OSGB.o PolygonArea.o RcppExports.o Rhumb.o TransverseMercator.o TransverseMercatorExact.o Utility.o a_dist.o a_geodesic.o a_geolib.o a_util.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-geosphere/00new/geosphere/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+in method for ‘areaPolygon’ with signature ‘x="SpatVector"’: no definition for class “SpatVector”
+in method for ‘areaPolygon’ with signature ‘x="sf"’: no definition for class “sf”
+in method for ‘areaPolygon’ with signature ‘x="SpatialPolygons"’: no definition for class “SpatialPolygons”
+in method for ‘centroid’ with signature ‘x="SpatialPolygons"’: no definition for class “SpatialPolygons”
+in method for ‘perimeter’ with signature ‘x="SpatialPolygons"’: no definition for class “SpatialPolygons”
+in method for ‘perimeter’ with signature ‘x="SpatialLines"’: no definition for class “SpatialLines”
+in method for ‘span’ with signature ‘x="SpatialPolygons"’: no definition for class “SpatialPolygons”
+in method for ‘span’ with signature ‘x="sf"’: no definition for class “sf”
+in method for ‘span’ with signature ‘x="SpatVector"’: no definition for class “SpatVector”
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘geosphere’ as ‘geosphere_1.6-8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (geosphere)
+* installing *source* package ‘hillR’ ...
+** this is package ‘hillR’ version ‘0.7.0’
+** package ‘hillR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hillR’ as ‘hillR_0.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hillR)
+* installing *source* package ‘betapart’ ...
+** this is package ‘betapart’ version ‘1.6.1’
+** package ‘betapart’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘betapart’ as ‘betapart_1.6.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (betapart)
+* installing *source* package ‘MicroBioMeta’ ...
+** this is package ‘MicroBioMeta’ version ‘0.99.5’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MicroBioMeta’ as ‘MicroBioMeta_0.99.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MicroBioMeta)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp8hWnoc/downloaded_packages’
+
+real	1m10.342s
+user	1m0.473s
+sys	0m9.428s

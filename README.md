@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1517 (71%)
+- **Successfully Built:** 1521 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 98
+- **In Progress:** 94
 - **Not Started:** 495
 
 **Progress:** 72%
@@ -16,7 +16,7 @@
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1517)
+## Successfully Built Packages (1521)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1467 more ...*
+*... and 1471 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
 | [uSORT](https://bioconductor.org/packages/3.25/bioc/html/uSORT.html) | [log](logs/uSORT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/uSORT) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
 | [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
@@ -71,6 +70,7 @@
 | [wpm](https://bioconductor.org/packages/3.25/bioc/html/wpm.html) | [log](logs/wpm/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wpm) |
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
 | [xcore](https://bioconductor.org/packages/3.25/bioc/html/xcore.html) | [log](logs/xcore/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xcore) |
+| [xenLite](https://bioconductor.org/packages/3.25/bioc/html/xenLite.html) | [log](logs/xenLite/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xenLite) |
 | [xmapbridge](https://bioconductor.org/packages/3.25/bioc/html/xmapbridge.html) | [log](logs/xmapbridge/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/xmapbridge) |
 | [yamss](https://bioconductor.org/packages/3.25/bioc/html/yamss.html) | [log](logs/yamss/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/yamss) |
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (98)
+## In Progress (94)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -124,7 +124,6 @@
 - ⏳ `MeSHDbi`
 - ⏳ `MesKit`
 - ⏳ `MiRaGE`
-- ⏳ `MicroBioMeta`
 - ⏳ `MsBackendParquet`
 - ⏳ `MsExperiment`
 - ⏳ `NADIA`
@@ -145,8 +144,9 @@
 - ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
+- ⏳ `augere.solo`
 
-... and 48 more ...
+... and 44 more ...
 
 ## Not Yet Started (495)
 - ⏸️ `ADAMgui`
@@ -203,5 +203,5 @@
 ... and 445 more ...
 
 ---
-*Last updated: 2026-12-30 06:23:12 UTC*
-*Packages with verified BBS status: 150*
+*Last updated: 2026-12-30 06:38:04 UTC*
+*Packages with verified BBS status: 151*
