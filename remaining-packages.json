@@ -1,7 +1,6 @@
 {
   "ACE": [
-    "QDNAseq",
-    "Rsamtools"
+    "QDNAseq"
   ],
   "ADAM": [
     "KEGGREST",
@@ -30,7 +29,6 @@
     "AnnotationHubData",
     "AnnotationHub",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "BiocCheck",
     "AnnotationDbi",
@@ -56,7 +54,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "Gviz",
-    "Rsamtools",
     "KEGGREST",
     "rtracklayer",
     "biomaRt",
@@ -85,7 +82,6 @@
     "ggbio",
     "genefilter",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -108,7 +104,6 @@
   "AnnotationHubData": [
     "AnnotationHub",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "BiocCheck",
     "AnnotationDbi",
@@ -123,7 +118,6 @@
   "AssessORF": [],
   "BBCAnalyzer": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -134,7 +128,6 @@
   "BEAT": [
     "ShortRead",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments",
     "rtracklayer"
   ],
@@ -155,7 +148,6 @@
     "ggbio",
     "plyranges",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -168,35 +160,29 @@
   ],
   "BSgenome": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "BSgenomeForge": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "BaalChIP": [
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "BamScaleR": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "Banksy": [
     "SpatialExperiment"
   ],
   "Basic4Cseq": [
     "GenomicAlignments",
-    "Rsamtools",
     "BSgenome",
     "rtracklayer"
   ],
   "BasicSTARRseq": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "BatChef": [],
   "BatchVaria": [
@@ -212,7 +198,6 @@
     "rtracklayer",
     "txdbmaker",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
@@ -225,7 +210,6 @@
   "BiSeq": [
     "rtracklayer",
     "globaltest",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "annotate",
@@ -240,7 +224,6 @@
   "BindingSiteFinder": [
     "rtracklayer",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "KEGGREST"
@@ -267,9 +250,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "Bioc.gff": [
-    "Rsamtools"
-  ],
+  "Bioc.gff": [],
   "BiocCheck": [],
   "BiocHubsShiny": [
     "AnnotationHub",
@@ -299,7 +280,6 @@
     "biovizBase",
     "ggbio",
     "annotate",
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -326,7 +306,6 @@
   ],
   "CCAFE": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -359,7 +338,6 @@
     "GenomicAlignments",
     "annotate",
     "KEGGREST",
-    "Rsamtools",
     "AnnotationDbi"
   ],
   "CNORdt": [],
@@ -369,15 +347,12 @@
     "annotate",
     "KEGGREST"
   ],
-  "CNVPanelizer": [
-    "Rsamtools"
-  ],
+  "CNVPanelizer": [],
   "CNVfilteR": [
     "regioneR",
     "karyoploteR",
     "CopyNumberPlots",
     "VariantAnnotation",
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "biovizBase",
@@ -389,7 +364,6 @@
     "KEGGREST"
   ],
   "CODEX": [
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments"
@@ -400,7 +374,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "CRISPRball": [],
@@ -409,7 +382,6 @@
     "BSgenome",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -417,7 +389,6 @@
     "rtracklayer",
     "GenomicAlignments",
     "GenomicFeatures",
-    "Rsamtools",
     "AnnotationDbi",
     "KEGGREST"
   ],
@@ -466,7 +437,6 @@
   ],
   "CellBarcode": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "CellMentor": [
@@ -478,7 +448,6 @@
   ],
   "CellTrails": [],
   "CexoR": [
-    "Rsamtools",
     "rtracklayer",
     "genomation",
     "GenomicAlignments",
@@ -487,12 +456,10 @@
   "ChIPanalyser": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ChIPexoQual": [
     "GenomicAlignments",
-    "Rsamtools",
     "biovizBase",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -510,17 +477,14 @@
     "KEGGREST",
     "DOSE",
     "GOSemSim",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ChIPseqR": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ChIPsim": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ChemmineR": [],
@@ -529,12 +493,10 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "CircSeqAlignTk": [
     "ShortRead",
-    "Rsamtools",
     "Rbowtie2",
     "Rhisat2",
     "GenomicAlignments",
@@ -556,7 +518,6 @@
     "BSgenome",
     "ensembldb",
     "qsmooth",
-    "Rsamtools",
     "rtracklayer",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -568,7 +529,6 @@
   ],
   "ClonalSim": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -597,7 +557,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "CompoundDb": [
@@ -606,7 +565,6 @@
   "CopyNumberPlots": [
     "karyoploteR",
     "regioneR",
-    "Rsamtools",
     "VariantAnnotation",
     "cn.mops",
     "rtracklayer",
@@ -620,7 +578,6 @@
   ],
   "CorNetto": [],
   "CoverageView": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -628,7 +585,6 @@
   "DAMEfinder": [
     "GenomicAlignments",
     "VariantAnnotation",
-    "Rsamtools",
     "bumphunter",
     "AnnotationDbi",
     "rtracklayer",
@@ -647,7 +603,6 @@
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
-    "Rsamtools",
     "KEGGREST",
     "annotate"
   ],
@@ -660,12 +615,10 @@
   ],
   "DMCFB": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "DMCHMM": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "DNEA": [
@@ -687,7 +640,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "biomaRt"
   ],
@@ -695,7 +647,6 @@
     "EDASeq",
     "sva",
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -724,7 +675,6 @@
   "DegNorm": [
     "GenomicFeatures",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "rtracklayer",
@@ -739,7 +689,6 @@
   "DiffBind": [
     "GenomicAlignments",
     "systemPipeR",
-    "Rsamtools",
     "GreyListChIP",
     "ShortRead",
     "BSgenome",
@@ -750,7 +699,6 @@
     "biomaRt",
     "VariantAnnotation",
     "AnnotationDbi",
-    "Rsamtools",
     "rtracklayer",
     "BSgenome",
     "GenomicFeatures",
@@ -780,7 +728,6 @@
   ],
   "EDASeq": [
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -809,7 +756,6 @@
     "rtracklayer",
     "biomaRt",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "EMMA": [
@@ -850,7 +796,6 @@
     "GenomicFeatures",
     "BSgenome",
     "GenomicAlignments",
-    "Rsamtools",
     "KEGGREST",
     "DOSE",
     "GOSemSim"
@@ -869,7 +814,6 @@
     "KEGGREST",
     "rtracklayer",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "EpipwR": [
@@ -882,7 +826,6 @@
     "SGSeq",
     "txdbmaker",
     "GenomicAlignments",
-    "Rsamtools",
     "BSgenome",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -892,7 +835,6 @@
   ],
   "ExCluster": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ExperimentHub": [
@@ -905,7 +847,6 @@
     "ExperimentHub",
     "AnnotationHub",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "BiocCheck",
     "AnnotationDbi",
@@ -921,20 +862,16 @@
   "FELLA": [
     "KEGGREST"
   ],
-  "FilterFFPE": [
-    "Rsamtools"
-  ],
+  "FilterFFPE": [],
   "FindIT2": [
     "rtracklayer",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "G4SNVHunter": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -944,7 +881,6 @@
   ],
   "GA4GHclient": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -959,7 +895,6 @@
     "VariantAnnotation",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "GenomicAlignments"
   ],
@@ -968,7 +903,6 @@
     "EDASeq",
     "sva",
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -1009,7 +943,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "GOSemSim": [
@@ -1018,7 +951,6 @@
   ],
   "GOTHiC": [
     "BSgenome",
-    "Rsamtools",
     "ShortRead",
     "rtracklayer",
     "GenomicAlignments"
@@ -1063,7 +995,6 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -1105,7 +1036,6 @@
     "OrganismDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "GSVA": [
@@ -1117,8 +1047,7 @@
   ],
   "GeDi": [],
   "GeneBreak": [
-    "QDNAseq",
-    "Rsamtools"
+    "QDNAseq"
   ],
   "GeneMeta": [
     "genefilter",
@@ -1135,7 +1064,6 @@
     "GenomicFeatures",
     "ensembldb",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
@@ -1153,22 +1081,17 @@
     "GenomicFeatures",
     "DOSE",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
-  "GenomicAlignments": [
-    "Rsamtools"
-  ],
+  "GenomicAlignments": [],
   "GenomicFeatures": [
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "GenomicFiles": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments",
     "VariantAnnotation",
@@ -1182,7 +1105,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "GenomicOZone": [
@@ -1190,7 +1112,6 @@
     "ggbio",
     "AnnotationDbi",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -1201,7 +1122,6 @@
     "KEGGREST"
   ],
   "GenomicPlot": [
-    "Rsamtools",
     "rtracklayer",
     "plyranges",
     "RCAS",
@@ -1241,14 +1161,12 @@
   "GreyListChIP": [
     "GenomicAlignments",
     "BSgenome",
-    "Rsamtools",
     "rtracklayer"
   ],
   "Guitar": [
     "GenomicFeatures",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
@@ -1260,7 +1178,6 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
@@ -1277,12 +1194,10 @@
   ],
   "HiCPotts": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "HiTC": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "HistoImagePlot": [
@@ -1294,7 +1209,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "HoloFoodR": [],
@@ -1302,7 +1216,6 @@
   "INSPEcT": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "Rsamtools",
     "rtracklayer",
     "AnnotationDbi",
     "KEGGREST"
@@ -1315,7 +1228,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "Ibex": [
@@ -1323,7 +1235,6 @@
   ],
   "IdeoViz": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "InPAS": [
@@ -1334,16 +1245,13 @@
     "plyranges",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "InTAD": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "IntEREst": [
-    "Rsamtools",
     "GenomicFiles",
     "GenomicFeatures",
     "txdbmaker",
@@ -1365,7 +1273,6 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -1378,7 +1285,6 @@
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "txdbmaker",
@@ -1433,8 +1339,7 @@
     "KEGGREST"
   ],
   "MDTS": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "MEB": [
     "scater",
@@ -1442,7 +1347,6 @@
   ],
   "MEDIPS": [
     "BSgenome",
-    "Rsamtools",
     "biomaRt",
     "rtracklayer",
     "AnnotationDbi",
@@ -1487,7 +1391,6 @@
     "annotate",
     "GenomicFeatures",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "MRManalyzeR": [],
@@ -1519,7 +1422,6 @@
     "TFBSTools",
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "MeSHDbi": [
@@ -1542,7 +1444,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "MetaPhOR": [
@@ -1577,7 +1478,6 @@
     "txdbmaker",
     "AnnotationHub",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "MethylMix": [],
@@ -1585,7 +1485,6 @@
     "rtracklayer",
     "BSgenome",
     "geneplotter",
-    "Rsamtools",
     "GenomicAlignments",
     "annotate",
     "AnnotationDbi",
@@ -1611,17 +1510,14 @@
   "Motif2Site": [
     "BSgenome",
     "GenomicAlignments",
-    "rtracklayer",
-    "Rsamtools"
+    "rtracklayer"
   ],
   "MotifDb": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "MotifPeeker": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome"
   ],
@@ -1658,7 +1554,6 @@
     "BSgenome",
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -1669,7 +1564,6 @@
     "plyranges",
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -1694,7 +1588,6 @@
     "rtracklayer",
     "GenomicFeatures",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "OGRE": [
@@ -1707,20 +1600,17 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
   ],
   "ORFhunteR": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome"
   ],
   "OTUbase": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "OmaDB": [
@@ -1738,7 +1628,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "OutSplice": [
@@ -1746,7 +1635,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "PAA": [
@@ -1765,7 +1653,6 @@
   ],
   "PAST": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "PECA": [
@@ -1775,12 +1662,10 @@
     "KEGGREST"
   ],
   "PICB": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "PMScanR": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "POMA": [
@@ -1845,7 +1730,6 @@
   ],
   "PostChicago": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ProteoDisco": [
@@ -1853,7 +1737,6 @@
     "VariantAnnotation",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "KEGGREST",
     "GenomicAlignments"
@@ -1870,14 +1753,12 @@
     "BSgenome",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
   "PureCN": [
     "VariantAnnotation",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "AnnotationDbi",
     "BSgenome",
@@ -1893,21 +1774,17 @@
     "GenomicFeatures",
     "ensembldb",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments",
     "VariantAnnotation",
     "KEGGREST"
   ],
-  "QDNAseq": [
-    "Rsamtools"
-  ],
+  "QDNAseq": [],
   "QFeatures": [],
   "QFeaturesGUI": [
     "QFeatures"
   ],
   "QuasR": [
     "BSgenome",
-    "Rsamtools",
     "GenomicFeatures",
     "txdbmaker",
     "ShortRead",
@@ -1922,7 +1799,6 @@
   "R3CPET": [
     "ggbio",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -1937,7 +1813,6 @@
     "VariantAnnotation",
     "biomaRt",
     "BSgenome",
-    "Rsamtools",
     "ShortRead",
     "AnnotationDbi",
     "rtracklayer",
@@ -1946,7 +1821,6 @@
     "KEGGREST"
   ],
   "RAIDS": [
-    "Rsamtools",
     "ensembldb",
     "BSgenome",
     "AnnotationDbi",
@@ -1959,13 +1833,11 @@
   "RAMEN": [],
   "RBPEqBind": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "RBPSpecificity": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "RBioFormats": [],
@@ -1975,7 +1847,6 @@
     "GenomicFeatures",
     "txdbmaker",
     "genomation",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "biomaRt",
@@ -1998,14 +1869,12 @@
     "zellkonverter",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
   "RJMCMCNucleosomes": [
     "consensusSeekeR",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "RNAAgeCalc": [
@@ -2018,7 +1887,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "Rsamtools",
     "VariantAnnotation",
     "BSgenome"
   ],
@@ -2027,7 +1895,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "Gviz",
     "AnnotationDbi",
@@ -2044,7 +1911,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "biomaRt",
     "AnnotationDbi",
@@ -2059,7 +1925,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "Gviz",
     "AnnotationDbi",
@@ -2076,7 +1941,6 @@
     "GenomicFeatures",
     "GenomicAlignments",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "biomaRt",
     "AnnotationDbi",
@@ -2085,9 +1949,7 @@
     "KEGGREST",
     "VariantAnnotation"
   ],
-  "RNAshapeQC": [
-    "Rsamtools"
-  ],
+  "RNAshapeQC": [],
   "ROntoTools": [
     "KEGGREST"
   ],
@@ -2096,7 +1958,6 @@
   ],
   "RSVSim": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "RTCGAToolbox": [
@@ -2105,14 +1966,12 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "RUCova": [],
   "RUVSeq": [
     "EDASeq",
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -2125,7 +1984,6 @@
     "GenomicFeatures",
     "BSgenome",
     "GenomicScores",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "AnnotationHub",
@@ -2135,12 +1993,9 @@
   "Rbec": [
     "dada2",
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
-  "Rbowtie2": [
-    "Rsamtools"
-  ],
+  "Rbowtie2": [],
   "RcisTarget": [
     "AUCell",
     "GSEABase",
@@ -2170,7 +2025,6 @@
     "GOSemSim"
   ],
   "RepViz": [
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "KEGGREST"
@@ -2186,7 +2040,6 @@
     "AnnotationForge",
     "KEGGREST",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -2202,12 +2055,10 @@
     "AnnotationDbi",
     "rtracklayer",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
   "RiboDiPA": [
-    "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
     "txdbmaker",
@@ -2217,14 +2068,12 @@
     "KEGGREST"
   ],
   "Rmmquant": [
-    "Rsamtools",
     "GenomicFeatures",
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
     "GenomicAlignments"
   ],
-  "RmzTabM": [],
   "RnaSeqSampleSize": [
     "biomaRt",
     "KEGGREST",
@@ -2236,14 +2085,12 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "Rsamtools",
     "VariantAnnotation",
     "BSgenome"
   ],
   "Rqc": [
     "ShortRead",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFiles",
     "GenomicFeatures",
@@ -2254,7 +2101,6 @@
     "KEGGREST",
     "BSgenome"
   ],
-  "Rsamtools": [],
   "SBGNview": [
     "pathview",
     "AnnotationDbi",
@@ -2270,7 +2116,6 @@
   ],
   "SCANVIS": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SCArray": [],
@@ -2278,7 +2123,6 @@
     "SCArray"
   ],
   "SCOPE": [
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments"
@@ -2296,16 +2140,13 @@
     "KEGGREST"
   ],
   "SGSeq": [
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
     "KEGGREST"
   ],
-  "SICtools": [
-    "Rsamtools"
-  ],
+  "SICtools": [],
   "SIM": [
     "globaltest",
     "AnnotationDbi",
@@ -2320,13 +2161,11 @@
     "rtracklayer",
     "GenomicFeatures",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
   "SMTrackR": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SPIAT": [
@@ -2337,7 +2176,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SPONGE": [
@@ -2348,7 +2186,6 @@
   "STADyUM": [
     "rtracklayer",
     "plyranges",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SVP": [
@@ -2379,7 +2216,6 @@
     "KEGGREST"
   ],
   "ShortRead": [
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SigCheck": [
@@ -2393,15 +2229,12 @@
     "BSgenome",
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicFeatures",
     "GenomicAlignments",
     "KEGGREST"
   ],
-  "SimFFPE": [
-    "Rsamtools"
-  ],
+  "SimFFPE": [],
   "SingleCellSignalR": [
     "BulkSignalR",
     "SpatialExperiment"
@@ -2410,7 +2243,6 @@
   "SomaticSignatures": [
     "VariantAnnotation",
     "ggbio",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2436,7 +2268,6 @@
   "SparseSignatures": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "SpatialArtifacts": [
@@ -2449,14 +2280,12 @@
     "biomaRt",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
   "SplicingGraphs": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST"
@@ -2480,7 +2309,6 @@
     "rtracklayer",
     "VariantAnnotation",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "BSgenome",
@@ -2495,7 +2323,6 @@
     "GenomicAlignments",
     "BSgenome",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "AnnotationDbi",
     "KEGGREST"
@@ -2522,19 +2349,16 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "TCseq": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "TEKRABber": [
     "AnnotationHub",
     "biomaRt",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
@@ -2548,18 +2372,14 @@
     "BSgenome",
     "biomaRt",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
   "TENxIO": [],
-  "TEQC": [
-    "Rsamtools"
-  ],
+  "TEQC": [],
   "TFBSTools": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "TFEA.ChIP": [
@@ -2570,11 +2390,9 @@
     "rtracklayer",
     "AnnotationHub",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "TFutils": [
-    "Rsamtools",
     "GSEABase",
     "AnnotationDbi",
     "GenomicFiles",
@@ -2609,7 +2427,6 @@
   "TRESS": [
     "rtracklayer",
     "GenomicFeatures",
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicAlignments",
     "KEGGREST"
@@ -2618,7 +2435,6 @@
   "TVTB": [
     "ensembldb",
     "Gviz",
-    "Rsamtools",
     "VariantAnnotation",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -2655,7 +2471,6 @@
     "ShortRead",
     "regioneR",
     "BSgenome",
-    "Rsamtools",
     "Rbowtie2",
     "GenomicAlignments",
     "annotate",
@@ -2666,7 +2481,6 @@
   ],
   "UPDhmm": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2680,7 +2494,6 @@
   ],
   "Uniquorn": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2695,7 +2508,6 @@
   "VaSP": [
     "ballgown",
     "GenomicAlignments",
-    "Rsamtools",
     "sva",
     "rtracklayer",
     "genefilter",
@@ -2706,11 +2518,9 @@
   "VarCon": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "VariantAnnotation": [
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2722,7 +2532,6 @@
     "VariantAnnotation",
     "AnnotationDbi",
     "GenomicFeatures",
-    "Rsamtools",
     "BSgenome",
     "GenomicScores",
     "Gviz",
@@ -2736,7 +2545,6 @@
   ],
   "VariantTools": [
     "VariantAnnotation",
-    "Rsamtools",
     "GenomicFeatures",
     "rtracklayer",
     "BSgenome",
@@ -2762,15 +2570,13 @@
     "SpatialExperiment"
   ],
   "VplotR": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "WithinHostExperiment": [
     "GenomicFeatures",
     "VariantAnnotation",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "BSgenome",
     "KEGGREST",
     "GenomicAlignments"
@@ -2792,7 +2598,6 @@
     "VariantAnnotation",
     "KEGGREST",
     "ggbio",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2804,7 +2609,6 @@
   ],
   "ZygosityPredictor": [
     "GenomicAlignments",
-    "Rsamtools",
     "VariantAnnotation",
     "AnnotationDbi",
     "rtracklayer",
@@ -2843,7 +2647,6 @@
     "ggbio",
     "genefilter",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -2865,7 +2668,6 @@
     "alabaster.vcf",
     "SpatialExperiment",
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2873,16 +2675,12 @@
     "KEGGREST",
     "GenomicAlignments"
   ],
-  "alabaster.files": [
-    "Rsamtools"
-  ],
+  "alabaster.files": [],
   "alabaster.spatial": [
     "SpatialExperiment"
   ],
-  "alabaster.treese": [],
   "alabaster.vcf": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -2892,7 +2690,6 @@
   ],
   "amplican": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "annaffy": [
@@ -2900,7 +2697,6 @@
     "KEGGREST"
   ],
   "annmap": [
-    "Rsamtools",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -2931,18 +2727,15 @@
     "BSgenome",
     "motifStack",
     "rtracklayer",
-    "Rsamtools",
     "TFBSTools",
     "GenomicAlignments"
   ],
   "atacInferCnv": [
-    "infercnv",
-    "Rsamtools"
+    "infercnv"
   ],
   "atena": [
     "GenomicFeatures",
     "GenomicAlignments",
-    "Rsamtools",
     "AnnotationHub",
     "AnnotationDbi",
     "rtracklayer",
@@ -2974,7 +2767,6 @@
     "sva",
     "rtracklayer",
     "genefilter",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "annotate",
@@ -2984,7 +2776,6 @@
     "BSgenome",
     "GenomicAlignments",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "AnnotationDbi",
     "KEGGREST"
@@ -3000,7 +2791,6 @@
   ],
   "bedbaser": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "bioCancer": [
@@ -3017,7 +2807,6 @@
     "graphite",
     "GenomicFeatures",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "bioassayR": [
@@ -3042,13 +2831,11 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
   ],
   "biovizBase": [
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -3063,7 +2850,6 @@
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
-    "Rsamtools",
     "KEGGREST",
     "annotate"
   ],
@@ -3092,7 +2878,6 @@
     "KEGGREST"
   ],
   "breakpointR": [
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "broadSeq": [
@@ -3110,7 +2895,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "cBioPortalData": [
@@ -3120,7 +2904,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "cTRAP": [
@@ -3132,7 +2915,6 @@
     "ggbio",
     "BioNERO",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -3160,12 +2942,10 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "cardelino": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -3187,13 +2967,11 @@
     "rtracklayer",
     "GenomicFeatures",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
   "casper": [
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "txdbmaker",
     "AnnotationDbi",
@@ -3221,7 +2999,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "ccImpute": [],
@@ -3232,9 +3009,7 @@
   "cellNexus": [
     "zellkonverter"
   ],
-  "cellbaseR": [
-    "Rsamtools"
-  ],
+  "cellbaseR": [],
   "cellchatr": [],
   "cellity": [
     "AnnotationDbi",
@@ -3244,7 +3019,6 @@
   "cfDNAPro": [
     "GenomicAlignments",
     "plyranges",
-    "Rsamtools",
     "rtracklayer",
     "BSgenome"
   ],
@@ -3255,8 +3029,7 @@
     "KEGGREST"
   ],
   "cfdnakit": [
-    "QDNAseq",
-    "Rsamtools"
+    "QDNAseq"
   ],
   "cghMCR": [
     "CNTools",
@@ -3268,7 +3041,6 @@
   "chimeraviz": [
     "Gviz",
     "ensembldb",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "rtracklayer",
@@ -3283,12 +3055,10 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "chipseq": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "chromPlot": [
@@ -3298,7 +3068,6 @@
   ],
   "chromVAR": [
     "TFBSTools",
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments"
@@ -3313,7 +3082,6 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
@@ -3323,7 +3091,6 @@
     "AnnotationHub",
     "gwascat",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -3333,13 +3100,11 @@
   "cleanUpdTSeq": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "cliProfiler": [
     "rtracklayer",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "clipper": [
@@ -3349,7 +3114,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "clustSIGNAL": [
@@ -3370,9 +3134,7 @@
   "cn.farms": [
     "oligo"
   ],
-  "cn.mops": [
-    "Rsamtools"
-  ],
+  "cn.mops": [],
   "codelink": [
     "annotate",
     "AnnotationDbi",
@@ -3388,7 +3150,6 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
     "VariantAnnotation"
@@ -3396,7 +3157,6 @@
   "compEpiTools": [
     "topGO",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicFeatures",
     "methylPipe",
     "KEGGREST",
@@ -3436,13 +3196,11 @@
     "KEGGREST"
   ],
   "consensusRegions": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
   "consensusSeekeR": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "corral": [],
@@ -3465,19 +3223,16 @@
     "rtracklayer",
     "annotate",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "crisprBowtie": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "crisprBwa": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "crisprDesign": [
@@ -3490,7 +3245,6 @@
     "txdbmaker",
     "VariantAnnotation",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt",
     "ExperimentHub",
@@ -3508,7 +3262,6 @@
     "crisprScore",
     "crisprViz",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "crisprBowtie",
     "GenomicFeatures",
@@ -3537,7 +3290,6 @@
     "txdbmaker",
     "VariantAnnotation",
     "Gviz",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments",
     "biomaRt",
@@ -3555,7 +3307,6 @@
     "crisprScore",
     "rtracklayer",
     "VariantAnnotation",
-    "Rsamtools",
     "biomaRt",
     "ensembldb",
     "biovizBase",
@@ -3565,18 +3316,14 @@
     "AnnotationHub"
   ],
   "crossarrayEWAS": [],
-  "crumblr": [],
   "crupR": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments",
     "GenomicFeatures",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "csaw": [
-    "Rsamtools"
-  ],
+  "csaw": [],
   "ctdR": [
     "AnnotationDbi",
     "GSVA",
@@ -3602,7 +3349,6 @@
   "cytolib": [],
   "dada2": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "dagLogo": [
@@ -3614,7 +3360,6 @@
     "KEGGREST",
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "damidBind": [
@@ -3625,7 +3370,6 @@
     "enrichplot",
     "AnnotationDbi",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt",
     "GOSemSim",
@@ -3634,7 +3378,6 @@
   ],
   "dbSequence": [
     "rtracklayer",
-    "Rsamtools",
     "VariantAnnotation",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -3656,7 +3399,6 @@
   "decemedip": [
     "MEDIPS",
     "BSgenome",
-    "Rsamtools",
     "biomaRt",
     "rtracklayer",
     "AnnotationDbi",
@@ -3669,13 +3411,11 @@
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
   "deepSNV": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -3686,7 +3426,6 @@
   "demuxSNP": [
     "VariantAnnotation",
     "ensembldb",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -3700,7 +3439,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "Rsamtools",
     "rtracklayer",
     "KEGGREST",
     "VariantAnnotation",
@@ -3714,7 +3452,6 @@
     "bumphunter",
     "GenomicAlignments",
     "GenomicFiles",
-    "Rsamtools",
     "rtracklayer",
     "biovizBase",
     "BSgenome",
@@ -3730,7 +3467,6 @@
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "KEGGREST",
@@ -3762,7 +3498,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "drugTargetInteractions": [
@@ -3772,13 +3507,11 @@
     "AnnotationDbi",
     "GenomicFeatures",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
   "easylift": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "edge": [
@@ -3810,25 +3543,21 @@
     "GenomicFeatures",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
   "epiNEM": [],
   "epidecodeR": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "epigenomix": [
-    "Rsamtools",
     "beadarray",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "epigraHMM": [
     "rtracklayer",
-    "Rsamtools",
     "csaw",
     "GreyListChIP",
     "GenomicAlignments",
@@ -3841,7 +3570,6 @@
     "AnnotationDbi",
     "BSgenome",
     "TFBSTools",
-    "Rsamtools",
     "KEGGREST",
     "rtracklayer",
     "GenomicAlignments"
@@ -3861,7 +3589,6 @@
     "DOSE",
     "BSgenome",
     "TFBSTools",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -3873,7 +3600,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -3884,7 +3610,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -3894,7 +3619,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -3908,11 +3632,9 @@
     "OrganismDbi",
     "ensembldb",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "esATAC": [
-    "Rsamtools",
     "ShortRead",
     "pipeFrame",
     "Rbowtie2",
@@ -3938,18 +3660,14 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "eudysbiome": [
-    "Rsamtools"
-  ],
+  "eudysbiome": [],
   "fCCAC": [
     "genomation",
     "BSgenome",
     "GenomicAlignments",
-    "Rsamtools",
     "rtracklayer"
   ],
   "fRagmentomics": [
-    "Rsamtools",
     "VariantAnnotation",
     "AnnotationDbi",
     "rtracklayer",
@@ -3976,7 +3694,6 @@
   "fcScan": [
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "BSgenome",
     "GenomicFeatures",
@@ -3991,7 +3708,6 @@
     "karyoploteR",
     "AnnotationDbi",
     "regioneR",
-    "Rsamtools",
     "rtracklayer",
     "biovizBase",
     "GenomicFeatures",
@@ -4012,7 +3728,6 @@
     "GenomicFiles",
     "GenomicAlignments",
     "GenomicFeatures",
-    "Rsamtools",
     "AnnotationHub",
     "AnnotationDbi",
     "rtracklayer",
@@ -4029,7 +3744,6 @@
   ],
   "gVenn": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "gage": [
@@ -4043,7 +3757,6 @@
   ],
   "gcapc": [
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments",
     "rtracklayer"
   ],
@@ -4051,7 +3764,6 @@
     "GenomicFeatures",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
@@ -4073,7 +3785,6 @@
   "genomation": [
     "BSgenome",
     "GenomicAlignments",
-    "Rsamtools",
     "rtracklayer"
   ],
   "gep2pep": [
@@ -4084,7 +3795,6 @@
   ],
   "ggbio": [
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -4110,7 +3820,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "globaltest": [
@@ -4119,7 +3828,6 @@
     "KEGGREST"
   ],
   "gmapR": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicFeatures",
     "VariantAnnotation",
@@ -4129,7 +3837,6 @@
     "KEGGREST"
   ],
   "gmoviz": [
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "rtracklayer",
@@ -4167,7 +3874,6 @@
     "GenomicFeatures",
     "txdbmaker",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
@@ -4177,8 +3883,7 @@
   ],
   "groHMM": [
     "GenomicAlignments",
-    "rtracklayer",
-    "Rsamtools"
+    "rtracklayer"
   ],
   "growkar": [],
   "gsean": [
@@ -4194,13 +3899,11 @@
     "AnnotationHub",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "BSgenome",
     "GenomicAlignments"
   ],
   "gwasurvivr": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4208,9 +3911,7 @@
     "KEGGREST",
     "GenomicAlignments"
   ],
-  "h5vc": [
-    "Rsamtools"
-  ],
+  "h5vc": [],
   "hapFabia": [],
   "hcocena": [
     "clusterProfiler",
@@ -4236,7 +3937,6 @@
     "AnnotationDbi",
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "VariantAnnotation",
     "VarCon",
     "KEGGREST",
@@ -4246,7 +3946,6 @@
   "hummingbird": [],
   "iCNV": [
     "CODEX",
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments"
@@ -4279,7 +3978,6 @@
   "icetea": [
     "GenomicFeatures",
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments",
     "rtracklayer",
     "VariantAnnotation",
@@ -4304,7 +4002,6 @@
     "enrichplot",
     "GOSemSim",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "GSEABase",
     "genefilter",
@@ -4320,7 +4017,6 @@
   "igvR": [
     "GenomicAlignments",
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4335,7 +4031,6 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "imageTCGAutils": [
@@ -4352,7 +4047,6 @@
   ],
   "inferRecom": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4364,7 +4058,6 @@
   "intansv": [
     "ggbio",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "VariantAnnotation",
@@ -4398,7 +4091,6 @@
   "karioCaS": [],
   "karyoploteR": [
     "regioneR",
-    "Rsamtools",
     "rtracklayer",
     "biovizBase",
     "GenomicFeatures",
@@ -4414,7 +4106,6 @@
     "plyranges",
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -4439,7 +4130,6 @@
   "lemur": [],
   "lineagespot": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4454,7 +4144,6 @@
     "rtracklayer",
     "BSgenome",
     "ExperimentHub",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationHub",
     "AnnotationDbi",
@@ -4468,7 +4157,6 @@
   "magpie": [
     "rtracklayer",
     "GenomicFeatures",
-    "Rsamtools",
     "AnnotationDbi",
     "TRESS",
     "GenomicAlignments",
@@ -4478,7 +4166,6 @@
   "maser": [
     "rtracklayer",
     "Gviz",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt",
     "AnnotationDbi",
@@ -4503,7 +4190,6 @@
     "plyranges",
     "ChIPseeker",
     "BSgenome",
-    "Rsamtools",
     "biomaRt",
     "rtracklayer",
     "GenomicAlignments",
@@ -4533,34 +4219,28 @@
   "metaSeq": [],
   "metabinR": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "metabolomicsWorkbenchR": [],
   "metagene2": [
     "rtracklayer",
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "methInheritSim": [
     "methylKit",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
   "methylInheritance": [
     "methylKit",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
   "methylKit": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
   "methylPipe": [
-    "Rsamtools",
     "Gviz",
     "GenomicAlignments",
     "rtracklayer",
@@ -4574,9 +4254,7 @@
     "VariantAnnotation"
   ],
   "methylTFR": [],
-  "methylVCF": [
-    "Rsamtools"
-  ],
+  "methylVCF": [],
   "methylclock": [
     "ExperimentHub",
     "AnnotationHub",
@@ -4668,13 +4346,11 @@
   ],
   "mist": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "mitoClone2": [
     "deepSNV",
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4694,7 +4370,6 @@
   ],
   "mobileRNA": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "mogsa": [
@@ -4709,13 +4384,11 @@
     "BSgenome",
     "TFBSTools",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "monocle": [],
   "mosaics": [
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "mosdef": [
     "AnnotationDbi",
@@ -4729,7 +4402,6 @@
     "GenomicFeatures",
     "DOSE",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
@@ -4737,7 +4409,6 @@
     "TFBSTools",
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "motifbreakR": [
@@ -4748,7 +4419,6 @@
     "motifStack",
     "Gviz",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -4760,7 +4430,6 @@
   "motifmatchr": [
     "TFBSTools",
     "BSgenome",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -4793,15 +4462,13 @@
     "BSgenome",
     "GenomicFeatures",
     "decompTumor2Sig",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
     "GenomicAlignments"
   ],
   "mutscan": [
-    "csaw",
-    "Rsamtools"
+    "csaw"
   ],
   "mygene": [
     "GenomicFeatures",
@@ -4810,12 +4477,10 @@
     "rtracklayer",
     "biomaRt",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "myvariant": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4831,7 +4496,6 @@
   ],
   "normr": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "npGSEA": [
@@ -4841,7 +4505,6 @@
     "KEGGREST"
   ],
   "nucleR": [
-    "Rsamtools",
     "ShortRead",
     "GenomicAlignments"
   ],
@@ -4889,7 +4552,6 @@
     "motifmatchr",
     "TFBSTools",
     "BSgenome",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -4899,21 +4561,18 @@
     "AnnotationDbi",
     "genefilter",
     "geneplotter",
-    "Rsamtools",
     "KEGGREST",
     "annotate"
   ],
   "pandaR": [],
   "panelcn.mops": [
-    "cn.mops",
-    "Rsamtools"
+    "cn.mops"
   ],
   "panoramic": [
     "SpatialExperiment"
   ],
   "parati": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -4953,7 +4612,6 @@
     "GSEABase",
     "DOSE",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "pdInfoBuilder": [
@@ -4966,7 +4624,6 @@
   "periodicDNA": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "phantasus": [
@@ -4985,7 +4642,6 @@
   "pipeFrame": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "plaid": [
@@ -4999,11 +4655,9 @@
   ],
   "plyranges": [
     "rtracklayer",
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "podkat": [
-    "Rsamtools",
     "BSgenome",
     "rtracklayer",
     "GenomicAlignments"
@@ -5016,7 +4670,6 @@
   ],
   "posDemux": [
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "postNet": [
@@ -5034,8 +4687,7 @@
   ],
   "pram": [
     "GenomicAlignments",
-    "rtracklayer",
-    "Rsamtools"
+    "rtracklayer"
   ],
   "preciseTAD": [
     "rCGH",
@@ -5043,7 +4695,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "primirTSS": [
@@ -5051,7 +4702,6 @@
     "GenomicScores",
     "Gviz",
     "TFBSTools",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "AnnotationHub",
@@ -5070,7 +4720,6 @@
     "txdbmaker",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "biomaRt"
   ],
   "proBAMr": [
@@ -5080,7 +4729,6 @@
     "rtracklayer",
     "KEGGREST",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "proBatch": [
@@ -5097,7 +4745,6 @@
     "GenomicFeatures",
     "rGREAT",
     "rtracklayer",
-    "Rsamtools",
     "txdbmaker",
     "GenomicAlignments",
     "plyranges",
@@ -5126,13 +4773,11 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "qsea": [
     "rtracklayer",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "qsmooth": [
@@ -5151,7 +4796,6 @@
   ],
   "quantMSImageR": [],
   "r3Cseq": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -5160,7 +4804,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "rGREAT": [
@@ -5168,7 +4811,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "rGenomeTracks": [
@@ -5186,11 +4828,9 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "raer": [
-    "Rsamtools",
     "BSgenome",
     "GenomicAlignments",
     "GenomicFeatures",
@@ -5206,21 +4846,18 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "Rsamtools",
     "KEGGREST",
     "VariantAnnotation",
     "BSgenome"
   ],
   "recount3": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "recoup": [
     "GenomicAlignments",
     "biomaRt",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "txdbmaker",
     "AnnotationDbi",
@@ -5233,7 +4870,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "GenomicFiles",
-    "Rsamtools",
     "rtracklayer",
     "KEGGREST",
     "VariantAnnotation",
@@ -5242,14 +4878,12 @@
   "regioneR": [
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "regioneReloaded": [
     "regioneR",
     "BSgenome",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "regutools": [
@@ -5263,13 +4897,10 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "Rsamtools",
     "GenomicAlignments",
     "VariantAnnotation"
   ],
-  "rfPred": [
-    "Rsamtools"
-  ],
+  "rfPred": [],
   "rgsepd": [
     "goseq",
     "biomaRt",
@@ -5278,12 +4909,10 @@
     "GenomicFeatures",
     "KEGGREST",
     "txdbmaker",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "rhinotypeR": [],
   "riboSeqR": [
-    "Rsamtools",
     "baySeq"
   ],
   "ribosomeProfilingQC": [
@@ -5294,7 +4923,6 @@
     "GenomicFeatures",
     "motifStack",
     "rtracklayer",
-    "Rsamtools",
     "RUVSeq",
     "txdbmaker",
     "KEGGREST",
@@ -5304,12 +4932,10 @@
   ],
   "rifiComparative": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "rmspc": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "rnaEditr": [
@@ -5318,13 +4944,11 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "roar": [
     "GenomicAlignments",
-    "rtracklayer",
-    "Rsamtools"
+    "rtracklayer"
   ],
   "rrvgo": [
     "GOSemSim",
@@ -5332,7 +4956,6 @@
     "KEGGREST"
   ],
   "rtracklayer": [
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "sSNAPPY": [
@@ -5379,7 +5002,6 @@
     "KEGGREST"
   ],
   "scRNAseqApp": [
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
@@ -5420,7 +5042,6 @@
     "rtracklayer",
     "txdbmaker",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments",
     "biomaRt"
   ],
@@ -5431,7 +5052,6 @@
   "scmap": [],
   "scoreInvHap": [
     "VariantAnnotation",
-    "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
     "BSgenome",
@@ -5446,7 +5066,6 @@
     "GenomicAlignments",
     "GenomicFeatures",
     "txdbmaker",
-    "Rsamtools",
     "ShortRead",
     "AnnotationDbi",
     "ggbio",
@@ -5463,7 +5082,6 @@
   "segmentSeq": [
     "baySeq",
     "ShortRead",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "segmenter": [
@@ -5475,7 +5093,6 @@
     "KEGGREST",
     "DOSE",
     "GOSemSim",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "seq2pathway": [
@@ -5486,7 +5103,6 @@
   "seqCAT": [
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "BSgenome",
     "GenomicFeatures",
@@ -5495,13 +5111,11 @@
   ],
   "seqRdna": [
     "methylKit",
-    "Rsamtools",
     "rtracklayer",
     "GenomicAlignments"
   ],
   "seqsetvis": [
     "GenomicAlignments",
-    "Rsamtools",
     "rtracklayer"
   ],
   "sesame": [
@@ -5522,7 +5136,6 @@
     "KEGGREST",
     "EDASeq",
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "GenomicFeatures",
     "GenomicAlignments",
@@ -5543,7 +5156,6 @@
     "rtracklayer",
     "BSgenome",
     "VariantAnnotation",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -5554,7 +5166,6 @@
     "BSgenome",
     "rtracklayer",
     "AnnotationDbi",
-    "Rsamtools",
     "GenomicAlignments",
     "KEGGREST"
   ],
@@ -5574,7 +5185,6 @@
   "sitadela": [
     "biomaRt",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "txdbmaker",
     "AnnotationDbi",
@@ -5641,7 +5251,6 @@
   "spatialdataR": [],
   "spicyR": [],
   "spiky": [
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "rtracklayer"
@@ -5652,8 +5261,7 @@
   "splicelogic": [
     "plyranges",
     "rtracklayer",
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "splineTimeR": [
     "GSEABase",
@@ -5669,7 +5277,6 @@
   "spqn": [],
   "srnadiff": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicFeatures",
     "GenomicAlignments",
     "Gviz",
@@ -5682,15 +5289,12 @@
     "VariantAnnotation"
   ],
   "ssPATHS": [],
-  "ssviz": [
-    "Rsamtools"
-  ],
+  "ssviz": [],
   "standR": [
     "SpatialExperiment",
     "RUVSeq",
     "EDASeq",
     "ShortRead",
-    "Rsamtools",
     "biomaRt",
     "AnnotationDbi",
     "GenomicFeatures",
@@ -5699,7 +5303,6 @@
     "rtracklayer"
   ],
   "strandCheckR": [
-    "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
     "AnnotationDbi",
@@ -5722,7 +5325,6 @@
     "VariantAnnotation",
     "StructuralVariantAnnotation",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
     "BSgenome",
@@ -5734,13 +5336,11 @@
     "VariantAnnotation",
     "AnnotationDbi",
     "GenomicFeatures",
-    "Rsamtools",
     "GenomicAlignments",
     "BSgenome",
     "KEGGREST"
   ],
   "systemPipeR": [
-    "Rsamtools",
     "ShortRead",
     "GenomicAlignments"
   ],
@@ -5748,7 +5348,6 @@
   "tRNAscanImport": [
     "rtracklayer",
     "BSgenome",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "tRanslatome": [
@@ -5762,14 +5361,12 @@
     "biomaRt",
     "rtracklayer",
     "BSgenome",
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicAlignments",
     "KEGGREST"
   ],
   "tadar": [
     "Gviz",
-    "Rsamtools",
     "VariantAnnotation",
     "rtracklayer",
     "biomaRt",
@@ -5799,12 +5396,10 @@
     "GenomicFeatures",
     "KEGGREST",
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "tidyCoverage": [
     "rtracklayer",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "tidySpatialExperiment": [
@@ -5816,8 +5411,7 @@
     "plyranges",
     "SpatialExperiment",
     "rtracklayer",
-    "GenomicAlignments",
-    "Rsamtools"
+    "GenomicAlignments"
   ],
   "tigre": [
     "AnnotationDbi",
@@ -5837,15 +5431,12 @@
   "tpSVG": [
     "SpatialExperiment"
   ],
-  "tracktables": [
-    "Rsamtools"
-  ],
+  "tracktables": [],
   "tradeSeq": [],
   "transcriptR": [
     "chipseq",
     "GenomicAlignments",
     "GenomicFeatures",
-    "Rsamtools",
     "rtracklayer",
     "ShortRead",
     "AnnotationDbi",
@@ -5863,7 +5454,6 @@
     "GenomicFeatures",
     "VariantAnnotation",
     "rtracklayer",
-    "Rsamtools",
     "AnnotationDbi",
     "GenomicAlignments",
     "KEGGREST"
@@ -5884,7 +5474,6 @@
     "rtracklayer",
     "KEGGREST",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "txdbmaker": [
@@ -5893,7 +5482,6 @@
     "rtracklayer",
     "biomaRt",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "tximeta": [
@@ -5905,7 +5493,6 @@
     "KEGGREST",
     "rtracklayer",
     "biomaRt",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "uSORT": [
@@ -5914,7 +5501,6 @@
   "uncoverappLib": [
     "Gviz",
     "OrganismDbi",
-    "Rsamtools",
     "rtracklayer",
     "biomaRt",
     "AnnotationDbi",
@@ -5944,7 +5530,6 @@
     "AnnotationDbi",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "GenomicAlignments"
   ],
   "vsclust": [
@@ -5963,7 +5548,6 @@
     "AnnotationHub",
     "rtracklayer",
     "KEGGREST",
-    "Rsamtools",
     "BSgenome",
     "GenomicAlignments"
   ],
@@ -5971,7 +5555,6 @@
     "SpatialExperiment"
   ],
   "wavClusteR": [
-    "Rsamtools",
     "GenomicFeatures",
     "rtracklayer",
     "txdbmaker",
