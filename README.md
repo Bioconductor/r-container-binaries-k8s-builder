@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1391 (65%)
+- **Successfully Built:** 1394 (65%)
 - **Failed:** 13 (0%)
-- **In Progress:** 65
-- **Not Started:** 654
+- **In Progress:** 105
+- **Not Started:** 611
 
 **Progress:** 66%
 ```
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1391)
+## Successfully Built Packages (1394)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1341 more ...*
+*... and 1344 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,61 +94,61 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (65)
+## In Progress (105)
 - ⏳ `AssessORF`
+- ⏳ `Banksy`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
 - ⏳ `BiocPkgDash`
+- ⏳ `BulkSignalR`
+- ⏳ `CARDspa`
 - ⏳ `CNORdt`
 - ⏳ `CRISPRball`
+- ⏳ `CTSV`
+- ⏳ `CatsCradle`
 - ⏳ `CorNetto`
 - ⏳ `DMCFB`
-- ⏳ `DMCHMM`
+- ⏳ `DenoIST`
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
-- ⏳ `KEGGREST`
+- ⏳ `ExperimentSubset`
+- ⏳ `HTAN`
 - ⏳ `MGnifyR`
 - ⏳ `MSstatsTMT`
-- ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
+- ⏳ `MoleculeExperiment`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
+- ⏳ `PACE`
 - ⏳ `QFeatures`
+- ⏳ `RPBC`
 - ⏳ `ReUseData`
 - ⏳ `SCnorm`
+- ⏳ `SEraster`
 - ⏳ `SICtools`
+- ⏳ `SPIAT`
+- ⏳ `SVP`
 - ⏳ `SingleR`
+- ⏳ `SpNeigh`
+- ⏳ `SpaceMarkers`
+- ⏳ `SpotClean`
 - ⏳ `SynExtend`
 - ⏳ `TEQC`
+- ⏳ `VisiumIO`
 - ⏳ `alabaster.files`
+- ⏳ `alabaster.spatial`
 - ⏳ `apbCatalogR`
 - ⏳ `bHIVE`
 - ⏳ `baySeq`
 - ⏳ `cellNexus`
 - ⏳ `cellbaseR`
 - ⏳ `cn.mops`
-- ⏳ `corral`
-- ⏳ `crossarrayEWAS`
-- ⏳ `csaw`
-- ⏳ `enrichmet`
-- ⏳ `eudysbiome`
-- ⏳ `fishpond`
-- ⏳ `gDRcore`
-- ⏳ `hummingbird`
-- ⏳ `iSEEde`
-- ⏳ `iSEEhex`
-- ⏳ `iSEEid`
-- ⏳ `iSEEindex`
-- ⏳ `iSEEpathways`
-- ⏳ `immGLIPH`
-- ⏳ `immLynx`
-- ⏳ `mBPCR`
-- ⏳ `metabolomicsWorkbenchR`
+- ⏳ `concordexR`
 
-... and 15 more ...
+... and 55 more ...
 
-## Not Yet Started (654)
+## Not Yet Started (611)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -168,7 +168,6 @@
 - ⏸️ `BERT`
 - ⏸️ `BLMA`
 - ⏸️ `BOBaFIT`
-- ⏸️ `Banksy`
 - ⏸️ `BatchVaria`
 - ⏸️ `BgeeCall`
 - ⏸️ `BgeeDB`
@@ -182,9 +181,7 @@
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BiocSet`
 - ⏸️ `BloodGen3Module`
-- ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
-- ⏸️ `CARDspa`
 - ⏸️ `CBNplot`
 - ⏸️ `CCAFE`
 - ⏸️ `CCPROMISE`
@@ -196,12 +193,15 @@
 - ⏸️ `CPTACdata`
 - ⏸️ `CRISPRseek`
 - ⏸️ `CSSQ`
-- ⏸️ `CTSV`
 - ⏸️ `CTdata`
 - ⏸️ `CTexploreR`
+- ⏸️ `CaMutQC`
+- ⏸️ `Category`
+- ⏸️ `CeTF`
+- ⏸️ `CellMentor`
 
-... and 604 more ...
+... and 561 more ...
 
 ---
-*Last updated: 2026-12-30 02:46:49 UTC*
+*Last updated: 2026-12-30 02:49:35 UTC*
 *Packages with verified BBS status: 148*
