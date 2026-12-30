@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1727 (81%)
+- **Successfully Built:** 1729 (81%)
 - **Failed:** 18 (0%)
-- **In Progress:** 118
-- **Not Started:** 260
+- **In Progress:** 119
+- **Not Started:** 257
 
 **Progress:** 82%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1727)
+## Successfully Built Packages (1729)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1677 more ...*
+*... and 1679 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,8 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (118)
-- ⏳ `AnnotationForge`
+## In Progress (119)
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
 - ⏳ `CHRONOS`
@@ -118,6 +117,7 @@
 - ⏳ `EventPointer`
 - ⏳ `ExperimentHub`
 - ⏳ `GA4GHshiny`
+- ⏳ `GDCRNATools`
 - ⏳ `GNOSIS`
 - ⏳ `GOaGO`
 - ⏳ `GOexpress`
@@ -148,12 +148,12 @@
 - ⏳ `RepViz`
 - ⏳ `Rhisat2`
 - ⏳ `RiboDiPA`
+- ⏳ `SBGNview`
 - ⏳ `SPONGE`
-- ⏳ `SWATH2stats`
 
-... and 68 more ...
+... and 69 more ...
 
-## Not Yet Started (260)
+## Not Yet Started (257)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -203,10 +203,10 @@
 - ⏸️ `EpipwR`
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
-- ⏸️ `GDCRNATools`
+- ⏸️ `GExPipe`
 
-... and 210 more ...
+... and 207 more ...
 
 ---
-*Last updated: 2026-12-30 11:37:27 UTC*
+*Last updated: 2026-12-30 11:38:41 UTC*
 *Packages with verified BBS status: 161*
