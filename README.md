@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1339 (63%)
+- **Successfully Built:** 1346 (63%)
 - **Failed:** 13 (0%)
-- **In Progress:** 109
+- **In Progress:** 102
 - **Not Started:** 662
 
-**Progress:** 63%
+**Progress:** 64%
 ```
-███████████████████████████████░░░░░░░░░░░░░░░░░░░
+████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1339)
+## Successfully Built Packages (1346)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1289 more ...*
+*... and 1296 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (109)
+## In Progress (102)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
@@ -102,7 +102,6 @@
 - ⏳ `BiocPkgTools`
 - ⏳ `CNORdt`
 - ⏳ `CRISPRball`
-- ⏳ `CexoR`
 - ⏳ `CorNetto`
 - ⏳ `DMCFB`
 - ⏳ `DMCHMM`
@@ -112,7 +111,6 @@
 - ⏳ `ECLIPSE`
 - ⏳ `ExCluster`
 - ⏳ `GeDi`
-- ⏳ `GraphExperiment`
 - ⏳ `HoloFoodR`
 - ⏳ `Ibex`
 - ⏳ `KEGGREST`
@@ -127,9 +125,7 @@
 - ⏳ `NADIA`
 - ⏳ `PICB`
 - ⏳ `QFeatures`
-- ⏳ `RUCova`
 - ⏳ `ReUseData`
-- ⏳ `SCArray`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
 - ⏳ `SimFFPE`
@@ -145,8 +141,12 @@
 - ⏳ `bHIVE`
 - ⏳ `baySeq`
 - ⏳ `ccfindR`
+- ⏳ `cellbaseR`
+- ⏳ `cn.mops`
+- ⏳ `corral`
+- ⏳ `crossarrayEWAS`
 
-... and 59 more ...
+... and 52 more ...
 
 ## Not Yet Started (662)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 612 more ...
 
 ---
-*Last updated: 2026-12-30 02:22:55 UTC*
+*Last updated: 2026-12-30 02:24:39 UTC*
 *Packages with verified BBS status: 145*
