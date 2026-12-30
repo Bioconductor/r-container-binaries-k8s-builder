@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1352 (63%)
+- **Successfully Built:** 1357 (63%)
 - **Failed:** 13 (0%)
-- **In Progress:** 98
-- **Not Started:** 660
+- **In Progress:** 95
+- **Not Started:** 658
 
 **Progress:** 64%
 ```
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1352)
+## Successfully Built Packages (1357)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1302 more ...*
+*... and 1307 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (98)
+## In Progress (95)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
@@ -110,7 +110,6 @@
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ECLIPSE`
 - ⏳ `ExCluster`
-- ⏳ `GeDi`
 - ⏳ `HoloFoodR`
 - ⏳ `Ibex`
 - ⏳ `KEGGREST`
@@ -125,7 +124,6 @@
 - ⏳ `PICB`
 - ⏳ `QFeatures`
 - ⏳ `ReUseData`
-- ⏳ `SCArray.sat`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
 - ⏳ `SimFFPE`
@@ -137,18 +135,20 @@
 - ⏳ `alabaster.files`
 - ⏳ `annotationTools`
 - ⏳ `apbCatalogR`
+- ⏳ `augere.gsea`
+- ⏳ `augere.screen`
 - ⏳ `bHIVE`
 - ⏳ `baySeq`
-- ⏳ `ccfindR`
 - ⏳ `cellbaseR`
 - ⏳ `cn.mops`
 - ⏳ `corral`
 - ⏳ `crossarrayEWAS`
 - ⏳ `csaw`
+- ⏳ `enrichmet`
 
-... and 48 more ...
+... and 45 more ...
 
-## Not Yet Started (660)
+## Not Yet Started (658)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CTSV`
 - ⏸️ `CTdata`
 
-... and 610 more ...
+... and 608 more ...
 
 ---
-*Last updated: 2026-12-30 02:25:58 UTC*
+*Last updated: 2026-12-30 02:27:00 UTC*
 *Packages with verified BBS status: 145*
