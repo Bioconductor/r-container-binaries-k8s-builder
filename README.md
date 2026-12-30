@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1508 (71%)
+- **Successfully Built:** 1509 (71%)
 - **Failed:** 13 (0%)
 - **In Progress:** 91
-- **Not Started:** 511
+- **Not Started:** 510
 
 **Progress:** 71%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1508)
+## Successfully Built Packages (1509)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1458 more ...*
+*... and 1459 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -130,7 +130,6 @@
 - ⏳ `QFeaturesGUI`
 - ⏳ `ROntoTools`
 - ⏳ `SingleCellSignalR`
-- ⏳ `SplineDV`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
 - ⏳ `XeniumIO`
@@ -145,10 +144,11 @@
 - ⏳ `beadarray`
 - ⏳ `biomaRt`
 - ⏳ `cellNexus`
+- ⏳ `chipenrich`
 
 ... and 41 more ...
 
-## Not Yet Started (511)
+## Not Yet Started (510)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `ClonalSim`
 - ⏸️ `CoSIA`
 
-... and 461 more ...
+... and 460 more ...
 
 ---
-*Last updated: 2026-12-30 05:37:08 UTC*
+*Last updated: 2026-12-30 05:38:02 UTC*
 *Packages with verified BBS status: 150*
