@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1889 (88%)
+- **Successfully Built:** 1891 (89%)
 - **Failed:** 19 (0%)
-- **In Progress:** 78
-- **Not Started:** 137
+- **In Progress:** 77
+- **Not Started:** 136
 
 **Progress:** 89%
 ```
 ████████████████████████████████████████████░░░░░░
 ```
 
-## Successfully Built Packages (1889)
+## Successfully Built Packages (1891)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1839 more ...*
+*... and 1841 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -100,7 +100,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (78)
+## In Progress (77)
 - ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -125,6 +125,7 @@
 - ⏳ `LRcell`
 - ⏳ `MGFR`
 - ⏳ `MLInterfaces`
+- ⏳ `MsQuality`
 - ⏳ `NADIA`
 - ⏳ `NBAMSeq`
 - ⏳ `PECA`
@@ -142,7 +143,6 @@
 - ⏳ `cTRAP`
 - ⏳ `cbaf`
 - ⏳ `cellNexus`
-- ⏳ `cfTools`
 - ⏳ `circRNAprofiler`
 - ⏳ `countsimQC`
 - ⏳ `covRNA`
@@ -152,9 +152,9 @@
 - ⏳ `demuxSNP`
 - ⏳ `drugTargetInteractions`
 
-... and 28 more ...
+... and 27 more ...
 
-## Not Yet Started (137)
+## Not Yet Started (136)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
@@ -194,7 +194,6 @@
 - ⏸️ `MetaPathNet`
 - ⏸️ `MetaboAnnotation`
 - ⏸️ `MetaboSignal`
-- ⏸️ `MsQuality`
 - ⏸️ `OGRE`
 - ⏸️ `PAA`
 - ⏸️ `POMA`
@@ -205,9 +204,10 @@
 - ⏸️ `RNAmodR`
 - ⏸️ `RNAmodR.AlkAnilineSeq`
 - ⏸️ `RNAmodR.ML`
+- ⏸️ `RNAmodR.RiboMethSeq`
 
-... and 87 more ...
+... and 86 more ...
 
 ---
-*Last updated: 2026-12-30 13:54:44 UTC*
+*Last updated: 2026-12-30 13:56:00 UTC*
 *Packages with verified BBS status: 169*
