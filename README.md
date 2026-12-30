@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1844 (86%)
+- **Successfully Built:** 1848 (87%)
 - **Failed:** 18 (0%)
-- **In Progress:** 119
+- **In Progress:** 115
 - **Not Started:** 142
 
 **Progress:** 87%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1844)
+## Successfully Built Packages (1848)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,16 +46,16 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1794 more ...*
+*... and 1798 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
 | [velociraptor](https://bioconductor.org/packages/3.25/bioc/html/velociraptor.html) | [log](logs/velociraptor/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/velociraptor) |
 | [veloviz](https://bioconductor.org/packages/3.25/bioc/html/veloviz.html) | [log](logs/veloviz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/veloviz) |
 | [vidger](https://bioconductor.org/packages/3.25/bioc/html/vidger.html) | [log](logs/vidger/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vidger) |
 | [viper](https://bioconductor.org/packages/3.25/bioc/html/viper.html) | [log](logs/viper/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/viper) |
+| [vmrseq](https://bioconductor.org/packages/3.25/bioc/html/vmrseq.html) | [log](logs/vmrseq/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vmrseq) |
 | [vsclust](https://bioconductor.org/packages/3.25/bioc/html/vsclust.html) | [log](logs/vsclust/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsclust) |
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
 | [wSIR](https://bioconductor.org/packages/3.25/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wSIR) |
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (119)
+## In Progress (115)
 - ⏳ `AHMassBank`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -142,7 +142,6 @@
 - ⏳ `NBAMSeq`
 - ⏳ `PECA`
 - ⏳ `PPInfer`
-- ⏳ `Pigengene`
 - ⏳ `PscanR`
 - ⏳ `RAIDS`
 - ⏳ `RITAN`
@@ -150,8 +149,9 @@
 - ⏳ `RareVariantVis`
 - ⏳ `Rhisat2`
 - ⏳ `SBGNview`
+- ⏳ `SIM`
 
-... and 69 more ...
+... and 65 more ...
 
 ## Not Yet Started (142)
 - ⏸️ `ADaCGH2`
@@ -208,5 +208,5 @@
 ... and 92 more ...
 
 ---
-*Last updated: 2026-12-30 13:12:23 UTC*
-*Packages with verified BBS status: 165*
+*Last updated: 2026-12-30 13:19:52 UTC*
+*Packages with verified BBS status: 166*
