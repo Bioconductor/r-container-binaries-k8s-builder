@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1634 (76%)
+- **Successfully Built:** 1641 (77%)
 - **Failed:** 15 (0%)
-- **In Progress:** 102
-- **Not Started:** 372
+- **In Progress:** 96
+- **Not Started:** 371
 
-**Progress:** 77%
+**Progress:** 78%
 ```
-██████████████████████████████████████░░░░░░░░░░░░
+███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1634)
+## Successfully Built Packages (1641)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1584 more ...*
+*... and 1591 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [uSORT](https://bioconductor.org/packages/3.25/bioc/html/uSORT.html) | [log](logs/uSORT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/uSORT) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
 | [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
@@ -64,6 +63,7 @@
 | [waddR](https://bioconductor.org/packages/3.25/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/waddR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.25/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weaver) |
+| [webbioc](https://bioconductor.org/packages/3.25/bioc/html/webbioc.html) | [log](logs/webbioc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/webbioc) |
 | [weitrix](https://bioconductor.org/packages/3.25/bioc/html/weitrix.html) | [log](logs/weitrix/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weitrix) |
 | [widgetTools](https://bioconductor.org/packages/3.25/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/widgetTools) |
 | [woven](https://bioconductor.org/packages/3.25/bioc/html/woven.html) | [log](logs/woven/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/woven) |
@@ -96,7 +96,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (102)
+## In Progress (96)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BLMA`
@@ -133,8 +133,6 @@
 - ⏳ `VAExprs`
 - ⏳ `airpart`
 - ⏳ `alabaster`
-- ⏳ `annotate`
-- ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
 - ⏳ `augere.solo`
@@ -147,10 +145,12 @@
 - ⏳ `cellNexus`
 - ⏳ `chipenrich`
 - ⏳ `clustSIGNAL`
+- ⏳ `crupR`
+- ⏳ `dbSequence`
 
-... and 52 more ...
+... and 46 more ...
 
-## Not Yet Started (372)
+## Not Yet Started (371)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -202,8 +202,8 @@
 - ⏸️ `DrugVsDisease`
 - ⏸️ `DuckDBArray`
 
-... and 322 more ...
+... and 321 more ...
 
 ---
-*Last updated: 2026-12-30 09:58:10 UTC*
-*Packages with verified BBS status: 155*
+*Last updated: 2026-12-30 09:59:27 UTC*
+*Packages with verified BBS status: 156*
