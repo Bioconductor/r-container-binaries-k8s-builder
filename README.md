@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1551 (73%)
+- **Successfully Built:** 1555 (73%)
 - **Failed:** 14 (0%)
-- **In Progress:** 110
+- **In Progress:** 106
 - **Not Started:** 448
 
 **Progress:** 73%
@@ -16,7 +16,7 @@
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1551)
+## Successfully Built Packages (1555)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1501 more ...*
+*... and 1505 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (110)
+## In Progress (106)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
@@ -103,7 +103,6 @@
 - ⏳ `CellMixS`
 - ⏳ `DESpace`
 - ⏳ `EMMA`
-- ⏳ `FindIT2`
 - ⏳ `GOfan`
 - ⏳ `GenomicInteractionNodes`
 - ⏳ `Guitar`
@@ -127,7 +126,6 @@
 - ⏳ `OutSplice`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
-- ⏳ `RegEnrich`
 - ⏳ `Rmmquant`
 - ⏳ `SGSeq`
 - ⏳ `SPICEY`
@@ -146,8 +144,10 @@
 - ⏳ `annaffy`
 - ⏳ `annotate`
 - ⏳ `apComplex`
+- ⏳ `apbCatalogR`
+- ⏳ `artMS`
 
-... and 60 more ...
+... and 56 more ...
 
 ## Not Yet Started (448)
 - ⏸️ `ADaCGH2`
@@ -204,5 +204,5 @@
 ... and 398 more ...
 
 ---
-*Last updated: 2026-12-30 08:41:59 UTC*
+*Last updated: 2026-12-30 08:43:50 UTC*
 *Packages with verified BBS status: 154*
