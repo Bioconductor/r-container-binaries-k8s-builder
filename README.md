@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1817 (85%)
+- **Successfully Built:** 1819 (85%)
 - **Failed:** 18 (0%)
-- **In Progress:** 102
-- **Not Started:** 186
+- **In Progress:** 101
+- **Not Started:** 185
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1817)
+## Successfully Built Packages (1819)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1767 more ...*
+*... and 1769 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (102)
+## In Progress (101)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -122,10 +122,10 @@
 - ⏳ `GSEABenchmarkeR`
 - ⏳ `GSReg`
 - ⏳ `GSVA`
+- ⏳ `GeneTonic`
 - ⏳ `GlobalAncova`
 - ⏳ `LACE`
 - ⏳ `LRcell`
-- ⏳ `M3Drop`
 - ⏳ `MACSr`
 - ⏳ `MGFR`
 - ⏳ `MOSClip`
@@ -133,7 +133,6 @@
 - ⏳ `MouseFM`
 - ⏳ `MsDataHub`
 - ⏳ `NADIA`
-- ⏳ `OncoScore`
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
 - ⏳ `PscanR`
@@ -150,10 +149,11 @@
 - ⏳ `TraianProt`
 - ⏳ `ViSEAGO`
 - ⏳ `bioCancer`
+- ⏳ `cTRAP`
 
-... and 52 more ...
+... and 51 more ...
 
-## Not Yet Started (186)
+## Not Yet Started (185)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -193,7 +193,6 @@
 - ⏸️ `GSRI`
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
-- ⏸️ `GeneTonic`
 - ⏸️ `GenomicOZone`
 - ⏸️ `GmicR`
 - ⏸️ `Gviz`
@@ -204,9 +203,10 @@
 - ⏸️ `MICSQTL`
 - ⏸️ `MLInterfaces`
 - ⏸️ `MatrixQCvis`
+- ⏸️ `MetID`
 
-... and 136 more ...
+... and 135 more ...
 
 ---
-*Last updated: 2026-12-30 12:39:18 UTC*
+*Last updated: 2026-12-30 12:40:14 UTC*
 *Packages with verified BBS status: 165*
