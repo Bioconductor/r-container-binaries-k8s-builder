@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1824 (85%)
+- **Successfully Built:** 1825 (85%)
 - **Failed:** 18 (0%)
-- **In Progress:** 96
+- **In Progress:** 95
 - **Not Started:** 185
 
 **Progress:** 86%
@@ -16,7 +16,7 @@
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1824)
+## Successfully Built Packages (1825)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1774 more ...*
+*... and 1775 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (96)
+## In Progress (95)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -112,7 +112,6 @@
 - ⏳ `DAMEfinder`
 - ⏳ `DOTSeq`
 - ⏳ `DeepTarget`
-- ⏳ `EDASeq`
 - ⏳ `ELViS`
 - ⏳ `EWCE`
 - ⏳ `EpiTxDb`
@@ -150,8 +149,9 @@
 - ⏳ `cTRAP`
 - ⏳ `cellNexus`
 - ⏳ `cfTools`
+- ⏳ `clipper`
 
-... and 46 more ...
+... and 45 more ...
 
 ## Not Yet Started (185)
 - ⏸️ `ADaCGH2`
@@ -208,5 +208,5 @@
 ... and 135 more ...
 
 ---
-*Last updated: 2026-12-30 12:43:06 UTC*
+*Last updated: 2026-12-30 12:44:55 UTC*
 *Packages with verified BBS status: 165*
