@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1521 (71%)
+- **Successfully Built:** 1525 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 95
+- **In Progress:** 91
 - **Not Started:** 494
 
 **Progress:** 72%
@@ -16,7 +16,7 @@
 ████████████████████████████████████░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1521)
+## Successfully Built Packages (1525)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1471 more ...*
+*... and 1475 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (95)
+## In Progress (91)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -120,7 +120,6 @@
 - ⏳ `MCbiclust`
 - ⏳ `MEB`
 - ⏳ `MLP`
-- ⏳ `MSstatsTMT`
 - ⏳ `MeSHDbi`
 - ⏳ `MesKit`
 - ⏳ `MiRaGE`
@@ -129,14 +128,11 @@
 - ⏳ `NADIA`
 - ⏳ `PADOG`
 - ⏳ `PinPath`
-- ⏳ `QFeaturesGUI`
 - ⏳ `ROntoTools`
 - ⏳ `SingleCellSignalR`
-- ⏳ `SpotSweeper`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
 - ⏳ `VAExprs`
-- ⏳ `XeniumIO`
 - ⏳ `adSplit`
 - ⏳ `affylmGUI`
 - ⏳ `airpart`
@@ -145,8 +141,12 @@
 - ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
+- ⏳ `augere.solo`
+- ⏳ `beadarray`
+- ⏳ `biomaRt`
+- ⏳ `blase`
 
-... and 45 more ...
+... and 41 more ...
 
 ## Not Yet Started (494)
 - ⏸️ `ADAMgui`
@@ -203,5 +203,5 @@
 ... and 444 more ...
 
 ---
-*Last updated: 2026-12-30 06:39:17 UTC*
+*Last updated: 2026-12-30 06:47:55 UTC*
 *Packages with verified BBS status: 151*
