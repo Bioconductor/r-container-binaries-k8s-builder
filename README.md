@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1055 (49%)
+- **Successfully Built:** 1062 (50%)
 - **Failed:** 7 (0%)
-- **In Progress:** 216
-- **Not Started:** 845
+- **In Progress:** 217
+- **Not Started:** 837
 
 **Progress:** 50%
 ```
 █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1055)
+## Successfully Built Packages (1062)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 
-*... and 1005 more ...*
+*... and 1012 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -88,10 +88,11 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (216)
+## In Progress (217)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
+- ⏳ `AssessORF`
 - ⏳ `BUSseq`
 - ⏳ `BatChef`
 - ⏳ `BreastSubtypeR`
@@ -99,8 +100,6 @@
 - ⏳ `CHETAH`
 - ⏳ `CNORdt`
 - ⏳ `CNORfeeder`
-- ⏳ `CNORfuzzy`
-- ⏳ `CNORode`
 - ⏳ `CNVRanger`
 - ⏳ `COTAN`
 - ⏳ `CellBench`
@@ -139,10 +138,11 @@
 - ⏳ `NCIgraph`
 - ⏳ `Nebulosa`
 - ⏳ `NewWave`
+- ⏳ `OmniCorr`
 
-... and 166 more ...
+... and 167 more ...
 
-## Not Yet Started (845)
+## Not Yet Started (837)
 - ⏸️ `ACE`
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
@@ -159,7 +159,6 @@
 - ⏸️ `AnnotationHub`
 - ⏸️ `AnnotationHubData`
 - ⏸️ `ArrayExpress`
-- ⏸️ `AssessORF`
 - ⏸️ `BBCAnalyzer`
 - ⏸️ `BEAT`
 - ⏸️ `BERT`
@@ -193,9 +192,10 @@
 - ⏸️ `BloodGen3Module`
 - ⏸️ `BulkSignalR`
 - ⏸️ `CAFE`
+- ⏸️ `CARDspa`
 
-... and 795 more ...
+... and 787 more ...
 
 ---
-*Last updated: 2026-12-30 00:32:45 UTC*
+*Last updated: 2026-12-30 00:35:03 UTC*
 *Packages with verified BBS status: 133*
