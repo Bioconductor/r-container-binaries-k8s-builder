@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1938 (91%)
+- **Successfully Built:** 1942 (91%)
 - **Failed:** 22 (1%)
-- **In Progress:** 72
+- **In Progress:** 68
 - **Not Started:** 91
 
 **Progress:** 92%
@@ -16,7 +16,7 @@
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1938)
+## Successfully Built Packages (1942)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -40,13 +40,13 @@
 | [ASGSCA](https://bioconductor.org/packages/3.25/bioc/html/ASGSCA.html) | [log](logs/ASGSCA/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASGSCA) |
 | [ASICS](https://bioconductor.org/packages/3.25/bioc/html/ASICS.html) | [log](logs/ASICS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASICS) |
 | [ASSET](https://bioconductor.org/packages/3.25/bioc/html/ASSET.html) | [log](logs/ASSET/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSET) |
+| [ASSIGN](https://bioconductor.org/packages/3.25/bioc/html/ASSIGN.html) | [log](logs/ASSIGN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASSIGN) |
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [AUCell](https://bioconductor.org/packages/3.25/bioc/html/AUCell.html) | [log](logs/AUCell/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AUCell) |
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
-| [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1888 more ...*
+*... and 1892 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,16 +103,13 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (72)
+## In Progress (68)
 - ⏳ `AHMassBank`
-- ⏳ `ASSIGN`
-- ⏳ `BERT`
 - ⏳ `BatchVaria`
 - ⏳ `BioNERO`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
 - ⏳ `ChIPexoQual`
-- ⏳ `CircSeqAlignTk`
 - ⏳ `DEXSeq`
 - ⏳ `DExMA`
 - ⏳ `DNEA`
@@ -146,7 +143,6 @@
 - ⏳ `ballgown`
 - ⏳ `bnbc`
 - ⏳ `bnem`
-- ⏳ `cbaf`
 - ⏳ `cellNexus`
 - ⏳ `dbSequence`
 - ⏳ `debrowser`
@@ -154,8 +150,12 @@
 - ⏳ `drugTargetInteractions`
 - ⏳ `edge`
 - ⏳ `epivizrData`
+- ⏳ `ggbio`
+- ⏳ `gsean`
+- ⏳ `iSEEhub`
+- ⏳ `karyoploteR`
 
-... and 22 more ...
+... and 18 more ...
 
 ## Not Yet Started (91)
 - ⏸️ `ADaCGH2`
@@ -212,5 +212,5 @@
 ... and 41 more ...
 
 ---
-*Last updated: 2026-12-30 14:23:42 UTC*
-*Packages with verified BBS status: 175*
+*Last updated: 2026-12-30 14:24:34 UTC*
+*Packages with verified BBS status: 176*
