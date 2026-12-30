@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2071 (97%)
+- **Successfully Built:** 2072 (97%)
 - **Failed:** 25 (1%)
 - **In Progress:** 4
-- **Not Started:** 23
+- **Not Started:** 22
 
 **Progress:** 98%
 ```
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2071)
+## Successfully Built Packages (2072)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2021 more ...*
+*... and 2022 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -107,13 +107,12 @@
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
 ## In Progress (4)
+- ⏳ `AgiMicroRna`
 - ⏳ `GSVA`
 - ⏳ `cellNexus`
-- ⏳ `compEpiTools`
 - ⏳ `dbSequence`
 
-## Not Yet Started (23)
-- ⏸️ `AgiMicroRna`
+## Not Yet Started (22)
 - ⏸️ `CompoundDb`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
@@ -138,5 +137,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 16:19:55 UTC*
+*Last updated: 2026-12-30 16:20:31 UTC*
 *Packages with verified BBS status: 182*
