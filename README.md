@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1357 (63%)
+- **Successfully Built:** 1362 (64%)
 - **Failed:** 13 (0%)
-- **In Progress:** 95
+- **In Progress:** 90
 - **Not Started:** 658
 
 **Progress:** 64%
@@ -16,7 +16,7 @@
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1357)
+## Successfully Built Packages (1362)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1307 more ...*
+*... and 1312 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (95)
+## In Progress (90)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
@@ -121,7 +121,6 @@
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
-- ⏳ `PICB`
 - ⏳ `QFeatures`
 - ⏳ `ReUseData`
 - ⏳ `SCnorm`
@@ -135,8 +134,6 @@
 - ⏳ `alabaster.files`
 - ⏳ `annotationTools`
 - ⏳ `apbCatalogR`
-- ⏳ `augere.gsea`
-- ⏳ `augere.screen`
 - ⏳ `bHIVE`
 - ⏳ `baySeq`
 - ⏳ `cellbaseR`
@@ -145,8 +142,11 @@
 - ⏳ `crossarrayEWAS`
 - ⏳ `csaw`
 - ⏳ `enrichmet`
+- ⏳ `eudysbiome`
+- ⏳ `fishpond`
+- ⏳ `gDRcore`
 
-... and 45 more ...
+... and 40 more ...
 
 ## Not Yet Started (658)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 608 more ...
 
 ---
-*Last updated: 2026-12-30 02:27:00 UTC*
+*Last updated: 2026-12-30 02:28:17 UTC*
 *Packages with verified BBS status: 145*
