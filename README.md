@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1757 (82%)
+- **Successfully Built:** 1759 (82%)
 - **Failed:** 18 (0%)
-- **In Progress:** 116
-- **Not Started:** 232
+- **In Progress:** 115
+- **Not Started:** 231
 
 **Progress:** 83%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1757)
+## Successfully Built Packages (1759)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1707 more ...*
+*... and 1709 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (115)
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
@@ -112,7 +112,6 @@
 - ⏳ `DrugVsDisease`
 - ⏳ `EDASeq`
 - ⏳ `ELViS`
-- ⏳ `EnrichmentBrowser`
 - ⏳ `EpiCompare`
 - ⏳ `EpiTxDb`
 - ⏳ `EventPointer`
@@ -150,10 +149,11 @@
 - ⏳ `Rhisat2`
 - ⏳ `RiboDiPA`
 - ⏳ `SBGNview`
+- ⏳ `SPONGE`
 
-... and 66 more ...
+... and 65 more ...
 
-## Not Yet Started (232)
+## Not Yet Started (231)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
 
-... and 182 more ...
+... and 181 more ...
 
 ---
-*Last updated: 2026-12-30 11:49:45 UTC*
+*Last updated: 2026-12-30 11:50:53 UTC*
 *Packages with verified BBS status: 163*
