@@ -1,0 +1,152 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'spatialFDA\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'spatialFDA'
+also installing the dependencies ‘gamm4’, ‘RLRsim’, ‘grpreg’, ‘pbs’, ‘refund’
+
+trying URL 'https://cloud.r-project.org/src/contrib/gamm4_0.3-0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RLRsim_3.1-9.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/grpreg_3.6.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pbs_1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/refund_0.1-40.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/spatialFDA_1.7.0.tar.gz'
+* installing *source* package ‘gamm4’ ...
+** this is package ‘gamm4’ version ‘0.3-0’
+** package ‘gamm4’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘gamm4’ as ‘gamm4_0.3-0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (gamm4)
+* installing *source* package ‘RLRsim’ ...
+** this is package ‘RLRsim’ version ‘3.1-9’
+** package ‘RLRsim’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RLRsim.cpp -o RLRsim.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c init.c -o init.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o RLRsim.so RLRsim.o RcppExports.o init.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-RLRsim/00new/RLRsim/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘RLRsim’ as ‘RLRsim_3.1-9_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (RLRsim)
+* installing *source* package ‘grpreg’ ...
+** this is package ‘grpreg’ version ‘3.6.0’
+** package ‘grpreg’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gdfit_cox.c -o gdfit_cox.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gdfit_gaussian.c -o gdfit_gaussian.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c gdfit_glm.c -o gdfit_glm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c grpreg_init.c -o grpreg_init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c lcdfit_cox.c -o lcdfit_cox.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c lcdfit_gaussian.c -o lcdfit_gaussian.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c lcdfit_glm.c -o lcdfit_glm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c maxprod.c -o maxprod.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mfdr_binomial.c -o mfdr_binomial.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mfdr_cox.c -o mfdr_cox.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c mfdr_gaussian.c -o mfdr_gaussian.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c standardize.c -o standardize.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o grpreg.so gdfit_cox.o gdfit_gaussian.o gdfit_glm.o grpreg_init.o lcdfit_cox.o lcdfit_gaussian.o lcdfit_glm.o maxprod.o mfdr_binomial.o mfdr_cox.o mfdr_gaussian.o standardize.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-grpreg/00new/grpreg/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘grpreg’ as ‘grpreg_3.6.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (grpreg)
+* installing *source* package ‘pbs’ ...
+** this is package ‘pbs’ version ‘1.1’
+** package ‘pbs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pbs’ as ‘pbs_1.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pbs)
+* installing *source* package ‘refund’ ...
+** this is package ‘refund’ version ‘0.1-40’
+** package ‘refund’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘refund’ as ‘refund_0.1-40_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (refund)
+* installing *source* package ‘spatialFDA’ ...
+** this is package ‘spatialFDA’ version ‘1.7.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘spatialFDA’ as ‘spatialFDA_1.7.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (spatialFDA)
+
+The downloaded source packages are in
+	‘/tmp/RtmpJ3cJUj/downloaded_packages’
+
+real	1m21.840s
+user	1m10.055s
+sys	0m8.961s

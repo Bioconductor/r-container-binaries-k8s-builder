@@ -1,0 +1,106 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'GExPipe\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'GExPipe'
+also installing the dependencies ‘fru’, ‘Boruta’, ‘dcurves’, ‘SHAPforxgboost’
+
+trying URL 'https://cloud.r-project.org/src/contrib/fru_1.0.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/Boruta_10.0.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/dcurves_0.5.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/SHAPforxgboost_0.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/GExPipe_1.1.0.tar.gz'
+* installing *source* package ‘fru’ ...
+** this is package ‘fru’ version ‘1.0.1’
+** package ‘fru’ successfully unpacked and MD5 sums checked
+** using staged installation
+----------------------- [RUST NOT FOUND]---------------------------
+The 'cargo' command was not found on the PATH. Please install rustc
+from: https://www.rust-lang.org/tools/install
+
+Alternatively, you may install cargo from your OS package manager:
+ - Debian/Ubuntu: sudo apt-get install cargo
+ - Fedora/CentOS: sudo yum install cargo
+ - MacOS: brew install rustc
+-------------------------------------------------------------------
+
+ERROR: configuration failed for package ‘fru’
+* removing ‘/tmp/library/fru’
+* installing *source* package ‘dcurves’ ...
+** this is package ‘dcurves’ version ‘0.5.1’
+** package ‘dcurves’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘dcurves’ as ‘dcurves_0.5.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (dcurves)
+* installing *source* package ‘SHAPforxgboost’ ...
+** this is package ‘SHAPforxgboost’ version ‘0.2.0’
+** package ‘SHAPforxgboost’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SHAPforxgboost’ as ‘SHAPforxgboost_0.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SHAPforxgboost)
+* installing *source* package ‘GExPipe’ ...
+** this is package ‘GExPipe’ version ‘1.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘GExPipe’ as ‘GExPipe_1.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (GExPipe)
+ERROR: dependency ‘fru’ is not available for package ‘Boruta’
+Perhaps try a variation of:
+install.packages('fru')
+* removing ‘/tmp/library/Boruta’
+
+The downloaded source packages are in
+	‘/tmp/RtmpueRCsw/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘fru’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘Boruta’ had non-zero exit status
+
+real	0m56.190s
+user	0m50.094s
+sys	0m5.078s
