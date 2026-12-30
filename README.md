@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1521 (71%)
 - **Failed:** 13 (0%)
-- **In Progress:** 94
-- **Not Started:** 495
+- **In Progress:** 95
+- **Not Started:** 494
 
 **Progress:** 72%
 ```
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (94)
+## In Progress (95)
 - ⏳ `ADAM`
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
@@ -132,6 +132,7 @@
 - ⏳ `QFeaturesGUI`
 - ⏳ `ROntoTools`
 - ⏳ `SingleCellSignalR`
+- ⏳ `SpotSweeper`
 - ⏳ `SubCellBarCode`
 - ⏳ `UniProt.ws`
 - ⏳ `VAExprs`
@@ -144,11 +145,10 @@
 - ⏳ `apComplex`
 - ⏳ `apbCatalogR`
 - ⏳ `artMS`
-- ⏳ `augere.solo`
 
-... and 44 more ...
+... and 45 more ...
 
-## Not Yet Started (495)
+## Not Yet Started (494)
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
@@ -200,8 +200,8 @@
 - ⏸️ `CoSIA`
 - ⏸️ `Cogito`
 
-... and 445 more ...
+... and 444 more ...
 
 ---
-*Last updated: 2026-12-30 06:38:04 UTC*
+*Last updated: 2026-12-30 06:39:17 UTC*
 *Packages with verified BBS status: 151*
