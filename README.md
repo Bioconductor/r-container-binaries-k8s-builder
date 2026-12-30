@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1809 (85%)
+- **Successfully Built:** 1814 (85%)
 - **Failed:** 18 (0%)
-- **In Progress:** 107
-- **Not Started:** 189
+- **In Progress:** 105
+- **Not Started:** 186
 
 **Progress:** 86%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1809)
+## Successfully Built Packages (1814)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1759 more ...*
+*... and 1764 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
 | [variancePartition](https://bioconductor.org/packages/3.25/bioc/html/variancePartition.html) | [log](logs/variancePartition/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/variancePartition) |
 | [vbmp](https://bioconductor.org/packages/3.25/bioc/html/vbmp.html) | [log](logs/vbmp/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vbmp) |
 | [velociraptor](https://bioconductor.org/packages/3.25/bioc/html/velociraptor.html) | [log](logs/velociraptor/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/velociraptor) |
@@ -61,6 +60,7 @@
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
 | [wSIR](https://bioconductor.org/packages/3.25/bioc/html/wSIR.html) | [log](logs/wSIR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wSIR) |
 | [waddR](https://bioconductor.org/packages/3.25/bioc/html/waddR.html) | [log](logs/waddR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/waddR) |
+| [wavClusteR](https://bioconductor.org/packages/3.25/bioc/html/wavClusteR.html) | [log](logs/wavClusteR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavClusteR) |
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.25/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weaver) |
 | [webbioc](https://bioconductor.org/packages/3.25/bioc/html/webbioc.html) | [log](logs/webbioc/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/webbioc) |
@@ -99,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (107)
+## In Progress (105)
 - ⏳ `AnnotationHubData`
 - ⏳ `BiSeq`
 - ⏳ `BiocHubsShiny`
@@ -122,7 +122,6 @@
 - ⏳ `GSEABenchmarkeR`
 - ⏳ `GSReg`
 - ⏳ `GSVA`
-- ⏳ `GenomicPlot`
 - ⏳ `GlobalAncova`
 - ⏳ `LACE`
 - ⏳ `LRcell`
@@ -150,10 +149,11 @@
 - ⏳ `TCGAbiolinks`
 - ⏳ `TFEA.ChIP`
 - ⏳ `TraianProt`
+- ⏳ `ViSEAGO`
 
-... and 57 more ...
+... and 55 more ...
 
-## Not Yet Started (189)
+## Not Yet Started (186)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `MLInterfaces`
 - ⏸️ `MatrixQCvis`
 
-... and 139 more ...
+... and 136 more ...
 
 ---
-*Last updated: 2026-12-30 12:36:17 UTC*
-*Packages with verified BBS status: 164*
+*Last updated: 2026-12-30 12:38:13 UTC*
+*Packages with verified BBS status: 165*
