@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1734 (81%)
+- **Successfully Built:** 1742 (82%)
 - **Failed:** 18 (0%)
-- **In Progress:** 116
-- **Not Started:** 255
+- **In Progress:** 127
+- **Not Started:** 236
 
 **Progress:** 82%
 ```
 █████████████████████████████████████████░░░░░░░░░
 ```
 
-## Successfully Built Packages (1734)
+## Successfully Built Packages (1742)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -27,6 +27,7 @@
 | [ADAM](https://bioconductor.org/packages/3.25/bioc/html/ADAM.html) | [log](logs/ADAM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAM) |
 | [ADAMgui](https://bioconductor.org/packages/3.25/bioc/html/ADAMgui.html) | [log](logs/ADAMgui/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADAMgui) |
 | [ADImpute](https://bioconductor.org/packages/3.25/bioc/html/ADImpute.html) | [log](logs/ADImpute/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ADImpute) |
+| [AGDEX](https://bioconductor.org/packages/3.25/bioc/html/AGDEX.html) | [log](logs/AGDEX/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AGDEX) |
 | [AIMS](https://bioconductor.org/packages/3.25/bioc/html/AIMS.html) | [log](logs/AIMS/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AIMS) |
 | [ALDEx2](https://bioconductor.org/packages/3.25/bioc/html/ALDEx2.html) | [log](logs/ALDEx2/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ALDEx2) |
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
@@ -44,9 +45,8 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
-| [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 
-*... and 1684 more ...*
+*... and 1692 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,12 +99,14 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (116)
+## In Progress (127)
+- ⏳ `AUCell`
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
+- ⏳ `BicARE`
+- ⏳ `BioCor`
 - ⏳ `BioNAR`
 - ⏳ `CHRONOS`
-- ⏳ `CNEr`
 - ⏳ `ChromHeatMap`
 - ⏳ `DAMEfinder`
 - ⏳ `DOTSeq`
@@ -113,6 +115,7 @@
 - ⏳ `DrugVsDisease`
 - ⏳ `EDASeq`
 - ⏳ `ELViS`
+- ⏳ `EnrichmentBrowser`
 - ⏳ `EpiCompare`
 - ⏳ `EpiTxDb`
 - ⏳ `EventPointer`
@@ -124,6 +127,7 @@
 - ⏳ `GOexpress`
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
+- ⏳ `GSVA`
 - ⏳ `GenomicScores`
 - ⏳ `LACE`
 - ⏳ `M3Drop`
@@ -139,34 +143,26 @@
 - ⏳ `OmaDB`
 - ⏳ `OncoScore`
 - ⏳ `PPInfer`
+- ⏳ `PROMISE`
 - ⏳ `Pigengene`
 - ⏳ `ProteoMM`
 - ⏳ `QuasR`
 - ⏳ `R453Plus1Toolbox`
 - ⏳ `RCAS`
 - ⏳ `RepViz`
-- ⏳ `Rhisat2`
-- ⏳ `RiboDiPA`
-- ⏳ `SBGNview`
-- ⏳ `SPONGE`
-- ⏳ `SWATH2stats`
 
-... and 66 more ...
+... and 77 more ...
 
-## Not Yet Started (255)
+## Not Yet Started (236)
 - ⏸️ `ADaCGH2`
-- ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
 - ⏸️ `ASpli`
-- ⏸️ `AUCell`
 - ⏸️ `AgiMicroRna`
 - ⏸️ `BERT`
 - ⏸️ `BOBaFIT`
 - ⏸️ `BatchVaria`
 - ⏸️ `BiSeq`
-- ⏸️ `BicARE`
-- ⏸️ `BioCor`
 - ⏸️ `BioNERO`
 - ⏸️ `BiocHubsShiny`
 - ⏸️ `BloodGen3Module`
@@ -197,16 +193,20 @@
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
 - ⏸️ `EWCE`
-- ⏸️ `EnrichmentBrowser`
 - ⏸️ `EpiDISH`
 - ⏸️ `EpipwR`
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
 - ⏸️ `GExPipe`
 - ⏸️ `GOstats`
+- ⏸️ `GPlinksR`
+- ⏸️ `GSEABenchmarkeR`
+- ⏸️ `GSRI`
+- ⏸️ `GeneMeta`
+- ⏸️ `GeneStructureTools`
 
-... and 205 more ...
+... and 186 more ...
 
 ---
-*Last updated: 2026-12-30 11:40:52 UTC*
-*Packages with verified BBS status: 161*
+*Last updated: 2026-12-30 11:42:56 UTC*
+*Packages with verified BBS status: 162*
