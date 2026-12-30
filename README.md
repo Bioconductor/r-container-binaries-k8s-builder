@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1366 (64%)
+- **Successfully Built:** 1368 (64%)
 - **Failed:** 13 (0%)
 - **In Progress:** 86
-- **Not Started:** 658
+- **Not Started:** 656
 
-**Progress:** 64%
+**Progress:** 65%
 ```
 ████████████████████████████████░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1366)
+## Successfully Built Packages (1368)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1316 more ...*
+*... and 1318 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -112,7 +112,6 @@
 - ⏳ `Ibex`
 - ⏳ `KEGGREST`
 - ⏳ `MGnifyR`
-- ⏳ `MRManalyzeR`
 - ⏳ `MSstatsTMT`
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
@@ -130,10 +129,10 @@
 - ⏳ `TEQC`
 - ⏳ `TTMap`
 - ⏳ `alabaster.files`
-- ⏳ `annotationTools`
 - ⏳ `apbCatalogR`
 - ⏳ `bHIVE`
 - ⏳ `baySeq`
+- ⏳ `cellNexus`
 - ⏳ `cellbaseR`
 - ⏳ `cn.mops`
 - ⏳ `corral`
@@ -145,10 +144,11 @@
 - ⏳ `gDRcore`
 - ⏳ `hummingbird`
 - ⏳ `iSEEde`
+- ⏳ `iSEEhex`
 
 ... and 36 more ...
 
-## Not Yet Started (658)
+## Not Yet Started (656)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CTSV`
 - ⏸️ `CTdata`
 
-... and 608 more ...
+... and 606 more ...
 
 ---
-*Last updated: 2026-12-30 02:29:46 UTC*
+*Last updated: 2026-12-30 02:30:49 UTC*
 *Packages with verified BBS status: 147*
