@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1836 (86%)
+- **Successfully Built:** 1837 (86%)
 - **Failed:** 18 (0%)
 - **In Progress:** 122
-- **Not Started:** 147
+- **Not Started:** 146
 
 **Progress:** 87%
 ```
 ███████████████████████████████████████████░░░░░░░
 ```
 
-## Successfully Built Packages (1836)
+## Successfully Built Packages (1837)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 
-*... and 1786 more ...*
+*... and 1787 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -122,7 +122,6 @@
 - ⏳ `EpiTxDb`
 - ⏳ `EpipwR`
 - ⏳ `GDCRNATools`
-- ⏳ `GNOSIS`
 - ⏳ `GPlinksR`
 - ⏳ `GSEABenchmarkeR`
 - ⏳ `GSRI`
@@ -150,10 +149,11 @@
 - ⏳ `RUVSeq`
 - ⏳ `RareVariantVis`
 - ⏳ `Rhisat2`
+- ⏳ `SBGNview`
 
 ... and 72 more ...
 
-## Not Yet Started (147)
+## Not Yet Started (146)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -205,8 +205,8 @@
 - ⏸️ `R3CPET`
 - ⏸️ `RNAAgeCalc`
 
-... and 97 more ...
+... and 96 more ...
 
 ---
-*Last updated: 2026-12-30 12:53:48 UTC*
+*Last updated: 2026-12-30 12:55:11 UTC*
 *Packages with verified BBS status: 165*
