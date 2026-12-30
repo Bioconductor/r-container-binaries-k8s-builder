@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2089 (98%)
+- **Successfully Built:** 2092 (98%)
 - **Failed:** 18 (0%)
-- **In Progress:** 5
+- **In Progress:** 2
 - **Not Started:** 11
 
 **Progress:** 99%
@@ -16,7 +16,7 @@
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2089)
+## Successfully Built Packages (2092)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2039 more ...*
+*... and 2042 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -99,11 +99,8 @@
 | [spatialHeatmap](https://bioconductor.org/packages/3.25/bioc/html/spatialHeatmap.html) | [log](logs/spatialHeatmap/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialHeatmap) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (5)
-- ⏳ `EMTscore`
+## In Progress (2)
 - ⏳ `Statial`
-- ⏳ `consensusOV`
-- ⏳ `oppar`
 - ⏳ `plaid`
 
 ## Not Yet Started (11)
@@ -120,5 +117,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:41:36 UTC*
+*Last updated: 2026-12-30 22:42:05 UTC*
 *Packages with verified BBS status: 185*
