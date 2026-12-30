@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 2079 (97%)
-- **Failed:** 3 (0%)
-- **In Progress:** 29
+- **Failed:** 4 (0%)
+- **In Progress:** 28
 - **Not Started:** 12
 
 **Progress:** 98%
@@ -76,22 +76,22 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (3)
+## Failed Packages (4)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
+| [SBGNview](https://bioconductor.org/packages/3.25/bioc/html/SBGNview.html) | [log](logs/SBGNview/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/SBGNview) | Build failed with unknown error |
 
-## In Progress (29)
+## In Progress (28)
 - ⏳ `DuckDBArray`
 - ⏳ `DuckDBGRanges`
 - ⏳ `DuckDBSpatial`
 - ⏳ `EGSEA`
 - ⏳ `EMTscore`
 - ⏳ `RBioFormats`
-- ⏳ `SBGNview`
 - ⏳ `TBSignatureProfiler`
 - ⏳ `TCGAbiolinks`
 - ⏳ `cTRAP`
@@ -130,5 +130,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:21:22 UTC*
+*Last updated: 2026-12-30 22:21:53 UTC*
 *Packages with verified BBS status: 185*
