@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1418 (66%)
+- **Successfully Built:** 1428 (67%)
 - **Failed:** 13 (0%)
-- **In Progress:** 111
+- **In Progress:** 101
 - **Not Started:** 581
 
 **Progress:** 67%
@@ -16,7 +16,7 @@
 █████████████████████████████████░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1418)
+## Successfully Built Packages (1428)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,13 +46,13 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1368 more ...*
+*... and 1378 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [twilight](https://bioconductor.org/packages/3.25/bioc/html/twilight.html) | [log](logs/twilight/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twilight) |
 | [twoddpcr](https://bioconductor.org/packages/3.25/bioc/html/twoddpcr.html) | [log](logs/twoddpcr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/twoddpcr) |
 | [tximport](https://bioconductor.org/packages/3.25/bioc/html/tximport.html) | [log](logs/tximport/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tximport) |
+| [uSORT](https://bioconductor.org/packages/3.25/bioc/html/uSORT.html) | [log](logs/uSORT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/uSORT) |
 | [unifiedWMWqPCR](https://bioconductor.org/packages/3.25/bioc/html/unifiedWMWqPCR.html) | [log](logs/unifiedWMWqPCR/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/unifiedWMWqPCR) |
 | [universalmotif](https://bioconductor.org/packages/3.25/bioc/html/universalmotif.html) | [log](logs/universalmotif/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/universalmotif) |
 | [updateObject](https://bioconductor.org/packages/3.25/bioc/html/updateObject.html) | [log](logs/updateObject/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/updateObject) |
@@ -94,9 +94,8 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (111)
+## In Progress (101)
 - ⏳ `AnnotationDbi`
-- ⏳ `ArrayExpress`
 - ⏳ `Banksy`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
@@ -114,7 +113,6 @@
 - ⏳ `ExperimentSubset`
 - ⏳ `FELLA`
 - ⏳ `HTAN`
-- ⏳ `ITALICS`
 - ⏳ `KEGGemUP`
 - ⏳ `MGnifyR`
 - ⏳ `MSstatsTMT`
@@ -144,9 +142,11 @@
 - ⏳ `bHIVE`
 - ⏳ `cellNexus`
 - ⏳ `clusterSeq`
-- ⏳ `cn.farms`
+- ⏳ `concordexR`
+- ⏳ `crossarrayEWAS`
+- ⏳ `enrichmet`
 
-... and 61 more ...
+... and 51 more ...
 
 ## Not Yet Started (581)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 531 more ...
 
 ---
-*Last updated: 2026-12-30 03:19:26 UTC*
-*Packages with verified BBS status: 148*
+*Last updated: 2026-12-30 03:30:01 UTC*
+*Packages with verified BBS status: 149*
