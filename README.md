@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 2073 (97%)
-- **Failed:** 27 (1%)
-- **In Progress:** 1
+- **Failed:** 28 (1%)
+- **In Progress:** 0
 - **Not Started:** 22
 
 **Progress:** 98%
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (27)
+## Failed Packages (28)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -94,6 +94,7 @@
 | [apbCatalogR](https://bioconductor.org/packages/3.25/bioc/html/apbCatalogR.html) | [log](logs/apbCatalogR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/apbCatalogR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [cTRAP](https://bioconductor.org/packages/3.25/bioc/html/cTRAP.html) | [log](logs/cTRAP/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cTRAP) | Build failed with unknown error |
 | [ccImpute](https://bioconductor.org/packages/3.25/bioc/html/ccImpute.html) | [log](logs/ccImpute/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ccImpute) | Build failed with unknown error |
+| [cellNexus](https://bioconductor.org/packages/3.25/bioc/html/cellNexus.html) | [log](logs/cellNexus/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellNexus) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [cellchatr](https://bioconductor.org/packages/3.25/bioc/html/cellchatr.html) | [log](logs/cellchatr/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cellchatr) | Build failed with unknown error |
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
@@ -107,9 +108,6 @@
 | [spatialdataR](https://bioconductor.org/packages/3.25/bioc/html/spatialdataR.html) | [log](logs/spatialdataR/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialdataR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
-
-## In Progress (1)
-- ⏳ `cellNexus`
 
 ## Not Yet Started (22)
 - ⏸️ `CompoundDb`
@@ -136,5 +134,5 @@
 - ⏸️ `plaid`
 
 ---
-*Last updated: 2026-12-30 18:59:57 UTC*
-*Packages with verified BBS status: 184*
+*Last updated: 2026-12-30 19:10:18 UTC*
+*Packages with verified BBS status: 185*
