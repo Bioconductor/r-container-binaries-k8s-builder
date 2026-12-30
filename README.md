@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 2081 (98%)
-- **Failed:** 14 (0%)
-- **In Progress:** 16
+- **Successfully Built:** 2088 (98%)
+- **Failed:** 18 (0%)
+- **In Progress:** 5
 - **Not Started:** 12
 
-**Progress:** 98%
+**Progress:** 99%
 ```
 █████████████████████████████████████████████████░
 ```
 
-## Successfully Built Packages (2081)
+## Successfully Built Packages (2088)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [ASURAT](https://bioconductor.org/packages/3.25/bioc/html/ASURAT.html) | [log](logs/ASURAT/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASURAT) |
 | [ASpli](https://bioconductor.org/packages/3.25/bioc/html/ASpli.html) | [log](logs/ASpli/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASpli) |
 
-*... and 2031 more ...*
+*... and 2038 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -76,7 +76,7 @@
 | [zenith](https://bioconductor.org/packages/3.25/bioc/html/zenith.html) | [log](logs/zenith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zenith) |
 | [zinbwave](https://bioconductor.org/packages/3.25/bioc/html/zinbwave.html) | [log](logs/zinbwave/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zinbwave) |
 
-## Failed Packages (14)
+## Failed Packages (18)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
@@ -92,26 +92,19 @@
 | [cola](https://bioconductor.org/packages/3.25/bioc/html/cola.html) | [log](logs/cola/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cola) | Build failed with unknown error |
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [gVenn](https://bioconductor.org/packages/3.25/bioc/html/gVenn.html) | [log](logs/gVenn/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/gVenn) | Build failed with unknown error |
+| [infercnv](https://bioconductor.org/packages/3.25/bioc/html/infercnv.html) | [log](logs/infercnv/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/infercnv) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 | [postNet](https://bioconductor.org/packages/3.25/bioc/html/postNet.html) | [log](logs/postNet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/postNet) | Build failed with unknown error |
+| [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
+| [spatialHeatmap](https://bioconductor.org/packages/3.25/bioc/html/spatialHeatmap.html) | [log](logs/spatialHeatmap/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spatialHeatmap) | Build failed with unknown error |
+| [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (16)
-- ⏳ `DuckDBArray`
-- ⏳ `DuckDBGRanges`
-- ⏳ `DuckDBSpatial`
-- ⏳ `EGSEA`
+## In Progress (5)
 - ⏳ `EMTscore`
-- ⏳ `TBSignatureProfiler`
 - ⏳ `consensusOV`
 - ⏳ `ctdR`
-- ⏳ `infercnv`
 - ⏳ `oppar`
 - ⏳ `plaid`
-- ⏳ `seqsetvis`
-- ⏳ `spatialHeatmap`
-- ⏳ `spatialdataR`
-- ⏳ `spicyR`
-- ⏳ `ssPATHS`
 
 ## Not Yet Started (12)
 - ⏸️ `CompoundDb`
@@ -128,5 +121,5 @@
 - ⏸️ `miRLAB`
 
 ---
-*Last updated: 2026-12-30 22:35:46 UTC*
+*Last updated: 2026-12-30 22:41:07 UTC*
 *Packages with verified BBS status: 185*
