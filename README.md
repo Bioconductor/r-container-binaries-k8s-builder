@@ -8,8 +8,8 @@
 - **Total Packages:** 2123
 - **Successfully Built:** 1770 (83%)
 - **Failed:** 18 (0%)
-- **In Progress:** 109
-- **Not Started:** 226
+- **In Progress:** 139
+- **Not Started:** 196
 
 **Progress:** 84%
 ```
@@ -99,29 +99,40 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (109)
+## In Progress (139)
 - ⏳ `AnnotationHubData`
 - ⏳ `BgeeCall`
 - ⏳ `BioNAR`
+- ⏳ `BiocHubsShiny`
+- ⏳ `BloodGen3Module`
+- ⏳ `CBNplot`
 - ⏳ `CCPROMISE`
+- ⏳ `CTdata`
 - ⏳ `ChromHeatMap`
+- ⏳ `CoSIA`
 - ⏳ `DAMEfinder`
 - ⏳ `DOTSeq`
+- ⏳ `DeepTarget`
 - ⏳ `DegNorm`
 - ⏳ `EDASeq`
 - ⏳ `ELViS`
+- ⏳ `EWCE`
 - ⏳ `EpiTxDb`
+- ⏳ `EpipwR`
 - ⏳ `EventPointer`
 - ⏳ `GA4GHshiny`
 - ⏳ `GDCRNATools`
 - ⏳ `GNOSIS`
 - ⏳ `GOaGO`
+- ⏳ `GSEABenchmarkeR`
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
 - ⏳ `GSVA`
 - ⏳ `GenomicScores`
 - ⏳ `LACE`
+- ⏳ `LRcell`
 - ⏳ `M3Drop`
+- ⏳ `MACSr`
 - ⏳ `MEDIPS`
 - ⏳ `MGFM`
 - ⏳ `MGFR`
@@ -129,6 +140,7 @@
 - ⏳ `MetaPhOR`
 - ⏳ `MicrobiomeProfiler`
 - ⏳ `MouseFM`
+- ⏳ `MsDataHub`
 - ⏳ `NADIA`
 - ⏳ `NetSAM`
 - ⏳ `NoRCE`
@@ -136,24 +148,12 @@
 - ⏳ `PPInfer`
 - ⏳ `Pigengene`
 - ⏳ `ProteoMM`
+- ⏳ `PscanR`
 - ⏳ `QuasR`
-- ⏳ `R453Plus1Toolbox`
-- ⏳ `RCAS`
-- ⏳ `RepViz`
-- ⏳ `Rhisat2`
-- ⏳ `RiboDiPA`
-- ⏳ `SBGNview`
-- ⏳ `SPONGE`
-- ⏳ `SWATH2stats`
-- ⏳ `SeqGSEA`
-- ⏳ `SpaMTP`
-- ⏳ `SpliceImpactR`
-- ⏳ `TCGAbiolinks`
-- ⏳ `TEKRABber`
 
-... and 59 more ...
+... and 89 more ...
 
-## Not Yet Started (226)
+## Not Yet Started (196)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AHMassBank`
 - ⏸️ `ASSIGN`
@@ -164,20 +164,15 @@
 - ⏸️ `BatchVaria`
 - ⏸️ `BiSeq`
 - ⏸️ `BioNERO`
-- ⏸️ `BiocHubsShiny`
-- ⏸️ `BloodGen3Module`
 - ⏸️ `CAFE`
-- ⏸️ `CBNplot`
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
-- ⏸️ `CTdata`
 - ⏸️ `CTexploreR`
 - ⏸️ `Category`
 - ⏸️ `ChIPexoQual`
 - ⏸️ `CircSeqAlignTk`
 - ⏸️ `ClassifyR`
 - ⏸️ `CleanUpRNAseq`
-- ⏸️ `CoSIA`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
 - ⏸️ `DEXSeq`
@@ -185,28 +180,33 @@
 - ⏸️ `DNEA`
 - ⏸️ `DaMiRseq`
 - ⏸️ `DeMixT`
-- ⏸️ `DeepTarget`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
 - ⏸️ `EGSEA`
 - ⏸️ `EMTscore`
-- ⏸️ `EWCE`
 - ⏸️ `EpiDISH`
-- ⏸️ `EpipwR`
 - ⏸️ `ExperimentHubData`
 - ⏸️ `GARS`
 - ⏸️ `GExPipe`
 - ⏸️ `GOstats`
 - ⏸️ `GPlinksR`
-- ⏸️ `GSEABenchmarkeR`
 - ⏸️ `GSRI`
 - ⏸️ `GeneMeta`
 - ⏸️ `GeneStructureTools`
 - ⏸️ `GeneTonic`
+- ⏸️ `GenomicOZone`
+- ⏸️ `GenomicPlot`
+- ⏸️ `GlobalAncova`
+- ⏸️ `GmicR`
+- ⏸️ `Gviz`
+- ⏸️ `HarmonizR`
+- ⏸️ `IntEREst`
+- ⏸️ `IsoNetAnalyzeR`
+- ⏸️ `IsoformSwitchAnalyzeR`
 
-... and 176 more ...
+... and 146 more ...
 
 ---
-*Last updated: 2026-12-30 11:57:59 UTC*
+*Last updated: 2026-12-30 12:00:51 UTC*
 *Packages with verified BBS status: 164*
