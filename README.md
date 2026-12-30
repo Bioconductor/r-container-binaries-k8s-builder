@@ -6,9 +6,9 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1296 (61%)
+- **Successfully Built:** 1303 (61%)
 - **Failed:** 13 (0%)
-- **In Progress:** 138
+- **In Progress:** 131
 - **Not Started:** 676
 
 **Progress:** 61%
@@ -16,7 +16,7 @@
 ██████████████████████████████░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1296)
+## Successfully Built Packages (1303)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1246 more ...*
+*... and 1253 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,14 +94,13 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (138)
+## In Progress (131)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
 - ⏳ `BioGA`
 - ⏳ `BiocPkgTools`
 - ⏳ `CNORdt`
-- ⏳ `CODEX`
 - ⏳ `CRISPRball`
 - ⏳ `CorNetto`
 - ⏳ `CrcBiomeScreen`
@@ -111,10 +110,8 @@
 - ⏳ `DiPPER`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ExCluster`
-- ⏳ `GOTHiC`
 - ⏳ `GeDi`
 - ⏳ `GraphExperiment`
-- ⏳ `GreyListChIP`
 - ⏳ `HoloFoodR`
 - ⏳ `KEGGREST`
 - ⏳ `Lheuristic`
@@ -124,15 +121,12 @@
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
-- ⏳ `Motif2Site`
 - ⏳ `MotifPeeker`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
-- ⏳ `ORFhunteR`
 - ⏳ `PICB`
 - ⏳ `QFeatures`
-- ⏳ `RBPSpecificity`
 - ⏳ `RJMCMCNucleosomes`
 - ⏳ `RUCova`
 - ⏳ `Rbec`
@@ -142,11 +136,17 @@
 - ⏳ `SCOPE`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
-- ⏳ `STADyUM`
 - ⏳ `SimFFPE`
 - ⏳ `SingleR`
+- ⏳ `SparseSignatures`
+- ⏳ `SpatialDecon`
+- ⏳ `SpatialExperiment`
+- ⏳ `SynExtend`
+- ⏳ `TEQC`
+- ⏳ `TFBSTools`
+- ⏳ `TTMap`
 
-... and 88 more ...
+... and 81 more ...
 
 ## Not Yet Started (676)
 - ⏸️ `ADAM`
@@ -203,5 +203,5 @@
 ... and 626 more ...
 
 ---
-*Last updated: 2026-12-30 02:12:20 UTC*
+*Last updated: 2026-12-30 02:14:12 UTC*
 *Packages with verified BBS status: 145*
