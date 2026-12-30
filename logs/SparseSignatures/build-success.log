@@ -1,0 +1,71 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'SparseSignatures\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'SparseSignatures'
+also installing the dependencies ‘nnlasso’, ‘BSgenome.Hsapiens.1000genomes.hs37d5’
+
+trying URL 'https://cloud.r-project.org/src/contrib/nnlasso_0.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/BSgenome.Hsapiens.1000genomes.hs37d5_0.99.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/SparseSignatures_2.25.0.tar.gz'
+* installing *source* package ‘nnlasso’ ...
+** this is package ‘nnlasso’ version ‘0.3’
+** package ‘nnlasso’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘nnlasso’ as ‘nnlasso_0.3_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (nnlasso)
+* installing *source* package ‘BSgenome.Hsapiens.1000genomes.hs37d5’ ...
+** this is package ‘BSgenome.Hsapiens.1000genomes.hs37d5’ version ‘0.99.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘BSgenome.Hsapiens.1000genomes.hs37d5’ as ‘BSgenome.Hsapiens.1000genomes.hs37d5_0.99.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (BSgenome.Hsapiens.1000genomes.hs37d5)
+* installing *source* package ‘SparseSignatures’ ...
+** this is package ‘SparseSignatures’ version ‘2.25.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘SparseSignatures’ as ‘SparseSignatures_2.25.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (SparseSignatures)
+
+The downloaded source packages are in
+	‘/tmp/RtmpYwcpBY/downloaded_packages’
+
+real	2m21.931s
+user	1m49.943s
+sys	0m13.945s

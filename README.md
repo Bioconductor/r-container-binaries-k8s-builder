@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1303 (61%)
+- **Successfully Built:** 1308 (61%)
 - **Failed:** 13 (0%)
-- **In Progress:** 131
-- **Not Started:** 676
+- **In Progress:** 128
+- **Not Started:** 674
 
-**Progress:** 61%
+**Progress:** 62%
 ```
-██████████████████████████████░░░░░░░░░░░░░░░░░░░░
+███████████████████████████████░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1303)
+## Successfully Built Packages (1308)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 | [AnVILBase](https://bioconductor.org/packages/3.25/bioc/html/AnVILBase.html) | [log](logs/AnVILBase/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILBase) |
 
-*... and 1253 more ...*
+*... and 1258 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -94,7 +94,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (131)
+## In Progress (128)
 - ⏳ `AffiXcan`
 - ⏳ `AssessORF`
 - ⏳ `BatChef`
@@ -108,6 +108,7 @@
 - ⏳ `DMCHMM`
 - ⏳ `DelayedTensor`
 - ⏳ `DiPPER`
+- ⏳ `DiffBind`
 - ⏳ `DuckDBDataFrame`
 - ⏳ `ExCluster`
 - ⏳ `GeDi`
@@ -121,7 +122,6 @@
 - ⏳ `MetMashR`
 - ⏳ `MicroBioMeta`
 - ⏳ `MicrobiotaProcess`
-- ⏳ `MotifPeeker`
 - ⏳ `MsBackendParquet`
 - ⏳ `NADIA`
 - ⏳ `NCIgraph`
@@ -133,22 +133,22 @@
 - ⏳ `ReUseData`
 - ⏳ `SCANVIS`
 - ⏳ `SCArray`
-- ⏳ `SCOPE`
 - ⏳ `SCnorm`
 - ⏳ `SICtools`
 - ⏳ `SimFFPE`
 - ⏳ `SingleR`
-- ⏳ `SparseSignatures`
 - ⏳ `SpatialDecon`
 - ⏳ `SpatialExperiment`
 - ⏳ `SynExtend`
 - ⏳ `TEQC`
-- ⏳ `TFBSTools`
 - ⏳ `TTMap`
+- ⏳ `alabaster.files`
+- ⏳ `annotationTools`
+- ⏳ `apbCatalogR`
 
-... and 81 more ...
+... and 78 more ...
 
-## Not Yet Started (676)
+## Not Yet Started (674)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CTSV`
 - ⏸️ `CTdata`
 
-... and 626 more ...
+... and 624 more ...
 
 ---
-*Last updated: 2026-12-30 02:14:12 UTC*
+*Last updated: 2026-12-30 02:16:18 UTC*
 *Packages with verified BBS status: 145*
