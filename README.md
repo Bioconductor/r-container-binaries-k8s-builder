@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1569 (73%)
+- **Successfully Built:** 1573 (74%)
 - **Failed:** 14 (0%)
-- **In Progress:** 111
-- **Not Started:** 429
+- **In Progress:** 108
+- **Not Started:** 428
 
 **Progress:** 74%
 ```
 █████████████████████████████████████░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1569)
+## Successfully Built Packages (1573)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
 | [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1519 more ...*
+*... and 1523 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -95,7 +95,7 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (111)
+## In Progress (108)
 - ⏳ `AnnotationForge`
 - ⏳ `AnnotationHub`
 - ⏳ `BioNAR`
@@ -108,6 +108,7 @@
 - ⏳ `GOaGO`
 - ⏳ `GOfan`
 - ⏳ `GSEAlens`
+- ⏳ `GSReg`
 - ⏳ `HTAN`
 - ⏳ `M3Drop`
 - ⏳ `MCbiclust`
@@ -126,13 +127,9 @@
 - ⏳ `PADOG`
 - ⏳ `PinPath`
 - ⏳ `RFLOMICS`
-- ⏳ `Rmmquant`
-- ⏳ `SGSeq`
-- ⏳ `SPICEY`
 - ⏳ `SingleCellSignalR`
 - ⏳ `SplicingGraphs`
 - ⏳ `SubCellBarCode`
-- ⏳ `TAPseq`
 - ⏳ `TCGAutils`
 - ⏳ `TRESS`
 - ⏳ `TiDEomics`
@@ -146,10 +143,13 @@
 - ⏳ `annaffy`
 - ⏳ `annotate`
 - ⏳ `apComplex`
+- ⏳ `apbCatalogR`
+- ⏳ `artMS`
+- ⏳ `augere.solo`
 
-... and 61 more ...
+... and 58 more ...
 
-## Not Yet Started (429)
+## Not Yet Started (428)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -201,8 +201,8 @@
 - ⏸️ `DOTSeq`
 - ⏸️ `DaMiRseq`
 
-... and 379 more ...
+... and 378 more ...
 
 ---
-*Last updated: 2026-12-30 08:49:33 UTC*
+*Last updated: 2026-12-30 08:51:04 UTC*
 *Packages with verified BBS status: 154*
