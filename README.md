@@ -7,8 +7,8 @@
 ## Summary
 - **Total Packages:** 2123
 - **Successfully Built:** 1699 (80%)
-- **Failed:** 17 (0%)
-- **In Progress:** 144
+- **Failed:** 18 (0%)
+- **In Progress:** 143
 - **Not Started:** 263
 
 **Progress:** 80%
@@ -76,12 +76,13 @@
 | [zFPKM](https://bioconductor.org/packages/3.25/bioc/html/zFPKM.html) | [log](logs/zFPKM/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zFPKM) |
 | [zellkonverter](https://bioconductor.org/packages/3.25/bioc/html/zellkonverter.html) | [log](logs/zellkonverter/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/zellkonverter) |
 
-## Failed Packages (17)
+## Failed Packages (18)
 
 | Package | Log | BBS Status | Failure Reasons |
 |---------|-----|------------|------------------|
 | [ChemmineR](https://bioconductor.org/packages/3.25/bioc/html/ChemmineR.html) | [log](logs/ChemmineR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ChemmineR) | Build failed with unknown error |
 | [DuckDBDataFrame](https://bioconductor.org/packages/3.25/bioc/html/DuckDBDataFrame.html) | [log](logs/DuckDBDataFrame/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/DuckDBDataFrame) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
+| [HTAN](https://bioconductor.org/packages/3.25/bioc/html/HTAN.html) | [log](logs/HTAN/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/HTAN) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [MethylMix](https://bioconductor.org/packages/3.25/bioc/html/MethylMix.html) | [log](logs/MethylMix/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MethylMix) | Build failed with unknown error |
 | [MsBackendParquet](https://bioconductor.org/packages/3.25/bioc/html/MsBackendParquet.html) | [log](logs/MsBackendParquet/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/MsBackendParquet) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [RAMEN](https://bioconductor.org/packages/3.25/bioc/html/RAMEN.html) | [log](logs/RAMEN/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/RAMEN) | Build failed with unknown error |
@@ -98,7 +99,7 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (144)
+## In Progress (143)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
 - ⏳ `BgeeCall`
@@ -127,7 +128,6 @@
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
 - ⏳ `GenomicScores`
-- ⏳ `HTAN`
 - ⏳ `HistoImagePlot`
 - ⏳ `LACE`
 - ⏳ `M3Drop`
@@ -149,8 +149,9 @@
 - ⏳ `ProteoMM`
 - ⏳ `QuasR`
 - ⏳ `R453Plus1Toolbox`
+- ⏳ `RCAS`
 
-... and 94 more ...
+... and 93 more ...
 
 ## Not Yet Started (263)
 - ⏸️ `ADaCGH2`
@@ -207,5 +208,5 @@
 ... and 213 more ...
 
 ---
-*Last updated: 2026-12-30 11:25:52 UTC*
-*Packages with verified BBS status: 159*
+*Last updated: 2026-12-30 11:27:11 UTC*
+*Packages with verified BBS status: 160*
