@@ -1,0 +1,62 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'katdetectr\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'katdetectr'
+also installing the dependency ‘changepoint.np’
+
+trying URL 'https://cloud.r-project.org/src/contrib/changepoint.np_1.0.5.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/katdetectr_1.17.0.tar.gz'
+* installing *source* package ‘changepoint.np’ ...
+** this is package ‘changepoint.np’ version ‘1.0.5’
+** package ‘changepoint.np’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c NPPELT.c -o NPPELT.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c changepoint.np_init.c -o changepoint.np_init.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c costfunctions.c -o costfunctions.o
+gcc -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o changepoint.np.so NPPELT.o changepoint.np_init.o costfunctions.o -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-changepoint.np/00new/changepoint.np/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘changepoint.np’ as ‘changepoint.np_1.0.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (changepoint.np)
+* installing *source* package ‘katdetectr’ ...
+** this is package ‘katdetectr’ version ‘1.17.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘katdetectr’ as ‘katdetectr_1.17.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (katdetectr)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpv2RA3w/downloaded_packages’
+
+real	0m46.587s
+user	0m38.546s
+sys	0m4.454s
