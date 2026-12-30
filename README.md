@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1970 (92%)
+- **Successfully Built:** 1972 (92%)
 - **Failed:** 22 (1%)
-- **In Progress:** 42
-- **Not Started:** 89
+- **In Progress:** 41
+- **Not Started:** 88
 
 **Progress:** 93%
 ```
 ██████████████████████████████████████████████░░░░
 ```
 
-## Successfully Built Packages (1970)
+## Successfully Built Packages (1972)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AWAggregator](https://bioconductor.org/packages/3.25/bioc/html/AWAggregator.html) | [log](logs/AWAggregator/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWAggregator) |
 | [AWFisher](https://bioconductor.org/packages/3.25/bioc/html/AWFisher.html) | [log](logs/AWFisher/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AWFisher) |
 
-*... and 1920 more ...*
+*... and 1922 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -103,14 +103,14 @@
 | [spicyR](https://bioconductor.org/packages/3.25/bioc/html/spicyR.html) | [log](logs/spicyR/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/spicyR) | Build failed: 6 pod attempt(s) exceeded activeDeadlineSeconds (possible NFS hang); log below may be from an earlier attempt |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (42)
+## In Progress (41)
 - ⏳ `AHMassBank`
 - ⏳ `CNTools`
 - ⏳ `CTdata`
 - ⏳ `ChIPexoQual`
+- ⏳ `CleanUpRNAseq`
 - ⏳ `DEXSeq`
 - ⏳ `DNEA`
-- ⏳ `EpipwR`
 - ⏳ `GOstats`
 - ⏳ `GSVA`
 - ⏳ `GeneTonic`
@@ -131,7 +131,6 @@
 - ⏳ `epivizrData`
 - ⏳ `ggbio`
 - ⏳ `gsean`
-- ⏳ `iSEEhub`
 - ⏳ `karyoploteR`
 - ⏳ `meshr`
 - ⏳ `phenoTest`
@@ -147,7 +146,7 @@
 - ⏳ `tilingArray`
 - ⏳ `tximeta`
 
-## Not Yet Started (89)
+## Not Yet Started (88)
 - ⏸️ `ADaCGH2`
 - ⏸️ `ASpli`
 - ⏸️ `AgiMicroRna`
@@ -155,7 +154,6 @@
 - ⏸️ `CAFE`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTexploreR`
-- ⏸️ `CleanUpRNAseq`
 - ⏸️ `CompoundDb`
 - ⏸️ `CopyNumberPlots`
 - ⏸️ `DuckDBArray`
@@ -198,9 +196,10 @@
 - ⏸️ `canceR`
 - ⏸️ `carnation`
 - ⏸️ `categoryCompare`
+- ⏸️ `cghMCR`
 
-... and 39 more ...
+... and 38 more ...
 
 ---
-*Last updated: 2026-12-30 14:37:57 UTC*
+*Last updated: 2026-12-30 14:39:07 UTC*
 *Packages with verified BBS status: 176*

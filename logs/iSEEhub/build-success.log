@@ -1,0 +1,44 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'iSEEhub\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'iSEEhub'
+Warning: dependency ‘InteractionSet’ is not available
+also installing the dependency ‘nullrangesData’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/nullrangesData_1.19.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/iSEEhub_1.17.0.tar.gz'
+ERROR: dependency ‘InteractionSet’ is not available for package ‘nullrangesData’
+Perhaps try a variation of:
+install.packages('InteractionSet')
+* removing ‘/tmp/library/nullrangesData’
+* installing *source* package ‘iSEEhub’ ...
+** this is package ‘iSEEhub’ version ‘1.17.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘iSEEhub’ as ‘iSEEhub_1.17.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (iSEEhub)
+
+The downloaded source packages are in
+	‘/tmp/RtmpzUf6bU/downloaded_packages’
+Warning message:
+In install.packages(...) :
+  installation of package ‘nullrangesData’ had non-zero exit status
+
+real	0m38.625s
+user	0m31.418s
+sys	0m3.830s
