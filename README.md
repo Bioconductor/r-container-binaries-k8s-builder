@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1478 (69%)
+- **Successfully Built:** 1479 (69%)
 - **Failed:** 13 (0%)
 - **In Progress:** 64
-- **Not Started:** 568
+- **Not Started:** 567
 
 **Progress:** 70%
 ```
 ███████████████████████████████████░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1478)
+## Successfully Built Packages (1479)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,7 +46,7 @@
 | [AnVIL](https://bioconductor.org/packages/3.25/bioc/html/AnVIL.html) | [log](logs/AnVIL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVIL) |
 | [AnVILAz](https://bioconductor.org/packages/3.25/bioc/html/AnVILAz.html) | [log](logs/AnVILAz/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILAz) |
 
-*... and 1428 more ...*
+*... and 1429 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -148,7 +148,7 @@
 
 ... and 14 more ...
 
-## Not Yet Started (568)
+## Not Yet Started (567)
 - ⏸️ `ADAM`
 - ⏸️ `ADAMgui`
 - ⏸️ `ADaCGH2`
@@ -200,8 +200,8 @@
 - ⏸️ `CellMixS`
 - ⏸️ `ChIPexoQual`
 
-... and 518 more ...
+... and 517 more ...
 
 ---
-*Last updated: 2026-12-30 05:00:52 UTC*
+*Last updated: 2026-12-30 05:01:44 UTC*
 *Packages with verified BBS status: 149*
