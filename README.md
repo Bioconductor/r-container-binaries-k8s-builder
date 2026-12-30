@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1654 (77%)
+- **Successfully Built:** 1665 (78%)
 - **Failed:** 15 (0%)
-- **In Progress:** 105
-- **Not Started:** 349
+- **In Progress:** 144
+- **Not Started:** 299
 
-**Progress:** 78%
+**Progress:** 79%
 ```
 ███████████████████████████████████████░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1654)
+## Successfully Built Packages (1665)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -32,6 +32,7 @@
 | [AMOUNTAIN](https://bioconductor.org/packages/3.25/bioc/html/AMOUNTAIN.html) | [log](logs/AMOUNTAIN/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AMOUNTAIN) |
 | [ANCOMBC](https://bioconductor.org/packages/3.25/bioc/html/ANCOMBC.html) | [log](logs/ANCOMBC/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANCOMBC) |
 | [ANF](https://bioconductor.org/packages/3.25/bioc/html/ANF.html) | [log](logs/ANF/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ANF) |
+| [APL](https://bioconductor.org/packages/3.25/bioc/html/APL.html) | [log](logs/APL/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/APL) |
 | [ARRmNormalization](https://bioconductor.org/packages/3.25/bioc/html/ARRmNormalization.html) | [log](logs/ARRmNormalization/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ARRmNormalization) |
 | [ASAFE](https://bioconductor.org/packages/3.25/bioc/html/ASAFE.html) | [log](logs/ASAFE/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASAFE) |
 | [ASEB](https://bioconductor.org/packages/3.25/bioc/html/ASEB.html) | [log](logs/ASEB/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ASEB) |
@@ -44,9 +45,8 @@
 | [Aerith](https://bioconductor.org/packages/3.25/bioc/html/Aerith.html) | [log](logs/Aerith/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/Aerith) |
 | [AffiXcan](https://bioconductor.org/packages/3.25/bioc/html/AffiXcan.html) | [log](logs/AffiXcan/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffiXcan) |
 | [AffyRNADegradation](https://bioconductor.org/packages/3.25/bioc/html/AffyRNADegradation.html) | [log](logs/AffyRNADegradation/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AffyRNADegradation) |
-| [AlphaBeta](https://bioconductor.org/packages/3.25/bioc/html/AlphaBeta.html) | [log](logs/AlphaBeta/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AlphaBeta) |
 
-*... and 1604 more ...*
+*... and 1615 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -96,61 +96,61 @@
 | [seqsetvis](https://bioconductor.org/packages/3.25/bioc/html/seqsetvis.html) | [log](logs/seqsetvis/build-fail.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/seqsetvis) | Build failed with unknown error |
 | [ssPATHS](https://bioconductor.org/packages/3.25/bioc/html/ssPATHS.html) | [log](logs/ssPATHS/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/ssPATHS) | Build failed with unknown error |
 
-## In Progress (105)
-- ⏳ `APL`
+## In Progress (144)
 - ⏳ `AnnotationForge`
 - ⏳ `BLMA`
-- ⏳ `BgeeDB`
 - ⏳ `BioNAR`
 - ⏳ `CEMiTool`
+- ⏳ `CHRONOS`
 - ⏳ `CNEr`
 - ⏳ `CaMutQC`
 - ⏳ `CeTF`
 - ⏳ `CellMentor`
 - ⏳ `CellMixS`
 - ⏳ `ChromHeatMap`
-- ⏳ `DESpace`
+- ⏳ `DominoEffect`
+- ⏳ `DrugVsDisease`
+- ⏳ `EDASeq`
 - ⏳ `EMMA`
+- ⏳ `EpiCompare`
+- ⏳ `ExperimentHub`
 - ⏳ `GA4GHshiny`
 - ⏳ `GOaGO`
+- ⏳ `GOexpress`
 - ⏳ `GOfan`
 - ⏳ `GSEABase`
 - ⏳ `GSEAlens`
 - ⏳ `GSReg`
+- ⏳ `GenomicScores`
 - ⏳ `HTAN`
 - ⏳ `HistoImagePlot`
+- ⏳ `LACE`
 - ⏳ `M3Drop`
 - ⏳ `MEB`
+- ⏳ `MEDIPS`
 - ⏳ `MGFM`
+- ⏳ `MGFR`
 - ⏳ `MSstatsLiP`
 - ⏳ `MSstatsShiny`
 - ⏳ `MetaPhOR`
 - ⏳ `MiRaGE`
 - ⏳ `MicrobiomeProfiler`
+- ⏳ `MouseFM`
 - ⏳ `MsExperimentStash`
 - ⏳ `NADIA`
+- ⏳ `NetSAM`
+- ⏳ `NoRCE`
 - ⏳ `OmaDB`
+- ⏳ `OncoScore`
+- ⏳ `PPInfer`
 - ⏳ `PREDA`
 - ⏳ `PinPath`
-- ⏳ `ReactomePA`
-- ⏳ `SemDist`
-- ⏳ `TiDEomics`
-- ⏳ `TraianProt`
-- ⏳ `UMI4Cats`
-- ⏳ `Uniquorn`
-- ⏳ `VAExprs`
-- ⏳ `airpart`
-- ⏳ `alabaster`
-- ⏳ `apbCatalogR`
-- ⏳ `artMS`
-- ⏳ `augere.solo`
-- ⏳ `bambu`
-- ⏳ `beadarray`
-- ⏳ `blase`
+- ⏳ `ProteoMM`
+- ⏳ `R453Plus1Toolbox`
 
-... and 55 more ...
+... and 94 more ...
 
-## Not Yet Started (349)
+## Not Yet Started (299)
 - ⏸️ `ADaCGH2`
 - ⏸️ `AGDEX`
 - ⏸️ `AHMassBank`
@@ -172,7 +172,6 @@
 - ⏸️ `CAFE`
 - ⏸️ `CBNplot`
 - ⏸️ `CCPROMISE`
-- ⏸️ `CHRONOS`
 - ⏸️ `CNTools`
 - ⏸️ `CNVfilteR`
 - ⏸️ `CTdata`
@@ -194,16 +193,17 @@
 - ⏸️ `DeMixT`
 - ⏸️ `DeepTarget`
 - ⏸️ `DegNorm`
-- ⏸️ `DominoEffect`
-- ⏸️ `DrugVsDisease`
 - ⏸️ `DuckDBArray`
 - ⏸️ `DuckDBGRanges`
 - ⏸️ `DuckDBSpatial`
-- ⏸️ `EDASeq`
 - ⏸️ `EGSEA`
+- ⏸️ `ELViS`
+- ⏸️ `EMTscore`
+- ⏸️ `EWCE`
+- ⏸️ `EnrichmentBrowser`
 
-... and 299 more ...
+... and 249 more ...
 
 ---
-*Last updated: 2026-12-30 10:05:47 UTC*
-*Packages with verified BBS status: 156*
+*Last updated: 2026-12-30 10:09:54 UTC*
+*Packages with verified BBS status: 157*

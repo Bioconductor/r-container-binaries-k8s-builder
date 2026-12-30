@@ -1,0 +1,102 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'airpart\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'airpart'
+also installing the dependencies ‘catdata’, ‘smurf’, ‘forestplot’
+
+trying URL 'https://cloud.r-project.org/src/contrib/catdata_1.2.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/smurf_1.1.8.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/forestplot_3.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/airpart_1.23.0.tar.gz'
+* installing *source* package ‘catdata’ ...
+** this is package ‘catdata’ version ‘1.2.5’
+** package ‘catdata’ successfully unpacked and MD5 sums checked
+** using staged installation
+** data
+** inst
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘catdata’ as ‘catdata_1.2.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (catdata)
+* installing *source* package ‘forestplot’ ...
+** this is package ‘forestplot’ version ‘3.2.0’
+** package ‘forestplot’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘forestplot’ as ‘forestplot_3.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (forestplot)
+* installing *source* package ‘smurf’ ...
+** this is package ‘smurf’ version ‘1.1.8’
+** package ‘smurf’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+specified C++17
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++17
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c Penalty_PO.cpp -o Penalty_PO.o
+g++ -std=gnu++17 -I"/usr/local/lib/R/include" -DNDEBUG  -I'/usr/local/lib/R/site-library/Rcpp/include' -I'/mnt/library/RcppArmadillo/include' -I/usr/local/include   -fopenmp -DARMA_USE_CURRENT -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++17 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o smurf.so Penalty_PO.o RcppExports.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-smurf/00new/smurf/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘smurf’ as ‘smurf_1.1.8_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (smurf)
+* installing *source* package ‘airpart’ ...
+** this is package ‘airpart’ version ‘1.23.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘airpart’ as ‘airpart_1.23.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (airpart)
+
+The downloaded source packages are in
+	‘/tmp/RtmpZI95N0/downloaded_packages’
+
+real	0m58.792s
+user	0m50.053s
+sys	0m6.468s
