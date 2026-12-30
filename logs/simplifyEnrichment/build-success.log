@@ -1,0 +1,84 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'simplifyEnrichment\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'simplifyEnrichment'
+also installing the dependencies ‘skmeans’, ‘eulerr’, ‘cola’
+
+trying URL 'https://cloud.r-project.org/src/contrib/skmeans_0.2-21.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/eulerr_8.4.3.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/cola_2.21.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/simplifyEnrichment_2.9.0.tar.gz'
+* installing *source* package ‘skmeans’ ...
+** this is package ‘skmeans’ version ‘0.2-21’
+** package ‘skmeans’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘skmeans’ as ‘skmeans_0.2-21_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (skmeans)
+* installing *source* package ‘eulerr’ ...
+** this is package ‘eulerr’ version ‘8.4.3’
+** package ‘eulerr’ successfully unpacked and MD5 sums checked
+** using staged installation
+sh: 1: rustc: not found
+Error in value[[3L]](cond) : 
+  ----------------------- [RUST NOT FOUND]---------------------------
+The 'rustc' compiler was not found on the PATH. Please install
+rustc >= 1.88.0 or higher from:
+https://www.rust-lang.org/tools/install
+
+Alternatively, you may install Rust from your OS package manager:
+ - Debian/Ubuntu: apt-get install rustc
+ - Fedora/CentOS: dnf install rustc
+ - macOS: brew install rust
+-------------------------------------------------------------------
+Calls: source ... tryCatch -> tryCatchList -> tryCatchOne -> <Anonymous>
+Execution halted
+ERROR: configuration failed for package ‘eulerr’
+* removing ‘/tmp/library/eulerr’
+* installing *source* package ‘simplifyEnrichment’ ...
+** this is package ‘simplifyEnrichment’ version ‘2.9.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘simplifyEnrichment’ as ‘simplifyEnrichment_2.9.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (simplifyEnrichment)
+ERROR: dependency ‘eulerr’ is not available for package ‘cola’
+Perhaps try a variation of:
+install.packages('eulerr')
+* removing ‘/tmp/library/cola’
+
+The downloaded source packages are in
+	‘/tmp/RtmpqzbYwY/downloaded_packages’
+Warning messages:
+1: In install.packages(...) :
+  installation of package ‘eulerr’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘cola’ had non-zero exit status
+
+real	0m26.934s
+user	0m20.914s
+sys	0m3.170s
