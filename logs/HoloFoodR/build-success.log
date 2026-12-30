@@ -1,0 +1,55 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'HoloFoodR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'HoloFoodR'
+also installing the dependency ‘MGnifyR’
+
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/MGnifyR_2.1.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/HoloFoodR_1.9.0.tar.gz'
+* installing *source* package ‘MGnifyR’ ...
+** this is package ‘MGnifyR’ version ‘2.1.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘MGnifyR’ as ‘MGnifyR_2.1.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (MGnifyR)
+* installing *source* package ‘HoloFoodR’ ...
+** this is package ‘HoloFoodR’ version ‘1.9.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘HoloFoodR’ as ‘HoloFoodR_1.9.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (HoloFoodR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpRXVPHg/downloaded_packages’
+
+real	0m57.038s
+user	0m49.817s
+sys	0m5.510s
