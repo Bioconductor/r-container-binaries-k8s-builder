@@ -1,0 +1,56 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'omicsPrint\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'omicsPrint'
+also installing the dependency ‘FDb.InfiniumMethylation.hg19’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/FDb.InfiniumMethylation.hg19_2.2.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/omicsPrint_1.35.0.tar.gz'
+* installing *source* package ‘FDb.InfiniumMethylation.hg19’ ...
+** this is package ‘FDb.InfiniumMethylation.hg19’ version ‘2.2.0’
+** using staged installation
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘FDb.InfiniumMethylation.hg19’ as ‘FDb.InfiniumMethylation.hg19_2.2.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (FDb.InfiniumMethylation.hg19)
+* installing *source* package ‘omicsPrint’ ...
+** this is package ‘omicsPrint’ version ‘1.35.0’
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘omicsPrint’ as ‘omicsPrint_1.35.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (omicsPrint)
+
+The downloaded source packages are in
+	‘/tmp/RtmpZb0eBJ/downloaded_packages’
+
+real	1m3.410s
+user	0m55.765s
+sys	0m4.930s
