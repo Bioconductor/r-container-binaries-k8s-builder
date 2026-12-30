@@ -1,0 +1,227 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'oligoClasses\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'oligoClasses'
+Warning: dependencies ‘VanillaICE’, ‘crlmm’ are not available
+also installing the dependencies ‘hapmapsnp5’, ‘hapmapsnp6’, ‘pd.genomewidesnp.6’, ‘pd.genomewidesnp.5’, ‘pd.mapping50k.hind240’, ‘pd.mapping50k.xba240’, ‘pd.mapping250k.sty’, ‘pd.mapping250k.nsp’, ‘genomewidesnp6Crlmm’, ‘genomewidesnp5Crlmm’, ‘human370v1cCrlmm’
+
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/hapmapsnp5_1.57.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/experiment/src/contrib/hapmapsnp6_1.57.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.genomewidesnp.6_3.14.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.genomewidesnp.5_3.14.1.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.mapping50k.hind240_3.12.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.mapping50k.xba240_3.12.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.mapping250k.sty_3.12.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/pd.mapping250k.nsp_3.12.0.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/genomewidesnp6Crlmm_1.0.7.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/genomewidesnp5Crlmm_1.0.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/data/annotation/src/contrib/human370v1cCrlmm_1.0.2.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/oligoClasses_1.77.0.tar.gz'
+* installing *source* package ‘hapmapsnp5’ ...
+** this is package ‘hapmapsnp5’ version ‘1.57.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hapmapsnp5’ as ‘hapmapsnp5_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hapmapsnp5)
+* installing *source* package ‘hapmapsnp6’ ...
+** this is package ‘hapmapsnp6’ version ‘1.57.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘hapmapsnp6’ as ‘hapmapsnp6_1.57.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (hapmapsnp6)
+* installing *source* package ‘genomewidesnp6Crlmm’ ...
+** this is package ‘genomewidesnp6Crlmm’ version ‘1.0.7’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘genomewidesnp6Crlmm’ as ‘genomewidesnp6Crlmm_1.0.7_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (genomewidesnp6Crlmm)
+* installing *source* package ‘genomewidesnp5Crlmm’ ...
+** this is package ‘genomewidesnp5Crlmm’ version ‘1.0.6’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘genomewidesnp5Crlmm’ as ‘genomewidesnp5Crlmm_1.0.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (genomewidesnp5Crlmm)
+* installing *source* package ‘human370v1cCrlmm’ ...
+** this is package ‘human370v1cCrlmm’ version ‘1.0.2’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Welcome to human370v1cCrlmm version 1.0.2
+** testing if installed package can be loaded from final location
+Welcome to human370v1cCrlmm version 1.0.2
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘human370v1cCrlmm’ as ‘human370v1cCrlmm_1.0.2_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (human370v1cCrlmm)
+* installing *source* package ‘oligoClasses’ ...
+** this is package ‘oligoClasses’ version ‘1.77.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘oligoClasses’ as ‘oligoClasses_1.77.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (oligoClasses)
+* installing *source* package ‘pd.genomewidesnp.6’ ...
+** this is package ‘pd.genomewidesnp.6’ version ‘3.14.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.genomewidesnp.6’ as ‘pd.genomewidesnp.6_3.14.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.genomewidesnp.6)
+* installing *source* package ‘pd.genomewidesnp.5’ ...
+** this is package ‘pd.genomewidesnp.5’ version ‘3.14.1’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.genomewidesnp.5’ as ‘pd.genomewidesnp.5_3.14.1_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.genomewidesnp.5)
+* installing *source* package ‘pd.mapping50k.hind240’ ...
+** this is package ‘pd.mapping50k.hind240’ version ‘3.12.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.mapping50k.hind240’ as ‘pd.mapping50k.hind240_3.12.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.mapping50k.hind240)
+* installing *source* package ‘pd.mapping50k.xba240’ ...
+** this is package ‘pd.mapping50k.xba240’ version ‘3.12.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.mapping50k.xba240’ as ‘pd.mapping50k.xba240_3.12.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.mapping50k.xba240)
+* installing *source* package ‘pd.mapping250k.sty’ ...
+** this is package ‘pd.mapping250k.sty’ version ‘3.12.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.mapping250k.sty’ as ‘pd.mapping250k.sty_3.12.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.mapping250k.sty)
+* installing *source* package ‘pd.mapping250k.nsp’ ...
+** this is package ‘pd.mapping250k.nsp’ version ‘3.12.0’
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘pd.mapping250k.nsp’ as ‘pd.mapping250k.nsp_3.12.0_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (pd.mapping250k.nsp)
+
+The downloaded source packages are in
+	‘/tmp/RtmpldpaD1/downloaded_packages’
+
+real	32m44.138s
+user	31m0.464s
+sys	1m11.927s

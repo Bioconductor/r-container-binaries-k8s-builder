@@ -6,17 +6,17 @@
 
 ## Summary
 - **Total Packages:** 2123
-- **Successfully Built:** 1027 (48%)
+- **Successfully Built:** 1055 (49%)
 - **Failed:** 7 (0%)
-- **In Progress:** 244
+- **In Progress:** 216
 - **Not Started:** 845
 
-**Progress:** 48%
+**Progress:** 50%
 ```
-████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
+█████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-## Successfully Built Packages (1027)
+## Successfully Built Packages (1055)
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
@@ -46,11 +46,10 @@
 | [AnVILGCP](https://bioconductor.org/packages/3.25/bioc/html/AnVILGCP.html) | [log](logs/AnVILGCP/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILGCP) |
 | [AnVILPublish](https://bioconductor.org/packages/3.25/bioc/html/AnVILPublish.html) | [log](logs/AnVILPublish/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/AnVILPublish) |
 
-*... and 977 more ...*
+*... and 1005 more ...*
 
 | Package | Log | BBS Status |
 |---------|-----|------------|
-| [treeio](https://bioconductor.org/packages/3.25/bioc/html/treeio.html) | [log](logs/treeio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/treeio) |
 | [trio](https://bioconductor.org/packages/3.25/bioc/html/trio.html) | [log](logs/trio/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/trio) |
 | [triplex](https://bioconductor.org/packages/3.25/bioc/html/triplex.html) | [log](logs/triplex/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/triplex) |
 | [tripr](https://bioconductor.org/packages/3.25/bioc/html/tripr.html) | [log](logs/tripr/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/tripr) |
@@ -70,6 +69,7 @@
 | [vsn](https://bioconductor.org/packages/3.25/bioc/html/vsn.html) | [log](logs/vsn/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/vsn) |
 | [wavFeatExt](https://bioconductor.org/packages/3.25/bioc/html/wavFeatExt.html) | [log](logs/wavFeatExt/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wavFeatExt) |
 | [weaver](https://bioconductor.org/packages/3.25/bioc/html/weaver.html) | [log](logs/weaver/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weaver) |
+| [weitrix](https://bioconductor.org/packages/3.25/bioc/html/weitrix.html) | [log](logs/weitrix/build-success.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/weitrix) |
 | [widgetTools](https://bioconductor.org/packages/3.25/bioc/html/widgetTools.html) | [log](logs/widgetTools/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/widgetTools) |
 | [woven](https://bioconductor.org/packages/3.25/bioc/html/woven.html) | [log](logs/woven/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/woven) |
 | [wppi](https://bioconductor.org/packages/3.25/bioc/html/wppi.html) | [log](logs/wppi/build-success.log) | [OK](https://bioconductor.org/checkResults/3.25/bioc-LATEST/wppi) |
@@ -88,12 +88,10 @@
 | [cytolib](https://bioconductor.org/packages/3.25/bioc/html/cytolib.html) | [log](logs/cytolib/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/cytolib) | Build failed with unknown error |
 | [martini](https://bioconductor.org/packages/3.25/bioc/html/martini.html) | [log](logs/martini/build-fail.log) | [ERROR](https://bioconductor.org/checkResults/3.25/bioc-LATEST/martini) | Build failed with unknown error |
 
-## In Progress (244)
+## In Progress (216)
 - ⏳ `ADImpute`
 - ⏳ `ASURAT`
 - ⏳ `AffiXcan`
-- ⏳ `AnnotationFilter`
-- ⏳ `BREW3R.r`
 - ⏳ `BUSseq`
 - ⏳ `BatChef`
 - ⏳ `BreastSubtypeR`
@@ -111,7 +109,6 @@
 - ⏳ `ClusterFoldSimilarity`
 - ⏳ `CoGAPS`
 - ⏳ `CorNetto`
-- ⏳ `DECIPHER`
 - ⏳ `DeeDeeExperiment`
 - ⏳ `DelayedTensor`
 - ⏳ `DifferentialRegulation`
@@ -131,16 +128,19 @@
 - ⏳ `LoomExperiment`
 - ⏳ `LymphoSeq`
 - ⏳ `MAST`
-- ⏳ `MEDME`
-- ⏳ `MOGAMUN`
 - ⏳ `MSstatsBig`
-- ⏳ `MSstatsBioNet`
 - ⏳ `MSstatsTMT`
 - ⏳ `MicrobiotaProcess`
 - ⏳ `MsBackendMassbank`
 - ⏳ `MsBackendParquet`
+- ⏳ `MuData`
+- ⏳ `MultiOmicsBridge`
+- ⏳ `NADIA`
+- ⏳ `NCIgraph`
+- ⏳ `Nebulosa`
+- ⏳ `NewWave`
 
-... and 194 more ...
+... and 166 more ...
 
 ## Not Yet Started (845)
 - ⏸️ `ACE`
@@ -197,5 +197,5 @@
 ... and 795 more ...
 
 ---
-*Last updated: 2026-12-30 00:01:41 UTC*
-*Packages with verified BBS status: 132*
+*Last updated: 2026-12-30 00:32:45 UTC*
+*Packages with verified BBS status: 133*

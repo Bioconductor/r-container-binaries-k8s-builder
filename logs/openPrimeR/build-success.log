@@ -1,0 +1,113 @@
++ Rscript -e $'Sys.setenv(BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=FALSE);\n  p <- .libPaths();\n  p <- c(\'/tmp/library\', \'/mnt/library\', p);\n  .libPaths(p);\n  if(BiocManager::install(\'openPrimeR\', INSTALL_opts = \'--build\', update = TRUE, quiet = FALSE, dependencies=TRUE, force = TRUE, keep_outputs = TRUE) %in% rownames(installed.packages())) q(status = 0) else q(status = 1)'
+'getOption("repos")' replaces Bioconductor standard repositories, see
+'help("repositories", package = "BiocManager")' for details.
+Replacement repositories:
+    CRAN: https://cloud.r-project.org
+Bioconductor version 3.25 (BiocManager 1.30.28), R Under development (unstable)
+  (2026-12-28 r91183)
+Installing package(s) 'openPrimeR'
+also installing the dependency ‘learnr’
+
+trying URL 'https://cloud.r-project.org/src/contrib/learnr_0.11.6.tar.gz'
+trying URL 'https://bioconductor.org/packages/3.25/bioc/src/contrib/openPrimeR_1.99.5.tar.gz'
+* installing *source* package ‘learnr’ ...
+** this is package ‘learnr’ version ‘0.11.6’
+** package ‘learnr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘learnr’ as ‘learnr_0.11.6_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (learnr)
+* installing *source* package ‘openPrimeR’ ...
+** this is package ‘openPrimeR’ version ‘1.99.5’
+** using staged installation
+** libs
+specified C++20
+using C++ compiler: ‘g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+using C++20
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/build_info.cpp -o core/build_info.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/candidates.cpp -o core/candidates.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/clusters.cpp -o core/clusters.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/coding.cpp -o core/coding.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/conditions.cpp -o core/conditions.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/coverage.cpp -o core/coverage.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/design.cpp -o core/design.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/dimer.cpp -o core/dimer.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/duplex_energy.cpp -o core/duplex_energy.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/evaluation.cpp -o core/evaluation.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/execution.cpp -o core/execution.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/feasibility.cpp -o core/feasibility.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/gate.cpp -o core/gate.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/greedy.cpp -o core/greedy.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/lazy_coverage.cpp -o core/lazy_coverage.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/local_search.cpp -o core/local_search.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/hairpin.cpp -o core/hairpin.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/machine.cpp -o core/machine.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/matching.cpp -o core/matching.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/merging.cpp -o core/merging.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/melting.cpp -o core/melting.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/off_target.cpp -o core/off_target.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/pools.cpp -o core/pools.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/property_store.cpp -o core/property_store.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/scan.cpp -o core/scan.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/search.cpp -o core/search.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/seed_index.cpp -o core/seed_index.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/sequence.cpp -o core/sequence.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/string_properties.cpp -o core/string_properties.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/thermo.cpp -o core/thermo.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/variants.cpp -o core/variants.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c core/window_index.cpp -o core/window_index.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/oligotm.c -o primer3/oligotm.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/thal.c -o primer3/thal.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/thal_draw.c -o primer3/thal_draw.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/thal_params.c -o primer3/thal_params.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/thal_trace.c -o primer3/thal_trace.o
+gcc -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g  -c primer3/thal_util.c -o primer3/thal_util.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c RcppExports.cpp -o RcppExports.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_binding.cpp -o bind_binding.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_build_info.cpp -o bind_build_info.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_candidates.cpp -o bind_candidates.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_common.cpp -o bind_common.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_design.cpp -o bind_design.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_core.cpp -o bind_core.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_off_target.cpp -o bind_off_target.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_pools.cpp -o bind_pools.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_string_properties.cpp -o bind_string_properties.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_store.cpp -o bind_store.o
+g++ -std=gnu++20 -I"/usr/local/lib/R/include" -DNDEBUG -I. -I'/usr/local/lib/R/site-library/Rcpp/include' -I/usr/local/include   -pthread -fpic  -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -g   -c bind_thermo.cpp -o bind_thermo.o
+g++ -std=gnu++20 -shared -L/usr/local/lib/R/lib -L/usr/local/lib -o openPrimeR.so core/build_info.o core/candidates.o core/clusters.o core/coding.o core/conditions.o core/coverage.o core/design.o core/dimer.o core/duplex_energy.o core/evaluation.o core/execution.o core/feasibility.o core/gate.o core/greedy.o core/lazy_coverage.o core/local_search.o core/hairpin.o core/machine.o core/matching.o core/merging.o core/melting.o core/off_target.o core/pools.o core/property_store.o core/scan.o core/search.o core/seed_index.o core/sequence.o core/string_properties.o core/thermo.o core/variants.o core/window_index.o primer3/oligotm.o primer3/thal.o primer3/thal_draw.o primer3/thal_params.o primer3/thal_trace.o primer3/thal_util.o RcppExports.o bind_binding.o bind_build_info.o bind_candidates.o bind_common.o bind_design.o bind_core.o bind_off_target.o bind_pools.o bind_string_properties.o bind_store.o bind_thermo.o -pthread -L/usr/local/lib/R/lib -lR
+installing to /tmp/library/00LOCK-openPrimeR/00new/openPrimeR/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* SHA256 sums
+* creating tarball
+packaged installation of ‘openPrimeR’ as ‘openPrimeR_1.99.5_R_x86_64-pc-linux-gnu.tar.gz’
+* DONE (openPrimeR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpLLRbfi/downloaded_packages’
+
+real	2m53.922s
+user	2m31.303s
+sys	0m17.482s

@@ -65,7 +65,6 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "AUCell": [
@@ -79,7 +78,6 @@
     "affycoretools",
     "GOstats",
     "AnnotationDbi",
-    "oligoClasses",
     "ReportingTools",
     "Category",
     "annotate",
@@ -96,13 +94,11 @@
     "rtracklayer",
     "GenomicFeatures",
     "OrganismDbi",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "AnnotationDbi": [
     "KEGGREST"
   ],
-  "AnnotationFilter": [],
   "AnnotationForge": [
     "AnnotationDbi",
     "KEGGREST"
@@ -125,12 +121,9 @@
     "KEGGREST"
   ],
   "ArrayExpress": [
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
-  "AssessORF": [
-    "DECIPHER"
-  ],
+  "AssessORF": [],
   "BBCAnalyzer": [
     "VariantAnnotation",
     "Rsamtools",
@@ -174,10 +167,8 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationDbi",
-    "AnnotationFilter",
     "KEGGREST"
   ],
-  "BREW3R.r": [],
   "BSgenome": [
     "rtracklayer",
     "Rsamtools",
@@ -328,7 +319,6 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "AnnotationFilter",
     "BSgenome",
     "rtracklayer",
     "OrganismDbi",
@@ -416,7 +406,6 @@
     "cn.mops",
     "GenomicAlignments",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "CODEX": [
@@ -533,7 +522,6 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "AnnotationFilter",
     "rtracklayer",
     "KEGGREST",
     "BSgenome"
@@ -589,7 +577,6 @@
     "KEGGREST"
   ],
   "CleanUpRNAseq": [
-    "AnnotationFilter",
     "BSgenome",
     "ensembldb",
     "qsmooth",
@@ -640,7 +627,6 @@
     "GenomicAlignments"
   ],
   "CompoundDb": [
-    "AnnotationFilter",
     "ChemmineR"
   ],
   "CopyNumberPlots": [
@@ -656,7 +642,6 @@
     "BSgenome",
     "GenomicAlignments",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "CorNetto": [],
@@ -679,7 +664,6 @@
     "GenomicFeatures",
     "KEGGREST"
   ],
-  "DECIPHER": [],
   "DEGraph": [
     "NCIgraph"
   ],
@@ -750,8 +734,7 @@
     "annotate"
   ],
   "DaparToolshed": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "DeMixT": [
     "sva",
@@ -811,8 +794,7 @@
     "annotate",
     "AnnotationDbi",
     "oligo",
-    "KEGGREST",
-    "oligoClasses"
+    "KEGGREST"
   ],
   "DuckDBArray": [
     "DuckDBDataFrame"
@@ -1055,7 +1037,6 @@
     "KEGGREST",
     "GOSemSim",
     "DOSE",
-    "oligoClasses",
     "genefilter",
     "annotate"
   ],
@@ -1119,7 +1100,6 @@
     "ensembldb",
     "biomaRt",
     "GenomicFeatures",
-    "AnnotationFilter",
     "AnnotationDbi",
     "rtracklayer",
     "Rsamtools",
@@ -1199,7 +1179,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "GeneTonic": [
@@ -1260,7 +1239,6 @@
     "GenomicFeatures",
     "OrganismDbi",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "GenomicPlot": [
@@ -1327,7 +1305,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "HIPPO": [],
@@ -1376,8 +1353,7 @@
     "KEGGREST"
   ],
   "ITALICS": [
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
   "IVAS": [
     "GenomicFeatures",
@@ -1434,7 +1410,6 @@
     "ensembldb",
     "AnnotationDbi",
     "GenomicFeatures",
-    "AnnotationFilter",
     "rtracklayer",
     "Rsamtools",
     "KEGGREST",
@@ -1442,7 +1417,6 @@
   ],
   "IsoformSwitchAnalyzeR": [
     "DEXSeq",
-    "satuRn",
     "sva",
     "BSgenome",
     "rtracklayer",
@@ -1458,8 +1432,7 @@
     "AnnotationHub",
     "KEGGREST",
     "annotate",
-    "biomaRt",
-    "AnnotationFilter"
+    "biomaRt"
   ],
   "KEGGREST": [],
   "KEGGemUP": [
@@ -1523,7 +1496,6 @@
     "GenomicAlignments",
     "KEGGREST"
   ],
-  "MEDME": [],
   "MEIGOR": [
     "CNORode"
   ],
@@ -1559,7 +1531,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "MOGAMUN": [],
   "MOSClip": [
     "graphite",
     "AnnotationDbi",
@@ -1575,7 +1546,6 @@
     "struct"
   ],
   "MSstatsBig": [],
-  "MSstatsBioNet": [],
   "MSstatsLiP": [
     "MSstatsPTM",
     "MSstatsTMT"
@@ -1586,8 +1556,7 @@
   "MSstatsShiny": [
     "MSstatsBig",
     "MSstatsTMT",
-    "MSstatsPTM",
-    "MSstatsBioNet"
+    "MSstatsPTM"
   ],
   "MSstatsTMT": [],
   "MWASTools": [
@@ -1595,7 +1564,6 @@
   ],
   "MatrixQCvis": [
     "ExperimentHub",
-    "proDA",
     "sva",
     "AnnotationHub",
     "genefilter",
@@ -1647,7 +1615,6 @@
     "QFeatures",
     "AnnotationHub",
     "CompoundDb",
-    "AnnotationFilter",
     "AnnotationDbi",
     "ChemmineR",
     "KEGGREST"
@@ -1667,7 +1634,6 @@
     "GenomicFeatures",
     "txdbmaker",
     "AnnotationHub",
-    "AnnotationFilter",
     "rtracklayer",
     "Rsamtools",
     "GenomicAlignments"
@@ -1733,13 +1699,11 @@
     "KEGGREST"
   ],
   "MsExperiment": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "MsExperimentStash": [
     "MsExperiment",
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "MsQuality": [
     "MsDataHub",
@@ -1747,13 +1711,11 @@
     "ExperimentHub",
     "QFeatures",
     "AnnotationHub",
-    "AnnotationFilter",
     "AnnotationDbi",
     "KEGGREST"
   ],
   "MuData": [],
   "MultiOmicsBridge": [],
-  "MultimodalExperiment": [],
   "MungeSumstats": [
     "BSgenome",
     "VariantAnnotation",
@@ -1812,7 +1774,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "ORFhunteR": [
@@ -1921,8 +1882,7 @@
     "KEGGREST"
   ],
   "PSMatch": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "PanomiR": [
     "clusterProfiler",
@@ -1934,8 +1894,6 @@
     "KEGGREST",
     "DOSE"
   ],
-  "Path2PPI": [],
-  "PhyloProfile": [],
   "Pigengene": [
     "clusterProfiler",
     "ReactomePA",
@@ -2005,20 +1963,15 @@
     "Rsamtools",
     "GenomicAlignments",
     "VariantAnnotation",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "QDNAseq": [
     "Rsamtools"
   ],
-  "QFeatures": [
-    "AnnotationFilter"
-  ],
+  "QFeatures": [],
   "QFeaturesGUI": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
-  "QTLExperiment": [],
   "QuasR": [
     "BSgenome",
     "Rsamtools",
@@ -2045,7 +1998,6 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationDbi",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "R453Plus1Toolbox": [
@@ -2065,7 +2017,6 @@
     "ensembldb",
     "BSgenome",
     "AnnotationDbi",
-    "AnnotationFilter",
     "VariantAnnotation",
     "GenomicFeatures",
     "rtracklayer",
@@ -2111,7 +2062,6 @@
     "BgeeDB",
     "GenomicFeatures",
     "ensembldb",
-    "AnnotationFilter",
     "topGO",
     "zellkonverter",
     "AnnotationDbi",
@@ -2153,7 +2103,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "RNAmodR.AlkAnilineSeq": [
@@ -2170,7 +2119,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "RNAmodR.ML": [
@@ -2187,7 +2135,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "RNAmodR.RiboMethSeq": [
@@ -2204,7 +2151,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "RNAshapeQC": [
@@ -2279,10 +2225,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "RcwlPipelines": [],
-  "ReUseData": [
-    "RcwlPipelines"
-  ],
+  "ReUseData": [],
   "ReactomeGSA": [],
   "ReactomePA": [
     "AnnotationDbi",
@@ -2323,8 +2266,7 @@
     "rtracklayer",
     "GenomicFeatures",
     "OrganismDbi",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "Rhisat2": [
     "txdbmaker",
@@ -2381,7 +2323,6 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "AnnotationFilter",
     "rtracklayer",
     "KEGGREST",
     "BSgenome"
@@ -2396,7 +2337,6 @@
   "SCAN.UPC": [
     "oligo",
     "sva",
-    "oligoClasses",
     "genefilter",
     "AnnotationDbi",
     "annotate",
@@ -2557,7 +2497,6 @@
     "GenomicAlignments",
     "OrganismDbi",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "SpNeigh": [
@@ -2630,9 +2569,7 @@
     "KEGGREST"
   ],
   "SwarnSeq": [],
-  "SynExtend": [
-    "DECIPHER"
-  ],
+  "SynExtend": [],
   "TAPseq": [
     "GenomicAlignments",
     "BSgenome",
@@ -2762,7 +2699,6 @@
   "TSENAT": [],
   "TTMap": [],
   "TVTB": [
-    "AnnotationFilter",
     "ensembldb",
     "Gviz",
     "Rsamtools",
@@ -2800,7 +2736,6 @@
   ],
   "TrajectoryUtils": [],
   "TreeSummarizedExperiment": [],
-  "TriGer": [],
   "UCell": [],
   "UMI4Cats": [
     "ShortRead",
@@ -2884,8 +2819,7 @@
     "biomaRt",
     "ensembldb",
     "biovizBase",
-    "GenomicAlignments",
-    "AnnotationFilter"
+    "GenomicAlignments"
   ],
   "VariantTools": [
     "VariantAnnotation",
@@ -2953,8 +2887,7 @@
     "biovizBase",
     "GenomicAlignments",
     "OrganismDbi",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "ZygosityPredictor": [
     "GenomicAlignments",
@@ -2990,7 +2923,6 @@
   "affycoretools": [
     "GOstats",
     "AnnotationDbi",
-    "oligoClasses",
     "ReportingTools",
     "Category",
     "annotate",
@@ -3007,8 +2939,7 @@
     "rtracklayer",
     "GenomicFeatures",
     "OrganismDbi",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "affylmGUI": [
     "affyPLM",
@@ -3023,7 +2954,6 @@
   "alabaster": [
     "alabaster.sce",
     "alabaster.spatial",
-    "alabaster.string",
     "alabaster.vcf",
     "alabaster.mae",
     "SpatialExperiment",
@@ -3045,15 +2975,12 @@
     "SpatialExperiment",
     "alabaster.sce"
   ],
-  "alabaster.string": [],
   "alabaster.treese": [
     "TreeSummarizedExperiment",
-    "alabaster.sce",
-    "alabaster.string"
+    "alabaster.sce"
   ],
   "alabaster.vcf": [
     "VariantAnnotation",
-    "alabaster.string",
     "Rsamtools",
     "AnnotationDbi",
     "rtracklayer",
@@ -3165,7 +3092,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "barbieQ": [],
   "batchCorr": [],
   "batchelor": [
     "scuttle"
@@ -3226,7 +3152,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "biotmle": [],
@@ -3237,7 +3162,6 @@
     "AnnotationDbi",
     "VariantAnnotation",
     "ensembldb",
-    "AnnotationFilter",
     "rtracklayer",
     "KEGGREST",
     "BSgenome"
@@ -3325,7 +3249,6 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationDbi",
-    "AnnotationFilter",
     "sva",
     "KEGGREST",
     "genefilter",
@@ -3457,7 +3380,6 @@
   "chimeraviz": [
     "Gviz",
     "ensembldb",
-    "AnnotationFilter",
     "Rsamtools",
     "GenomicAlignments",
     "AnnotationDbi",
@@ -3507,7 +3429,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "circRNAprofiler": [
@@ -3562,7 +3483,6 @@
   ],
   "clustifyr": [],
   "cn.farms": [
-    "oligoClasses",
     "oligo"
   ],
   "cn.mops": [
@@ -3586,7 +3506,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "compEpiTools": [
@@ -3603,7 +3522,6 @@
     "ensembldb",
     "BSgenome",
     "biovizBase",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "concordexR": [
@@ -3645,7 +3563,6 @@
     "Rsamtools",
     "GenomicAlignments"
   ],
-  "copa": [],
   "corral": [],
   "coseq": [],
   "countsimQC": [
@@ -3728,8 +3645,7 @@
     "ExperimentHub",
     "AnnotationHub",
     "ensembldb",
-    "biovizBase",
-    "AnnotationFilter"
+    "biovizBase"
   ],
   "crisprVerse": [
     "crisprBase",
@@ -3751,8 +3667,7 @@
     "GenomicAlignments",
     "biomaRt",
     "ensembldb",
-    "biovizBase",
-    "AnnotationFilter"
+    "biovizBase"
   ],
   "crisprViz": [
     "crisprBase",
@@ -3772,7 +3687,6 @@
     "biovizBase",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "ExperimentHub",
     "AnnotationHub"
   ],
@@ -3838,7 +3752,6 @@
     "enrichplot",
     "AnnotationDbi",
     "GenomicFeatures",
-    "AnnotationFilter",
     "Rsamtools",
     "GenomicAlignments",
     "biomaRt",
@@ -3911,7 +3824,6 @@
     "rtracklayer",
     "BSgenome",
     "GenomicFeatures",
-    "AnnotationFilter",
     "KEGGREST",
     "GenomicAlignments"
   ],
@@ -3942,7 +3854,6 @@
     "VariantAnnotation",
     "OrganismDbi",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "destiny": [],
@@ -3956,7 +3867,6 @@
     "Rsamtools",
     "GenomicAlignments",
     "GenomicFeatures",
-    "AnnotationFilter",
     "KEGGREST",
     "annotate"
   ],
@@ -3995,7 +3905,6 @@
     "UniProt.ws",
     "biomaRt",
     "ensembldb",
-    "AnnotationFilter",
     "AnnotationDbi",
     "GenomicFeatures",
     "rtracklayer",
@@ -4035,7 +3944,6 @@
   ],
   "ensembldb": [
     "GenomicFeatures",
-    "AnnotationFilter",
     "AnnotationDbi",
     "rtracklayer",
     "Rsamtools",
@@ -4101,7 +4009,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "AnnotationFilter",
     "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
@@ -4113,7 +4020,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "AnnotationFilter",
     "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
@@ -4124,7 +4030,6 @@
     "ensembldb",
     "AnnotationDbi",
     "rtracklayer",
-    "AnnotationFilter",
     "Rsamtools",
     "KEGGREST",
     "GenomicAlignments"
@@ -4140,8 +4045,7 @@
     "ensembldb",
     "KEGGREST",
     "Rsamtools",
-    "GenomicAlignments",
-    "AnnotationFilter"
+    "GenomicAlignments"
   ],
   "esATAC": [
     "Rsamtools",
@@ -4162,7 +4066,6 @@
     "KEGGREST",
     "DOSE"
   ],
-  "escape": [],
   "escheR": [
     "SpatialExperiment"
   ],
@@ -4235,12 +4138,10 @@
     "KEGGREST",
     "BSgenome",
     "GenomicAlignments",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "frma": [
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
   "funOmics": [
     "KEGGREST",
@@ -4339,7 +4240,6 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationDbi",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "ggsc": [],
@@ -4473,8 +4373,7 @@
     "DOSE"
   ],
   "hdxmsqc": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "hoodscanR": [
     "SpatialExperiment"
@@ -4538,7 +4437,6 @@
     "mia",
     "TreeSummarizedExperiment",
     "scater",
-    "DECIPHER",
     "scuttle"
   ],
   "iSEEu": [
@@ -4588,7 +4486,6 @@
   ],
   "idpr": [],
   "idr2d": [],
-  "igblastr": [],
   "igvR": [
     "GenomicAlignments",
     "VariantAnnotation",
@@ -4645,7 +4542,6 @@
     "OrganismDbi",
     "ensembldb",
     "AnnotationDbi",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "ipdDb": [
@@ -4683,7 +4579,6 @@
     "BSgenome",
     "GenomicAlignments",
     "ensembldb",
-    "AnnotationFilter",
     "KEGGREST"
   ],
   "katdetectr": [
@@ -4712,7 +4607,6 @@
   "lefser": [
     "mia",
     "TreeSummarizedExperiment",
-    "DECIPHER",
     "scater",
     "scuttle"
   ],
@@ -4733,7 +4627,6 @@
   "lisaClust": [
     "SpatialExperiment"
   ],
-  "lncRna": [],
   "looking4clusters": [],
   "m6Aboost": [
     "rtracklayer",
@@ -4745,9 +4638,7 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "mBPCR": [
-    "oligoClasses"
-  ],
+  "mBPCR": [],
   "maPredictDSC": [
     "AnnotationDbi",
     "KEGGREST"
@@ -4776,7 +4667,6 @@
     "BSgenome",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "maskBAD": [],
@@ -4842,7 +4732,6 @@
     "rtracklayer",
     "GenomicAlignments"
   ],
-  "methyLImp2": [],
   "methylInheritance": [
     "methylKit",
     "Rsamtools",
@@ -4866,7 +4755,6 @@
     "BSgenome",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "methylTFR": [],
@@ -4935,7 +4823,6 @@
   ],
   "mia": [
     "TreeSummarizedExperiment",
-    "DECIPHER",
     "scater",
     "scuttle"
   ],
@@ -4946,8 +4833,7 @@
     "scater",
     "scuttle",
     "TreeSummarizedExperiment",
-    "miaViz",
-    "DECIPHER"
+    "miaViz"
   ],
   "miaSim": [
     "TreeSummarizedExperiment"
@@ -4955,7 +4841,6 @@
   "miaTime": [
     "mia",
     "TreeSummarizedExperiment",
-    "DECIPHER",
     "scater",
     "scuttle"
   ],
@@ -4963,22 +4848,19 @@
     "mia",
     "TreeSummarizedExperiment",
     "scater",
-    "DECIPHER",
     "scuttle"
   ],
   "midasHLA": [],
   "miloR": [],
   "mimager": [
     "affyPLM",
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
   "mirIntegrator": [
     "ROntoTools",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "missRows": [],
   "mist": [
     "rtracklayer",
     "Rsamtools",
@@ -5070,8 +4952,7 @@
     "TFBSTools",
     "ensembldb",
     "biovizBase",
-    "KEGGREST",
-    "AnnotationFilter"
+    "KEGGREST"
   ],
   "motifmatchr": [
     "TFBSTools",
@@ -5085,12 +4966,10 @@
     "KEGGREST"
   ],
   "mspms": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "msqrob2": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "multiGSEA": [
     "graphite",
@@ -5107,9 +4986,7 @@
   "multipointR": [
     "SpatialExperiment"
   ],
-  "multistateQTL": [
-    "QTLExperiment"
-  ],
+  "multistateQTL": [],
   "musicatk": [
     "VariantAnnotation",
     "BSgenome",
@@ -5170,12 +5047,8 @@
     "GenomicAlignments"
   ],
   "odseq": [],
-  "oligo": [
-    "oligoClasses"
-  ],
-  "oligoClasses": [],
+  "oligo": [],
   "omicRexposome": [
-    "rexposome",
     "sva",
     "omicade4",
     "genefilter",
@@ -5190,17 +5063,14 @@
   "omicsGMF": [
     "scuttle",
     "scater",
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "omicsPrint": [],
-  "oncomix": [],
   "ontoProc": [
     "AnnotationHub",
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "openPrimeR": [],
   "oposSOM": [
     "biomaRt",
     "AnnotationDbi",
@@ -5293,8 +5163,7 @@
     "GenomicAlignments"
   ],
   "pdInfoBuilder": [
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
   "peco": [
     "scater",
@@ -5399,7 +5268,6 @@
     "ensembldb",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "proActiv": [
@@ -5425,13 +5293,11 @@
   "proBatch": [
     "QFeatures",
     "sva",
-    "AnnotationFilter",
     "genefilter",
     "AnnotationDbi",
     "annotate",
     "KEGGREST"
   ],
-  "proDA": [],
   "procoil": [],
   "profileplyr": [
     "ChIPseeker",
@@ -5457,8 +5323,7 @@
     "KEGGREST"
   ],
   "puma": [
-    "oligo",
-    "oligoClasses"
+    "oligo"
   ],
   "punKEGGer": [
     "KEGGREST"
@@ -5612,10 +5477,8 @@
     "biovizBase",
     "Rsamtools",
     "GenomicAlignments",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
-  "rexposome": [],
   "rfPred": [
     "Rsamtools"
   ],
@@ -5702,10 +5565,7 @@
     "biomaRt",
     "KEGGREST"
   ],
-  "sangeranalyseR": [
-    "DECIPHER"
-  ],
-  "satuRn": [],
+  "sangeranalyseR": [],
   "sbivar": [
     "smoppix",
     "SpatialExperiment"
@@ -5735,7 +5595,6 @@
   "scGraphVerse": [],
   "scHOT": [],
   "scLang": [],
-  "scMultiSim": [],
   "scOverlay": [],
   "scProkaR": [],
   "scQTLtools": [
@@ -5786,7 +5645,6 @@
   ],
   "scanMiRApp": [
     "AnnotationDbi",
-    "AnnotationFilter",
     "AnnotationHub",
     "ensembldb",
     "GenomicFeatures",
@@ -5816,8 +5674,7 @@
     "GenomicAlignments"
   ],
   "scp": [
-    "QFeatures",
-    "AnnotationFilter"
+    "QFeatures"
   ],
   "scruff": [
     "GenomicAlignments",
@@ -5834,8 +5691,7 @@
     "BSgenome",
     "VariantAnnotation",
     "OrganismDbi",
-    "ensembldb",
-    "AnnotationFilter"
+    "ensembldb"
   ],
   "scry": [],
   "scuttle": [],
@@ -6066,7 +5922,6 @@
     "BSgenome",
     "biovizBase",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "ssPATHS": [],
@@ -6170,8 +6025,7 @@
     "BSgenome",
     "biovizBase",
     "GenomicAlignments",
-    "KEGGREST",
-    "AnnotationFilter"
+    "KEGGREST"
   ],
   "tenXplore": [
     "ontoProc",
@@ -6308,7 +6162,6 @@
     "KEGGREST",
     "rtracklayer",
     "biomaRt",
-    "AnnotationFilter",
     "Rsamtools",
     "GenomicAlignments"
   ],
@@ -6329,7 +6182,6 @@
     "biovizBase",
     "GenomicAlignments",
     "KEGGREST",
-    "AnnotationFilter",
     "VariantAnnotation"
   ],
   "velociraptor": [
@@ -6392,7 +6244,6 @@
     "AnnotationDbi",
     "KEGGREST"
   ],
-  "weitrix": [],
   "wpm": [],
   "xCell2": [
     "singscore",
